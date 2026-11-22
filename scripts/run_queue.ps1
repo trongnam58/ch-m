@@ -20,6 +20,8 @@ $Python = "C:\Users\hayab\.venvs\nsai-compliance\Scripts\python.exe"
 $Root = Split-Path -Parent $PSScriptRoot
 Set-Location $Root
 $env:PYTHONIOENCODING = "utf-8"
+$env:PYTHONUNBUFFERED = "1"  # in tiến độ NGAY (qua Tee-Object, output bị giữ trong bộ đệm → màn hình trống)
+[Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false)  # PowerShell 5.1 đọc output Python bằng UTF-8
 
 function Get-ErrorCount([string]$OutDir, [string]$Config) {
     # -1 = chưa có file hoặc chưa đủ 218 khoản; còn lại = số khoản ERROR
