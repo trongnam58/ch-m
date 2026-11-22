@@ -15,6 +15,7 @@ dữ liệu đã chuyển ra kho lưu `C:\Users\hayab\nsai_archive_bpic2017` (m�
 
 | Tài liệu | Nội dung |
 |---|---|
+| [docs/BAO_CAO_HE_THONG.md](docs/BAO_CAO_HE_THONG.md) | **Báo cáo giới thiệu**: điểm mới, KG thay UML (so với UML + OCL), ưu nhược, kiến trúc 3 mức và 3 tầng kiểm, kết quả, hạn chế |
 | [docs/KIEN_TRUC.md](docs/KIEN_TRUC.md) | **Kiến trúc**: 3 mức MDE, 5 tầng KG, 5 giai đoạn, thứ tự kiểm, cấu hình, trạng thái module |
 | [docs/HUONG_DAN_THUC_NGHIEM.md](docs/HUONG_DAN_THUC_NGHIEM.md) | **Chạy thực nghiệm** từng bước (cài đặt, sinh, chấm, phân tích, xử lý sự cố) |
 | [docs/V2_DANG_KY_TRUOC.md](docs/V2_DANG_KY_TRUOC.md) | **Đăng ký trước** quy tắc đánh giá, các bổ sung B1–B7 và mọi thay đổi |
