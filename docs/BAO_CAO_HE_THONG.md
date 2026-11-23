@@ -20,6 +20,8 @@ Một mô hình ngôn ngữ lớn (LLM, gpt-oss-120b) đề xuất ràng buộc.
 Model-Driven Engineering (MDE). Luật, quy trình, ánh xạ khái niệm và các ràng buộc đã kiểm nằm chung trong một đồ thị.
 Đồ thị này có metamodel đóng, được dựng tự động từ dữ liệu, và mọi kiểm tra đều chiếu từ đồ thị ra.
 
+![Quy trình hoạt động của hệ thống](img/quy_trinh_he_thong.png)
+
 ---
 
 ## 1. Bài toán
