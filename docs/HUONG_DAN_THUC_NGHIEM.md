@@ -951,6 +951,9 @@ mỗi key ~1 cấu hình / ngày). Hai cửa sổ:
 ```
 Nếu PowerShell báo không cho chạy script: chạy trước `Set-ExecutionPolicy -Scope Process Bypass` (chỉ cửa sổ đó).
 
+**Thêm key nhưng máy thiếu RAM** (mỗi cửa sổ ~2,5–3,5 GB): chạy phần của 2 key thêm trên Kaggle — `docs/HUONG_DAN_KAGGLE.md`
+(gói đúng từng byte bằng `tools/kaggle/pack_for_kaggle.py`, KHÔNG kéo từ GitHub vì dấu code / dữ liệu sẽ khác).
+
 - Xong một cấu hình: dòng `Tổng hợp` phải có `'ERROR': 0`. Còn ERROR (VD hết hạn mức ngày giữa chừng) → hôm sau chạy
   lại ĐÚNG lệnh đó trước (chỉ chạy khoản còn lỗi), rồi mới sang cấu hình mới.
 - Không dùng `--force`, không đổi `--min-interval` / `--max-tokens` giữa chừng (ghi trong meta).
