@@ -40,12 +40,13 @@ def _ast_line(ast: Mapping[str, Any]) -> str:
 
 def render_review(gold: Mapping[str, Any], labels_name: str) -> str:
     s = gold["summary"]
-    lines = [f"# Duyệt gold CAP — từ `{labels_name}`", "",
+    dataset = "tập Đức" if any(nid.startswith("DE-") for nid in gold["clauses"]) else "CAP"
+    lines = [f"# Duyệt gold {dataset} — từ `{labels_name}`", "",
              "Sinh bởi `scripts/build_cap_gold.py`. Cột **Gold (AST)** là cách máy hiểu ký hiệu của người gán —",
              "kiểm tra từng dòng có đúng ý người gán không, rồi chạy lại với `--approve \"<tên>\"`.", "",
              "| Loại | Số khoản |", "|---|---|"]
     lines += [f"| {KIND_VI[k]} | {s[k]} |" for k in KIND_VI] + [f"| Trong đó Tier 4 | {s['tier4']} |",
-                                                               f"| Có cảnh báo số/ngày | {s['with_warnings']} |", ""]
+                                                               f"| Khoản cần rà cảnh báo | {s['with_warnings']} |", ""]
     lines += ["| Khoản | Đợt | Loại | Tier 4 | Gold (AST, dòng .decl) | Lỗi / cảnh báo |", "|---|---|---|---|---|---|"]
     for nid, c in gold["clauses"].items():
         if c["kind"] == "unlabeled":

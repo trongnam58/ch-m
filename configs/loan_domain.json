@@ -1,0 +1,69 @@
+{
+  "assessment_completed": {
+    "description": "Assess the applicant's creditworthiness using sufficient financial information and record the assessment date.",
+    "candidates": ["W_Validate application"],
+    "indicators": {"O_Create Offer": "CreditScore"},
+    "request": "Quyết định đánh giá tín dụng có thời điểm và phạm vi áp dụng.",
+    "basis": "docs/BPIC2017_ART8_PILOT.md"
+  },
+  "agreement_concluded": {
+    "description": "Conclude the binding credit agreement between consumer and creditor.",
+    "candidates": ["O_Accepted", "O_Returned"],
+    "request": "Hợp đồng và thời điểm giao kết có hiệu lực.",
+    "basis": "docs/BPIC2017_ART8_PILOT.md"
+  },
+  "standard_precontract_information_provided": {
+    "description": "Send standard pre-contractual consumer credit information to the borrower.",
+    "candidates": ["O_Sent (mail and online)", "O_Sent (online only)"],
+    "request": "Bản thông tin trước giao kết, phiên bản, kênh và thời điểm cung cấp.",
+    "basis": "docs/BPIC2017_DATA_LIMITS.md"
+  },
+  "special_precontract_information_provided": {
+    "description": "Send pre-contractual information for special credit agreements or overdrafts.",
+    "candidates": ["O_Sent (mail and online)", "O_Sent (online only)"],
+    "request": "Bản thông tin đúng loại sản phẩm, kênh và thời điểm cung cấp.",
+    "basis": "docs/BPIC2017_DATA_LIMITS.md"
+  },
+  "consumer_bound": {
+    "description": "The consumer becomes bound by a credit offer or agreement.",
+    "candidates": ["O_Returned", "O_Accepted"],
+    "request": "Căn cứ xác định lần đầu người vay bị ràng buộc.",
+    "basis": "docs/BPIC2017_ART8_PILOT.md"
+  },
+  "increase_creditworthiness_assessed": {
+    "description": "Reassess creditworthiness before a significant increase in credit.",
+    "candidates": [],
+    "request": "Lần đánh giá lại gắn với đúng phụ lục tăng hạn mức.",
+    "basis": "docs/BPIC2017_DATA_LIMITS.md"
+  },
+  "significant_increase_effective": {
+    "description": "An agreed significant increase in the total credit amount takes effect.",
+    "candidates": [],
+    "request": "Hạn mức cũ và mới, căn cứ mức tăng đáng kể và ngày hiệu lực.",
+    "basis": "docs/BPIC2017_DATA_LIMITS.md"
+  },
+  "rate_change_notice_provided": {
+    "description": "Deliver a dated borrowing rate change notice to the consumer.",
+    "candidates": [],
+    "request": "Thông báo lãi suất có ngày gửi và mã lần thay đổi.",
+    "basis": "docs/BPIC2017_DATA_LIMITS.md"
+  },
+  "new_rate_effective": {
+    "description": "The new borrowing rate takes effect for an existing agreement.",
+    "candidates": [],
+    "request": "Lịch sử lãi suất, mã thay đổi và ngày hiệu lực.",
+    "basis": "docs/BPIC2017_DATA_LIMITS.md"
+  },
+  "terms_received": {
+    "description": "Consumer receives contractual terms and conditions and required information.",
+    "candidates": [],
+    "request": "Chứng từ xác nhận ngày nhận điều khoản và thông tin liên quan.",
+    "basis": "docs/BPIC2017_DATA_LIMITS.md"
+  },
+  "withdrawal_dispatched": {
+    "description": "Consumer dispatches a notice exercising the right to withdraw from the credit agreement.",
+    "candidates": [],
+    "request": "Kênh tiếp nhận, thời gian theo dõi và chứng từ gửi thông báo rút nếu có.",
+    "basis": "docs/BPIC2017_DATA_LIMITS.md"
+  }
+}

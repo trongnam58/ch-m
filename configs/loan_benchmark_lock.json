@@ -1,0 +1,34 @@
+{
+  "bundle_sha256": {
+    "dev.blind.jsonl": "a7a5afd7f6c4473b5128b51b7adea8fc5793d557dc618c11b3b27e09221ab515",
+    "dev.workflow_gold.jsonl": "f058d20001723258c7dce653b7464b7a666046cf9cca65f739e73b70975aad5f",
+    "heldout_test.blind.jsonl": "5be027b71d57e721dd2e0ff99d6bd1b32398612af2d260c655b04dd9a6da1374",
+    "heldout_test.workflow_gold.jsonl": "efdd742c8f51e081c4caf326f58c8a2179aa827dfba85850876fa9226c821e0e",
+    "published.json": "1ebfa1323fbb377a2b8dfd1663fc87ea82f9cd3981c5354ee7ddb1ba6acd4204",
+    "workflow_kg.json": "f3038f20751556cd19d2fc14920c49900cb62f676b2993cd7fdc80136c800873"
+  },
+  "public_commit": "1310a415d62762b0df2e1bc46ebd0692ad97dd23",
+  "public_sha256": {
+    "data/processed/benchmark_items.json": "7ce20e50861874e15c796d2ee6d7650f6acc735ac8183fbe33402c8f11c4e0b2",
+    "data/processed/benchmark_rules_30.json": "66387c53fab9229372c83dd900fb24f2b657466965d4dcf5ff277c65a8730393",
+    "results/real_vs_injected_audit.json": "7911b82c093a1d1f2a9cc13711536b33bd47ca0f8b4f47d67ca62a99bb74ac1a"
+  },
+  "runtime": {
+    "pandas": "3.1.0",
+    "pyarrow": "26.0.1",
+    "python": "3.11.9"
+  },
+  "sources_sha256_lf": {
+    "configs/loan_benchmark_protocol.json": "984b444765bf9c55db8e1b78f134cdbd40743e928e0dbc04ad4a85094610f2ce",
+    "configs/loan_workflow.json": "51ae02a613f9ef1146859156d1bdec34929d9d746bd1917616c930d4ac86f3cd",
+    "data/processed/loan_policy_2008_48.json": "9b7d73ea6d8bd7ac04905bcef6b2cec1e5fec18f9d9f361582dd703a82d82ec5",
+    "requirements-loan.txt": "0723e955f0b4d24b499d71ca0ed4b7989342acf0dc7b7f02a0f50fc39ac3243d",
+    "scripts/fetch_loan_benchmark.py": "dddc1959ca8f9c84e30d2caef527a3dbd717b346970e8f4e0383bc58046f8b08",
+    "scripts/loan_benchmark.py": "4abda0db565f610bced81fb98026fc0d083af62c2c6eebf0d4331c2204f5fa9e",
+    "scripts/run_loan_compliance.py": "725db6ddccc7bddf43dcc4756248dce1236f808ba2bb66915bdee3e0967e77d0",
+    "scripts/run_pipeline.py": "72658368a32000d6a70380004d010d4008326e7dd57d0f5c77a69a5d27df1990",
+    "src/evaluation/loan_benchmark.py": "d397cf5c79383942fdb63c397a5f1fda7062d70982f6d5c30df4a564e77f708c",
+    "src/kg/loan_workflow.py": "1cd1fdefcd1c09f7a1718380d88ff196f41c773138bcdc5373568e95bdb06e71"
+  },
+  "version": "bpic2017-workflow-v1"
+}

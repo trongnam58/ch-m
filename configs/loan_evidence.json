@@ -1,0 +1,13 @@
+{
+  "assessment_completed": {"activity": "W_Validate application", "lifecycle": "complete", "approved": false, "source": "", "complete_history": false},
+  "agreement_concluded": {"activity": "O_Accepted", "lifecycle": "complete", "approved": false, "source": "", "complete_history": false},
+  "terms_received": {"activity": null, "lifecycle": "complete", "approved": false, "source": "", "complete_history": false},
+  "withdrawal_dispatched": {"activity": null, "lifecycle": "complete", "approved": false, "source": "", "complete_history": false},
+  "standard_precontract_information_provided": {"activity": null, "lifecycle": "complete", "approved": false, "source": "", "complete_history": false},
+  "special_precontract_information_provided": {"activity": null, "lifecycle": "complete", "approved": false, "source": "", "complete_history": false},
+  "consumer_bound": {"activity": null, "lifecycle": "complete", "approved": false, "source": "", "complete_history": false},
+  "increase_creditworthiness_assessed": {"activity": null, "lifecycle": "complete", "approved": false, "source": "", "complete_history": false},
+  "significant_increase_effective": {"activity": null, "lifecycle": "complete", "approved": false, "source": "", "complete_history": false},
+  "rate_change_notice_provided": {"activity": null, "lifecycle": "complete", "approved": false, "source": "", "complete_history": false},
+  "new_rate_effective": {"activity": null, "lifecycle": "complete", "approved": false, "source": "", "complete_history": false}
+}

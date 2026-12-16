@@ -173,7 +173,7 @@ class TestCompareAst(unittest.TestCase):
     def test_classes(self) -> None:
         g = _ast(time_max=30)
         self.assertEqual(compare_ast(_ast(time_max=30), g), "EQ")
-        self.assertEqual(compare_ast(_ast(time_max=720, time_unit="h"), g), "EQ")  # 720 h = 30 ngày
+        self.assertEqual(compare_ast(_ast(time_max=720, time_unit="h"), g), "UNIT_DIFF")
         self.assertEqual(compare_ast(_ast(time_max=10), g), "STRENGTHENED")
         self.assertEqual(compare_ast(_ast(), g), "WEAKENED")
         self.assertEqual(compare_ast(_ast(template_name="Chain Response", time_max=30), g), "STRENGTHENED")
@@ -186,7 +186,7 @@ class TestCompareAst(unittest.TestCase):
     def test_calendar_units_exact_for_eq(self) -> None:
         g = _ast(time_max=2, time_unit="mo")
         self.assertEqual(compare_ast(_ast(time_max=2, time_unit="mo"), g), "EQ")
-        self.assertEqual(compare_ast(_ast(time_max=60, time_unit="d"), g), "STRENGTHENED")  # 60 ngày < 2 tháng
+        self.assertEqual(compare_ast(_ast(time_max=60, time_unit="d"), g), "UNIT_DIFF")
         self.assertEqual(compare_ast(_ast(time_max=3, time_unit="mo"), g), "WEAKENED")
         self.assertEqual(compare_ast(_ast(time_max=2, time_unit="w"), _ast(time_max=14)), "EQ")  # tuần cố định
 

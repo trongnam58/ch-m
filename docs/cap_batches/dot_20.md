@@ -1,8 +1,13 @@
-# Phiếu CAP — đợt 20/23 (15 khoản: R1306:Art7(6) … R1306:Art84(3))
+# Phiếu CAP — đợt 20/24 (15 khoản: R809:Art73(2) … R1306:Art48(3))
 
 Gán nhãn đúng 15 khoản dưới đây theo `HUONG_DAN_GAN_NHAN_CAP.md`. Trả về đúng 15 dòng theo mẫu sau (thay `___`), mỗi khoản một dòng, không thêm dòng nào khác:
 
 ```
+R809:Art73(2): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
+R809:Art73(4): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
+R809:Art74(1): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
+R809:Art75: **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
+R1306:Art7(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R1306:Art7(6): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R1306:Art9(1): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R1306:Art12(1): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
@@ -13,12 +18,89 @@ R1306:Art33: **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **C�
 R1306:Art38(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R1306:Art45(4): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R1306:Art48(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R1306:Art52(1): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R1306:Art63(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R1306:Art79(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R1306:Art84(1): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R1306:Art84(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 ```
+
+---
+
+### R809:Art73(2) · General principles · Implementing Regulation (EU) No 809/2014
+
+> 2. Where more than one case of non-compliance with regard to various acts or standards of the same area of cross-compliance have been determined, those cases shall, for the purpose of fixing the reduction provided for in Articles 39(1) and 40 of Delegated Regulation (EC) No 640/2014, be considered as one non-compliance.
+
+<details><summary>Khoản được dẫn chiếu: <b>R640:Art39(1)</b> (văn bản khác)</summary>
+
+> 1. Where a non-compliance determined results from the negligence of the beneficiary, a reduction shall be applied. That reduction shall, as a general rule, be 3 % of the total amount resulting from the payments and annual premiums indicated in Article 92 of Regulation (EU) No 1306/2013. However, the paying agency may, on the basis of the assessment of the importance of the non-compliance provided by the competent control authority in the evaluation part of the control report taking into account the criteria referred to in Article 38(1) to (4), decide either to reduce that percentage to 1 % or to increase it to 5 % of the total amount referred to in the first subparagraph or, in the cases where provisions relating to the requirement or standard in question leave a margin not to further pursue the non-compliance found or in the cases for which support is granted according to Article 17(5) and (6) of Regulation (EU) No 1305/2013, not to impose any reductions at all.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R640:Art40</b> (văn bản khác)</summary>
+
+> Where the non-compliance determined has been committed intentionally by the beneficiary, the reduction to be applied to the total amount referred to in Article 39(1) shall, as a general rule, be 20 % of that total amount. However, the paying agency may, on the basis of the assessment of the importance of the non-compliance provided by the competent control authority in the evaluation part of the control report taking into account the criteria referred to in Article 38(1) to (4), decide to reduce that percentage to no less than 15 % or to increase that percentage to up to 100 % of that total amount.
+
+</details>
+
+---
+
+### R809:Art73(4) · General principles · Implementing Regulation (EU) No 809/2014
+
+> 4. The administrative penalty shall be applied to the total amount of the payments referred to in Article 92 of Regulation (EU) No 1306/2013 granted or to be granted to that beneficiary: (a) following aid applications or payments claims he has submitted or will submit in the course of the year of the finding; and/or (b) in respect of applications for support schemes in the wine sector under Articles 46 and 47 of Regulation (EU) No 1308/2013. As regards point (b) of the first subparagraph, the relevant amount shall be divided by 3 for restructuring and conversion.
+
+<details><summary>Khoản được dẫn chiếu: <b>R1306:Art92</b> (văn bản khác)</summary>
+
+> Article 91 shall apply to beneficiaries receiving direct payments under Regulation (EU) No 1307/2013, payments under Articles 46 and 47 of Regulation (EU) No 1308/2013 and the annual premia under points (a) and (b) of Article 21(1), Articles 28 to 31, 33 and 34 of Regulation (EU) No 1305/2013. However, Article 91 shall not apply to beneficiaries participating in the small farmers scheme as referred to in Title V of Regulation (EU) No 1307/2013. The penalty provided for in that Article shall also not apply to the support as referred to in Article 28(9) of Regulation (EU) No 1305/2013.
+
+</details>
+
+- Dẫn chiếu ra ngoài bộ 4 văn bản: **1308/2013:Art46** (không kèm nguyên văn — tra EUR-Lex nếu cần)
+
+- Dẫn chiếu ra ngoài bộ 4 văn bản: **1308/2013:Art47** (không kèm nguyên văn — tra EUR-Lex nếu cần)
+
+---
+
+### R809:Art74(1) · Calculation and application of administrative penalties in case of negligence · Implementing Regulation (EU) No 809/2014 · có con số
+
+> 1. Where more than one negligent non-compliance with regard to different areas of cross-compliance has been determined, the procedure for the fixing of the reduction as set out in Article 39(1) of Delegated Regulation (EU) No 640/2014 shall be applied individually to each non-compliance. The resulting percentages of reductions shall be added together. However, the maximum reduction shall not exceed 5 % of the total amount referred to in Article 73(4) of this Regulation.
+
+<details><summary>Khoản được dẫn chiếu: <b>R640:Art39(1)</b> (văn bản khác)</summary>
+
+> 1. Where a non-compliance determined results from the negligence of the beneficiary, a reduction shall be applied. That reduction shall, as a general rule, be 3 % of the total amount resulting from the payments and annual premiums indicated in Article 92 of Regulation (EU) No 1306/2013. However, the paying agency may, on the basis of the assessment of the importance of the non-compliance provided by the competent control authority in the evaluation part of the control report taking into account the criteria referred to in Article 38(1) to (4), decide either to reduce that percentage to 1 % or to increase it to 5 % of the total amount referred to in the first subparagraph or, in the cases where provisions relating to the requirement or standard in question leave a margin not to further pursue the non-compliance found or in the cases for which support is granted according to Article 17(5) and (6) of Regulation (EU) No 1305/2013, not to impose any reductions at all.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R809:Art73(4)</b> (cùng văn bản)</summary>
+
+> 4. The administrative penalty shall be applied to the total amount of the payments referred to in Article 92 of Regulation (EU) No 1306/2013 granted or to be granted to that beneficiary: (a) following aid applications or payments claims he has submitted or will submit in the course of the year of the finding; and/or (b) in respect of applications for support schemes in the wine sector under Articles 46 and 47 of Regulation (EU) No 1308/2013. As regards point (b) of the first subparagraph, the relevant amount shall be divided by 3 for restructuring and conversion.
+
+</details>
+
+---
+
+### R809:Art75 · Calculation and application of administrative penalties in case of intentional non-compliance · Implementing Regulation (EU) No 809/2014
+
+> In cases of intentional non-compliance of extreme extent, severity or permanence, the beneficiary shall, in addition to the penalty imposed and calculated in accordance with Article 40 of Delegated Regulation (EU) No 640/2014, be excluded from all the payments referred to in Article 92 of Regulation (EU) No 1306/2013 in the following calendar year.
+
+<details><summary>Khoản được dẫn chiếu: <b>R640:Art40</b> (văn bản khác)</summary>
+
+> Where the non-compliance determined has been committed intentionally by the beneficiary, the reduction to be applied to the total amount referred to in Article 39(1) shall, as a general rule, be 20 % of that total amount. However, the paying agency may, on the basis of the assessment of the importance of the non-compliance provided by the competent control authority in the evaluation part of the control report taking into account the criteria referred to in Article 38(1) to (4), decide to reduce that percentage to no less than 15 % or to increase that percentage to up to 100 % of that total amount.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R1306:Art92</b> (văn bản khác)</summary>
+
+> Article 91 shall apply to beneficiaries receiving direct payments under Regulation (EU) No 1307/2013, payments under Articles 46 and 47 of Regulation (EU) No 1308/2013 and the annual premia under points (a) and (b) of Article 21(1), Articles 28 to 31, 33 and 34 of Regulation (EU) No 1305/2013. However, Article 91 shall not apply to beneficiaries participating in the small farmers scheme as referred to in Title V of Regulation (EU) No 1307/2013. The penalty provided for in that Article shall also not apply to the support as referred to in Article 28(9) of Regulation (EU) No 1305/2013.
+
+</details>
+
+---
+
+### R1306:Art7(3) · Accreditation and withdrawal of accreditation of paying agencies and coordinating bodies · Regulation (EU) No 1306/2013 · có con số
+
+> 3. By 15 February of the year following the financial year concerned, the person in charge of the accredited paying agency shall draw up: (a) the annual accounts for the expenditure effected in carrying out the tasks entrusted to their accredited paying agencies, accompanied by the requisite information for their clearance in accordance with Article 51; (b) a management declaration as to the completeness, accuracy and veracity of the accounts and the proper functioning of the internal control systems, based on objective criteria, as well as to the legality and regularity of the underlying transactions; (c) an annual summary of the final audit reports and of controls carried out, including an analysis of the nature and extent of the errors and of weaknesses in systems identified, as well as corrective action to be taken or planned. The deadline of 15 February may be exceptionally extended by the Commission to 1 March at the latest, upon communication by the Member State concerned.
+
+<details><summary>Khoản được dẫn chiếu: <b>R1306:Art51</b> (cùng văn bản)</summary>
+
+> Prior to 31 May of the year following the budget year in question and on the basis of the information transmitted in accordance with point (c) of Article 102(1), the Commission shall adopt implementing acts, containing its decision on the clearance of the accounts of the accredited paying agencies. Those implementing acts shall cover the completeness, accuracy and veracity of the annual accounts submitted and shall be without prejudice to the content of decisions subsequently adopted pursuant to Article 52. Those implementing acts shall be adopted in accordance with the advisory procedure referred to in Article 116(2).
+
+</details>
 
 ---
 
@@ -131,89 +213,5 @@ R1306:Art84(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **
 ### R1306:Art48(3) · Access to information · Regulation (EU) No 1306/2013
 
 > 3. Member States shall make available to the Commission information about irregularities and suspected fraud cases detected, as well as information about the steps taken pursuant to Section III of this Chapter to recover undue payments in connection with those irregularities and frauds.
-
----
-
-### R1306:Art52(1) · Conformity clearance · Regulation (EU) No 1306/2013
-
-> 1. Where it finds that expenditure falling within the scope of Article 4(1) and Article 5 has not been effected in conformity with Union law and, in respect of the EAFRD, has not been effected in conformity with the applicable Union and national law referred to in Article 85 of Regulation (EU) No 1303/2013, the Commission shall adopt implementing acts determining the amounts to be excluded from Union financing. Those implementing acts shall be adopted in accordance with the advisory procedure referred to in Article 116(2).
-
-<details><summary>Khoản được dẫn chiếu: <b>R1306:Art4(1)</b> (cùng văn bản)</summary>
-
-> 1. The EAGF shall be implemented in shared management between the Member States and the Union. It shall finance the following expenditure, which shall be effected in accordance with Union law: (a) measures regulating or supporting agricultural markets; (b) direct payments to farmers under the CAP; (c) the Union's financial contribution to information and promotion measures for agricultural products on the internal market of the Union and in third countries, undertaken by Member States on the basis of programmes other than those referred to in Article 5 and which are selected by the Commission; (d) the Union's financial contribution to the Union School Fruit and Vegetables Scheme as referred to in Article 23 of Regulation (EU) No 1308/2013 and to the measures related to animal diseases and loss of consumer confidence as referred to in Article 155 of that Regulation.
-
-</details>
-
-<details><summary>Khoản được dẫn chiếu: <b>R1306:Art5</b> (cùng văn bản)</summary>
-
-> The EAFRD shall be implemented in shared management between the Member States and the Union. It shall finance the Union's financial contribution to rural development programmes implemented in accordance with the Union law on support for rural development.
-
-</details>
-
-- Dẫn chiếu ra ngoài bộ 4 văn bản: **1303/2013:Art85** (không kèm nguyên văn — tra EUR-Lex nếu cần)
-
-<details><summary>Khoản được dẫn chiếu: <b>R1306:Art116(2)</b> (cùng văn bản)</summary>
-
-> 2. Where reference is made to this paragraph, Article 4 of Regulation (EU) No 182/2011 shall apply.
-
-</details>
-
----
-
-### R1306:Art63(3) · Undue payments and administrative penalties · Regulation (EU) No 1306/2013
-
-> 3. Without prejudice to Article 54(3), the amounts, including interest thereon, and payment entitlements, concerned by the withdrawal referred to in paragraph 1 and by the penalties referred to in paragraph 2 shall be recovered.
-
-<details><summary>Khoản được dẫn chiếu: <b>R1306:Art54(3)</b> (cùng văn bản)</summary>
-
-> 3. On duly justified grounds, Member States may decide not to pursue recovery. A decision to this effect may be taken only in the following cases: (a) where the costs already and likely to be effected total more than the amount to be recovered, which condition shall be considered to have been met if: (i) the amount to be recovered from the beneficiary in the context of an individual payment for an aid scheme or support measure, not including interest, does not exceed EUR 100; or (ii) the amount to be recovered from the beneficiary in the context of an individual payment for an aid scheme or support measure, not including interest, falls between EUR 100 and EUR 150 and the Member State concerned applies a threshold equal to or higher than the amount to be recovered under its national law for not pursuing national debts. (b) where recovery proves impossible owing to the insolvency, recorded and recognised under national law, of the debtor or the persons legally responsible for the irregularity. Where the decision referred to in the first subparagraph of this paragraph is taken before the outstanding amount has been subject to the rules referred to in paragraph 2, the financial consequence of non-recovery shall be borne by the Union's budget.
-
-</details>
-
-<details><summary>Khoản được dẫn chiếu: <b>R1306:Art63(1)</b> (cùng văn bản)</summary>
-
-> 1. Where it is found that a beneficiary does not comply with the eligibility criteria, commitments or other obligations relating to the conditions for the granting of the aid or support, as provided for in the sectoral agricultural legislation, the aid shall not be paid or shall be withdrawn in full or in part and, where relevant, the corresponding payment entitlements as referred to in Article 21 of Regulation (EU) No 1307/2013 shall not be allocated or shall be withdrawn. ( 1 ) Regulation (EU) No 952/2013 of the European Parliament and of the Council of 9 October 2013 laying down the Union Customs Code (OJ L 269, 10.10.2013, p. 1).
-
-</details>
-
-<details><summary>Khoản được dẫn chiếu: <b>R1306:Art63(2)</b> (cùng văn bản)</summary>
-
-> 2. Moreover, where sectoral agricultural legislation so provides, Member States shall also impose administrative penalties, in accordance with the rules laid down in Article 64 and Article 77. This shall be without prejudice to the provisions set out in Articles 91 to 101 of Title VI.
-
-</details>
-
----
-
-### R1306:Art79(3) · Scope and definitions · Regulation (EU) No 1306/2013
-
-> 3. For the purposes of this Chapter the following definitions shall apply: (a) "commercial document" means all books, registers, vouchers and supporting documents, accounts, production and quality records, and correspondence relating to the undertaking's business activity, as well as commercial data, in whatever form they may take, including electronically stored data, in so far as these documents or data relate directly or indirectly to the transactions referred to in paragraph 1; (b) "third party" means any natural or legal person directly or indirectly connected with transactions carried out within the financing system by the EAGF.
-
-<details><summary>Khoản được dẫn chiếu: <b>R1306:Art79(1)</b> (cùng văn bản)</summary>
-
-> 1. This Chapter lays down specific rules on the scrutiny of the commercial documents of those entities receiving or making payments relating directly or indirectly to the system of financing by the EAGF, or their representatives ('undertakings') in order to ascertain whether transactions forming part of the system of financing by the EAGF have actually been carried out and have been executed correctly.
-
-</details>
-
----
-
-### R1306:Art84(1) · Programming · Regulation (EU) No 1306/2013
-
-> 1. Member States shall draw up programmes for scrutiny to be carried out pursuant to Article 80 during the subsequent scrutiny period.
-
-<details><summary>Khoản được dẫn chiếu: <b>R1306:Art80</b> (cùng văn bản)</summary>
-
-> 1. Member States shall carry out systematic scrutiny of the commercial documents of undertakings taking account of the nature of the transactions to be scrutinised. Member States shall ensure that the selection of undertakings for scrutiny gives the best possible assurance of the effectiveness of the measures for preventing and detecting irregularities. The selection shall take account, inter alia, of the financial importance of the undertakings in that system and of other risk factors.
->
-> 2. In appropriate cases, the scrutiny provided for in paragraph 1 shall be extended to natural and legal persons with whom undertakings are associated and to such other natural or legal persons as may be relevant for the pursuit of the objectives set out in Article 81.
->
-> 3. The scrutiny carried out pursuant to this Chapter shall not prejudice the checks undertaken pursuant to Articles 47 and 48.
-
-</details>
-
----
-
-### R1306:Art84(3) · Programming · Regulation (EU) No 1306/2013
-
-> 3. The programmes established by the Member States and forwarded to the Commission shall be implemented by the Member States, if, within eight weeks, the Commission has not made known its comments.
 
 ---

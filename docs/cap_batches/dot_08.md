@@ -1,8 +1,10 @@
-# Phiếu CAP — đợt 8/23 (15 khoản: R640:Art14 … R640:Art24(3))
+# Phiếu CAP — đợt 8/24 (15 khoản: R640:Art13(2) … R640:Art24(1))
 
 Gán nhãn đúng 15 khoản dưới đây theo `HUONG_DAN_GAN_NHAN_CAP.md`. Trả về đúng 15 dòng theo mẫu sau (thay `___`), mỗi khoản một dòng, không thêm dòng nào khác:
 
 ```
+R640:Art13(2): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
+R640:Art13(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R640:Art14: **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R640:Art16(1): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R640:Art16(2): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
@@ -16,9 +18,57 @@ R640:Art21(1): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **C
 R640:Art21(2): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R640:Art22(1): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R640:Art24(1): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R640:Art24(2): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R640:Art24(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 ```
+
+---
+
+### R640:Art13(2) · Late submission · Delegated Regulation (EU) No 640/2014 · có con số
+
+> 2. Except in cases of force majeure and exceptional circumstances as referred to in Article 4, where the beneficiary of the schemes provided for in Articles 46 and 47 of Regulation (EU) No 1308/2013 of the European Parliament and of the Council (1) who is also subject to cross-compliance obligations in accordance with Article 92 of Regulation (EU) No 1306/2013 does not submit the single application form within the final date as referred to in the first subparagraph of paragraph 1 of this article, a 1 % reduction per working day shall apply. The maximum reduction shall be limited to 25 %. The reduction percentage shall apply to the total amount of payments related to measures under Articles 46 and 47 of Regulation (EU) No 1308/2013, divided by 3 for restructuring and conversion.
+
+<details><summary>Khoản được dẫn chiếu: <b>R640:Art4</b> (cùng văn bản)</summary>
+
+> 1. As regards direct payments, if a beneficiary has been unable to comply with the eligibility criteria or other obligations as a result of force majeure or exceptional circumstances he shall retain his right to aid in respect of the area or animals eligible at the time when the case of force majeure or the exceptional circum stance occurred. As regards rural development support measures under Articles 28, 29, 33 and 34 of Regulation (EU) No 1305/2013, if a beneficiary has been unable to fulfil the commitment as a result of force majeure or exceptional circumstances, the respective payment shall be proportionally withdrawn for the years during which the case of force majeure or exceptional circumstances occurred. The withdrawal shall concern only those parts of the commitment for which additional costs or income foregone did not take place before the force majeure or exceptional circumstances occurred. No withdrawal shall apply in relation to the eligibility criteria and other obligations and no administrative penalty shall apply. As regards other rural development support measures, Member States shall not require the partial or full reimbursement of the support in case of force majeure or exceptional circumstances. In case of multiannual commit ments or payments, reimbursement of the support received in previous years shall not be required and the commitment or payment shall be continued in the subsequent years in accordance with its original duration. When the non-compliance resulting from such force majeure or exceptional circumstances concerns cross-compliance, the corresponding administrative penalty as referred to in Article 91(1) of Regulation (EU) No 1306/2013 shall not be applied.
+>
+> 2. Cases of force majeure and exceptional circumstances shall be notified in writing to the competent authority, with relevant evidence to the satisfaction of the competent authority, within fifteen working days from the date on which the beneficiary or the person entitled through him, is in a position to do so.
+
+</details>
+
+- Dẫn chiếu ra ngoài bộ 4 văn bản: **1308/2013:Art46** (không kèm nguyên văn — tra EUR-Lex nếu cần)
+
+- Dẫn chiếu ra ngoài bộ 4 văn bản: **1308/2013:Art47** (không kèm nguyên văn — tra EUR-Lex nếu cần)
+
+<details><summary>Khoản được dẫn chiếu: <b>R1306:Art92</b> (văn bản khác)</summary>
+
+> Article 91 shall apply to beneficiaries receiving direct payments under Regulation (EU) No 1307/2013, payments under Articles 46 and 47 of Regulation (EU) No 1308/2013 and the annual premia under points (a) and (b) of Article 21(1), Articles 28 to 31, 33 and 34 of Regulation (EU) No 1305/2013. However, Article 91 shall not apply to beneficiaries participating in the small farmers scheme as referred to in Title V of Regulation (EU) No 1307/2013. The penalty provided for in that Article shall also not apply to the support as referred to in Article 28(9) of Regulation (EU) No 1305/2013.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R640:Art13(1)</b> (cùng văn bản)</summary>
+
+> 1. Except in cases of force majeure and exceptional circumstances as referred to in Article 4, the submission of an aid application or payment claim pursuant to this Regulation after the final date for such submission as fixed by the Commission on the basis of Article 78(b) of Regulation (EU) No 1306/2013 shall lead to a 1 % reduction per working day of the amounts to which the beneficiary would have been entitled if the application or claim had been submitted within the time limit. Without prejudice to any particular measures to be taken by the Member States with regard to the need for the submission of any supporting documents in due time to allow effective controls to be scheduled and carried out, the first subparagraph shall also apply with regard to applications for support, documents, contracts or other declarations to be submitted to the competent authority where such applications for support, documents, contracts or declarations are constitutive for the eligibility for the aid or support in question. In that case, the reduction shall be applied on the amount payable for the aid or support concerned. If such delay amounts to more than 25 calendar days, the application or claim shall be considered inadmissible and no aid or support shall be granted to the beneficiary.
+
+</details>
+
+---
+
+### R640:Art13(3) · Late submission · Delegated Regulation (EU) No 640/2014 · có con số
+
+> 3. Except in cases of force majeure and exceptional circumstances as referred to in Article 4, the submission of an amendment to the single application or payment claim after the final date for such submission as fixed by the Commission on the basis of Article 78(b) of Regulation (EU) No 1306/2013 shall lead to a 1 % reduc tion per working day of the amounts relating to the actual use of the agricultural parcels concerned. Amendments to the single application or payment claim shall only be admissible until the latest possible date for late submission of the single application or payment claim as specified in the third subparagraph of para graph 1. However, where that date is earlier than, or the same as the final date for the submission of an amendment to the single application or payment claim as referred in the first subparagraph of this paragraph, amendments to the single application or payment claim shall be considered inadmissible after that date.
+
+<details><summary>Khoản được dẫn chiếu: <b>R640:Art4</b> (cùng văn bản)</summary>
+
+> 1. As regards direct payments, if a beneficiary has been unable to comply with the eligibility criteria or other obligations as a result of force majeure or exceptional circumstances he shall retain his right to aid in respect of the area or animals eligible at the time when the case of force majeure or the exceptional circum stance occurred. As regards rural development support measures under Articles 28, 29, 33 and 34 of Regulation (EU) No 1305/2013, if a beneficiary has been unable to fulfil the commitment as a result of force majeure or exceptional circumstances, the respective payment shall be proportionally withdrawn for the years during which the case of force majeure or exceptional circumstances occurred. The withdrawal shall concern only those parts of the commitment for which additional costs or income foregone did not take place before the force majeure or exceptional circumstances occurred. No withdrawal shall apply in relation to the eligibility criteria and other obligations and no administrative penalty shall apply. As regards other rural development support measures, Member States shall not require the partial or full reimbursement of the support in case of force majeure or exceptional circumstances. In case of multiannual commit ments or payments, reimbursement of the support received in previous years shall not be required and the commitment or payment shall be continued in the subsequent years in accordance with its original duration. When the non-compliance resulting from such force majeure or exceptional circumstances concerns cross-compliance, the corresponding administrative penalty as referred to in Article 91(1) of Regulation (EU) No 1306/2013 shall not be applied.
+>
+> 2. Cases of force majeure and exceptional circumstances shall be notified in writing to the competent authority, with relevant evidence to the satisfaction of the competent authority, within fifteen working days from the date on which the beneficiary or the person entitled through him, is in a position to do so.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R1306:Art78</b> (văn bản khác)</summary>
+
+> The Commission shall adopt implementing acts laying down the following: (a) the basic features, technical rules and quality requirements for the computerised database provided for in Article 69; (b) rules on the aid applications and payments claims provided for in Article 72, and applications for payment entitlements, including the final date for submission of applications, the requirements as to the minimum amount of information to be included in applications, provisions for amendments to or the withdrawal of aid applications, exemption from the requirement to submit aid applications and provisions which allow Member States to apply simplified procedures or to correct obvious errors; (c) rules on the carrying out of checks in order to verify compliance with obligations, and the correctness and completeness of the information provided in the aid application or payment claim, including rules on measurement tolerances for on-the-spot checks; (d) technical specifications needed for the purpose of the uniform implementation of this Chapter; (e) rules on situations of transfer of holdings accompanied by the transfer of any obligation concerning eligibility in respect of the aid in question which still needs to be fulfilled; (f) rules on the payment of the advances referred to in Article 75. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 116(3).
+
+</details>
 
 ---
 
@@ -28,7 +78,7 @@ R640:Art24(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **C
 
 <details><summary>Khoản được dẫn chiếu: <b>R640:Art4</b> (cùng văn bản)</summary>
 
-> 1. As regards direct payments, if a beneficiary has been unable to comply with the eligibility criteria or other obligations as a result of force majeure or exceptional circumstances he shall retain his right to aid in respect of the area or animals eligible at the time when the case of force majeure or the exceptional circum stance occurred. As regards rural development support measures under Articles 28, 29, 33 and 34 of Regulation (EU) No 1305/2013, if a beneficiary has been unable to fulfil the commitment as a result of force majeure or excep tional circumstances, the respective payment shall be proportionally withdrawn for the years during which the case of force majeure or exceptional circumstances occurred. The withdrawal shall concern only those parts of the commitment for which additional costs or income foregone did not take place before the force majeure or exceptional circumstances occurred. No withdrawal shall apply in relation to the eligibility criteria and other obligations and no administrative penalty shall apply. As regards other rural development support measures, Member States shall not require the partial or full reim bursement of the support in case of force majeure or exceptional circumstances. In case of multiannual commit ments or payments, reimbursement of the support received in previous years shall not be required and the commitment or payment shall be continued in the subsequent years in accordance with its original duration. When the non-compliance resulting from such force majeure or exceptional circumstances concerns cross-compliance, the corresponding administrative penalty as referred to in Article 91(1) of Regulation (EU) No 1306/2013 shall not be applied.
+> 1. As regards direct payments, if a beneficiary has been unable to comply with the eligibility criteria or other obligations as a result of force majeure or exceptional circumstances he shall retain his right to aid in respect of the area or animals eligible at the time when the case of force majeure or the exceptional circum stance occurred. As regards rural development support measures under Articles 28, 29, 33 and 34 of Regulation (EU) No 1305/2013, if a beneficiary has been unable to fulfil the commitment as a result of force majeure or exceptional circumstances, the respective payment shall be proportionally withdrawn for the years during which the case of force majeure or exceptional circumstances occurred. The withdrawal shall concern only those parts of the commitment for which additional costs or income foregone did not take place before the force majeure or exceptional circumstances occurred. No withdrawal shall apply in relation to the eligibility criteria and other obligations and no administrative penalty shall apply. As regards other rural development support measures, Member States shall not require the partial or full reimbursement of the support in case of force majeure or exceptional circumstances. In case of multiannual commit ments or payments, reimbursement of the support received in previous years shall not be required and the commitment or payment shall be continued in the subsequent years in accordance with its original duration. When the non-compliance resulting from such force majeure or exceptional circumstances concerns cross-compliance, the corresponding administrative penalty as referred to in Article 91(1) of Regulation (EU) No 1306/2013 shall not be applied.
 >
 > 2. Cases of force majeure and exceptional circumstances shall be notified in writing to the competent authority, with relevant evidence to the satisfaction of the competent authority, within fifteen working days from the date on which the beneficiary or the person entitled through him, is in a position to do so.
 
@@ -48,7 +98,7 @@ R640:Art24(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **C
 
 <details><summary>Khoản được dẫn chiếu: <b>R1306:Art72(1)</b> (văn bản khác)</summary>
 
-> 1. Each year, a beneficiary of the support referred to in Article 67(2) shall submit an application for direct payments or a payment claim for the relevant area and animal-related rural development measures respectively indicating, where applicable: (a) all the agricultural parcels on the holding, as well as the non-agricultural area for which support referred to in Article 67(2) is claimed; (b) the payment entitlements declared for activation; (c) any other information provided for in this Regulation or required with a view to the implementation of the relevant sectoral agricultural legislation or by the Member State concerned. As regards the area-related direct payment, each Member State shall determine the minimum size of agricultural parcels in respect of which an application may be made. However, the minimum size shall not exceed 0,3 ha. ( 1 ) Commission Regulation (EC) No 1120/2009 of 29 October 2009 laying down detailed rules for the implementation of the single payment scheme provided for in Title III of Council Regulation (EC) No 73/2009 establishing common rules for direct support schemes for farmers under the common agricultural policy and establishing certain support schemes for farmers (OJ L 316, 2.12.2009, p. 1).
+> 1. Each year, a beneficiary of the support referred to in Article 67(2) shall submit an application for direct payments or a payment claim for the relevant area and animal-related rural development measures respectively indicating, where applicable: (a) all the agricultural parcels on the holding, as well as the non-agricultural area for which support referred to in Article 67(2) is claimed; (b) the payment entitlements declared for activation; (c) any other information provided for in this Regulation or required with a view to the implementation of the relevant sectoral agricultural legislation or by the Member State concerned. As regards the area-related direct payment, each Member State shall determine the minimum size of agricultural parcels in respect of which an application may be made. However, the minimum size shall not exceed 0,3 ha.
 
 </details>
 
@@ -136,7 +186,7 @@ R640:Art24(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **C
 
 <details><summary>Khoản được dẫn chiếu: <b>R640:Art19</b> (cùng văn bản)</summary>
 
-> 1. If, in respect of a crop group as referred to in Article 17(1), the area declared for the purposes of any area-related aid schemes or support measures exceeds the area determined in accordance with Article 18, the aid shall be calculated on the basis of the area determined reduced by twice the difference found if that differ ence is more than either 3 % or two hectares, but no more than 20 % of the area determined. If the difference is more than 20 % of the area determined, no area-related aid or support shall be granted for the crop group concerned.
+> 1. If, in respect of a crop group as referred to in Article 17(1), the area declared for the purposes of any area-related aid schemes or support measures exceeds the area determined in accordance with Article 18, the aid shall be calculated on the basis of the area determined reduced by twice the difference found if that difference is more than either 3 % or two hectares, but no more than 20 % of the area determined. If the difference is more than 20 % of the area determined, no area-related aid or support shall be granted for the crop group concerned.
 >
 > 2. If the difference is more than 50 %, no area-related aid or support shall be granted for the crop group concerned. Moreover, the beneficiary shall be subject to an additional penalty equal to the amount of aid or support corresponding to the difference between the area declared and the area determined in accordance with Article 18.
 >
@@ -164,7 +214,7 @@ R640:Art24(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **C
 
 <details><summary>Khoản được dẫn chiếu: <b>R640:Art19(1)</b> (cùng văn bản)</summary>
 
-> 1. If, in respect of a crop group as referred to in Article 17(1), the area declared for the purposes of any area-related aid schemes or support measures exceeds the area determined in accordance with Article 18, the aid shall be calculated on the basis of the area determined reduced by twice the difference found if that differ ence is more than either 3 % or two hectares, but no more than 20 % of the area determined. If the difference is more than 20 % of the area determined, no area-related aid or support shall be granted for the crop group concerned.
+> 1. If, in respect of a crop group as referred to in Article 17(1), the area declared for the purposes of any area-related aid schemes or support measures exceeds the area determined in accordance with Article 18, the aid shall be calculated on the basis of the area determined reduced by twice the difference found if that difference is more than either 3 % or two hectares, but no more than 20 % of the area determined. If the difference is more than 20 % of the area determined, no area-related aid or support shall be granted for the crop group concerned.
 
 </details>
 
@@ -188,7 +238,7 @@ R640:Art24(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **C
 
 <details><summary>Khoản được dẫn chiếu: <b>R640:Art19</b> (cùng văn bản)</summary>
 
-> 1. If, in respect of a crop group as referred to in Article 17(1), the area declared for the purposes of any area-related aid schemes or support measures exceeds the area determined in accordance with Article 18, the aid shall be calculated on the basis of the area determined reduced by twice the difference found if that differ ence is more than either 3 % or two hectares, but no more than 20 % of the area determined. If the difference is more than 20 % of the area determined, no area-related aid or support shall be granted for the crop group concerned.
+> 1. If, in respect of a crop group as referred to in Article 17(1), the area declared for the purposes of any area-related aid schemes or support measures exceeds the area determined in accordance with Article 18, the aid shall be calculated on the basis of the area determined reduced by twice the difference found if that difference is more than either 3 % or two hectares, but no more than 20 % of the area determined. If the difference is more than 20 % of the area determined, no area-related aid or support shall be granted for the crop group concerned.
 >
 > 2. If the difference is more than 50 %, no area-related aid or support shall be granted for the crop group concerned. Moreover, the beneficiary shall be subject to an additional penalty equal to the amount of aid or support corresponding to the difference between the area declared and the area determined in accordance with Article 18.
 >
@@ -226,7 +276,7 @@ R640:Art24(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **C
 
 <details><summary>Khoản được dẫn chiếu: <b>R640:Art19</b> (cùng văn bản)</summary>
 
-> 1. If, in respect of a crop group as referred to in Article 17(1), the area declared for the purposes of any area-related aid schemes or support measures exceeds the area determined in accordance with Article 18, the aid shall be calculated on the basis of the area determined reduced by twice the difference found if that differ ence is more than either 3 % or two hectares, but no more than 20 % of the area determined. If the difference is more than 20 % of the area determined, no area-related aid or support shall be granted for the crop group concerned.
+> 1. If, in respect of a crop group as referred to in Article 17(1), the area declared for the purposes of any area-related aid schemes or support measures exceeds the area determined in accordance with Article 18, the aid shall be calculated on the basis of the area determined reduced by twice the difference found if that difference is more than either 3 % or two hectares, but no more than 20 % of the area determined. If the difference is more than 20 % of the area determined, no area-related aid or support shall be granted for the crop group concerned.
 >
 > 2. If the difference is more than 50 %, no area-related aid or support shall be granted for the crop group concerned. Moreover, the beneficiary shall be subject to an additional penalty equal to the amount of aid or support corresponding to the difference between the area declared and the area determined in accordance with Article 18.
 >
@@ -252,7 +302,7 @@ R640:Art24(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **C
 
 ### R640:Art21(2) · Administrative penalties, other than over-declarations of areas, concerning the payments for young farmers under Chapter V of Title III of Regulation (EU) No 1307/2013 · Delegated Regulation (EU) No 640/2014
 
-> 2. If the amount of the undue payments and the administrative penalties referred to in paragraph 1 cannot be fully off-set in the course of the three calendar years following the calendar year of the finding, in accord ance with the rules laid down by the Commission on the basis of Article 57(2) of Regulation (EU) No 1306/2013, the outstanding balance shall be cancelled. SECTION 3 Payment for agricultural practices beneficial for the climate and the environment
+> 2. If the amount of the undue payments and the administrative penalties referred to in paragraph 1 cannot be fully off-set in the course of the three calendar years following the calendar year of the finding, in accord ance with the rules laid down by the Commission on the basis of Article 57(2) of Regulation (EU) No 1306/2013, the outstanding balance shall be cancelled.
 
 <details><summary>Khoản được dẫn chiếu: <b>R640:Art21(1)</b> (cùng văn bản)</summary>
 
@@ -315,74 +365,6 @@ R640:Art24(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **C
 > 1. Where the Member State applies the basic payment scheme, the following shall apply: (a) if the number of payment entitlements declared exceeds the number of payment entitlements at the beneficiary’s disposal, the number of payment entitlements declared shall be reduced to the number of payment entitlements at the beneficiary’s disposal; (b) if there is a difference between the number of payment entitlements declared and the area declared, the area declared shall be adjusted to the lowest figure.
 >
 > 2. Without prejudice to the administrative penalties applicable in accordance with Article 28, if the area declared in a single application for the basic payment or the single area payment exceeds the area determined, the area determined shall be used for the calculation of the greening payment for agricultural practices benefi cial for the climate and the environment hereinafter referred to as ‘the greening payment’. However, if the area determined for the basic payment scheme or the single area payment scheme is found to be greater than the area declared in the aid application, the area declared shall be used for the calculation of the greening payment.
-
-</details>
-
----
-
-### R640:Art24(2) · Reduction of the greening payment in case of non-compliance with crop diversification · Delegated Regulation (EU) No 640/2014 · có con số
-
-> 2. Where Article 44 of Regulation (EU) No 1307/2013 requires that the two main crops shall not cover more than 95 % of the total area of arable land determined, but the area that has been determined for the two main crop groups covers more than 95 %, the area to be used for the calculation of the greening payment in accordance with Article 23 of this Regulation shall be reduced by 50 % of the total area of arable land determined multiplied by the ratio of difference. The ratio of difference referred to in the first subparagraph shall be the share of the area of the two main crop groups that goes beyond 95 % of the total area of arable land determined in the total area required for the other crop groups.
-
-<details><summary>Khoản được dẫn chiếu: <b>R1307:Art44</b> (văn bản khác)</summary>
-
-> 1. Where the arable land of the farmer covers between 10 and 30 hectares and is not entirely cultivated with crops under water for a significant part of the year or for a significant part of the crop cycle, there shall be at least two different crops on that arable land. The main crop shall not cover more than 75 % of that arable land. Where the arable land of the farmer covers more than 30 hectares and is not entirely cultivated with crops under water for a significant part of the year or for a significant part of the crop cycle, there shall be at least three different crops on that arable land. The main crop shall not cover more than 75 % of that arable land and the two main crops together shall not cover more than 95 % of that arable land.
->
-> 2. Without prejudice to the number of crops required pursuant to paragraph 1, the maximum thresholds set out therein shall not apply to holdings where grasses or other herbaceous forage or land lying fallow cover more than 75 % of the arable land. In such cases, the main crop on the remaining arable area shall not cover more than 75 % of that remaining arable land, except where this remaining area is covered by grasses or other herbaceous forage or land lying fallow.
->
-> 3. Paragraphs 1 and 2 shall not apply to holdings: (a) where more than 75 % of the arable land is used for the production of grasses or other herbaceous forage, is land lying fallow, or is subject to a combination of these uses, provided that the arable area not covered by these uses does not exceed 30 hectares; (b) where more than 75 % of the eligible agricultural area is permanent grassland, is used for the production of grasses or other herbaceous forage or for the cultivation of crops under water for a significant part of the year or for a significant part of the crop cycle, or is subject to a combination of these uses, provided that the arable area not covered by these uses does not exceed 30 hectares; (c) where more than 50 % of the areas of arable land declared were not declared by the farmer in his aid application of the previous year and, where based on a comparison of the geospatial aid applications, all arable land is being cultivated with a different crop compared to that of the previous calendar year; (d) that are situated in areas north of 62nd parallel or certain adjacent areas. Where the arable land of such holdings covers more than 10 hectares, there shall be at least two crops on the arable land, and none of these crops shall cover more than 75 % of the arable land, unless the main crop is grasses or other herbaceous forage, or land lying fallow.
->
-> 4. For the purposes of this Article, a "crop" means any of the following: (a) a culture of any of the different genera defined in the botanical classification of crops; (b) a culture of any of the species in the case of Brassicaceae, Solanaceae, and Cucurbitaceae; (c) land lying fallow; (d) grasses or other herbaceous forage. Winter crop and spring crop shall be considered to be distinct crops even if they belong to the same genus.
->
-> 5. The Commission shall be empowered to adopt delegated acts in accordance with Article 70: (a) recognising other types of genera and species than those referred to in paragraph 4 of this Article; and (b) laying down the rules concerning the application of the precise calculation of shares of different crops.
-
-</details>
-
-<details><summary>Khoản được dẫn chiếu: <b>R640:Art23</b> (cùng văn bản)</summary>
-
-> 1. Where the Member State applies the basic payment scheme, the following shall apply: (a) if the number of payment entitlements declared exceeds the number of payment entitlements at the beneficiary’s disposal, the number of payment entitlements declared shall be reduced to the number of payment entitlements at the beneficiary’s disposal; (b) if there is a difference between the number of payment entitlements declared and the area declared, the area declared shall be adjusted to the lowest figure.
->
-> 2. Without prejudice to the administrative penalties applicable in accordance with Article 28, if the area declared in a single application for the basic payment or the single area payment exceeds the area determined, the area determined shall be used for the calculation of the greening payment for agricultural practices benefi cial for the climate and the environment hereinafter referred to as ‘the greening payment’. However, if the area determined for the basic payment scheme or the single area payment scheme is found to be greater than the area declared in the aid application, the area declared shall be used for the calculation of the greening payment.
-
-</details>
-
----
-
-### R640:Art24(3) · Reduction of the greening payment in case of non-compliance with crop diversification · Delegated Regulation (EU) No 640/2014 · có con số
-
-> 3. Where Article 44 of Regulation (EU) No 1307/2013 requires that the main crop shall not cover more than 75 % of the total area of arable land determined and the two main crops shall not cover more than 95 %, but the area that has been determined for the main crop group covers more than 75 % and the area that has been determined for the two main crop groups covers more than 95 %, the area to be used for the calculation of the greening payment in accordance with Article 23 of this Regulation shall be reduced by 50 % of the total area of arable land determined multiplied by the ratio of difference. The ratio of difference referred to in the first subparagraph shall be the sum of the ratios of difference calcu lated under paragraph 1 and 2. However, the value of this ratio shall not exceed 1.
-
-<details><summary>Khoản được dẫn chiếu: <b>R1307:Art44</b> (văn bản khác)</summary>
-
-> 1. Where the arable land of the farmer covers between 10 and 30 hectares and is not entirely cultivated with crops under water for a significant part of the year or for a significant part of the crop cycle, there shall be at least two different crops on that arable land. The main crop shall not cover more than 75 % of that arable land. Where the arable land of the farmer covers more than 30 hectares and is not entirely cultivated with crops under water for a significant part of the year or for a significant part of the crop cycle, there shall be at least three different crops on that arable land. The main crop shall not cover more than 75 % of that arable land and the two main crops together shall not cover more than 95 % of that arable land.
->
-> 2. Without prejudice to the number of crops required pursuant to paragraph 1, the maximum thresholds set out therein shall not apply to holdings where grasses or other herbaceous forage or land lying fallow cover more than 75 % of the arable land. In such cases, the main crop on the remaining arable area shall not cover more than 75 % of that remaining arable land, except where this remaining area is covered by grasses or other herbaceous forage or land lying fallow.
->
-> 3. Paragraphs 1 and 2 shall not apply to holdings: (a) where more than 75 % of the arable land is used for the production of grasses or other herbaceous forage, is land lying fallow, or is subject to a combination of these uses, provided that the arable area not covered by these uses does not exceed 30 hectares; (b) where more than 75 % of the eligible agricultural area is permanent grassland, is used for the production of grasses or other herbaceous forage or for the cultivation of crops under water for a significant part of the year or for a significant part of the crop cycle, or is subject to a combination of these uses, provided that the arable area not covered by these uses does not exceed 30 hectares; (c) where more than 50 % of the areas of arable land declared were not declared by the farmer in his aid application of the previous year and, where based on a comparison of the geospatial aid applications, all arable land is being cultivated with a different crop compared to that of the previous calendar year; (d) that are situated in areas north of 62nd parallel or certain adjacent areas. Where the arable land of such holdings covers more than 10 hectares, there shall be at least two crops on the arable land, and none of these crops shall cover more than 75 % of the arable land, unless the main crop is grasses or other herbaceous forage, or land lying fallow.
->
-> 4. For the purposes of this Article, a "crop" means any of the following: (a) a culture of any of the different genera defined in the botanical classification of crops; (b) a culture of any of the species in the case of Brassicaceae, Solanaceae, and Cucurbitaceae; (c) land lying fallow; (d) grasses or other herbaceous forage. Winter crop and spring crop shall be considered to be distinct crops even if they belong to the same genus.
->
-> 5. The Commission shall be empowered to adopt delegated acts in accordance with Article 70: (a) recognising other types of genera and species than those referred to in paragraph 4 of this Article; and (b) laying down the rules concerning the application of the precise calculation of shares of different crops.
-
-</details>
-
-<details><summary>Khoản được dẫn chiếu: <b>R640:Art23</b> (cùng văn bản)</summary>
-
-> 1. Where the Member State applies the basic payment scheme, the following shall apply: (a) if the number of payment entitlements declared exceeds the number of payment entitlements at the beneficiary’s disposal, the number of payment entitlements declared shall be reduced to the number of payment entitlements at the beneficiary’s disposal; (b) if there is a difference between the number of payment entitlements declared and the area declared, the area declared shall be adjusted to the lowest figure.
->
-> 2. Without prejudice to the administrative penalties applicable in accordance with Article 28, if the area declared in a single application for the basic payment or the single area payment exceeds the area determined, the area determined shall be used for the calculation of the greening payment for agricultural practices benefi cial for the climate and the environment hereinafter referred to as ‘the greening payment’. However, if the area determined for the basic payment scheme or the single area payment scheme is found to be greater than the area declared in the aid application, the area declared shall be used for the calculation of the greening payment.
-
-</details>
-
-<details><summary>Khoản được dẫn chiếu: <b>R640:Art24(1)</b> (cùng văn bản)</summary>
-
-> 1. Where Article 44 of Regulation (EU) No 1307/2013 requires that the main crop shall not cover more than 75 % of the total area of arable land, but the area that has been determined for the main crop group covers more than 75 %, the area to be used for the calculation of the greening payment in accordance with Article 23 of this Regulation shall be reduced by 50 % of the total area of arable land determined multiplied by the ratio of difference. The ratio of difference referred to in the first subparagraph shall be the share of the area of the main crop group that goes beyond 75 % of the total arable land determined in the total area required for the other crop groups.
-
-</details>
-
-<details><summary>Khoản được dẫn chiếu: <b>R640:Art24(2)</b> (cùng văn bản)</summary>
-
-> 2. Where Article 44 of Regulation (EU) No 1307/2013 requires that the two main crops shall not cover more than 95 % of the total area of arable land determined, but the area that has been determined for the two main crop groups covers more than 95 %, the area to be used for the calculation of the greening payment in accordance with Article 23 of this Regulation shall be reduced by 50 % of the total area of arable land determined multiplied by the ratio of difference. The ratio of difference referred to in the first subparagraph shall be the share of the area of the two main crop groups that goes beyond 95 % of the total area of arable land determined in the total area required for the other crop groups.
 
 </details>
 

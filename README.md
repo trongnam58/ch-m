@@ -1,73 +1,58 @@
-# NSAI + Graph-RAG: hình thức hoá luật thành ràng buộc DECLARE kiểm được trên nhật ký quy trình
+# Kiểm tra tuân thủ hồ sơ vay bằng Knowledge Graph và AI nơ-ron–ký hiệu
 
-Hệ thống Neuro-Symbolic kết hợp **Knowledge Graph (KG) làm mô hình miền thay UML** (Model-Driven Engineering) với LLM:
-văn bản luật và nhật ký sự kiện được đưa vào một KG có metamodel đóng; LLM chỉ được sinh ràng buộc DECLARE trong khuôn
-mà KG quy định; mỗi ràng buộc phải qua chuỗi kiểm ký hiệu (cú pháp, kiểu, log, dịch ngược) trước khi được ghi trở lại
-KG cùng bằng chứng.
+Hệ thống hỗ trợ rà soát hồ sơ **BPIC2017** theo bản ban hành năm 2008 của **Directive 2008/48/EC**. Danh mục nguồn bao gồm 32 điều, 89 đơn vị văn bản ở cấp điều/khoản và ba phụ lục. Sáu khoản có thành phần kiểm được mô hình hóa. Với các khoản còn lại, danh mục lưu nội dung và loại chứng từ cần tra. Việc tính độ chính xác trên hồ sơ thật cần ánh xạ nghiệp vụ có căn cứ và nhãn độc lập. [Danh mục nguồn, chứng từ và độ phủ](data/processed/loan_inventory_2008_48.json)
 
-**Bộ dữ liệu chính:** nhật ký BPIC2018 (chi trả trực tiếp cho nông dân Đức, 43 809 hồ sơ, 2,5 triệu sự kiện) +
-4 Quy định CAP của EU (1306/2013, 1307/2013, 640/2014, 809/2014) + tập Đức (InVeKoSV, DirektZahlDurchfV) theo phiên
-bản từng năm. **Model:** `gpt-oss-120b` (Cerebras / Groq). Bộ cũ BPIC2017 + Directive 2008/48/EC: đã gỡ (2026-11-21) — mã còn trong git (commit `57757a4`),
-dữ liệu đã chuyển ra kho lưu `C:\Users\hayab\nsai_archive_bpic2017` (mở lại: `git checkout 57757a4 -- scripts src tests`, chép kho lưu về đúng chỗ, rồi
-đặt `NSAI_ENABLE_BPIC2017=1`).
+KG pháp lý giữ các điều khoản và dẫn chiếu. Ba chế độ gồm quy tắc viết tay (`expert`), LLM đọc khoản luật (`text`) và LLM đọc thêm các khoản truy xuất từ KG (`graph`). Mỗi quy tắc có cạnh nối tới khoản nguồn và các vai trò bằng chứng. Bộ kiểm ký hiệu truy vấn các cạnh của đồ thị hồ sơ để tìm sự kiện thuộc đúng offer và đúng vai trò, sau đó xét thứ tự hoặc cửa sổ thời gian. Kết quả lưu đường đi qua đồ thị tới từng sự kiện làm căn cứ. [Phương pháp, phạm vi và mã nguồn của ba công trình tham chiếu](docs/BPIC2017_LOAN_COMPLIANCE.md)
 
-## Tài liệu
+## Chạy hệ thống
 
-| Tài liệu | Nội dung |
+**Bản hiện tại là [BPIC2017 v3](docs/BPIC2017_WORKFLOW_V3.md)**. Dùng `python scripts/run_loan_v3.py preflight` để kiểm tra bản khóa và tái lập dev. V3 bổ sung D4, sáu phương pháp so sánh, các yêu cầu chứng cứ thay thế, [hàng đợi duyệt](docs/BPIC2017_V3_QUEUE.md) và [thử nghiệm người dùng](docs/BPIC2017_V3_HUMAN.md). Mở `results/loan/workflow_v3/queue_dev/index.html` để xem ví dụ cục bộ. Lệnh `workflow` chạy quy tắc chuyên gia, dựng đồ thị và xuất hàng đợi, không gọi LLM. Điểm D4 chỉ đo tác vụ kỹ thuật liên kết offer và nhận diện tình trạng bằng chứng.
+
+## Đối chứng v2 và các lệnh dùng chung
+
+**Bắt đầu với [quy trình thực nghiệm BPIC2017 v2 đã khóa](docs/BPIC2017_WORKFLOW_V2.md)**. Dùng `python scripts/run_pipeline.py preflight --strict` trên môi trường đã chuẩn bị. Lệnh `benchmark run` chạy riêng từng tập của D1 (300 mẫu công khai) và D2 (1.760 mẫu tổng hợp theo nhóm). Lệnh `benchmark screen` kiểm 22 quy tắc trên từng application ở D3 và báo riêng những kết luận còn đứng vững khi lịch sử có thể thiếu. Nhãn pháp lý của người duyệt cho từng offer và khoản luật dùng đường chạy `experiment` riêng bên dưới.
+
+[Hướng dẫn KG pháp lý, MiniLM, phép kiểm trên offer và đánh giá bằng chứng](docs/BPIC2017_EVIDENCE_WORKFLOW.md) mô tả cách dựng tri thức một lần, chạy cục bộ và mở báo cáo HTML của một hồ sơ. Mặc định `expert` không cần mô hình. Khi thêm `--encoder`, MiniLM chỉ xếp hạng các gợi ý để người duyệt đối chiếu. Bộ kiểm ký hiệu dùng các kênh bằng chứng được xác nhận riêng.
+
+Từ thư mục gốc, dùng môi trường Python 3.11.9 đã kiểm thử. Tệp KG đã dựng có tại `data/processed/loan_policy_2008_48.json`. Nếu muốn dựng lại, lệnh `prepare` nhận PDF hoặc các khoản đã tách cùng lược đồ hoạt động.
+
+```powershell
+python -m pip install -r requirements-loan.txt
+python scripts/run_pipeline.py --help
+```
+
+Lệnh dưới đây chạy cục bộ ở chế độ `expert`. Quy tắc lấy từ danh mục của dự án và bộ suy luận ký hiệu kiểm trên KG, với **0 lần gọi LLM**. Truyền `--events` nếu log nằm ngoài thư mục mặc định `~/nsai_archive_bpic2017/data/interim`.
+
+```powershell
+python scripts/run_pipeline.py experiment --out results/loan/run01
+```
+
+Mỗi lần chạy tạo `retrieval.json` để so sánh truy xuất theo application, SQL và KG. Thêm `--encoder results/loan/encoder` để đo cả MiniLM kết hợp KG. Mở `expert.cases.jsonl` để xem các phép rà nghiệp vụ và kết quả từng thành phần trên cùng hồ sơ. Lệnh sau xuất báo cáo HTML cho application đầu tiên trong lần chạy. Dùng mã hồ sơ cụ thể nếu cần.
+
+```powershell
+$caseId = (Get-Content -Encoding utf8 results/loan/run01/expert.cases.jsonl -TotalCount 1 | ConvertFrom-Json).case_id
+python scripts/run_pipeline.py case --candidate results/loan/run01/expert.jsonl --case-id $caseId --out results/loan/run01/review.html
+```
+
+Thêm `--stress` vào lệnh `experiment` để đánh giá E1–E11 bên cạnh E0 trên bản sao của phép rà điểm tín dụng. Điểm truy xuất đo việc ghép đúng bản ghi tạo offer. Việc đánh giá kết luận pháp lý và tác động lên thời gian duyệt cần nhãn và quan sát độc lập.
+
+Thư mục của lần chạy chứa đồ thị bằng chứng, quy tắc, kết quả từng offer–khoản và CSV rà soát. Nếu có nhãn độc lập, truyền `--labels reviewed.csv` để tính điểm tổng hợp và điểm riêng từng khoản. Khi chủ động đối chứng với LLM, thêm `--modes expert graph` hoặc `--modes expert text graph` để sinh thêm quy tắc ứng viên và so sánh từng cặp phương pháp. Chỉ mục `experiment.json` ghi các chế độ đã chạy. [Định dạng chứng từ, ánh xạ đã duyệt và hướng dẫn chạy từng bước](docs/BPIC2017_LOAN_COMPLIANCE.md)
+
+Để phát triển và chạy bộ kiểm thử, cài `requirements-dev.txt`, sau đó chạy `python -m pytest -q`.
+
+## Phạm vi mã nguồn
+
+| Thành phần | Vị trí |
 |---|---|
-| [docs/BAO_CAO_HE_THONG.md](docs/BAO_CAO_HE_THONG.md) | **Báo cáo giới thiệu**: điểm mới, KG thay UML (so với UML + OCL), ưu nhược, kiến trúc 3 mức và 3 tầng kiểm, kết quả, hạn chế |
-| [docs/KIEN_TRUC.md](docs/KIEN_TRUC.md) | **Kiến trúc**: 3 mức MDE, 5 tầng KG, 5 giai đoạn, thứ tự kiểm, cấu hình, trạng thái module |
-| [docs/HUONG_DAN_THUC_NGHIEM.md](docs/HUONG_DAN_THUC_NGHIEM.md) | **Chạy thực nghiệm** từng bước (cài đặt, sinh, chấm, phân tích, xử lý sự cố) |
-| [docs/V2_DANG_KY_TRUOC.md](docs/V2_DANG_KY_TRUOC.md) | **Đăng ký trước** quy tắc đánh giá, các bổ sung B1–B7 và mọi thay đổi |
-| [docs/HUONG_DAN_GAN_NHAN_CAP.md](docs/HUONG_DAN_GAN_NHAN_CAP.md), [docs/DE_GAN_NHAN_BO_SUNG.md](docs/DE_GAN_NHAN_BO_SUNG.md) | Gán nhãn gold (CAP, tập Đức) |
-| [docs/CONG_TRINH_LIEN_QUAN.md](docs/CONG_TRINH_LIEN_QUAN.md) | Công trình liên quan (đọc toàn văn) |
-| [docs/CAP_HIEU_LUC_THOI_GIAN.md](docs/CAP_HIEU_LUC_THOI_GIAN.md) | Hiệu lực theo thời gian của văn bản CAP (giới hạn + độ nhạy) |
+| Điều phối lệnh, đọc XES/parquet, chấm điểm | `scripts/run_loan_compliance.py` |
+| Kiểm nghiệp vụ, benchmark chung và phân tích độ nhạy | `src/kg/loan_workflow.py`, `src/evaluation/loan_benchmark.py`, `scripts/loan_benchmark.py` |
+| Danh mục nghiệp vụ, tiêu chí và mã băm đã khóa | `configs/loan_workflow.json`, `configs/loan_benchmark_protocol_v2.json`, `configs/loan_benchmark_lock_v2.json` |
+| Dữ liệu đối chứng theo nhóm và kiểm tra trước thực nghiệm | `src/evaluation/loan_counterfactual.py`, `scripts/loan_preflight.py` |
+| Truy xuất khoản, sinh và kiểm quy tắc, liên kết sự kiện với offer | `src/evaluation/loan_compliance.py` |
+| Dựng KG và kiểm ký hiệu trên đồ thị | `src/kg/legal_graph_builder.py`, `src/kg/loan_reasoner.py` |
+| Ánh xạ bằng chứng mặc định | `configs/loan_evidence.json` |
+| Phạm vi phép kiểm và thành phần có trích dẫn | `configs/loan_rule_catalog.json`, `configs/loan_components.json` |
+| Danh mục nguồn và các thành phần chờ thẩm định | `data/processed/loan_inventory_2008_48.json` |
+| Kiểm thử hồ sơ tổng hợp | `tests/test_loan_compliance.py` |
 
-## Cài đặt nhanh
-
-```powershell
-python -m venv C:\Users\<bạn>\.venvs\nsai-compliance          # đặt venv NGOÀI OneDrive
-C:\Users\<bạn>\.venvs\nsai-compliance\Scripts\Activate.ps1
-pip install -r requirements.txt          # phiên bản ghim đúng như các lần chạy đã báo cáo
-pip install -r requirements-dev.txt      # pytest, pytest-cov, ruff
-copy .env.example .env                    # điền khoá API (CEREBRAS_API_KEY / GROQ_API_KEY) và Neo4j
-python -m pytest tests -q                 # kiểm thử (Neo4j không chạy → các test Neo4j tự bỏ qua)
-```
-
-## Chạy
-
-```powershell
-python scripts/run_pipeline.py pre                                       # cổng kiểm: metamodel, Γ, tầng Cầu nối, dấu dữ liệu
-python scripts/run_cap_generation.py --provider cerebras --out-dir results/<thư mục> --config Y   # sinh (gọi API)
-python scripts/run_pipeline.py post --pred-dir results/<thư mục> --configs X Y --conformance    # chấm + phân tích + báo cáo HTML
-python scripts/run_pipeline.py replay --pred-dir results/<thư mục>        # sau khi sửa code: kết quả cũ có đổi không
-```
-
-Kiểm thử thường trực: `pre` có T1 (dữ liệu phái sinh = dựng lại từ nguồn), `post` kết thúc bằng T2 (bất biến trên
-mọi đầu ra), `replay` là T3 (phát lại cache LLM bằng code hiện tại, không gọi API).
-
-Cấu hình: X (chỉ khoản luật), **Y** (Graph-RAG, cấu hình chính), các ablation Y-no*, R (RAG BM25 cùng ngân sách),
-N (khung chuẩn tắc), Z (v2) — xem `KIEN_TRUC.md` mục 6. Giám khảo Tầng 3 dùng model khác bộ sinh:
-thêm `--judge-provider groq` (hoặc `cerebras`) và `--judge-model <tên>`.
-
-## Cấu trúc thư mục
-
-```
-src/preprocessing   tách văn bản luật EU / Đức, dẫn chiếu, đọc log
-src/kg              metamodel (M2), dựng các tầng KG, tầng Cầu nối, xuất ràng buộc, Neo4j, biên dịch AST → Cypher (M8)
-src/mde             schema AST ràng buộc (Tầng 1), Γ chiếu từ KG + môi trường kiểu (Tầng 2)
-src/neural          ngữ cảnh Graph-RAG (Y, Z) và BM25 (R)
-src/symbolic        engine Declare trên log, kiểm nghĩa vụ (D), khung chuẩn tắc (N1–N5), kiểm tầng Tiến trình (v2),
-                    dịch ngược + giám khảo (Tầng 3), kiểm tập ràng buộc (DFA)
-src/evaluation      vòng sinh–kiểm với LLM thật, chấm điểm, phễu, proof trace, nhãn REVIEW, dấu dữ liệu + code
-scripts/            mọi lệnh chạy (run_pipeline.py là điểm vào)
-data/processed      KG, Γ, khoản luật đã tách      data/review   gold, phiếu gán nhãn, ontology đã duyệt
-results/            kết quả chạy (không đưa vào git — có cache câu trả lời LLM, giữ bản sao riêng)
-```
-
-## Tình trạng (2026-11-20)
-
-Đã có: toàn bộ pipeline 5 giai đoạn, KG 5 tầng tuân thủ metamodel, kiểm trên Neo4j (M8) khớp engine từng hồ sơ,
-nhãn REVIEW, khung chuẩn tắc. Kết quả CAP v1.1: hệ thống từ chối đúng phần lớn khoản bẫy nhưng **chưa đúng khoản
-positive nào (0/3)** và **thua mức chuẩn "luôn BASELESS"**; tập positive mới (tập Đức) đang gán nhãn. Chi tiết và giới
-hạn: `KIEN_TRUC.md`, `V2_DANG_KY_TRUOC.md`.
+Nhánh nghiên cứu CAP/BPIC2018 có điểm vào riêng tại `scripts/run_cap_pipeline.py`. Pilot SEC Form 4 được lưu trong `archive/sec/`. [Tài liệu lưu trữ CAP và tập Đức](docs/BPIC2018_CAP.md)

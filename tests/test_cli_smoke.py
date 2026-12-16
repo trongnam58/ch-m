@@ -110,7 +110,7 @@ class TestCliSmoke(unittest.TestCase):
         self.assertEqual(kg["meta"]["layers"]["constraint"], 1)
 
     def test_03_run_pipeline_post_runs_steps_in_order_and_stops_on_failure(self) -> None:
-        import scripts.run_pipeline as pipeline
+        import scripts.run_cap_pipeline as pipeline
         calls = []
         with mock.patch.object(pipeline, "_run", side_effect=lambda step, args: calls.append(Path(args[0]).name)):
             code, _ = _call(pipeline.main, ["post", "--pred-dir", str(self.dir), "--configs", "Y", "--conformance"])

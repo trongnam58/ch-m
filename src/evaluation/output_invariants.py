@@ -23,6 +23,7 @@ from typing import Any, Dict, List, Mapping, Optional
 from ..mde.constraint_ast import DeclareConstraintAST
 from ..mde.typing_environment import check_layer1_and_layer2
 from .cap_scoring import mcnemar_exact, score_clause
+from .run_inputs import sha256_file
 
 BASELESS_ENDS = ("DECLINED_NO_OBLIGATION", "DETECTED_BASELESS_TRAP", "DECLINED_NORM_TYPE")
 
@@ -78,8 +79,17 @@ def check_scores(scores: Mapping[str, Any], preds_by_cfg: Mapping[str, Mapping[s
                  gold: Mapping[str, Mapping[str, Any]]) -> List[str]:
     bad: List[str] = []
     pos = [n for n, g in gold.items() if g["kind"] == "positive"]
+    for cfg in sorted(preds_by_cfg.keys() - scores["configs"].keys()):
+        available = {nid for nid, p in preds_by_cfg[cfg].items() if p["outcome"] != "ERROR"}
+        missing = len(gold.keys() - available)
+        status = f"còn thiếu {missing} khoản chấm" if missing else "đã đủ khoản chấm"
+        bad.append(f"{cfg}: chưa có trong scores.json ({status})")
+    for cfg in sorted(scores["configs"].keys() - preds_by_cfg.keys()):
+        bad.append(f"{cfg}: thiếu file dự đoán của bảng điểm")
     for cfg, sc in scores["configs"].items():
         preds = {k: v for k, v in preds_by_cfg.get(cfg, {}).items() if v["outcome"] != "ERROR"}
+        if sc["per_clause"].keys() != gold.keys():
+            bad.append(f"{cfg}: tập khoản đã chấm khác gold")
         for nid, cls in sc["per_clause"].items():
             if nid in gold and cls != score_clause(gold[nid], preds.get(nid)):
                 bad.append(f"{cfg}/{nid}: lớp chấm {cls} ≠ chấm lại {score_clause(gold[nid], preds.get(nid))}")
@@ -172,9 +182,18 @@ def check_constraint_outputs(cfg: str, pred_dir: Path, rules: Mapping[str, Mappi
 def check_conformance(conf: Mapping[str, Any]) -> List[str]:
     bad = []
     for nid, c in conf.get("clauses", {}).items():
+        expected = conf["cases"]
+        if c.get("years"):
+            counts = {g.get("cases") for g in c.get("gold", [])}
+            if len(counts) != 1 or None in counts:
+                bad.append(f"TN7 {nid}: thiếu hoặc lệch số hồ sơ trong phạm vi năm")
+                continue
+            expected = counts.pop()
+            if not 0 < expected <= conf["cases"]:
+                bad.append(f"TN7 {nid}: số hồ sơ theo năm ngoài phạm vi log")
         for cfg, r in (c.get("pred") or {}).items():
-            if r["tp"] + r["fp"] + r["fn"] + r["tn"] != conf["cases"]:
-                bad.append(f"TN7 {nid}/{cfg}: tp + fp + fn + tn ≠ {conf['cases']} hồ sơ")
+            if r["tp"] + r["fp"] + r["fn"] + r["tn"] != expected:
+                bad.append(f"TN7 {nid}/{cfg}: tp + fp + fn + tn ≠ {expected} hồ sơ")
     return bad
 
 
@@ -190,6 +209,13 @@ def check_outputs(pred_dir: Path, gold: Optional[Mapping[str, Mapping[str, Any]]
     scores = _load(pred_dir / "scores.json") if (pred_dir / "scores.json").exists() else None
     if scores is not None and gold is not None:
         bad += check_scores(scores, preds_by_cfg, gold)
+    if scores is not None and "prediction_sha256" in scores:
+        digests = scores["prediction_sha256"]
+        if digests.keys() != scores["configs"].keys():
+            bad.append("Danh sách SHA-256 khác danh sách cấu hình trong bảng điểm")
+        for cfg in digests.keys() & docs.keys():
+            if digests[cfg] != sha256_file(pred_dir / f"predictions_{cfg}.json"):
+                bad.append(f"{cfg}: file dự đoán đã đổi so với bảng điểm")
     if (pred_dir / "verification_funnel.json").exists():
         bad += check_funnel(_load(pred_dir / "verification_funnel.json"), preds_by_cfg)
     for cfg, preds in preds_by_cfg.items():

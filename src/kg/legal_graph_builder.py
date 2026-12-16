@@ -13,12 +13,15 @@ Article không có khoản đánh số (VD: Article 3, Article 7) chỉ có mộ
 
 import json
 import re
+from collections.abc import Iterable, Mapping, Sequence
 from pathlib import Path
-from typing import Any, Dict, Iterable, List, Mapping, Optional, Sequence, Set, Tuple, Union
+from typing import (
+    Any,
+)
 
 from .schema import EdgeType, KGEdge, KGNode, KnowledgeGraph, NodeLabel
 
-Ref = Tuple[int, Optional[int]]  # (số Article, số khoản | None nếu tham chiếu cả Article)
+Ref = tuple[int, int | None]  # (số Article, số khoản | None nếu tham chiếu cả Article)
 
 _PARAGRAPH_ID = re.compile(r"^Article\s+(\d+)(?:\((\d+)\))?$")
 _NUM = r"\d+(?:\(\d+\))?"
@@ -53,7 +56,7 @@ def parse_paragraph_id(article_id: str) -> Ref:
     return int(match.group(1)), int(para) if para else None
 
 
-def paragraph_node_id(article: int, paragraph: Optional[int]) -> str:
+def paragraph_node_id(article: int, paragraph: int | None) -> str:
     return f"Art{article}" if paragraph is None else f"Art{article}({paragraph})"
 
 
@@ -64,9 +67,9 @@ def concept_node_id(term: str) -> str:
 # ------------------------------------------------------------------------ references
 
 
-def _expand_numbers(spec: str) -> List[Ref]:
+def _expand_numbers(spec: str) -> list[Ref]:
     """'1 to 3, 18 and 10(2)' -> [(1,None),(2,None),(3,None),(18,None),(10,2)]."""
-    refs: List[Ref] = []
+    refs: list[Ref] = []
     tokens = re.findall(r"\d+(?:\(\d+\))?|\bto\b", spec)
     pending_range = False
     for token in tokens:
@@ -87,11 +90,11 @@ def _is_external(text: str, match_end: int) -> bool:
 
 
 def extract_references(
-    text: str, current_article: int, current_paragraph: Optional[int] = None
-) -> List[Ref]:
+    text: str, current_article: int, current_paragraph: int | None = None
+) -> list[Ref]:
     """Trả về tham chiếu tới các Article/khoản khác trong cùng Directive, theo thứ tự xuất hiện."""
-    found: List[Tuple[int, Ref]] = []
-    consumed_article_starts: Set[int] = set()
+    found: list[tuple[int, Ref]] = []
+    consumed_article_starts: set[int] = set()
     for match in _PARAGRAPH_REF.finditer(text):
         owner = _OF_ARTICLE.match(text, match.end())
         if owner and _is_external(text, owner.end()):
@@ -109,7 +112,7 @@ def extract_references(
         found.extend((match.start(), ref) for ref in _expand_numbers(match.group(1)))
 
     own = {(current_article, None), (current_article, current_paragraph)}
-    result: List[Ref] = []
+    result: list[Ref] = []
     for _, ref in sorted(found, key=lambda item: item[0]):
         if ref not in own and ref not in result:
             result.append(ref)
@@ -119,7 +122,7 @@ def extract_references(
 # ------------------------------------------------------------- definitions / mentions
 
 
-def extract_definitions(text: str) -> List[Tuple[str, str]]:
+def extract_definitions(text: str) -> list[tuple[str, str]]:
     """Trích '(a) ‘term’ means definition' -> [(term, definition), ...]."""
     return [
         (m.group(2).strip(), re.sub(r"\s+", " ", m.group(3)).strip().rstrip(".;"))
@@ -127,10 +130,10 @@ def extract_definitions(text: str) -> List[Tuple[str, str]]:
     ]
 
 
-def find_mentions(text: str, terms: Iterable[str]) -> Set[str]:
+def find_mentions(text: str, terms: Iterable[str]) -> set[str]:
     """Khái niệm được nhắc trong text; ưu tiên cụm dài nhất ('credit agreement' thắng 'credit')."""
-    occupied: List[Tuple[int, int]] = []
-    found: Set[str] = set()
+    occupied: list[tuple[int, int]] = []
+    found: set[str] = set()
     for term in sorted(set(terms), key=len, reverse=True):
         pattern = re.compile(rf"\b{re.escape(term)}s?\b", re.IGNORECASE)
         for m in pattern.finditer(text):
@@ -144,10 +147,10 @@ def find_mentions(text: str, terms: Iterable[str]) -> Set[str]:
 # ------------------------------------------------------------------------- building
 
 
-def _structure_nodes(chunks: Sequence[Mapping[str, Any]]) -> Tuple[List[KGNode], List[KGEdge]]:
+def _structure_nodes(chunks: Sequence[Mapping[str, Any]]) -> tuple[list[KGNode], list[KGEdge]]:
     """Node Article/Paragraph và cạnh HAS_PARAGRAPH."""
-    nodes: Dict[str, KGNode] = {}
-    edges: List[KGEdge] = []
+    nodes: dict[str, KGNode] = {}
+    edges: list[KGEdge] = []
     for chunk in chunks:
         art, para = parse_paragraph_id(chunk["article_id"])
         art_id = paragraph_node_id(art, None)
@@ -155,9 +158,11 @@ def _structure_nodes(chunks: Sequence[Mapping[str, Any]]) -> Tuple[List[KGNode],
             "article_ref": chunk["article_id"],
             "text": chunk["text"],
             "has_numeric_bound": bool(chunk.get("has_numeric_bound", False)),
-            "in_scope": True,  # mọi khoản có văn bản đều thuộc phạm vi đã parse (Article 1–24)
+            "in_scope": True,  # The source was parsed. Case-level applicability is evaluated separately.
         }
-        article_props: Dict[str, Any] = {
+        if "point_offsets" in chunk:
+            text_props["point_offsets"] = chunk["point_offsets"]
+        article_props: dict[str, Any] = {
             "number": art, "title": chunk.get("article_title", ""), "in_scope": True,
         }
         if para is None:
@@ -171,18 +176,18 @@ def _structure_nodes(chunks: Sequence[Mapping[str, Any]]) -> Tuple[List[KGNode],
     return list(nodes.values()), edges
 
 
-def _resolve_target(ref: Ref, known_ids: Set[str]) -> str:
+def _resolve_target(ref: Ref, known_ids: set[str]) -> str:
     """Ưu tiên node khoản; nếu không có thì trỏ tới node Article."""
     para_id = paragraph_node_id(*ref)
     return para_id if para_id in known_ids else paragraph_node_id(ref[0], None)
 
 
 def _reference_edges(
-    chunks: Sequence[Mapping[str, Any]], known_ids: Set[str]
-) -> Tuple[List[KGNode], List[KGEdge]]:
+    chunks: Sequence[Mapping[str, Any]], known_ids: set[str]
+) -> tuple[list[KGNode], list[KGEdge]]:
     """Cạnh REFERS_TO; Article ngoài phạm vi đã parse (VD 25–32) được tạo node in_scope=False."""
-    extra_nodes: Dict[str, KGNode] = {}
-    edges: List[KGEdge] = []
+    extra_nodes: dict[str, KGNode] = {}
+    edges: list[KGEdge] = []
     for chunk in chunks:
         art, para = parse_paragraph_id(chunk["article_id"])
         source = paragraph_node_id(art, para)
@@ -200,11 +205,11 @@ def _reference_edges(
 
 def _concept_layer(
     chunks: Sequence[Mapping[str, Any]],
-) -> Tuple[List[KGNode], List[KGEdge]]:
+) -> tuple[list[KGNode], list[KGEdge]]:
     """Node LegalConcept từ Article 3 + cạnh DEFINES và MENTIONS."""
     def_chunks = [c for c in chunks if parse_paragraph_id(c["article_id"])[0] == DEFINITIONS_ARTICLE]
-    nodes: List[KGNode] = []
-    edges: List[KGEdge] = []
+    nodes: list[KGNode] = []
+    edges: list[KGEdge] = []
     for chunk in def_chunks:
         source = paragraph_node_id(*parse_paragraph_id(chunk["article_id"]))
         for term, definition in extract_definitions(chunk["text"]):
@@ -225,11 +230,22 @@ def _concept_layer(
     return nodes, edges
 
 
-def build_legal_graph(chunks: Sequence[Mapping[str, Any]]) -> KnowledgeGraph:
+def build_legal_graph(chunks: Sequence[Mapping[str, Any]], annexes: Mapping[str, str] | None = None) -> KnowledgeGraph:
     """Dựng tầng Pháp lý của KG từ danh sách chunk (định dạng directive_chunks.json)."""
     struct_nodes, struct_edges = _structure_nodes(chunks)
     known_ids = {n.id for n in struct_nodes}
     ref_nodes, ref_edges = _reference_edges(chunks, known_ids)
+    if annexes:
+        for number, text in annexes.items():
+            ref_nodes.append(KGNode(f"Annex{number}", NodeLabel.ANNEX, {"number": number, "text": text, "in_scope": True}))
+        for chunk in chunks:
+            source = paragraph_node_id(*parse_paragraph_id(chunk["article_id"]))
+            seen = set()
+            for match in re.finditer(r"\bAnnex\s+([IVX]+)\b", chunk["text"]):
+                number = match[1]
+                if number in annexes and number not in seen and not _is_external(chunk["text"], match.end()):
+                    ref_edges.append(KGEdge(source, f"Annex{number}", EdgeType.REFERS_TO, {"cited_as": match[0]}))
+                    seen.add(number)
     concept_nodes, concept_edges = _concept_layer(chunks)
     return KnowledgeGraph().merge(
         nodes=[*struct_nodes, *ref_nodes, *concept_nodes],
@@ -238,7 +254,7 @@ def build_legal_graph(chunks: Sequence[Mapping[str, Any]]) -> KnowledgeGraph:
 
 
 def build_legal_graph_file(
-    chunks_path: Union[str, Path], output_path: Union[str, Path]
+    chunks_path: str | Path, output_path: str | Path
 ) -> KnowledgeGraph:
     """Đọc directive_chunks.json, dựng đồ thị, ghi ra JSON."""
     with open(chunks_path, encoding="utf-8") as f:

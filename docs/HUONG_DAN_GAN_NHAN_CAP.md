@@ -274,7 +274,7 @@ Mỗi AI làm trong **cuộc trò chuyện mới**, không dùng bộ nhớ / d�
 ### 10.3. Chia đợt
 
 Phiếu dài (~1,2 MB, vì Đợt 1 kèm nguyên văn các khoản được dẫn chiếu) — không AI nào nhận hết một lần. Các đợt đã
-chia sẵn ở **`docs/cap_batches/`**: `dot_01.md` … `dot_23.md` (mỗi đợt tối đa 15 khoản và ~60 KB; danh sách ở
+chia sẵn ở **`docs/cap_batches/`**: `dot_01.md` … `dot_24.md` (tối đa 15 khoản và 60 KiB tính cả mẫu trả lời, khoản dài riêng lẻ có thể vượt ngưỡng; danh sách ở
 `DANH_SACH_DOT.md`). Chia lại: `python scripts/split_cap_sheet.py`. **Mọi AI nhận đúng cùng các đợt, cùng câu
 lệnh**; mỗi file đợt có sẵn "Mẫu trả lời" của chính các khoản trong đợt.
 

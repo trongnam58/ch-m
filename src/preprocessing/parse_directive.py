@@ -2,7 +2,8 @@ import json
 import re
 import sys
 from pathlib import Path
-from typing import Any, Dict, List, Union
+from typing import Any
+
 import pymupdf as fitz  # Cài đặt: pip install pymupdf
 
 if hasattr(sys.stdout, "reconfigure"):
@@ -47,9 +48,12 @@ def _clean_pdf_noise(text: str) -> str:
 
 
 def parse_eu_directive(
-    pdf_path: Union[str, Path],
-    output_json_path: Union[str, Path]
-) -> List[Dict[str, Any]]:
+    pdf_path: str | Path,
+    output_json_path: str | Path,
+    *,
+    require_full: bool = False,
+    annexes: dict | None = None,
+) -> list[dict[str, Any]]:
     """
     Phần 1A: Phân rã Văn bản Luật theo Cấu trúc Điều khoản (Articles 1–24)
     từ tệp PDF Directive 2008/48/EC sang định dạng JSON.
@@ -66,14 +70,21 @@ def parse_eu_directive(
         full_text += page.get_text("text") + "\n"
     doc.close()
 
-    # Chỉ lấy từ CHAPTER I (Article 1) đến hết Article 24 (bỏ phần Whereas ở đầu và thủ tục hành chính ở cuối)
+    # The preamble and annexes are separate from operative articles.
     start_match = re.search(r"CHAPTER\s+I\b", full_text)
     if start_match:
         full_text = full_text[start_match.start():]
 
-    full_text = _clean_pdf_noise(full_text)
+    annex_headers = list(re.finditer(r"^ANNEX ([IVX]+)[ \t]*$", full_text, re.MULTILINE))
+    if annexes is not None:
+        for index, header in enumerate(annex_headers):
+            end = annex_headers[index+1].start() if index+1 < len(annex_headers) else len(full_text)
+            annexes[header[1]] = _clean_pdf_noise(full_text[header.end():end]).strip()
+    if annex_headers:
+        full_text = full_text[:annex_headers[0].start()]
+    full_text = _clean_pdf_noise(full_text).split("\nDone at Strasbourg,", 1)[0]
 
-    # Tách theo từng tiêu đề Article đứng độc lập trên dòng riêng (Article 1 -> Article 24)
+    # Standalone headings in publication order.
     article_header_pattern = re.compile(r"(?:^|\n)[ \t]*(Article\s+(\d+))[ \t]*\n")
     all_matches = list(article_header_pattern.finditer(full_text))
 
@@ -93,12 +104,9 @@ def parse_eu_directive(
         re.IGNORECASE,
     )
 
-    chunks: List[Dict[str, Any]] = []
+    chunks: list[dict[str, Any]] = []
     for idx, match in enumerate(valid_headers):
         art_num = int(match.group(2))
-        if art_num > 24:  # Bỏ qua các điều khoản hành chính cấp nhà nước (Article 25-32)
-            continue
-
         block_start = match.end()
         if idx + 1 < len(valid_headers):
             block_end = valid_headers[idx + 1].start()
@@ -122,6 +130,10 @@ def parse_eu_directive(
                 "Articles 5 and 6 shall not apply",
                 "Member States shall ensure",
                 "Member States shall lay down",
+                "Where a Member State makes use",
+                "Directive 87/102/EEC shall be repealed",
+                "This Directive shall enter into force",
+                "This Directive is addressed",
             )):
                 body_start_idx = i
                 break
@@ -132,7 +144,7 @@ def parse_eu_directive(
         art_body = "\n".join(lines[body_start_idx:]).strip()
 
         # Tách nhỏ hơn theo từng Khoản (1., 2., 3...) trong mỗi Article
-        paragraphs = re.split(r"\n(?=\d+\.(?:\s+|\n|$))", art_body)
+        paragraphs = re.split(r"\n(?=[1-9]\d?\.(?:\s+|\n|$))", art_body)
         for p in paragraphs:
             p_clean = re.sub(r"\s+", " ", p).strip()
             if not p_clean:
@@ -141,13 +153,23 @@ def parse_eu_directive(
             p_id = f"Article {art_num}({p_num_match.group(1)})" if p_num_match else f"Article {art_num}"
 
             # Lưu các điều khoản có chứa từ khóa quy trình/ràng buộc (shall, must, may not, within, before, EUR, %)
+            point_offsets = {}
+            for point in re.finditer(r"^\(([a-z])\)(?:\s|$)", p, flags=re.MULTILINE):
+                if ord(point[1]) == ord("a") + len(point_offsets):
+                    prefix = " ".join(p[:point.start()].split())
+                    point_offsets[point[1]] = len(prefix) + bool(prefix)
             chunks.append({
                 "article_id": p_id,
                 "article_title": art_title,
                 "text": p_clean,
+                "point_offsets": point_offsets,
                 "has_numeric_bound": bool(numeric_bound_pattern.search(p_clean))
             })
 
+    if require_full:
+        present = {int(re.match(r"Article (\d+)", c["article_id"])[1]) for c in chunks}
+        if present != set(range(1, 33)) or [m[1] for m in annex_headers] != ["I", "II", "III"]:
+            raise ValueError(f"Incomplete original 2008/48/EC PDF: article numbers {sorted(present)}, annexes {[m[1] for m in annex_headers]}")
     output_json_path.parent.mkdir(parents=True, exist_ok=True)
     with open(output_json_path, "w", encoding="utf-8") as f:
         json.dump(chunks, f, indent=2, ensure_ascii=False)

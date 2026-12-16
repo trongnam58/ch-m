@@ -20,7 +20,8 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT_ROOT))
 
 from src.evaluation.cap_gold import scored_clauses  # noqa: E402
-from src.evaluation.run_inputs import input_conflicts  # noqa: E402
+from src.evaluation.atomic_json import write_json_atomic  # noqa: E402
+from src.evaluation.run_inputs import fingerprint, input_conflicts  # noqa: E402
 from src.evaluation.cap_scoring import (  # noqa: E402
     always_baseless_predictions,
     paired_comparison,
@@ -248,8 +249,19 @@ def main() -> int:
     p.add_argument("--allow-errors", action="store_true", help="vẫn chấm khi còn khoản ERROR (tính là FAILED)")
     p.add_argument("--allow-missing", action="store_true", help="vẫn chấm khi cấu hình thiếu khoản (tính FAILED)")
     p.add_argument("--allow-mixed", action="store_true", help="vẫn chấm khi file thuộc các lần chạy khác nhau")
+    p.add_argument("--baseline-only", action="store_true", help="chỉ tính mức luôn BASELESS, ghi baseline.json")
     args = p.parse_args()
     gold = load_gold(Path(args.gold), args.allow_candidate)
+    pred_dir = Path(args.pred_dir)
+    if args.baseline_only:
+        result = score_all(gold, {})
+        out = pred_dir / "baseline.json"
+        if not write_json_atomic(out, result):
+            raise OSError(f"Không ghi được {out}")
+        print_tables(result)
+        return 0
+    files = {cfg: pred_dir / f"predictions_{cfg}.json" for cfg in CONFIG_ORDER}
+    before = fingerprint(files)
     refuse_on_errors(Path(args.pred_dir), args.allow_errors)
     preds = load_predictions(Path(args.pred_dir))
     if not preds:
@@ -262,8 +274,12 @@ def main() -> int:
         result["sensitivity_temporal"] = temporal_sensitivity(gold, preds, amended)
     check_predictions(result, meta, args.allow_missing, args.allow_mixed)
     result["inputs_check"] = check_inputs(Path(args.pred_dir), args.allow_mixed)
+    if fingerprint(files) != before:
+        raise SystemExit("File dự đoán thay đổi trong lúc chấm. Chạy lại trên snapshot ổn định.")
+    result["prediction_sha256"] = {cfg: before[cfg] for cfg in preds}
     out = Path(args.pred_dir) / "scores.json"
-    out.write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
+    if not write_json_atomic(out, result):
+        raise OSError(f"Không ghi được bảng điểm {out}")
     print_tables(result)
     if "sensitivity_temporal" in result:
         print_temporal(result["sensitivity_temporal"])

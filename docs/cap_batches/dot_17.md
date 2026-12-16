@@ -1,19 +1,119 @@
-# Phiếu CAP — đợt 17/23 (10 khoản: R809:Art36(6) … R809:Art39(3))
+# Phiếu CAP — đợt 17/24 (8 khoản: R809:Art36(3) … R809:Art38(1))
 
-Gán nhãn đúng 10 khoản dưới đây theo `HUONG_DAN_GAN_NHAN_CAP.md`. Trả về đúng 10 dòng theo mẫu sau (thay `___`), mỗi khoản một dòng, không thêm dòng nào khác:
+Gán nhãn đúng 8 khoản dưới đây theo `HUONG_DAN_GAN_NHAN_CAP.md`. Trả về đúng 8 dòng theo mẫu sau (thay `___`), mỗi khoản một dòng, không thêm dòng nào khác:
 
 ```
+R809:Art36(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
+R809:Art36(4): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
+R809:Art36(5): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R809:Art36(6): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R809:Art37(1): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R809:Art37(2): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R809:Art37(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R809:Art38(1): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R809:Art38(5): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R809:Art38(6): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R809:Art38(7): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R809:Art39(2): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R809:Art39(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 ```
+
+---
+
+### R809:Art36(3) · Reduction of the control rate · Implementing Regulation (EU) No 809/2014 · có con số
+
+> 3. By way of derogation from Article 30(a), (b) and (f), Member States may, as regards the basic payment scheme, the single area payment scheme, the re-distributive payment and the small farmers scheme, decide to reduce the control sample to the sample selected in accordance with point (a) of the first subparagraph of Article 34(2) if checks based on the ortho-images used for the update of the identification system for agricultural parcels referred to in Article 70 of Regulation (EU) No 1306/2013 are carried out. The first subparagraph shall only apply if Member States systematically update the identification system for agricultural parcels and check all beneficiaries in the entire area covered by it within a period of maximum three years, covering per year at least 25 % of the eligible hectares recorded in the identification system for agricultural parcels. However, that minimum coverage percentage per year shall not apply to Member States with less than 150 000 eligible hectares recorded in the identification system for agricultural parcels. Before applying the first subparagraph, Member States shall have made a complete update of the identification system for agricultural parcels concerned within the previous three years. The ortho-images used for the update shall not be older than 15 months at the date of their use for the purpose of the update of the identification system for agricultural parcels. The quality of the identification system for agricultural parcels as assessed in accordance with Article 6 of Delegated Regulation (EU) No 640/2014 during the two years preceding the application of the first subparagraph shall be sufficient to ensure effective verification of the conditions under which aid is granted. The decision referred to in the first subparagraph may be taken at national level or regional level. For the purposes of this subparagraph, a region shall be comprised of the whole area covered by one or more autonomous identification systems for agricultural parcels. The third subparagraph of paragraph 2 shall apply mutatis mutandis.
+
+<details><summary>Khoản được dẫn chiếu: <b>R809:Art30</b> (cùng văn bản)</summary>
+
+> For area-related aid schemes other than the payment for agricultural practices beneficial for the climate and the environment in accordance with Chapter 3 of Title III of Regulation (EU) No 1307/2013 (hereinafter referred to as ‘the greening payment’), the control sample for on-the-spot checks carried out each year shall cover at least: (a) 5 % of all beneficiaries applying for the basic payment scheme or the single area payment scheme in accordance with Chapter 1 of Title III of Regulation (EU) No 1307/2013. Member States shall ensure that the control sample contains at least 5 % of all beneficiaries declaring mainly agricultural areas which are areas naturally kept in a state suitable for grazing in accordance with Article 10(1) of Delegated Regulation (EU) No 639/2014; (b) 5 % of all beneficiaries applying for the redistributive payment in accordance with Chapter 2 of Title III of Regulation (EU) No 1307/2013; (c) 5 % of all beneficiaries applying for the payment for areas with natural constraints in accordance with Chapter 4 of Title III of Regulation (EU) No 1307/2013; (d) 5 % of all beneficiaries applying for the payment for young farmers in accordance with Chapter 5 of Title III of Regulation (EU) No 1307/2013; (e) 5 % of all beneficiaries applying for area-related payments under voluntary coupled support in accordance with Chapter 1 of Title IV of Regulation (EU) No 1307/2013; (f) 5 % of all beneficiaries applying for the payment under the small farmers scheme in accordance with Title V of Regulation (EU) No 1307/2013; (g) 30 % of the areas declared for the production of hemp in accordance with Article 32(6) of Regulation (EU) No 1307/2013; (h) 5 % of all beneficiaries applying for the crop specific payment for cotton in accordance with Chapter 2 of Title IV of Regulation (EU) No 1307/2013.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R809:Art34(2)</b> (cùng văn bản)</summary>
+
+> 2. For the purposes of Articles 30 and 31, the sample selection shall be carried out as follows: (a) between 1 and 1,25 % of the beneficiaries applying for the basic payment scheme or the single area payment scheme in accordance with Chapter 1 of Title III of Regulation (EU) No 1307/2013 shall be selected randomly from all beneficiaries applying for those schemes; (b) between 1 and 1,25 % of the control population for greening shall be selected randomly from all beneficiaries selected in accordance with point (a). Where necessary to reach that percentage, additional beneficiaries shall be selected randomly among the control population for greening; (c) the remaining number of beneficiaries in the control sample referred to in Article 31(1)(a) shall be selected on the basis of a risk analysis; (d) all beneficiaries selected in accordance with points (a) to (c) of this subparagraph may be considered as part of the control samples provided for in Article 30(b) to (e), (g) and (h). Where necessary to respect the minimum control rates, additional beneficiaries shall be selected randomly from their respective control populations; (e) all beneficiaries selected in accordance with points (a) to (d) of this subparagraph may be considered as part of the control sample provided for in Article 30(a). Where necessary to respect the minimum control rate, additional beneficiaries shall be selected randomly from all beneficiaries applying for the basic payment scheme or the single area payment scheme in accordance with Chapter 1 of Title III of Regulation (EU) No 1307/2013; (f) the minimum number of beneficiaries referred to in Article 30(f) shall be selected randomly from all beneficiaries applying for the payment under the small farmers scheme in accordance with Title V of Regulation (EU) No 1307/2013; (g) the minimum number of beneficiaries referred to in Article 31(1)(b) shall be selected on the basis of a risk analysis from all beneficiaries qualifying for the greening payment who are exempted from both the crop diversification and the ecological focus area obligations by not meeting the thresholds referred to in Articles 44 and 46 of Regulation (EU) No 1307/2013 and who are not concerned by the obligations referred to in Article 45 of that Regulation; (h) between 20 % and 25 % of the minimum number of beneficiaries referred to in Article 31(1)(c), (d) and (h) shall be selected randomly from all beneficiaries selected in accordance with point (b) of this subparagraph. Where necessary to reach that percentage, additional beneficiaries shall be selected randomly from all beneficiaries selected in accordance with point (a) of this subparagraph. The remaining number of beneficiaries referred to in Article 31(1)(c), (d) and (h) shall be selected on the basis of a risk analysis from all beneficiaries selected in accordance with point (c) of this subparagraph. Where necessary to respect the minimum control rates, additional beneficiaries shall be selected on the basis of a risk analysis from their respective control populations; (i) between 20 % and 25 % of the minimum number of collective implementations referred to in Article 31(1)(e) shall be selected randomly from all collective implementations in accordance with Article 46(6) of Regulation (EU) No 1307/2013. The remaining number of collective implementations referred to in Article 31(1)(e) shall be selected on the basis of a risk analysis. The on-the-spot check regarding the additional beneficiaries selected in accordance with points (d), (e) and (h) as well as the beneficiaries selected in accordance with points (f) and (g) may be limited to the aid scheme they have been selected for if the minimum control rates of the other aid schemes they applied for are already respected. The on-the-spot check regarding the additional beneficiaries selected in accordance with Article 31(3) and in accordance with point (h) of the first subparagraph of this paragraph as well as the beneficiaries selected in accordance with point (i) of the first subparagraph of this paragraph may be limited to the greening practices they have been selected for if the minimum control rates of the other aid schemes and greening practices they are required to observe are already respected. For the purposes of Article 31 Member States shall ensure representativeness of the control sample as regards the different practises.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R1306:Art70</b> (văn bản khác)</summary>
+
+> 1. The identification system for agricultural parcels shall be established on the basis of maps, land registry documents or other cartographic references. Use shall be made of computerised geographical information system techniques, including aerial or spatial orthoimagery, with a homogenous standard that guarantees a level of accuracy that is at least equivalent to that of cartography at a scale of 1:10 000 and, as from 2016, at a scale of 1:5 000, while taking into account the outline and condition of the parcel. This shall be fixed in accordance with existing Union standards. Notwithstanding the first subparagraph, Member States may continue to make use of such techniques including aerial or spatial orthoimagery, with a homogenous standard that guarantees a level of accuracy that is at least equivalent to that of cartography at a scale of 1:10 000 where they were acquired on the basis of long-term contracts that were agreed before November 2012.
+>
+> 2. Member States shall ensure that the identification system for agricultural parcels contains a reference layer to accommodate ecological focus areas. That reference layer shall, in particular, cover the relevant specific commitments and/or environmental certification schemes referred to in Article 43(3) of Regulation (EU) No 1307/2013 that are equivalent to the practices in Article 46 of that Regulation before the application forms referred to in Article 72 of this Regulation for payments for agricultural practices beneficial for the climate and the environment referred to in Articles 43 to 46 of Regulation (EU) No 1307/2013 are provided in respect of claim year 2018 at the latest.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R640:Art6</b> (văn bản khác)</summary>
+
+> 1. Member States shall annually assess the quality of the identification system for agricultural parcels for the purpose of the basic payment scheme and the single area payment scheme as referred to in Chapter 1 of Title III of Regulation (EU) No 1307/2013. That assessment shall encompass two conformance classes. The first conformance class shall cover the following elements in order to assess the quality of the identifica tion system for agricultural parcels: (a) the correct quantification of the maximum eligible area; (b) the proportion and distribution of reference parcels where the maximum eligible area takes ineligible areas into account or where it does not take agricultural area into account; (c) the occurrence of reference parcels with critical defects. The second conformance class shall cover the following quality elements in order to identify possible weaknesses in the identification system for agricultural parcels: (a) the categorisation of reference parcels where the maximum eligible area takes ineligible areas into account, where it does not take agricultural area into account or reveals a critical defect; (b) the ratio of declared area in relation to the maximum eligible area inside the reference parcels; (c) the percentage of reference parcels which have been subject to change, accumulated over the years. Where the results of the quality assessment reveal deficiencies in the system, the Member State shall take appropriate remedial action.
+>
+> 2. Member States shall perform the assessment referred to in the paragraph 1 on the basis of a sample of reference parcels to be selected and provided by the Commission. They shall use data allowing to assess the current situation on the ground.
+>
+> 3. An assessment report and, where appropriate, the remedial actions and the timetable for their implementation shall be sent to the Commission by 31 January following the calendar year in question.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R809:Art36(2)</b> (cùng văn bản)</summary>
+
+> 2. By way of derogation from Article 30(a), (b) and (f), Member States may, as regards the basic payment scheme, the single area payment scheme, the re-distributive payment and the small farmers scheme, decide to reduce the minimum level of on-the-spot checks carried out each year per scheme to 3 %. The first subparagraph shall only apply if a system of spatial intersection of all aid applications with the identification system for agricultural parcels is in place in accordance with Article 17(2) and if cross-checks are carried out on all aid applications to prevent double claiming of the same area during the year preceding the application of that subparagraph. In respect of claim years 2015 and 2016 the rate of errors found in the random sample checked on the spot shall not exceed 2 % in the preceding two financial years. That rate of errors shall be certified by the Member State in accordance with the methodology drawn up at Union level.
+
+</details>
+
+---
+
+### R809:Art36(4) · Reduction of the control rate · Implementing Regulation (EU) No 809/2014 · có con số
+
+> 4. By way of derogation from Article 32(1), Member States may decide to reduce the minimum level of on-the-spot checks carried out each calendar year to 3 % of the beneficiaries applying for rural development measures in the scope of the integrated system. However, the first subparagraph shall not apply in relation to beneficiaries that include equivalent practices as referred to in Article 43(3) of Regulation (EU) No 1307/2013.
+
+<details><summary>Khoản được dẫn chiếu: <b>R809:Art32(1)</b> (cùng văn bản)</summary>
+
+> 1. The control sample for on-the-spot checks carried out each year shall cover at least 5 % of all beneficiaries applying for rural development measures. For the measures provided for in Articles 28 and 29 of Regulation (EU) No 1305/2013, the control rate of 5 % shall be achieved at the level of the individual measure. That control sample shall also represent at least 5 % of the beneficiaries of Article 28 of Regulation (EU) No 1305/2013 that include equivalent practices as referred to in Article 43(3) of Regulation (EU) No 1307/2013.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R1307:Art43(3)</b> (văn bản khác)</summary>
+
+> 3. The equivalent practices shall be those which include similar practices that yield an equivalent or higher level of benefit for the climate and the environment compared to one or several of the practices referred to in paragraph 2. Those equivalent practices and the practice or practices referred to in paragraph 2 to which they are equivalent are listed in Annex IX and shall be covered by any of the following: (a) commitments undertaken in accordance with either Article 39(2) of Regulation (EC) No 1698/2005 or Article 28(2) of Regulation (EU) No 1305/2013; (b) national or regional environmental certification schemes, including those for the certification of compliance with national environmental legislation, going beyond the relevant mandatory standards established pursuant to Chapter I of Title VI of Regulation (EU) No 1306/2013, which aim to meet objectives relating to soil and water quality, biodiversity, landscape preservation, and climate change mitigation and adaptation. Those certification schemes may include the practices listed in Annex IX to this Regulation, the practices referred to in paragraph 2 of this Article, or a combination of those practices.
+
+</details>
+
+---
+
+### R809:Art36(5) · Reduction of the control rate · Implementing Regulation (EU) No 809/2014
+
+> 5. Paragraphs 2, 3 and 4 shall only apply if the general conditions for reducing the minimum level of on-the-spot checks laid down by the Commission in accordance with Article 62(2)(b) of Regulation (EU) No 1306/2013 are fulfilled. Where any of those conditions or the conditions laid down in paragraphs 2 or 3 of this Article are no longer met, Member States shall immediately revoke their decision to reduce the minimum level of on-the-spot checks and shall apply the minimum level of on-the-spot checks provided for in Article 30(a), (b) and (f) and/or Article 32 as of the following claim year for the aid schemes or support measures concerned.
+
+<details><summary>Khoản được dẫn chiếu: <b>R1306:Art62(2)</b> (văn bản khác)</summary>
+
+> 2. The Commission shall adopt implementing acts, laying down rules necessary for the uniform application of this Chapter, and in particular: (a) rules on administrative and on-the-spot checks to be conducted by the Member States with regard to the respect of obligations, commitments and eligibility criteria resulting from the application of Union law; (b) rules on the minimum level of on-the-spot checks and on the obligation to increase it or the possibility of reducing it as set out in Article 59(5); (c) the rules and methods applicable to the reporting of the checks and verifications carried out and their results; (d) the authorities responsible for performing the checks for compliance as well as to the content, the frequency and the marketing stage to which those checks are to apply; (e) with regard to hemp as referred to in Article 52 of Regulation (EU) No 1307/2013, rules on the specific control measures and methods for determining tetrahydrocannabinol levels; (f) with regard to cotton as referred to in Article 56 of Regulation (EU) No 1307/2013, a system for checks of the approved interbranch organisations; (g) with regard to wine as referred to in Regulation (EU) No 1308/2013, rules on the measurement of areas, on checks and on rules governing the specific financial procedures for the improvement of checks; (h) the cases in which aid applications and payments claims or any other communications, claims or requests may be corrected and adjusted after their submission, as referred to in Article 59(6); (i) the tests and methods to be applied in order to establish the eligibility of products for public intervention and private storage, as well as the use of tendering procedures, both for public intervention and for private storage. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 116(3).
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R809:Art36(2)</b> (cùng văn bản)</summary>
+
+> 2. By way of derogation from Article 30(a), (b) and (f), Member States may, as regards the basic payment scheme, the single area payment scheme, the re-distributive payment and the small farmers scheme, decide to reduce the minimum level of on-the-spot checks carried out each year per scheme to 3 %. The first subparagraph shall only apply if a system of spatial intersection of all aid applications with the identification system for agricultural parcels is in place in accordance with Article 17(2) and if cross-checks are carried out on all aid applications to prevent double claiming of the same area during the year preceding the application of that subparagraph. In respect of claim years 2015 and 2016 the rate of errors found in the random sample checked on the spot shall not exceed 2 % in the preceding two financial years. That rate of errors shall be certified by the Member State in accordance with the methodology drawn up at Union level.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R809:Art36(3)</b> (cùng văn bản)</summary>
+
+> 3. By way of derogation from Article 30(a), (b) and (f), Member States may, as regards the basic payment scheme, the single area payment scheme, the re-distributive payment and the small farmers scheme, decide to reduce the control sample to the sample selected in accordance with point (a) of the first subparagraph of Article 34(2) if checks based on the ortho-images used for the update of the identification system for agricultural parcels referred to in Article 70 of Regulation (EU) No 1306/2013 are carried out. The first subparagraph shall only apply if Member States systematically update the identification system for agricultural parcels and check all beneficiaries in the entire area covered by it within a period of maximum three years, covering per year at least 25 % of the eligible hectares recorded in the identification system for agricultural parcels. However, that minimum coverage percentage per year shall not apply to Member States with less than 150 000 eligible hectares recorded in the identification system for agricultural parcels. Before applying the first subparagraph, Member States shall have made a complete update of the identification system for agricultural parcels concerned within the previous three years. The ortho-images used for the update shall not be older than 15 months at the date of their use for the purpose of the update of the identification system for agricultural parcels. The quality of the identification system for agricultural parcels as assessed in accordance with Article 6 of Delegated Regulation (EU) No 640/2014 during the two years preceding the application of the first subparagraph shall be sufficient to ensure effective verification of the conditions under which aid is granted. The decision referred to in the first subparagraph may be taken at national level or regional level. For the purposes of this subparagraph, a region shall be comprised of the whole area covered by one or more autonomous identification systems for agricultural parcels. The third subparagraph of paragraph 2 shall apply mutatis mutandis.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R809:Art30</b> (cùng văn bản)</summary>
+
+> For area-related aid schemes other than the payment for agricultural practices beneficial for the climate and the environment in accordance with Chapter 3 of Title III of Regulation (EU) No 1307/2013 (hereinafter referred to as ‘the greening payment’), the control sample for on-the-spot checks carried out each year shall cover at least: (a) 5 % of all beneficiaries applying for the basic payment scheme or the single area payment scheme in accordance with Chapter 1 of Title III of Regulation (EU) No 1307/2013. Member States shall ensure that the control sample contains at least 5 % of all beneficiaries declaring mainly agricultural areas which are areas naturally kept in a state suitable for grazing in accordance with Article 10(1) of Delegated Regulation (EU) No 639/2014; (b) 5 % of all beneficiaries applying for the redistributive payment in accordance with Chapter 2 of Title III of Regulation (EU) No 1307/2013; (c) 5 % of all beneficiaries applying for the payment for areas with natural constraints in accordance with Chapter 4 of Title III of Regulation (EU) No 1307/2013; (d) 5 % of all beneficiaries applying for the payment for young farmers in accordance with Chapter 5 of Title III of Regulation (EU) No 1307/2013; (e) 5 % of all beneficiaries applying for area-related payments under voluntary coupled support in accordance with Chapter 1 of Title IV of Regulation (EU) No 1307/2013; (f) 5 % of all beneficiaries applying for the payment under the small farmers scheme in accordance with Title V of Regulation (EU) No 1307/2013; (g) 30 % of the areas declared for the production of hemp in accordance with Article 32(6) of Regulation (EU) No 1307/2013; (h) 5 % of all beneficiaries applying for the crop specific payment for cotton in accordance with Chapter 2 of Title IV of Regulation (EU) No 1307/2013.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R809:Art32</b> (cùng văn bản)</summary>
+
+> 1. The control sample for on-the-spot checks carried out each year shall cover at least 5 % of all beneficiaries applying for rural development measures. For the measures provided for in Articles 28 and 29 of Regulation (EU) No 1305/2013, the control rate of 5 % shall be achieved at the level of the individual measure. That control sample shall also represent at least 5 % of the beneficiaries of Article 28 of Regulation (EU) No 1305/2013 that include equivalent practices as referred to in Article 43(3) of Regulation (EU) No 1307/2013.
+>
+> 2. By way of derogation from paragraph 1, in the case of groups of persons as referred to in Articles 28 and 29 of Regulation (EU) No 1305/2013, each individual member of such groups may be considered as beneficiary for the purpose of calculation of the control rate laid down in paragraph 1.
+>
+> 3. For beneficiaries of multi-annual support granted in accordance with Articles 21(1)(a), 28, 29 and 34 of Regulation (EU) No 1305/2013 or Article 36(a)(iv) and (v), (b)(i), (iii) and (v) of Regulation (EC) No 1698/2005 involving payments exceeding five years, the Member States may decide, after the fifth year of payment, to check at least 2,5 % of those beneficiaries. The first subparagraph shall apply to support granted under the third subparagraph of Article 28(6) of Regulation (EU) No 1305/2013 after the fifth year of the payment for the relevant commitment.
+>
+> 4. Beneficiaries checked under paragraph 3 shall not be taken into account for the purpose of paragraph 1.
+
+</details>
 
 ---
 
@@ -168,116 +268,6 @@ R809:Art39(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **C
 > 8. Member States shall notify the Commission of the decisions referred to in paragraph 2 by 1 August 2014, and of any decisions referred to in paragraphs 3, 5, 6 or 7 by 1 August of the year preceding their application.
 >
 > 9. The Commission shall be empowered to adopt delegated acts in accordance with Article 70: (a) laying down further criteria for the types of areas referred to in paragraph 2 of this Article to qualify as ecological focus area; (b) adding other types of areas than those referred to in paragraph 2 that can be taken into account for the purpose of respecting the percentage referred to in paragraph 1; (c) adapting Annex X in order to establish the conversion and weighting factors referred to in paragraph 3 and in order to take into account the criteria and/or types of areas to be defined by the Commission under points (a) and (b) of this paragraph; (d) setting rules for the implementation referred to in paragraphs 5 and 6, including the minimum requirements on such implementation; (e) establishing the framework within which Member States are to define the criteria to be met by holdings in order to be considered to be in close proximity for the purposes of paragraph 6; (f) establishing the methods for determination of the percentage of total land surface area covered by forest and the ratio of forest land to agricultural land referred to in paragraph 7.
-
-</details>
-
----
-
-### R809:Art38(5) · Area measurement · Implementing Regulation (EU) No 809/2014
-
-> 5. The total area of an agricultural parcel may be taken into account in the measurement provided that it is fully eligible. In other cases the net eligible area shall be taken into account. For that purpose, the pro-rata system as referred to in Article 10 of Delegated Regulation (EU) No 640/2014 may be applied, where appropriate.
-
-<details><summary>Khoản được dẫn chiếu: <b>R640:Art10</b> (văn bản khác)</summary>
-
-> 1. As regards permanent grassland with scattered ineligible features, such as landscape features and trees, Member States may decide to apply a pro-rata system to determine the eligible area within the reference parcel. The pro-rata system referred to in the first subparagraph shall consist of different categories of homogeneous land cover types for which a fixed reduction coefficient based on the percentage of ineligible area is applied. The category representing the lowest percentage of ineligible area shall not exceed 10 % of ineligible area and no reduction coefficient shall apply to that category.
->
-> 2. Any landscape features subject to the requirements and standards listed in Annex II to Regulation (EU) No 1306/2013 which form part of the total area of an agricultural parcel shall be considered part of the eligible area.
->
-> 3. This Article shall not apply to permanent grassland containing fruit trees which yield repeated harvests.
-
-</details>
-
----
-
-### R809:Art38(6) · Area measurement · Implementing Regulation (EU) No 809/2014
-
-> 6. For the purpose of the calculation of shares of different crops for crop diversification as referred to in Article 44 of Regulation (EU) No 1307/2013, the area actually covered by one crop in accordance with Article 40(2) of Delegated Regulation (EU) No 639/2014 shall be taken into account for the measurement. On areas where mixed cropping is applied, the total area covered with mixed cropping in accordance with the first and the second subparagraphs of Article 40(3) of that Regulation or covered with a mixed crop in accordance with the third subparagraph of Article 40(3) of that Regulation shall be taken into account.
-
-<details><summary>Khoản được dẫn chiếu: <b>R1307:Art44</b> (văn bản khác)</summary>
-
-> 1. Where the arable land of the farmer covers between 10 and 30 hectares and is not entirely cultivated with crops under water for a significant part of the year or for a significant part of the crop cycle, there shall be at least two different crops on that arable land. The main crop shall not cover more than 75 % of that arable land. Where the arable land of the farmer covers more than 30 hectares and is not entirely cultivated with crops under water for a significant part of the year or for a significant part of the crop cycle, there shall be at least three different crops on that arable land. The main crop shall not cover more than 75 % of that arable land and the two main crops together shall not cover more than 95 % of that arable land.
->
-> 2. Without prejudice to the number of crops required pursuant to paragraph 1, the maximum thresholds set out therein shall not apply to holdings where grasses or other herbaceous forage or land lying fallow cover more than 75 % of the arable land. In such cases, the main crop on the remaining arable area shall not cover more than 75 % of that remaining arable land, except where this remaining area is covered by grasses or other herbaceous forage or land lying fallow.
->
-> 3. Paragraphs 1 and 2 shall not apply to holdings: (a) where more than 75 % of the arable land is used for the production of grasses or other herbaceous forage, is land lying fallow, or is subject to a combination of these uses, provided that the arable area not covered by these uses does not exceed 30 hectares; (b) where more than 75 % of the eligible agricultural area is permanent grassland, is used for the production of grasses or other herbaceous forage or for the cultivation of crops under water for a significant part of the year or for a significant part of the crop cycle, or is subject to a combination of these uses, provided that the arable area not covered by these uses does not exceed 30 hectares; (c) where more than 50 % of the areas of arable land declared were not declared by the farmer in his aid application of the previous year and, where based on a comparison of the geospatial aid applications, all arable land is being cultivated with a different crop compared to that of the previous calendar year; (d) that are situated in areas north of 62nd parallel or certain adjacent areas. Where the arable land of such holdings covers more than 10 hectares, there shall be at least two crops on the arable land, and none of these crops shall cover more than 75 % of the arable land, unless the main crop is grasses or other herbaceous forage, or land lying fallow.
->
-> 4. For the purposes of this Article, a "crop" means any of the following: (a) a culture of any of the different genera defined in the botanical classification of crops; (b) a culture of any of the species in the case of Brassicaceae, Solanaceae, and Cucurbitaceae; (c) land lying fallow; (d) grasses or other herbaceous forage. Winter crop and spring crop shall be considered to be distinct crops even if they belong to the same genus.
->
-> 5. The Commission shall be empowered to adopt delegated acts in accordance with Article 70: (a) recognising other types of genera and species than those referred to in paragraph 4 of this Article; and (b) laying down the rules concerning the application of the precise calculation of shares of different crops.
-
-</details>
-
-- Dẫn chiếu ra ngoài bộ 4 văn bản: **639/2014:Art40(2)** (không kèm nguyên văn — tra EUR-Lex nếu cần)
-
-- Dẫn chiếu ra ngoài bộ 4 văn bản: **639/2014:Art40(3)** (không kèm nguyên văn — tra EUR-Lex nếu cần)
-
----
-
-### R809:Art38(7) · Area measurement · Implementing Regulation (EU) No 809/2014
-
-> 7. Where Article 17(1)(b) of Delegated Regulation (EU) No 640/2014 may lead to an artificial division of the area of adjacent agricultural parcels with a homogeneous land cover type into separate agricultural parcels, the measurement of this area of adjacent agricultural parcels with a homogeneous land cover type shall be combined in one single measurement of the agricultural parcels concerned.
-
-<details><summary>Khoản được dẫn chiếu: <b>R640:Art17(1)</b> (văn bản khác)</summary>
-
-> 1. For the purposes of this Section, the following crop groups shall be distinguished as appropriate: (a) areas declared for the purposes of activation of payment entitlements under the basic payment scheme or for the purpose of being granted the single area payment; (b) a group for each of the areas declared for the purpose of any other area-related aid scheme or support measure, for which a different rate of aid or support is applicable; (c) areas declared under the heading ‘other uses’.
-
-</details>
-
----
-
-### R809:Art39(2) · Verification of eligibility conditions · Implementing Regulation (EU) No 809/2014
-
-> 2. For permanent grassland which can be grazed and which forms part of the established local practices where grasses and other herbaceous forage are traditionally not predominant in grazing areas, the reduction coefficient according to Article 32(5) of Regulation (EU) No 1307/2013 may be applied, where appropriate, to the eligible area measured in accordance with Article 38 of this Regulation. Where an area is used in common, the competent authorities shall allocate it between the individual beneficiaries in proportion to their use or right of use of it.
-
-<details><summary>Khoản được dẫn chiếu: <b>R1307:Art32(5)</b> (văn bản khác)</summary>
-
-> 5. For the purposes of determining 'eligible hectare', Member States having taken the decision referred to in the second subparagraph of Article 4(2) may apply a reduction coefficient to convert the hectares concerned into 'eligible hectares'.
-
-</details>
-
-<details><summary>Khoản được dẫn chiếu: <b>R809:Art38</b> (cùng văn bản)</summary>
-
-> 1. While all agricultural parcels shall be subject to eligibility checks, the actual area measurement of the agricultural parcel as part of an on-the-spot check may be limited to a randomly selected sample of at least 50 % of the agricultural parcels for which an aid application and/or payment claim has been submitted under the area-related aid schemes and/or rural development measures. When this sample check reveals any non-compliance, all agricultural parcels shall be measured, or conclusions from the measured sample shall be extrapolated. The first subparagraph shall not apply to agricultural parcels to be checked for the purpose of ecological focus area in accordance with Article 46 of Regulation (EU) No 1307/2013.
->
-> 2. Agricultural parcel areas shall be measured by any means proven to assure measurement of quality at least equivalent to that required by applicable technical standards, as drawn up at Union level.
->
-> 3. The competent authority may make use of remote sensing in accordance with Article 40 and Global Navigation Satellite Systems (GNSS) techniques where possible.
->
-> 4. A single value buffer tolerance shall be defined for all area measurements performed using GNSS and/or orthoimagery. For this purpose the measurement tools used shall be validated for at least one validation class of buffer tolerance below the single value. However, the single tolerance value shall not exceed 1.25 m. The maximum tolerance with regard to each agricultural parcel shall not, in absolute terms, exceed 1.0 ha. However, for the measures referred to in Article 21(1)(a) and Articles 30 and 34 of Regulation (EU) No 1305/2013 as far as the forestry area is concerned, Member States may define appropriate tolerances, which shall in no case be greater than twice the tolerance set out in the first subparagraph of this paragraph.
->
-> 5. The total area of an agricultural parcel may be taken into account in the measurement provided that it is fully eligible. In other cases the net eligible area shall be taken into account. For that purpose, the pro-rata system as referred to in Article 10 of Delegated Regulation (EU) No 640/2014 may be applied, where appropriate.
->
-> 6. For the purpose of the calculation of shares of different crops for crop diversification as referred to in Article 44 of Regulation (EU) No 1307/2013, the area actually covered by one crop in accordance with Article 40(2) of Delegated Regulation (EU) No 639/2014 shall be taken into account for the measurement. On areas where mixed cropping is applied, the total area covered with mixed cropping in accordance with the first and the second subparagraphs of Article 40(3) of that Regulation or covered with a mixed crop in accordance with the third subparagraph of Article 40(3) of that Regulation shall be taken into account.
->
-> 7. Where Article 17(1)(b) of Delegated Regulation (EU) No 640/2014 may lead to an artificial division of the area of adjacent agricultural parcels with a homogeneous land cover type into separate agricultural parcels, the measurement of this area of adjacent agricultural parcels with a homogeneous land cover type shall be combined in one single measurement of the agricultural parcels concerned.
->
-> 8. Where appropriate, two separate measurements shall be carried out on the agricultural parcel for the purpose of the basic payment scheme or the single area payment scheme in accordance with Chapter 1 of Title III of Regulation (EU) No 1307/2013 and a spatially different overlapping agricultural parcel for the purpose of the remaining area-related aid schemes and/or rural development measures, where appropriate.
-
-</details>
-
----
-
-### R809:Art39(3) · Verification of eligibility conditions · Implementing Regulation (EU) No 809/2014
-
-> 3. Landscape features declared by beneficiaries as ecological focus area that are not included in the eligible area in accordance with Articles 9 and 10 of Delegated Regulation (EU) No 640/2014 shall be verified according to the same principles as applicable to the eligible area.
-
-<details><summary>Khoản được dẫn chiếu: <b>R640:Art9</b> (văn bản khác)</summary>
-
-> 1. Where certain landscape features, in particular hedges, ditches and walls, are traditionally part of good agriculture cropping or utilisation practices on agricultural area in certain regions, Member States may decide that the corresponding area shall be considered part of the eligible area of an agricultural parcel within the meaning of Article 67(4)(a) of Regulation (EU) No 1306/2013 provided that it does not exceed a total width to be determined by the Member State concerned. That width shall correspond to a traditional width in the region concerned and shall not exceed 2 metres. However, where Member States notified to the Commission before 9 December 2009 of a width greater than 2 metres in conformity with the third subparagraph of Article 30(2) of Commission Regulation (EC) No 796/2004 (1), that width may still be applied. The first and the second subparagraph shall not apply to permanent grassland with scattered landscape features and trees where the Member State concerned has decided to apply a pro-rata system in accordance with Article 10.
->
-> 2. Any landscape features subject to the requirements and standards listed in Annex II to Regulation (EU) No 1306/2013 which form part of the total area of an agricultural parcel shall be considered part of the eligible area of that agricultural parcel.
->
-> 3. An agricultural parcel that contains scattered trees shall be considered as eligible area provided that the following conditions are fulfilled: (a) agricultural activities can be carried out in a similar way as on parcels without trees in the same area; and (b) the number of trees per hectare does not exceed a maximum density. The maximum density referred to in point (b) of the first subparagraph shall be defined by Member States and notified on the basis of traditional cropping practices, natural conditions and environmental reasons. It shall not exceed 100 trees per hectare. However, that limit shall not apply in relation to the measures referred to in Articles 28 and 30 of Regulation (EU) No 1305/2013. This paragraph shall not apply to scattered fruit trees which yield repeated harvests, to scattered trees which can be grazed in permanent grassland and to permanent grassland with scattered landscape features and trees where the Member State concerned has decided to apply a pro-rata system in accordance with Article 10.
-
-</details>
-
-<details><summary>Khoản được dẫn chiếu: <b>R640:Art10</b> (văn bản khác)</summary>
-
-> 1. As regards permanent grassland with scattered ineligible features, such as landscape features and trees, Member States may decide to apply a pro-rata system to determine the eligible area within the reference parcel. The pro-rata system referred to in the first subparagraph shall consist of different categories of homogeneous land cover types for which a fixed reduction coefficient based on the percentage of ineligible area is applied. The category representing the lowest percentage of ineligible area shall not exceed 10 % of ineligible area and no reduction coefficient shall apply to that category.
->
-> 2. Any landscape features subject to the requirements and standards listed in Annex II to Regulation (EU) No 1306/2013 which form part of the total area of an agricultural parcel shall be considered part of the eligible area.
->
-> 3. This Article shall not apply to permanent grassland containing fruit trees which yield repeated harvests.
 
 </details>
 

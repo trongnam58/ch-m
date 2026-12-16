@@ -1,4 +1,4 @@
-# Phiếu CAP — đợt 4/23 (2 khoản: R1307:Art40(3) … R1307:Art41(3))
+# Phiếu CAP — đợt 4/24 (2 khoản: R1307:Art40(3) … R1307:Art41(3))
 
 Gán nhãn đúng 2 khoản dưới đây theo `HUONG_DAN_GAN_NHAN_CAP.md`. Trả về đúng 2 dòng theo mẫu sau (thay `___`), mỗi khoản một dòng, không thêm dòng nào khác:
 
@@ -111,7 +111,7 @@ R1307:Art41(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **
 
 <details><summary>Khoản được dẫn chiếu: <b>R1306:Art63</b> (văn bản khác)</summary>
 
-> 1. Where it is found that a beneficiary does not comply with the eligibility criteria, commitments or other obligations relating to the conditions for the granting of the aid or support, as provided for in the sectoral agricultural legislation, the aid shall not be paid or shall be withdrawn in full or in part and, where relevant, the corresponding payment entitlements as referred to in Article 21 of Regulation (EU) No 1307/2013 shall not be allocated or shall be withdrawn. ( 1 ) Regulation (EU) No 952/2013 of the European Parliament and of the Council of 9 October 2013 laying down the Union Customs Code (OJ L 269, 10.10.2013, p. 1).
+> 1. Where it is found that a beneficiary does not comply with the eligibility criteria, commitments or other obligations relating to the conditions for the granting of the aid or support, as provided for in the sectoral agricultural legislation, the aid shall not be paid or shall be withdrawn in full or in part and, where relevant, the corresponding payment entitlements as referred to in Article 21 of Regulation (EU) No 1307/2013 shall not be allocated or shall be withdrawn.
 >
 > 2. Moreover, where sectoral agricultural legislation so provides, Member States shall also impose administrative penalties, in accordance with the rules laid down in Article 64 and Article 77. This shall be without prejudice to the provisions set out in Articles 91 to 101 of Title VI.
 >
@@ -201,7 +201,7 @@ R1307:Art41(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **
 
 <details><summary>Khoản được dẫn chiếu: <b>R1306:Art63</b> (văn bản khác)</summary>
 
-> 1. Where it is found that a beneficiary does not comply with the eligibility criteria, commitments or other obligations relating to the conditions for the granting of the aid or support, as provided for in the sectoral agricultural legislation, the aid shall not be paid or shall be withdrawn in full or in part and, where relevant, the corresponding payment entitlements as referred to in Article 21 of Regulation (EU) No 1307/2013 shall not be allocated or shall be withdrawn. ( 1 ) Regulation (EU) No 952/2013 of the European Parliament and of the Council of 9 October 2013 laying down the Union Customs Code (OJ L 269, 10.10.2013, p. 1).
+> 1. Where it is found that a beneficiary does not comply with the eligibility criteria, commitments or other obligations relating to the conditions for the granting of the aid or support, as provided for in the sectoral agricultural legislation, the aid shall not be paid or shall be withdrawn in full or in part and, where relevant, the corresponding payment entitlements as referred to in Article 21 of Regulation (EU) No 1307/2013 shall not be allocated or shall be withdrawn.
 >
 > 2. Moreover, where sectoral agricultural legislation so provides, Member States shall also impose administrative penalties, in accordance with the rules laid down in Article 64 and Article 77. This shall be without prejudice to the provisions set out in Articles 91 to 101 of Title VI.
 >

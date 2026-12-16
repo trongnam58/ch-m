@@ -5,7 +5,7 @@ Dự đoán của một khoản (`outcome`): RULE (có AST), BASELESS (hệ th�
 FAILED (hết số vòng tự sửa, không có kết quả).
 
 So AST theo cấu trúc (không cần log — độ rỗng/vacuity đo riêng ở TN7):
-  EQ            cùng mẫu, cùng cặp activity, cùng TẬP điều kiện (chính + extra), cùng thời hạn (quy về giây)
+  EQ            cùng mẫu, cùng cặp activity, cùng tập điều kiện và cùng cửa sổ theo lịch CAP
   STRENGTHENED  cùng activity, mẫu mạnh hơn trong cùng họ, hoặc thời hạn ngắn hơn
   WEAKENED      cùng activity, mẫu yếu hơn trong cùng họ, hoặc bỏ / nới thời hạn
   COND_DIFF     cùng activity và mẫu, khác điều kiện dữ liệu (chiều mạnh/yếu phụ thuộc mẫu nên không gán)
@@ -26,7 +26,6 @@ CLASS_RANK = {"EQ": 0, "STRENGTHENED": 1, "WEAKENED": 1, "COND_DIFF": 1, "UNIT_D
 SYMMETRIC_TEMPLATES = {"Choice", "Exclusive Choice", "Co-Existence", "Not Co-Existence"}
 POSITIVE_CLASSES = list(CLASS_RANK) + ["MISSED_AS_BASELESS", "FAILED"]
 TRAP_CLASSES = ["TRAP_DETECTED", "TRAP_FALSE_RULE", "TRAP_FAILED"]
-UNIT_SECONDS = {**FIXED_SECONDS, "mo": 30.44 * 86400, "wd": 1.4 * 86400}  # mo, wd: gần đúng, chỉ để xếp thứ tự
 HIERARCHIES = (
     ["Responded Existence", "Response", "Alternate Response", "Chain Response"],
     ["Precedence", "Alternate Precedence", "Chain Precedence"],
@@ -59,23 +58,18 @@ def condition_set(ast: Mapping[str, Any]) -> frozenset:
     return frozenset((a.removeprefix("A.") if isinstance(a, str) else a, o, _norm_val(v)) for a, o, v in conds)
 
 
-def time_seconds(ast: Mapping[str, Any]) -> Optional[float]:
-    """Thời hạn quy về giây — GẦN ĐÚNG với tháng lịch / ngày làm việc (chỉ dùng để xếp chặt / lỏng)."""
-    if ast.get("time_max") is None:
-        return None
-    return float(ast["time_max"]) * UNIT_SECONDS.get(ast.get("time_unit") or "d", 86400)
-
-
 def time_exact(ast: Mapping[str, Any]) -> Optional[Tuple[float, float, str]]:
-    """Khoá so EQ: (time_min, time_max, đơn vị); đơn vị cố định quy về giây, tháng lịch / ngày làm việc giữ nguyên.
-    time_min (None = 0) có trong khoá — rà soát 2026-11-18 E-H3: trước đây '2..5 ngày' bằng '≤ 5 ngày'."""
+    """Khóa (min, max, unit) trong chế độ lịch CAP: s/m/h → s, d/w → d, mo và wd giữ nguyên."""
     if ast.get("time_max") is None:
         return None
     unit = ast.get("time_unit") or "d"
     lo = float(ast.get("time_min") or 0)
+    if unit in ("d", "w"):
+        days = 7 if unit == "w" else 1
+        return (lo * days, float(ast["time_max"]) * days, "d")
     if unit in CALENDAR_UNITS:
         return (lo, float(ast["time_max"]), unit)
-    factor = UNIT_SECONDS.get(unit, 86400)
+    factor = FIXED_SECONDS[unit]
     return (lo * factor, float(ast["time_max"]) * factor, "s")
 
 
@@ -97,7 +91,10 @@ def compare_ast(cand: Mapping[str, Any], gold: Mapping[str, Any]) -> str:
     # nhóm activity {A | B} so theo tập thành viên (không phụ thuộc thứ tự)
     acts_c = tuple(activity_members(a) if a else None for a in (cand["activation_activity"], cand.get("target_activity")))
     acts_g = tuple(activity_members(a) if a else None for a in (gold["activation_activity"], gold.get("target_activity")))
-    if cand["template_name"] == gold["template_name"] in SYMMETRIC_TEMPLATES and acts_c == acts_g[::-1]:
+    # Case attributes in the BPIC2018 case table are constant across events.
+    swap_safe = cand["template_name"] != "Not Co-Existence" or all(
+        attr.startswith("case:") for attr, _, _ in condition_set(cand) | condition_set(gold))
+    if swap_safe and cand["template_name"] == gold["template_name"] in SYMMETRIC_TEMPLATES and acts_c == acts_g[::-1]:
         acts_c = acts_g  # đối xứng: Choice(A,B) = Choice(B,A) (rà soát 2026-11-18 E-H2)
     cross = _precedence_vs_responded(cand, gold, acts_c, acts_g)
     if cross:
@@ -114,13 +111,16 @@ def compare_ast(cand: Mapping[str, Any], gold: Mapping[str, Any]) -> str:
         return "STRENGTHENED" if direction > 0 else "WEAKENED"
     if condition_set(cand) != condition_set(gold):
         return "COND_DIFF"
-    if time_exact(cand) == time_exact(gold):
+    c_window, g_window = time_exact(cand), time_exact(gold)
+    if c_window == g_window:
         return "EQ"
-    t_c, t_g = time_seconds(cand), time_seconds(gold)
-    if t_g is not None and t_c is not None and abs(t_c - t_g) < 1e-6 * max(t_g, 1.0):
-        # cùng thời hạn quy đổi nhưng khác đơn vị (5 wd ~ 7 d; 30 d ~ 1 mo) hoặc khác time_min (rà soát E-M3, E-H3)
-        return "UNIT_DIFF" if _time_min(cand) == _time_min(gold) else "COND_DIFF"
-    tighter = t_g is None or (t_c is not None and t_c < t_g)  # cửa sổ của ứng viên hẹp hơn gold
+    tighter = g_window is None
+    if c_window is not None and g_window is not None:
+        if c_window[2] != g_window[2]:
+            return "UNIT_DIFF"
+        tighter = c_window[0] >= g_window[0] and c_window[1] <= g_window[1]
+        if not tighter and not (c_window[0] <= g_window[0] and c_window[1] >= g_window[1]):
+            return "COND_DIFF"  # neither interval contains the other
     # mẫu khẳng định: cửa sổ hẹp = đòi hỏi nhiều hơn = MẠNH hơn; mẫu phủ định (Not …): cửa sổ hẹp = cấm ÍT hơn = YẾU
     # hơn (rà soát 2026-11-20, lỗi 8 — trước đây phủ định bị gán ngược chiều)
     return "STRENGTHENED" if tighter != _negative(tg) else "WEAKENED"
@@ -137,10 +137,6 @@ def _precedence_vs_responded(cand: Mapping[str, Any], gold: Mapping[str, Any], a
     if condition_set(cand) != condition_set(gold) or time_exact(cand) != time_exact(gold):
         return "COND_DIFF"
     return "STRENGTHENED" if tc in PRECEDENCE_FAMILY else "WEAKENED"
-
-
-def _time_min(ast: Mapping[str, Any]) -> float:
-    return float(ast.get("time_min") or 0)
 
 
 def best_class(cand: Mapping[str, Any], golds: Sequence[Mapping[str, Any]]) -> str:

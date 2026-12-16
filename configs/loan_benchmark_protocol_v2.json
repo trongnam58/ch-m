@@ -1,0 +1,103 @@
+{
+  "version": "bpic2017-workflow-v2",
+  "design": "public_fixed_rule_replay_with_curated_scope",
+  "unit": "one application and one candidate predicate per public item",
+  "splits": {
+    "dev": {
+      "items": 150,
+      "real": 125,
+      "rules": 15
+    },
+    "heldout_test": {
+      "items": 150,
+      "real": 99,
+      "rules": 15
+    }
+  },
+  "partition": "preserve upstream dataset_split, no resampling, disjoint case IDs and rule IDs",
+  "origin": "BPIC2017_REAL prefix vs semantic faults and synthetic traces",
+  "channels": [
+    "mail_and_online",
+    "either"
+  ],
+  "primary": "mail_and_online",
+  "secondary": "either adds O_Sent (online only) in both activity roles, gold unchanged",
+  "ablation": "without_curated_scope executes every supplied predicate with the primary channel and data guards. Benchmark only.",
+  "labels": [
+    "ENTAILED",
+    "CONTRADICTED",
+    "BASELESS"
+  ],
+  "order": "ascending UTC timestamp, source order for ties, all events, no offer attribution",
+  "time": "inclusive fixed 86400-second days",
+  "vacuity": "report ENTAILED but exclude zero-trigger cases from active coverage",
+  "primary_metric": "macro_f1 on all 150 heldout_test public items with the primary mapping, equal weight per label",
+  "secondary_metrics": [
+    "accuracy",
+    "confusion",
+    "active_coverage",
+    "decision_coverage",
+    "refusal_recall",
+    "false_refusal_rate",
+    "active_accuracy",
+    "paired_changes"
+  ],
+  "denominators": "all items for coverage, gold BASELESS for refusal recall, other gold for false refusal, active decisions for active accuracy, null for undefined measures",
+  "strata": [
+    "real",
+    "controlled",
+    "rule",
+    "ordinary",
+    "manual_scope",
+    "evidence_probe"
+  ],
+  "comparison": "Blind peers use uid only. Public aggregates are descriptive. D1 is fixed-rule replay only.",
+  "legal_gold": "separate case_id,offer_id,clause,verdict CSV with independent review, no workflow label conversion",
+  "screen_parquet_sha256": "da4d608c212dba2d3a23b6d52adb5fc7c36f7b4fd37b7f690b6fe17aeec834c9",
+  "counterfactual": {
+    "families_per_rule_per_split": 8,
+    "seed": "bpic2017-d2-v2",
+    "unit": "synthetic family, five traces, one expression",
+    "primary": "fraction of families with all five answers correct",
+    "generator": "one A, at most one B, no official legal outcomes",
+    "variants": [
+      "positive",
+      "negative",
+      "missing",
+      "censored",
+      "irrelevant"
+    ]
+  },
+  "screen": "Report both finite trace controls and open world states without assuming complete log history.",
+  "metrics": {
+    "unsupported_decision_rate": "decisions on gold BASELESS / all decisions",
+    "false_violation_rate": "CONTRADICTED on gold ENTAILED / gold ENTAILED",
+    "irrelevant_invariance": "positive and irrelevant predicted labels agree / matched families"
+  },
+  "retrieval": {
+    "queries": "one acceptance with a reference creation",
+    "methods": [
+      "application",
+      "sql",
+      "graph",
+      "neural_graph"
+    ],
+    "neural_policy": "top three preceding complete events per anchor ordered by MiniLM similarity, latest time and event key, intersected with exact graph evidence",
+    "scenarios": [
+      "E0",
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "E9",
+      "E10",
+      "E11"
+    ],
+    "timing": "seconds excluding local encoder and scoring, no timing in accuracy metrics"
+  },
+  "legal": "No automatic legal verdict from workflow controls. Independent packets are evaluated separately."
+}

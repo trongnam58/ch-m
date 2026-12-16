@@ -96,7 +96,7 @@ foreach ($dir in $map.Keys) { foreach ($cfg in $map[$dir]) {
 Kiểm sau khi gộp (không gọi API):
 ```powershell
 C:\Users\hayab\.venvs\nsai-compliance\Scripts\python.exe -c "import json,glob; [print(f, json.load(open(f,encoding='utf-8'))['code']['sha256']) for f in glob.glob('results/cap_official*/predictions_*.json')]"
-C:\Users\hayab\.venvs\nsai-compliance\Scripts\python.exe scripts\run_pipeline.py post --pred-dir results\cap_official --configs X Y --conformance
+C:\Users\hayab\.venvs\nsai-compliance\Scripts\python.exe scripts\run_cap_pipeline.py post --pred-dir results\cap_official --configs X Y --conformance
 ```
 Mọi file phải ghi `199640a02cf180d2`; `post` phải chạy hết và T2 báo 0 vi phạm. `score_cap` sẽ in "Chú ý: … khoản chưa
 có dấu dữ liệu" cho các file cũ — bình thường; nếu nó **dừng** vì "phiên bản dữ liệu khác nhau" thì gói Kaggle không

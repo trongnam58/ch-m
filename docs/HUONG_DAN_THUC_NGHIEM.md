@@ -611,7 +611,7 @@ Mong đợi:
 Dẫn chiếu trong bộ không tìm được nguyên văn: 0
 ```
 (Sinh lại 2026-11-09 sau khi sửa nhận diện dẫn chiếu + thêm Phụ lục, TRƯỚC khi gán nhãn; bản cũ 212 khoản không còn dùng.)
-Chia đợt cho AI: `python scripts/split_cap_sheet.py` → `docs/cap_batches/` (23 đợt). Đối chiếu nhãn các AI:
+Chia đợt cho AI bằng `python scripts/split_cap_sheet.py`. Bộ phiếu hiện tại trong `docs/cap_batches/` gồm 24 đợt. Bản tháng 11 dùng 23 đợt và cùng thứ tự khoản. Đối chiếu nhãn các AI:
 `python scripts/compare_cap_labels.py --labels …` (hướng dẫn gán nhãn mục 10.5).
 
 - **Đợt 1** = mọi khoản có dẫn chiếu sang Quy định khác trong bộ (ứng viên Tier 4).
@@ -823,9 +823,9 @@ nhận số / ngày tiếng Đức ('15. Mai', 'drei Tage', '0,3 Hektar', '1.250
 Thay cho gõ từng lệnh của C6/C6c. Sinh luật (gọi API) vẫn chạy riêng từng cấu hình như cũ.
 
 ```powershell
-python scripts/run_pipeline.py pre                       # 1) KG tuân thủ metamodel → Γ trên đĩa đúng là chiếu của KG → in dấu dữ liệu
+python scripts/run_cap_pipeline.py pre                       # 1) KG tuân thủ metamodel → Γ trên đĩa đúng là chiếu của KG → in dấu dữ liệu
 python scripts/run_cap_generation.py --provider cerebras --out-dir results/cap_cerebras_v13 --config Y   # 2) như cũ, từng cấu hình
-python scripts/run_pipeline.py post --pred-dir results/cap_cerebras_v13 --configs Y R   # 3) chấm → phễu → xuất + kiểm tập → proof trace → báo cáo
+python scripts/run_cap_pipeline.py post --pred-dir results/cap_cerebras_v13 --configs Y R   # 3) chấm → phễu → xuất + kiểm tập → proof trace → báo cáo
 ```
 Thêm `--conformance` ở bước 3 để chạy cả TN7 (nạp log). Bước nào lỗi thì pipeline **dừng** và ghi rõ bước đó.
 
@@ -860,7 +860,7 @@ python scripts/run_cap_generation.py --provider cerebras --out-dir results/cap_c
 # tập Đức (đánh giá chính) — cần chạy cả Y trên tập Đức để so cặp
 python scripts/run_cap_generation.py --provider cerebras --dataset de --out-dir results/de_cerebras --config Y
 python scripts/run_cap_generation.py --provider cerebras --dataset de --out-dir results/de_cerebras --config N
-python scripts/run_pipeline.py post --pred-dir results/de_cerebras --gold data/review/de_gold/cap_gold_approved.json --configs Y N
+python scripts/run_cap_pipeline.py post --pred-dir results/de_cerebras --gold data/review/de_gold/cap_gold_approved.json --configs Y N
 ```
 `score_cap` in thêm cặp `B6 N vs Y (…)`; phễu kiểm chứng có 4 hàng mới (N1–N4).
 Chỉ chạy N trên CAP **sau khi** v1.2 xong (cùng thư mục `results/cap_cerebras_v12`).
@@ -881,7 +881,7 @@ python scripts/verify_cypher_compiler.py --pred-dir results/cap_cerebras_v12 --c
 T1 chạy trong `run_pipeline pre`, T2 ở cuối `run_pipeline post` (bước nào báo vi phạm thì pipeline dừng). T3 chạy
 riêng sau mỗi lần sửa code — phát lại cache, KHÔNG gọi API, không ghi vào file dự đoán (chỉ ghi `replay_check.json`):
 ```powershell
-python scripts/run_pipeline.py replay --pred-dir results/cap_cerebras_v12 --configs Y X
+python scripts/run_cap_pipeline.py replay --pred-dir results/cap_cerebras_v12 --configs Y X
 ```
 "N/N khoản giống hệt" = lần sửa không đổi kết quả đã báo cáo; có khoản khác → danh sách để quyết định (đổi cố ý hay lỗi).
 
@@ -913,7 +913,7 @@ Code commit `53c080e` (sau khi gỡ code BPIC2017; dấu `code.sha256` = `199640
 phút, 1 000 000 token / ngày; một cấu hình cần ~300–550 request và ~1 triệu token → **mỗi key ~1 cấu hình / ngày,
 ~2,5–4 giờ**. Hai key chạy song song ở hai cửa sổ (mỗi cấu hình một file cache riêng, an toàn).
 
-Một lần trước khi bắt đầu (và sau mỗi lần sửa code / dữ liệu): `python scripts\run_pipeline.py pre` phải qua hết.
+Một lần trước khi bắt đầu (và sau mỗi lần sửa code / dữ liệu): `python scripts\run_cap_pipeline.py pre` phải qua hết.
 
 Mỗi ngày, mỗi cửa sổ một cấu hình (cửa sổ 1 dùng `CEREBRAS_API_KEY`, cửa sổ 2 `CEREBRAS_API_KEY_2`):
 ```powershell
@@ -957,7 +957,7 @@ Nếu PowerShell báo không cho chạy script: chạy trước `Set-ExecutionPo
 - Xong một cấu hình: dòng `Tổng hợp` phải có `'ERROR': 0`. Còn ERROR (VD hết hạn mức ngày giữa chừng) → hôm sau chạy
   lại ĐÚNG lệnh đó trước (chỉ chạy khoản còn lỗi), rồi mới sang cấu hình mới.
 - Không dùng `--force`, không đổi `--min-interval` / `--max-tokens` giữa chừng (ghi trong meta).
-- Bất kỳ lúc nào (không gọi API): `python scripts\run_pipeline.py post --pred-dir results\cap_official --configs X Y`
+- Bất kỳ lúc nào (không gọi API): `python scripts\run_cap_pipeline.py post --pred-dir results\cap_official --configs X Y`
   — chấm những cấu hình đã có; T2 ở cuối phải 0 vi phạm.
 - Tạm dừng OneDrive khi đang chạy. Tập Đức chạy SAU khi có gold Đức (AI #2 + phân xử).
 

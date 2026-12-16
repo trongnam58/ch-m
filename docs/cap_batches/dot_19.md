@@ -1,8 +1,13 @@
-# Phiếu CAP — đợt 19/23 (15 khoản: R809:Art68(3) … R1306:Art7(3))
+# Phiếu CAP — đợt 19/24 (15 khoản: R809:Art64 … R809:Art73(1))
 
 Gán nhãn đúng 15 khoản dưới đây theo `HUONG_DAN_GAN_NHAN_CAP.md`. Trả về đúng 15 dòng theo mẫu sau (thay `___`), mỗi khoản một dòng, không thêm dòng nào khác:
 
 ```
+R809:Art64: **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
+R809:Art65(1): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
+R809:Art66: **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
+R809:Art68(1): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
+R809:Art68(2): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R809:Art68(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R809:Art68(5): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R809:Art69(1): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
@@ -13,12 +18,121 @@ R809:Art71(6): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **C
 R809:Art72(1): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R809:Art72(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R809:Art73(1): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R809:Art73(2): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R809:Art73(4): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R809:Art74(1): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R809:Art75: **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R1306:Art7(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 ```
+
+---
+
+### R809:Art64 · Definitions · Implementing Regulation (EU) No 809/2014
+
+> For the purposes of the technical specifications needed for the implementation of the control system and administrative penalties in relation to cross-compliance, the following definitions shall apply: (a) ‘specialised control bodies’ means the national competent control authorities, as referred to in Article 67 of this Regulation, responsible for ensuring compliance with the rules referred to in Article 93 of Regulation (EU) No 1306/2013; (b) ‘act’ means each of the individual Directives and Regulations listed in Annex II to Regulation (EU) No 1306/2013; (c) ‘year of the finding’ means the calendar year in which the administrative or on-the-spot check was carried out; (d) ‘areas of cross-compliance’ means any of the three different areas referred to in Article 93(1) of Regulation (EU) No 1306/2013 and the maintenance of permanent pasture as referred to in Article 93(3) of that Regulation.
+
+<details><summary>Khoản được dẫn chiếu: <b>R809:Art67</b> (cùng văn bản)</summary>
+
+> 1. The responsibilities of the competent control authorities shall be as follows: (a) the specialised control bodies shall bear the responsibility for carrying out the control and checks on the respect of the requirements and standards in question; (b) the paying agencies shall bear the responsibility for fixing administrative penalties in individual cases in accordance with Chapter II of Title IV of Delegated Regulation (EU) No 640/2014 and Chapter III of this Title.
+>
+> 2. By way of derogation from paragraph 1, Member States may decide that the control and checks in relation to all or certain requirements, standards, acts, or areas of cross-compliance are to be carried out by the paying agency, provided that the Member State guarantees that the effectiveness of the control and checks is at least equal to that achieved when the control and checks are carried out by a specialised control body.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R1306:Art93</b> (văn bản khác)</summary>
+
+> 1. The rules on cross-compliance shall consist of the statutory management requirements under Union law and the standards for good agricultural and environmental condition of land established at national level as listed in Annex II, relating to the following areas: (a) environment, climate change and good agricultural condition of land; (b) public, animal and plant health; (c) animal welfare.
+>
+> 2. The legal acts referred to in Annex II concerning the statutory management requirements shall apply in the version in force and, in the case of Directives, as implemented by the Member States.
+>
+> 3. In addition, as regards the years 2015 and 2016, the rules on cross-compliance shall also include the maintenance of permanent pasture. The Member States which were Members of the Union on 1 January 2004 shall ensure that land which was under permanent pasture on the date provided for in the area aid applications for 2003 is maintained under permanent pasture within defined limits. The Member States which became Member of the Union in 2004 shall ensure that land which was under permanent pasture on 1 May 2004 is maintained under permanent pasture within defined limits. Bulgaria and Romania shall ensure that land which was under permanent pasture on 1 January 2007 is maintained under permanent pasture within defined limits. Croatia shall ensure that land which was under permanent pasture on 1 July 2013 is maintained under permanent pasture within defined limits. The first subparagraph shall not apply to land under permanent pasture to be afforested if such afforestation is compatible with the environment and with the exclusion of plantations of Christmas trees and fast growing species cultivated in the short term.
+>
+> 4. In order to take account of paragraph 3, the Commission shall be empowered to adopt delegated acts in accordance with Article 115 laying down the rules on maintenance of permanent pasture, in particular in order to ensure that measures are taken to maintain the land under permanent pasture at the level of farmers, including individual obligations to be respected such as obligation to reconvert areas into permanent pasture where it is established that the ratio of land under permanent pasture is decreasing. In order to ensure a correct application of the obligations of the Member States on the one hand and individual farmers on the other hand, as regards the maintenance of permanent pasture, the Commission shall be empowered to adopt delegated acts in accordance with Article 115 to establish the conditions and methods for the determination of the ratio of permanent pasture and agricultural land that has to be maintained.
+>
+> 5. For the purpose of paragraphs 3 and 4, "permanent pasture" means permanent pasture as defined in point (c) of Article 2 of Regulation (EC) No 1120/2009 in its original version.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R1306:AnnexII</b> (văn bản khác)</summary>
+
+> RULES ON CROSS-COMPLIANCE PURSUANT TO ARTICLE 93 SMR: Statutory management requirement GAEC: Standards for good agricultural and environmental condition of land Area Main Issue Requirements and standards Environment, climate change, good agricultural condition of land Water SMR 1 Council Directive 91/676/EEC of 12 December 1991 concerning the protection of waters against pollution caused by nitrates from agricultural sources (OJ L 375, 31.12.1991, p. 1) Articles 4 and 5 GAEC 1 Establishment of buffer strips along water courses ( 1 ) GAEC 2 Where use of water for irrigation is subject to authorisation, compliance with authorisation procedures GAEC 3 Protection of ground water against pollution: prohibition of direct discharge into groundwater and measures to prevent indirect pollution of groundwater through discharge on the ground and percolation through the soil of dangerous substances, as listed in the Annex to Directive 80/68/EEC in its version in force on the last day of its validity, as far as it relates to agricultural activity Soil and carbon stock GAEC 4 Minimum soil cover GAEC 5 Minimum land management reflecting site specific conditions to limit erosion GAEC 6 Maintenance of soil organic matter level through appropriate practices including ban on burning arable stubble, except for plant health reasons ( 2 ) Biodiversity SMR 2 Directive 2009/147/EC of the European Parliament and of the Council of 30 November 2009 on the conservation of wild birds (OJ L 20, 26.1.2010, p. 7) Article 3(1), Article 3(2)(b), Article 4(1), (2) and (4) SMR 3 Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild flora and fauna (OJ L 206, 22.7.1992, p. 7) Article 6(1) and (2) Landscape, minimum level of maintenance GAEC 7 Retention of landscape features, including where appropriate, hedges, ponds, ditches, trees in line, in group or isolated, field margins and terraces, and including a ban on cutting hedges and trees during the bird breeding and rearing season and, as an option, measures for avoiding invasive plant species Public health, animal health and plant health Food safety SMR 4 Regulation (EC) No 178/2002 of the European Parliament and of the Council of 28 January 2002 laying down the general principles and requirements of food law, establishing the European Food Safety Authority and laying down procedures in matters of food safety (OJ L 31, 1.2.2002, p. 1) Articles 14 and 15, Article17(1) ( 3 ) and Articles 18, 19 and 20 Area Main Issue Requirements and standards SMR 5 Council Directive 96/22/EC of 29 April 1996 concerning the prohibition on the use in stockfarming of certain substances having a hormonal or thyrostatic action and beta-agonists, and repealing Directives 81/602/EEC, 88/146/EEC and 88/299/EEC (OJ L 125, 23.5.1996, p. 3) Article 3(a), (b), (d) and (e) and Articles 4, 5 and 7 Identification and registration of animals SMR 6 Council Directive 2008/71/EC of 15 July 2008 on identification and registration of pigs (OJ L 213, 8.8.2005, p. 31) Articles 3, 4 and 5 SMR 7 Regulation (EC) No 1760/2000 of the European Parliament and of the Council of 17 July 2000 establishing a system for the identification and registration of bovine animals and regarding the labelling of beef and beef products and repealing Council Regulation (EC) No 820/97(OJ L 204, 11.8.2000, p. 1) Articles 4 and 7 SMR 8 Council Regulation (EC) No 21/2004 of 17 December 2003 establishing a system for the identification and registration of ovine and caprine animals and amending Regulation (EC) No 1782/2003 and Directives 92/102/EEC and 64/432/EEC (OJ L 5, 9.1.2004, p. 8) Articles 3, 4 and 5 Animal diseases SMR 9 Regulation (EC) No 999/2001 of the European Parliament and of the Council of 22 May 2001 laying down rules for the prevention, control and eradication of certain transmissible spongiform encephalopathies (OJ L 147, 31.5.2001, p. 1) Articles 7, 11, 12, 13 and 15 Plant protection products SMR 10 Regulation (EC) No 1107/2009 of the European Parliament and of the Council of 21 October 2009 concerning the placing of plant protection products on the market and repealing Council Directives 79/117/EEC and 91/414/EEC (OJ L 309, 24.11.2009, p. 1) Article 55, first and second sentence Animal welfare Animal welfare SMR 11 Council Directive 2008/119/EC of 18 December 2008 laying down minimum standards for the protection of calves (OJ L 10, 15.1.2009, p. 7) Articles 3 and 4 SMR 12 Council Directive 2008/120/EC of 18 December 2008 laying down minimum standards for the protection of pigs (OJ L 47, 18.2.2009, p. 5) Article 3 and Article 4 SMR 13 Council Directive 98/58/EC of 20 July 1998 concerning the protection of animals kept for farming purposes(OJ L 221, 8.8.1998, p. 23) Article 4 ( 1 ) The GAEC buffer strips must respect, both within and outside vulnerable zones designated pursuant to Article 3(2) of Directive 91/676/EEC, at least the requirements relating to the conditions for land application of fertiliser near water courses, referred to in point A.4 of Annex II to Directive 91/676/EEC to be applied in accordance with the action programmes of Member States established under Article 5(4) of Directive 91/676/EEC. ( 2 ) The requirement can be limited to a general ban on burning arable stubble, but a Member State may decide to prescribe further requirements. ( 3 ) As implemented in particular by: — Article 14 of Regulation (EC) No 470/2009 and the Annex of Regulation (EC) No 37/2010, — Regulation (EC) No 852/2004: Article 4(1) and Annex I part A (II 4 (g, h, j), 5 (f, h), 6; III 8 (a, b, d, e), 9 (a, c)), — Regulation (EC) No 853/2004: Article 3(1) and Annex III Section IX Chapter 1 (I-1 b, c, d, e; I-2 a (i, ii, iii), b (i, ii), c; I-3; I-4; I-5; II-A 1, 2, 3, 4; II-B 1(a, d), 2, 4 (a, b)), Annex III Section X Chapter 1(1), — Regulation (EC) No 183/2005: Article 5(1) and Annex I, part A (I-4 e, g; II-2 a, b, e), Article 5(5) and Annex III (1, 2), Article 5(6), and — Regulation (EC) No 396/2005: Article 18.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R1306:Art93(1)</b> (văn bản khác)</summary>
+
+> 1. The rules on cross-compliance shall consist of the statutory management requirements under Union law and the standards for good agricultural and environmental condition of land established at national level as listed in Annex II, relating to the following areas: (a) environment, climate change and good agricultural condition of land; (b) public, animal and plant health; (c) animal welfare.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R1306:Art93(3)</b> (văn bản khác)</summary>
+
+> 3. In addition, as regards the years 2015 and 2016, the rules on cross-compliance shall also include the maintenance of permanent pasture. The Member States which were Members of the Union on 1 January 2004 shall ensure that land which was under permanent pasture on the date provided for in the area aid applications for 2003 is maintained under permanent pasture within defined limits. The Member States which became Member of the Union in 2004 shall ensure that land which was under permanent pasture on 1 May 2004 is maintained under permanent pasture within defined limits. Bulgaria and Romania shall ensure that land which was under permanent pasture on 1 January 2007 is maintained under permanent pasture within defined limits. Croatia shall ensure that land which was under permanent pasture on 1 July 2013 is maintained under permanent pasture within defined limits. The first subparagraph shall not apply to land under permanent pasture to be afforested if such afforestation is compatible with the environment and with the exclusion of plantations of Christmas trees and fast growing species cultivated in the short term.
+
+</details>
+
+---
+
+### R809:Art65(1) · Control system as regards cross-compliance · Implementing Regulation (EU) No 809/2014
+
+> 1. Member States shall establish a system guaranteeing effective control of the respect of cross-compliance. That system shall, in particular provide for: (a) where the competent control authority is not the paying agency, the transfer of the necessary information concerning the beneficiaries referred to in Article 92 of Regulation (EU) No 1306/2013 from the paying agency to the specialised control bodies and/or, where applicable, via the coordinating authority; (b) the methods to be applied for the selection of control samples; (c) indications with regard to the nature and extent of the checks to be carried out; (d) control reports containing in particular any detected non-compliance and an assessment of its severity, extent, permanence and reoccurrence; (e) where the competent control authority is not the paying agency, the transfer of the control reports from the specialised control bodies either to the paying agency or the coordinating authority or both; (f) the application of the system of reductions and exclusions by the paying agency.
+
+<details><summary>Khoản được dẫn chiếu: <b>R1306:Art92</b> (văn bản khác)</summary>
+
+> Article 91 shall apply to beneficiaries receiving direct payments under Regulation (EU) No 1307/2013, payments under Articles 46 and 47 of Regulation (EU) No 1308/2013 and the annual premia under points (a) and (b) of Article 21(1), Articles 28 to 31, 33 and 34 of Regulation (EU) No 1305/2013. However, Article 91 shall not apply to beneficiaries participating in the small farmers scheme as referred to in Title V of Regulation (EU) No 1307/2013. The penalty provided for in that Article shall also not apply to the support as referred to in Article 28(9) of Regulation (EU) No 1305/2013.
+
+</details>
+
+---
+
+### R809:Art66 · Payment of aid in relation to checks of cross-compliance · Implementing Regulation (EU) No 809/2014
+
+> With regard to checks of cross-compliance where such checks cannot be finalised before payments and annual premia referred to in Article 92 of Regulation (EU) No 1306/2013 are received by the beneficiary concerned, the amount due to be paid by the beneficiary as a result of any administrative penalty shall be recovered in accordance with Article 7 of this Regulation or by offsetting.
+
+<details><summary>Khoản được dẫn chiếu: <b>R1306:Art92</b> (văn bản khác)</summary>
+
+> Article 91 shall apply to beneficiaries receiving direct payments under Regulation (EU) No 1307/2013, payments under Articles 46 and 47 of Regulation (EU) No 1308/2013 and the annual premia under points (a) and (b) of Article 21(1), Articles 28 to 31, 33 and 34 of Regulation (EU) No 1305/2013. However, Article 91 shall not apply to beneficiaries participating in the small farmers scheme as referred to in Title V of Regulation (EU) No 1307/2013. The penalty provided for in that Article shall also not apply to the support as referred to in Article 28(9) of Regulation (EU) No 1305/2013.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R809:Art7</b> (cùng văn bản)</summary>
+
+> 1. If undue payment is made, the beneficiary shall repay the amount in question plus, where applicable, interest calculated in accordance with paragraph 2.
+>
+> 2. Interests shall be calculated for the period elapsing between the payment deadline for the beneficiary indicated in the recovery order, which shall not be set at more than 60 days, and the date of either repayment or deduction. The rate of interest applicable shall be calculated in accordance with national law, but shall not be lower than the interest rate applicable for the recovery of amounts under national provisions.
+>
+> 3. The repayment obligation referred to in paragraph 1 shall not apply if the payment was made by error of the competent authority or of another authority and if the error could not reasonably have been detected by the beneficiary. However, where the error relates to factual elements relevant for the calculation of the payment concerned, the first subparagraph shall only apply if the decision to recover was not communicated within 12 months of the payment.
+
+</details>
+
+---
+
+### R809:Art68(1) · Minimum control rate · Implementing Regulation (EU) No 809/2014 · có con số
+
+> 1. The competent control authority shall, with regard to the requirements and standards for which it is responsible, carry out on-the-spot checks on at least 1 % of the total number of the beneficiaries referred to in Article 92 of Regulation (EU) No 1306/2013 and for which the competent control authority in question is responsible. By way of derogation from the first subparagraph, in the case of groups of persons as referred to in Articles 28 and 29 of Regulation (EU) No 1305/2013 each individual member of those groups may be considered as beneficiary for the purpose of calculating the control sample as specified in the first subparagraph. The minimum control rate referred to in the first subparagraph may be reached at the level of each competent control authority or at the level of each act or standard or group of acts or standards. Where the checks are not carried out by the paying agency, this minimum control rate may however be reached at the level of each paying agency. Where the legislation applicable to the act and standards already fixes a minimum control rate, that rate shall be applied instead of the minimum rate referred to in the first subparagraph. Alternatively, Member States may decide that any instances of non-compliance detected in the course of any on-the-spot checks under the legislation applicable to the acts and standards which are carried out outside the sample referred to in the first subparagraph, shall be reported to, and followed up by, the competent control authority in charge of the act or standard concerned. The provisions of this Chapter and Chapters I, II and III of Title III shall apply. As regards the cross-compliance obligations in relation to Directive 96/22/EC, the application of a specific sampling level of monitoring plans shall be considered to fulfil the requirement of the minimum rate mentioned in the first subparagraph.
+
+<details><summary>Khoản được dẫn chiếu: <b>R1306:Art92</b> (văn bản khác)</summary>
+
+> Article 91 shall apply to beneficiaries receiving direct payments under Regulation (EU) No 1307/2013, payments under Articles 46 and 47 of Regulation (EU) No 1308/2013 and the annual premia under points (a) and (b) of Article 21(1), Articles 28 to 31, 33 and 34 of Regulation (EU) No 1305/2013. However, Article 91 shall not apply to beneficiaries participating in the small farmers scheme as referred to in Title V of Regulation (EU) No 1307/2013. The penalty provided for in that Article shall also not apply to the support as referred to in Article 28(9) of Regulation (EU) No 1305/2013.
+
+</details>
+
+- Dẫn chiếu ra ngoài bộ 4 văn bản: **1305/2013:Art28** (không kèm nguyên văn — tra EUR-Lex nếu cần)
+
+- Dẫn chiếu ra ngoài bộ 4 văn bản: **1305/2013:Art29** (không kèm nguyên văn — tra EUR-Lex nếu cần)
+
+---
+
+### R809:Art68(2) · Minimum control rate · Implementing Regulation (EU) No 809/2014
+
+> 2. By way of derogation from paragraph 1, in order to reach the minimum control rate referred to in that paragraph at the level of each act or standard or group of acts or standards, the Member State may: (a) use the results of on-the-spot checks carried out pursuant to the legislation applicable to those acts and standards for the selected beneficiaries; or (b) replace selected beneficiaries by beneficiaries subject to an on-the-spot check carried out pursuant to the legislation applicable to those acts and standards, provided that those beneficiaries are beneficiaries as referred to in Article 92 of Regulation (EU) No 1306/2013. In such cases the on-the-spot checks shall cover all aspects of the relevant acts or standards as defined under cross-compliance. Furthermore the Member State shall ensure that the effectiveness of those on-the-spot checks is at least equal to that achieved when the on-the-spot checks are carried out by competent control authorities.
+
+<details><summary>Khoản được dẫn chiếu: <b>R809:Art68(1)</b> (cùng văn bản)</summary>
+
+> 1. The competent control authority shall, with regard to the requirements and standards for which it is responsible, carry out on-the-spot checks on at least 1 % of the total number of the beneficiaries referred to in Article 92 of Regulation (EU) No 1306/2013 and for which the competent control authority in question is responsible. By way of derogation from the first subparagraph, in the case of groups of persons as referred to in Articles 28 and 29 of Regulation (EU) No 1305/2013 each individual member of those groups may be considered as beneficiary for the purpose of calculating the control sample as specified in the first subparagraph. The minimum control rate referred to in the first subparagraph may be reached at the level of each competent control authority or at the level of each act or standard or group of acts or standards. Where the checks are not carried out by the paying agency, this minimum control rate may however be reached at the level of each paying agency. Where the legislation applicable to the act and standards already fixes a minimum control rate, that rate shall be applied instead of the minimum rate referred to in the first subparagraph. Alternatively, Member States may decide that any instances of non-compliance detected in the course of any on-the-spot checks under the legislation applicable to the acts and standards which are carried out outside the sample referred to in the first subparagraph, shall be reported to, and followed up by, the competent control authority in charge of the act or standard concerned. The provisions of this Chapter and Chapters I, II and III of Title III shall apply. As regards the cross-compliance obligations in relation to Directive 96/22/EC, the application of a specific sampling level of monitoring plans shall be considered to fulfil the requirement of the minimum rate mentioned in the first subparagraph.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R1306:Art92</b> (văn bản khác)</summary>
+
+> Article 91 shall apply to beneficiaries receiving direct payments under Regulation (EU) No 1307/2013, payments under Articles 46 and 47 of Regulation (EU) No 1308/2013 and the annual premia under points (a) and (b) of Article 21(1), Articles 28 to 31, 33 and 34 of Regulation (EU) No 1305/2013. However, Article 91 shall not apply to beneficiaries participating in the small farmers scheme as referred to in Title V of Regulation (EU) No 1307/2013. The penalty provided for in that Article shall also not apply to the support as referred to in Article 28(9) of Regulation (EU) No 1305/2013.
+
+</details>
 
 ---
 
@@ -231,87 +345,5 @@ R1306:Art7(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **C
 - Dẫn chiếu ra ngoài bộ 4 văn bản: **1308/2013:Art46** (không kèm nguyên văn — tra EUR-Lex nếu cần)
 
 - Dẫn chiếu ra ngoài bộ 4 văn bản: **1308/2013:Art47** (không kèm nguyên văn — tra EUR-Lex nếu cần)
-
----
-
-### R809:Art73(2) · General principles · Implementing Regulation (EU) No 809/2014
-
-> 2. Where more than one case of non-compliance with regard to various acts or standards of the same area of cross-compliance have been determined, those cases shall, for the purpose of fixing the reduction provided for in Articles 39(1) and 40 of Delegated Regulation (EC) No 640/2014, be considered as one non-compliance.
-
-<details><summary>Khoản được dẫn chiếu: <b>R640:Art39(1)</b> (văn bản khác)</summary>
-
-> 1. Where a non-compliance determined results from the negligence of the beneficiary, a reduction shall be applied. That reduction shall, as a general rule, be 3 % of the total amount resulting from the payments and annual premiums indicated in Article 92 of Regulation (EU) No 1306/2013. However, the paying agency may, on the basis of the assessment of the importance of the non-compliance provided by the competent control authority in the evaluation part of the control report taking into account the criteria referred to in Article 38(1) to (4), decide either to reduce that percentage to 1 % or to increase it to 5 % of the total amount referred to in the first subparagraph or, in the cases where provisions relating to the requirement or standard in question leave a margin not to further pursue the non-compliance found or in the cases for which support is granted according to Article 17(5) and (6) of Regulation (EU) No 1305/2013, not to impose any reductions at all.
-
-</details>
-
-<details><summary>Khoản được dẫn chiếu: <b>R640:Art40</b> (văn bản khác)</summary>
-
-> Where the non-compliance determined has been committed intentionally by the beneficiary, the reduction to be applied to the total amount referred to in Article 39(1) shall, as a general rule, be 20 % of that total amount. However, the paying agency may, on the basis of the assessment of the importance of the non-compliance provided by the competent control authority in the evaluation part of the control report taking into account the criteria referred to in Article 38(1) to (4), decide to reduce that percentage to no less than 15 % or to increase that percentage to up to 100 % of that total amount.
-
-</details>
-
----
-
-### R809:Art73(4) · General principles · Implementing Regulation (EU) No 809/2014
-
-> 4. The administrative penalty shall be applied to the total amount of the payments referred to in Article 92 of Regulation (EU) No 1306/2013 granted or to be granted to that beneficiary: (a) following aid applications or payments claims he has submitted or will submit in the course of the year of the finding; and/or (b) in respect of applications for support schemes in the wine sector under Articles 46 and 47 of Regulation (EU) No 1308/2013. As regards point (b) of the first subparagraph, the relevant amount shall be divided by 3 for restructuring and conversion.
-
-<details><summary>Khoản được dẫn chiếu: <b>R1306:Art92</b> (văn bản khác)</summary>
-
-> Article 91 shall apply to beneficiaries receiving direct payments under Regulation (EU) No 1307/2013, payments under Articles 46 and 47 of Regulation (EU) No 1308/2013 and the annual premia under points (a) and (b) of Article 21(1), Articles 28 to 31, 33 and 34 of Regulation (EU) No 1305/2013. However, Article 91 shall not apply to beneficiaries participating in the small farmers scheme as referred to in Title V of Regulation (EU) No 1307/2013. The penalty provided for in that Article shall also not apply to the support as referred to in Article 28(9) of Regulation (EU) No 1305/2013.
-
-</details>
-
-- Dẫn chiếu ra ngoài bộ 4 văn bản: **1308/2013:Art46** (không kèm nguyên văn — tra EUR-Lex nếu cần)
-
-- Dẫn chiếu ra ngoài bộ 4 văn bản: **1308/2013:Art47** (không kèm nguyên văn — tra EUR-Lex nếu cần)
-
----
-
-### R809:Art74(1) · Calculation and application of administrative penalties in case of negligence · Implementing Regulation (EU) No 809/2014 · có con số
-
-> 1. Where more than one negligent non-compliance with regard to different areas of cross-compliance has been determined, the procedure for the fixing of the reduction as set out in Article 39(1) of Delegated Regulation (EU) No 640/2014 shall be applied individually to each non-compliance. The resulting percentages of reductions shall be added together. However, the maximum reduction shall not exceed 5 % of the total amount referred to in Article 73(4) of this Regulation.
-
-<details><summary>Khoản được dẫn chiếu: <b>R640:Art39(1)</b> (văn bản khác)</summary>
-
-> 1. Where a non-compliance determined results from the negligence of the beneficiary, a reduction shall be applied. That reduction shall, as a general rule, be 3 % of the total amount resulting from the payments and annual premiums indicated in Article 92 of Regulation (EU) No 1306/2013. However, the paying agency may, on the basis of the assessment of the importance of the non-compliance provided by the competent control authority in the evaluation part of the control report taking into account the criteria referred to in Article 38(1) to (4), decide either to reduce that percentage to 1 % or to increase it to 5 % of the total amount referred to in the first subparagraph or, in the cases where provisions relating to the requirement or standard in question leave a margin not to further pursue the non-compliance found or in the cases for which support is granted according to Article 17(5) and (6) of Regulation (EU) No 1305/2013, not to impose any reductions at all.
-
-</details>
-
-<details><summary>Khoản được dẫn chiếu: <b>R809:Art73(4)</b> (cùng văn bản)</summary>
-
-> 4. The administrative penalty shall be applied to the total amount of the payments referred to in Article 92 of Regulation (EU) No 1306/2013 granted or to be granted to that beneficiary: (a) following aid applications or payments claims he has submitted or will submit in the course of the year of the finding; and/or (b) in respect of applications for support schemes in the wine sector under Articles 46 and 47 of Regulation (EU) No 1308/2013. As regards point (b) of the first subparagraph, the relevant amount shall be divided by 3 for restructuring and conversion.
-
-</details>
-
----
-
-### R809:Art75 · Calculation and application of administrative penalties in case of intentional non-compliance · Implementing Regulation (EU) No 809/2014
-
-> In cases of intentional non-compliance of extreme extent, severity or permanence, the beneficiary shall, in addition to the penalty imposed and calculated in accordance with Article 40 of Delegated Regulation (EU) No 640/2014, be excluded from all the payments referred to in Article 92 of Regulation (EU) No 1306/2013 in the following calendar year.
-
-<details><summary>Khoản được dẫn chiếu: <b>R640:Art40</b> (văn bản khác)</summary>
-
-> Where the non-compliance determined has been committed intentionally by the beneficiary, the reduction to be applied to the total amount referred to in Article 39(1) shall, as a general rule, be 20 % of that total amount. However, the paying agency may, on the basis of the assessment of the importance of the non-compliance provided by the competent control authority in the evaluation part of the control report taking into account the criteria referred to in Article 38(1) to (4), decide to reduce that percentage to no less than 15 % or to increase that percentage to up to 100 % of that total amount.
-
-</details>
-
-<details><summary>Khoản được dẫn chiếu: <b>R1306:Art92</b> (văn bản khác)</summary>
-
-> Article 91 shall apply to beneficiaries receiving direct payments under Regulation (EU) No 1307/2013, payments under Articles 46 and 47 of Regulation (EU) No 1308/2013 and the annual premia under points (a) and (b) of Article 21(1), Articles 28 to 31, 33 and 34 of Regulation (EU) No 1305/2013. However, Article 91 shall not apply to beneficiaries participating in the small farmers scheme as referred to in Title V of Regulation (EU) No 1307/2013. The penalty provided for in that Article shall also not apply to the support as referred to in Article 28(9) of Regulation (EU) No 1305/2013.
-
-</details>
-
----
-
-### R1306:Art7(3) · Accreditation and withdrawal of accreditation of paying agencies and coordinating bodies · Regulation (EU) No 1306/2013 · có con số
-
-> 3. By 15 February of the year following the financial year concerned, the person in charge of the accredited paying agency shall draw up: (a) the annual accounts for the expenditure effected in carrying out the tasks entrusted to their accredited paying agencies, accompanied by the requisite information for their clearance in accordance with Article 51; ( 1 ) Council Regulation (EC) No 58/2003 of 19 December 2002 laying down the statute for executive agencies to be entrusted with certain tasks in the management of Community programmes (OJ L 11, 16.1.2003, p. 1). (b) a management declaration as to the completeness, accuracy and veracity of the accounts and the proper functioning of the internal control systems, based on objective criteria, as well as to the legality and regularity of the underlying transactions; (c) an annual summary of the final audit reports and of controls carried out, including an analysis of the nature and extent of the errors and of weaknesses in systems identified, as well as corrective action to be taken or planned. The deadline of 15 February may be exceptionally extended by the Commission to 1 March at the latest, upon communication by the Member State concerned.
-
-<details><summary>Khoản được dẫn chiếu: <b>R1306:Art51</b> (cùng văn bản)</summary>
-
-> Prior to 31 May of the year following the budget year in question and on the basis of the information transmitted in accordance with point (c) of Article 102(1), the Commission shall adopt implementing acts, containing its decision on the clearance of the accounts of the accredited paying agencies. Those implementing acts shall cover the completeness, accuracy and veracity of the annual accounts submitted and shall be without prejudice to the content of decisions subsequently adopted pursuant to Article 52. Those implementing acts shall be adopted in accordance with the advisory procedure referred to in Article 116(2).
-
-</details>
 
 ---

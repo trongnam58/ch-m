@@ -10,6 +10,7 @@ Lớp nhị phân dùng để so: "vi phạm" (Violated) vs "không vi phạm" �
   vacuous        ràng buộc không kích hoạt trên hồ sơ nào (kiểm tra rỗng của Tầng 3)
 """
 
+from fractions import Fraction
 from typing import Any, Dict, List, Mapping, Optional, Sequence
 
 VIOLATED, VACUOUS = "Violated", "Vacuously Satisfied"
@@ -24,15 +25,16 @@ def _ratio(a: int, b: int) -> Optional[float]:
     return round(a / b, 4) if b else None
 
 
-def cohen_kappa(tp: int, fp: int, fn: int, tn: int) -> Optional[float]:
+def _exact_kappa(tp: int, fp: int, fn: int, tn: int) -> Optional[Fraction]:
     n = tp + fp + fn + tn
-    if n == 0:
-        return None
-    po = (tp + tn) / n
-    pe = ((tp + fp) * (tp + fn) + (fn + tn) * (fp + tn)) / (n * n)
-    if pe == 1:  # cả hai phía cùng một nhãn cho mọi hồ sơ (VD không vi phạm nào): kappa không xác định
-        return None  # rà soát 2026-11-18 E-M1: trước đây trả 1.0 — "hoàn hảo" giả
-    return round((po - pe) / (1 - pe), 4) + 0.0  # + 0.0: không in '-0.0' (rà soát 2026-11-20, lỗi 13)
+    expected = (tp + fp) * (tp + fn) + (fn + tn) * (fp + tn)
+    denom = n * n - expected
+    return Fraction(n * (tp + tn) - expected, denom) if denom else None
+
+
+def cohen_kappa(tp: int, fp: int, fn: int, tn: int) -> Optional[float]:
+    kappa = _exact_kappa(tp, fp, fn, tn)
+    return round(float(kappa), 4) + 0.0 if kappa is not None else None
 
 
 def compare_verdicts(gold_states: Sequence[str], pred_states: Sequence[str]) -> Dict[str, Any]:
@@ -59,5 +61,9 @@ def best_gold_match(gold_lines: Sequence[str], pred_line: str,
     for gl in gold_lines:
         rows.append({"gold_line": gl, **compare_verdicts(states[gl], states[pred_line])})
     # trùng khớp hoàn toàn đứng đầu (kappa không xác định khi cả hai cùng một nhãn cho mọi hồ sơ)
-    return max(rows, key=lambda r: (r["agreement"] == 1.0, r["kappa"] if r["kappa"] is not None else -2.0,
-                                    r["agreement"] or 0))
+    def rank(row):
+        tp, fp, fn, tn = (row[k] for k in ("tp", "fp", "fn", "tn"))
+        kappa = _exact_kappa(tp, fp, fn, tn)
+        return fp + fn == 0, kappa if kappa is not None else -2, tp + tn
+
+    return max(rows, key=rank)

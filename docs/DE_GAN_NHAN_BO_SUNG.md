@@ -1,5 +1,20 @@
 # Gán nhãn tập Đức — bổ sung cho HUONG_DAN_GAN_NHAN_CAP.md
 
+## Phiếu nhận ngày 04/12/2026
+
+`data/review/de_labels/CAP_ITEM_CANDIDATES_claude.txt` khớp đủ 255 mã khoản của phiếu Đức, SHA-256 `5580471e2533ae7120ac75cead97624ad86a2ccc90efa3fa55342f39b9431120`. Người dùng dự án xác nhận ngày 04/12/2026 đã duyệt bản nhãn Claude này. Tệp được duyệt có 9 positive, 243 bẫy và 3 khoản không chắc. Tám trong chín positive mang mức tin cậy thấp. Baseline luôn BASELESS đạt 243/252 (96,43%). Lần duyệt ghi nhận một nguồn nhãn AI và xác nhận của chủ dự án. [Gold đã duyệt](../data/review/de_gold/cap_gold_approved.json) · [Bảng đối chiếu AST và cảnh báo](../data/review/de_gold/CAP_GOLD_REVIEW.md)
+
+- Bốn positive để dấu gạch ở trường cần điều tham chiếu. Cần xác định Có, Một phần hoặc Không để chấm Tier 4.
+- Hai khoản DirektZahlDurchfV §4 và §16a(1) dùng ngưỡng 1 ha từ điều dẫn chiếu. Kiểm lại đích dẫn chiếu, đơn vị và cách quan sát diện tích đủ điều kiện. Nguồn log cho biết `area` được gom nhóm để ẩn danh. [Mô tả thuộc tính BPIC2018](https://ais.win.tue.nl/bpi/2018/challenge.html)
+- Chín positive tạo ra bảy dòng DECLARE riêng biệt. InVeKoSV §7(3) bản 2016 và §10(1) bản 2017 dùng cùng biểu thức trên hai quần thể năm khác nhau. DirektZahlDurchfV §11 và §16a(1) dùng cùng biểu thức và cùng phạm vi năm. InVeKoSV §21(1) trùng biểu thức thời hạn của R809 Điều 22(1) bên CAP. Khi diễn giải khả năng chuyển miền, ghi riêng những trường hợp trùng này. Giữ nguyên đơn vị khoản cho phép chấm chính đã đăng ký.
+
+Để tái lập baseline và phán quyết của gold theo đúng năm áp dụng, chạy hai lệnh sau. Phép so X/Y/R/N trong runbook cần tệp dự đoán riêng của tập Đức.
+
+```powershell
+python scripts/score_cap.py --gold data/review/de_gold/cap_gold_approved.json --pred-dir results/de_gold_audit --baseline-only
+python scripts/run_cap_conformance.py --gold data/review/de_gold/cap_gold_approved.json --pred-dir results/de_gold_audit --configs
+```
+
 Phiếu: `docs/DE_ITEM_CANDIDATES.md` (255 khoản InVeKoSV + DirektZahlDurchfV, mọi khoản, không lọc; 256 trước khi bỏ
 khoản ảo DZDV §36 ngày 2026-11-19).
 Mọi quy tắc của `docs/HUONG_DAN_GAN_NHAN_CAP.md` vẫn áp dụng (3 câu hỏi, ký hiệu ràng buộc, nhóm `{A | B}`, ngày

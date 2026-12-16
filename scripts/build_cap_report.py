@@ -5,7 +5,7 @@ Báo cáo trực quan TN5–TN8 bộ CAP: một file HTML tự chứa (SVG dựn
   Phần B (cần scores)    TN5 độ chính xác ± KTC 95%, phân loại lỗi, TN6 X vs Y (McNemar), TN8 ablation
   Phần C (cần conform.)  TN7 phán quyết từng hồ sơ: số hồ sơ vi phạm theo gold, độ khớp X / Y
   Phần D, E (C8, 2026-11-20; scripts/cap_report_extras.py)  B1, phễu kiểm chứng, nhãn REVIEW, proof trace + kiểm
-                         tập, KG 5 tầng; cổng dấu dữ liệu, độ nhạy B5 — đọc file do `run_pipeline.py post` tạo
+                         tập, KG 5 tầng; cổng dấu dữ liệu, độ nhạy B5 — đọc file do `run_cap_pipeline.py post` tạo
 Mọi biểu đồ kèm bảng số (mở "Bảng số liệu") — tooltip chỉ bổ sung, không phải nơi duy nhất có số.
 
 Chạy:  python scripts/build_cap_report.py [--dir results/cap]
@@ -27,6 +27,7 @@ sys.path.insert(0, str(PROJECT_ROOT))
 
 from scripts.cap_report_extras import section_reliability, section_verification  # noqa: E402
 from src.evaluation.cap_scoring import paired_p  # noqa: E402
+from src.evaluation.run_inputs import sha256_file  # noqa: E402
 
 CONFIG_ORDER = ["X", "Y", "Y-noL12", "Y-noL3", "Y-retry1", "Y-noVac", "Y-noDomain", "Y-noDuty", "R", "N", "Z",
                 "Z-noLegal", "Z-noProcess", "Z-noMass", "Z-noNotes", "Z-noHint"]
@@ -38,7 +39,7 @@ CONFIG_VI = {"X": "X · chỉ khoản luật", "Y": "Y · Graph-RAG", "Y-noL12":
              "Z-noProcess": "Z − kiểm tầng Tiến trình", "Z-noMass": "Z − vi phạm hàng loạt",
              "Z-noNotes": "Z − ghi chú cho giám khảo", "Z-noHint": "Z − gợi ý loại giấy tờ"}
 GEN_CATS = [("RULE", "Sinh ràng buộc", 1), ("BASELESS", "Kết luận BASELESS", 2), ("FAILED", "Hết vòng, không kết quả", 3)]
-POS_GROUPS = [("Đúng (EQ)", ["EQ"], 1), ("Lệch một phần", ["STRENGTHENED", "WEAKENED", "COND_DIFF"], 2),
+POS_GROUPS = [("Đúng (EQ)", ["EQ"], 1), ("Lệch một phần", ["STRENGTHENED", "WEAKENED", "COND_DIFF", "UNIT_DIFF"], 2),
               ("Sai hướng / sai activity", ["REVERSED", "MISMATCH"], 3),
               ("Không ra ràng buộc", ["MISSED_AS_BASELESS", "FAILED"], 4)]
 W, LABEL_W, ROW_H, BAR_H, GAP = 720, 170, 34, 20, 2
@@ -347,6 +348,32 @@ def _load(path: Path) -> Optional[Dict[str, Any]]:
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
 
+def score_scope(result_dir, scores, preds):
+    if not scores:
+        return ""
+    snapshots = scores.get("prediction_sha256", {})
+    configs = scores["configs"]
+    required = set().union(*(set(s.get("per_clause", {})) for s in configs.values()))
+    rows = []
+    for cfg in sorted(preds.keys() | configs.keys()):
+        digest = snapshots.get(cfg)
+        if cfg not in preds:
+            status = "Thiếu tệp dự đoán"
+        elif cfg not in configs:
+            available = {n for n, p in preds[cfg]["predictions"].items() if p["outcome"] != "ERROR"}
+            missing = len(required - available)
+            status = f"Chưa chấm, thiếu {missing} khoản" if missing else "Đủ khoản chấm, chưa cập nhật bảng điểm"
+        elif digest and digest != sha256_file(result_dir / f"predictions_{cfg}.json"):
+            status = "Tệp dự đoán đã đổi sau khi chấm"
+        else:
+            status = "Đã chấm"
+        rows.append([cfg, status, digest or "—"])
+    manifest = _load(result_dir / "snapshot.json") or {}
+    for cfg, info in sorted(manifest.get("incomplete", {}).items()):
+        rows.append([cfg, f"Ngoài snapshot, hoàn tất {info['rows']}/{info['required']} khoản", info["sha256"]])
+    return '<h2>Phạm vi bảng điểm</h2>' + table(["Cấu hình", "Trạng thái", "SHA-256 khi ghi nhận"], rows, True)
+
+
 def build(result_dir: Path) -> str:
     preds = {c: d for c in CONFIG_ORDER if (d := _load(result_dir / f"predictions_{c}.json"))}
     scores, conf = _load(result_dir / "scores.json"), _load(result_dir / "conformance.json")
@@ -369,6 +396,7 @@ def build(result_dir: Path) -> str:
             f'<p class="sub">Thư mục {esc(str(result_dir.name))} · tạo lúc {datetime.now():%Y-%m-%d %H:%M}</p>', banner,
             f'<div class="tiles">{"".join(tiles)}</div>', section_generation(preds)]
     if scores:
+        body.append(score_scope(result_dir, scores, preds))
         body.append(section_scores(scores))
     if conf:
         body.append(section_conformance(conf))

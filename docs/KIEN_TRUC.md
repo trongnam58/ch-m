@@ -51,7 +51,7 @@ khi KG qua metamodel; `build_gamma_from_kg.py --check` xác nhận Γ trên đĩ
 | 2 | `src/neural/graph_context.py` (Y, Z, BM25 cho R) | — |
 | 3 | `src/symbolic/domain_profiles.py` (prompt), `src/evaluation/real_llm_client.py` (vòng sinh–kiểm) | `run_cap_generation.py` |
 | 4 | `src/mde/typing_environment.py` (Tầng 1–2), `obligation_gate.py` (D), `norm_frame.py` (N1–N4), `log_grounding.py` (B), `process_checks.py` (v2), `verbalizer_roundtrip.py` (Tầng 3), `declare4py_verifier.py` (engine trên log) | — |
-| 5 | `proof_trace.py`, `review_flags.py`, `verification_funnel.py`, `cap_scoring.py`, `constraint_set_checks.py`, `cap_conformance.py` | `run_pipeline.py post` (gồm mọi script phân tích) |
+| 5 | `proof_trace.py`, `review_flags.py`, `verification_funnel.py`, `cap_scoring.py`, `constraint_set_checks.py`, `cap_conformance.py` | `run_cap_pipeline.py post` (gồm mọi script phân tích) |
 
 ## 5. Thứ tự kiểm trong một vòng sinh (`run_single_rule_with_real_llm`)
 
@@ -84,7 +84,7 @@ Lỗi ở bất kỳ bước nào → phản hồi chẩn đoán cho LLM, sang v
 
 ## 7. Cổng kiểm và dấu dữ liệu
 
-- **Trước khi sinh** (`run_pipeline.py pre`): metamodel → Γ khớp KG → cầu nối khớp ontology → in dấu dữ liệu.
+- **Trước khi sinh** (`run_cap_pipeline.py pre`): metamodel → Γ khớp KG → cầu nối khớp ontology → in dấu dữ liệu.
 - **Phiên bản code**: metadata mỗi file kết quả ghi `code.sha256` (mọi .py trong src/ và scripts/) và mã commit git
   nếu có; `score_cap` báo khi các cấu hình sinh bằng code khác nhau.
 - **Khi sinh**: mỗi file kết quả và mỗi khoản ghi `inputs_id` (SHA-256 các file đầu vào); chạy tiếp khi dữ liệu đã
@@ -93,7 +93,7 @@ Lỗi ở bất kỳ bước nào → phản hồi chẩn đoán cho LLM, sang v
   bản dữ liệu; báo khi một file lẫn phiên bản code (`code_sha` từng khoản).
 - **Kiểm thử thường trực (2026-11-20)**: T1 `check_derived_data.py` (đồ thị luật CAP v1 / v2, đồ thị Đức, đồ thị và
   hồ sơ Tiến trình = dựng lại từ nguồn) trong `pre`; T2 `check_outputs.py` (bất biến trên mọi đầu ra: chấm lại, đếm
-  lại, KG không cạnh treo, trace = AST, bảng rủi ro, TN7) ở cuối `post`; T3 `run_pipeline.py replay` (phát lại cache
+  lại, KG không cạnh treo, trace = AST, bảng rủi ro, TN7) ở cuối `post`; T3 `run_cap_pipeline.py replay` (phát lại cache
   LLM bằng code hiện tại, so từng khoản) — chạy sau mỗi lần sửa code để biết kết quả đã báo cáo có đổi không.
 
 ## 8. Trạng thái module so với kế hoạch M1–M11
@@ -141,6 +141,6 @@ tiến trình, Γ BPIC2017 (`process_schema.json`, `gamma_bpic2017.json`), bộ 
   Cypher** (M8, khớp engine từng hồ sơ). "Graph-RAG" trong bài = truy xuất theo cấu trúc đồ thị, không phải theo
   vector; so sánh với RAG truyền thống là cấu hình R (BM25, cùng ngân sách ký tự).
 - **MAPS_TO có một nguồn**: tầng Cầu nối của KG (`mapping_graph_builder.load_bridge`) — dùng cho gợi ý Z, kiểm N4,
-  tín hiệu S2 của REVIEW và KG đầy đủ. Ontology chỉ là đầu vào để DỰNG tầng Cầu nối; `run_pipeline.py pre` kiểm tầng
+  tín hiệu S2 của REVIEW và KG đầy đủ. Ontology chỉ là đầu vào để DỰNG tầng Cầu nối; `run_cap_pipeline.py pre` kiểm tầng
   này còn khớp ontology + đồ thị.
 - **Giám khảo Tầng 3** mặc định dùng cùng model với bộ sinh (rủi ro tự chấm); có tuỳ chọn giám khảo khác model.

@@ -25,6 +25,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT_ROOT))
 
 from scripts.score_cap import DEFAULT_GOLD, DEFAULT_PRED, load_gold, load_predictions  # noqa: E402
+from src.evaluation.atomic_json import write_json_atomic  # noqa: E402
 from src.evaluation.cap_conformance import best_gold_match, rule_profile  # noqa: E402
 from src.evaluation.cap_gold import scored_clauses  # noqa: E402
 from src.evaluation.cap_scoring import RULE  # noqa: E402
@@ -57,9 +58,12 @@ def collect_lines(gold: Mapping[str, Any], preds: Mapping[str, Mapping[str, Any]
 
 def _scoped(states: Mapping[str, List[str]], case_years: Optional[List[int]],
             years: Optional[List[int]]) -> Mapping[str, List[str]]:
-    if not years or case_years is None:
+    if not years:
         return states
-    keep = [i for i, y in enumerate(case_years) if y in set(years)]
+    if case_years is None or any(len(s) != len(case_years) for s in states.values()):
+        raise ValueError("Cần năm của từng hồ sơ theo cùng thứ tự với phán quyết")
+    allowed = set(years)
+    keep = [i for i, y in enumerate(case_years) if y in allowed]
     return {ln: [s[i] for i in keep] for ln, s in states.items()}
 
 
@@ -141,7 +145,8 @@ def main() -> int:
     # khoản positive mà cấu hình KHÔNG sinh luật (BASELESS / FAILED) — không có trong biểu đồ kappa (rà soát E-M2)
     result["no_rule"] = {cfg: sorted(nid for nid, it in plan.items() if cfg not in it["pred"]) for cfg in preds}
     out = Path(args.pred_dir) / "conformance.json"
-    out.write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
+    if not write_json_atomic(out, result):
+        raise OSError(f"Không ghi được {out}")
     for nid, c in result["clauses"].items():
         g = c["gold"][0]
         sys.stdout.write(f"{nid:<18} gold: vi phạm {g['violated']:>6} / kích hoạt {g['activated']:>6}\n")

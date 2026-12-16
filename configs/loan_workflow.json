@@ -1,0 +1,31 @@
+{
+  "application_controls": [
+    {"key":"R01","clause":"Art8(1)","template":"Precedence","a":"A_Create Application","b":"A_Concept"},
+    {"key":"R02","clause":"Art5(1)","template":"Not Response","a":"A_Denied","b":"A_Pending"},
+    {"key":"R03","clause":"Art10(1)","template":"Chain Response","a":"O_Accepted","b":"A_Pending"},
+    {"key":"R04","clause":"Art5(1)","template":"Chain Precedence","a":"O_Create Offer","b":"O_Created"},
+    {"key":"R05","clause":"Art5(1)","template":"Response","a":"O_Created","b":"O_Sent (mail and online)"},
+    {"key":"R06","clause":"Art8(1)","template":"Not Precedence","a":"O_Refused","b":"A_Pending"},
+    {"key":"R07","clause":"Art5(1)","template":"Precedence","a":"O_Sent (mail and online)","b":"O_Accepted"},
+    {"key":"R08","clause":"Art5(1)","template":"Response","a":"A_Accepted","b":"O_Create Offer"},
+    {"key":"R09","clause":"Art10(1)","template":"Response","a":"O_Create Offer","b":"O_Sent (mail and online)"},
+    {"key":"R10","clause":"Art14(4)","template":"Not Co-Existence","a":"A_Cancelled","b":"A_Pending"},
+    {"key":"R11","clause":"Art15(1)","template":"Response","a":"A_Cancelled","b":"O_Cancelled"},
+    {"key":"R12","clause":"Art5(6)","template":"Precedence","a":"W_Call after offers","b":"A_Validating"},
+    {"key":"R13","clause":"Art8(2)","template":"Response","a":"A_Create Application","b":"A_Accepted","guard":["case:ApplicationType","==","Limit raise"]},
+    {"key":"R14","clause":"Art10(2)","template":"Precedence","a":"O_Create Offer","b":"A_Pending","guard":["OfferedAmount",">",0]},
+    {"key":"R15","clause":"Art14(1)","template":"Precedence","a":"O_Sent (mail and online)","b":"A_Cancelled","guard":null,"days":14},
+    {"key":"R16","clause":"Art13(1)","template":"Precedence","a":"O_Sent (mail and online)","b":"O_Cancelled","guard":null,"days":30},
+    {"key":"R17","clause":"Art8(1)","template":"Precedence","a":"O_Create Offer","b":"A_Pending","guard":["CreditScore",">",0]},
+    {"key":"R18","clause":"Art5(1)","template":"Precedence","a":"O_Create Offer","b":"O_Sent (mail and online)","guard":["NumberOfTerms",">",0]},
+    {"key":"R19","clause":"Art5(1)","template":"Precedence","a":"O_Create Offer","b":"A_Pending","guard":["Selected","==",true]},
+    {"key":"R20","clause":"Art8(1)","template":"Existence","a":"A_Create Application","b":null,"guard":["case:RequestedAmount",">",0]},
+    {"key":"R21","clause":"Art5(1)","template":"Existence","a":"O_Create Offer","b":null,"guard":["MonthlyCost",">",0]},
+    {"key":"R22","clause":"Art14(3)","template":"Response","a":"A_Cancelled","b":"O_Cancelled","guard":null,"days":30}
+  ],
+  "evidence_probes": [
+    {"key":"fee","clause":"Art16(2)","template":"Existence","a":"O_Create Offer","b":null,"guard":["EarlyRepaymentCompensationFee","<=",1]},
+    {"key":"contact","clause":"Art5(6)","template":"Response","a":"O_Sent (mail and online)","b":"W_Call after offers","guard":["case:RequestedAmount",">",0]},
+    {"key":"duration","clause":"Art10(2)","template":"Existence","a":"O_Create Offer","b":null,"guard":["NumberOfTerms",">",0]}
+  ]
+}

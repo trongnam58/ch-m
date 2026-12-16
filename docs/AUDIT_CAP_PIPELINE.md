@@ -1,5 +1,70 @@
 # Kiểm toán đường đi tạo số liệu CAP (BPIC2018 + 4 Quy định)
 
+## 2026-12-04 · Độ nhạy của phán quyết trên BPIC2018
+
+Phân tích thăm dò dùng 43.809 hồ sơ và 2.514.266 sự kiện. Đơn vị chấm khả năng sinh luật là khoản luật. Đơn vị chấm tuân thủ là hồ sơ. Tập CAP có 218 khoản, gồm 207 bẫy, 3 khoản có ràng buộc và 8 khoản người gán nhãn chưa chắc chắn. Cả ba nhãn có ràng buộc mang mức tin cậy thấp.
+
+### Thẩm định lại ba nhãn
+
+| Khoản | Chứng cứ và phép thử | Điểm cần xác nhận để nâng độ tin cậy |
+|---|---|---|
+| R1307 Điều 32(1) | Gold đòi hoàn tất chỉnh sửa tài liệu thửa đất trước khi bắt đầu chi trả. Đổi sang kết thúc chi trả giữ nguyên tập gồm một hồ sơ bị đánh dấu. Hồ sơ đó có `case:basic payment = True`. | Người am hiểu hệ thống cần xác nhận thời điểm hoàn tất khai báo, thời điểm cấp quyền và cách liên kết đúng tài liệu trong hồ sơ có nhiều thửa đất. |
+| R1307 Điều 33(1) | Gold kiểm sự hiện diện của tài liệu thửa đất trong hồ sơ thanh toán cơ bản. Thay sự kiện `mail income` bằng `mail valid` vẫn cho 0 hồ sơ vi phạm. Bỏ điều kiện thanh toán cơ bản cũng cho cùng phán quyết trên log, nhưng đổi phán quyết trên hồ sơ phản ví dụ. | Kiểm tra việc tạo tài liệu có đủ chứng minh người nộp đã khai từng thửa đủ điều kiện hay không. Điều kiện pháp lý về quyền sử dụng tại ngày ấn định cần bằng chứng riêng. |
+| R809 Điều 22(1) | Gold dùng `Entitlement application / Main / mail valid` sau 15/5. Thay bằng `insert document` với cùng hạn làm đổi nhãn 829 hồ sơ, gồm 210 chỉ gold đánh dấu và 619 chỉ biến thể đánh dấu. | Đối chiếu chứng từ nhận đơn với hai sự kiện, lịch áp dụng theo cơ quan và năm, xử lý nộp muộn và ngoại lệ. Bốn mã phòng trong log không cho biết trực tiếp bang tương ứng. |
+
+Quy định 1307/2013 gắn quyền chi trả với việc khai diện tích đủ điều kiện. Mô tả gốc của BPIC2018 mô tả các bước hệ thống xử lý tài liệu và việc đổi loại tài liệu thửa đất từ 2016. Hai nguồn này hỗ trợ lựa chọn ứng viên sự kiện nhưng vẫn để ngỏ thời điểm tác nghiệp tương ứng chính xác với nghĩa vụ. [Văn bản EU](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32013R1307) · [Mô tả của đơn vị cung cấp log](https://ais.win.tue.nl/bpi/2018/challenge.html)
+
+### Thời hạn của đơn xin quyền hưởng
+
+Mỗi ô đếm số hồ sơ có ít nhất một `mail valid` sau ngày ở đầu cột. Ngày được tính theo Europe/Berlin và năm hồ sơ. Mốc 17/5 là kịch bản có căn cứ cho NRW năm 2016. Khi thử mốc ấy ở năm khác, hoặc thử 15/6, kết quả chỉ thể hiện độ nhạy.
+
+| Năm | Toàn bộ hồ sơ | Có sự kiện đại diện | Sau 15/5 | Sau 17/5 | Sau 15/6 |
+|---|---:|---:|---:|---:|---:|
+| 2015 | 14.750 | 14.747 | 227 | 224 | 0 |
+| 2016 | 14.552 | 307 | 122 | 14 | 0 |
+| 2017 | 14.507 | 205 | 12 | 7 | 0 |
+
+Năm 2016, 108 trên 122 hồ sơ ban đầu đổi phán quyết. Cần phân biệt trần EU cho phép nước thành viên ấn định với ngày nộp áp dụng tại địa phương. Điều 21 InVeKoSV ghi mốc danh nghĩa 15/5. Tài liệu của Landwirtschaftskammer NRW ghi hạn cho đơn xin quyền hưởng năm 2016 là 17/5. Gold hiện dùng ngày 15/5 ở cả ba năm. [Điều 21 InVeKoSV](https://www.gesetze-im-internet.de/invekosv_2015/__21.html) · [Ngoại lệ EU năm 2016](https://eur-lex.europa.eu/eli/reg_impl/2016/761/oj/eng) · [Hướng dẫn NRW, trang 12](https://www.landwirtschaftskammer.de/foerderung/pdf/ratgeber-foerderung-2016.pdf#page=12)
+
+### Benchmark phản ví dụ
+
+Ba cặp xuất phát từ từng gold CAP, hai cặp được thiết kế để kiểm ngữ nghĩa lịch và phía kích hoạt, một cặp tương đương làm đối chứng. Mỗi mục trong trường `benchmark` của kết quả JSON có hai AST, hồ sơ nhỏ với giờ và thuộc tính, phán quyết kỳ vọng và kết quả engine. Nhãn của hồ sơ nhỏ được ấn định theo ngữ nghĩa DECLARE. Bộ sáu phép thử là tập chẩn đoán phát triển.
+
+| Thay đổi duy nhất | Số hồ sơ thực phân biệt được cặp | Hồ sơ thiết kế phân biệt được |
+|---|---:|---|
+| Precedence thành Response | 5.861 | Có |
+| Bỏ điều kiện thanh toán cơ bản | 0 | Có |
+| Đổi hạn 15/5 thành 17/5 ở cả ba năm | 116 | Có |
+| Đổi 1 ngày lịch thành 24 giờ | 1 | Có |
+| Đảo bên mang điều kiện ngày trong Not Co-Existence | 0 | Có |
+| Đổi 7 ngày lịch thành 1 tuần | 0 | Hai phía cùng thỏa theo thiết kế |
+
+### Thứ tự các sự kiện có cùng thời điểm
+
+Trong 130.298 nhóm trùng timestamp, 130.144 nhóm chứa nhiều tên hoạt động khác nhau. Mọi hồ sơ đều có ít nhất một nhóm trùng thời điểm. Với mỗi luật, phép kiểm cho phép hoán vị sự kiện trong từng nhóm và giữ thứ tự giữa các nhóm. Phán quyết nhị phân gồm vi phạm và thỏa, trong đó thỏa bao gồm thỏa do không kích hoạt. Với luật không có cửa sổ thời gian, thuật toán duyệt các trạng thái DFA đến được sau mỗi nhóm. Với các luật có thời hạn xuất hiện trong bộ dự đoán này (Response và Not Response), hai thứ tự cực trị của A/B cho hai cận vì thời điểm giữ nguyên và số cặp A-trước-B thay đổi đơn điệu. Bản cài đặt cũng hỗ trợ cận cho Precedence và Not Precedence có thời hạn, với hai tập hoạt động rời nhau. Mô tả dữ liệu cảnh báo thứ tự ghi trong tệp không xác định được thứ tự nghiệp vụ của các sự kiện đồng thời. [BPIC2018, mục Event attributes](https://ais.win.tue.nl/bpi/2018/challenge.html)
+
+Trên **288 lượt sinh luật của 10 cấu hình**, tương ứng 177 dòng DECLARE phân biệt, số hồ sơ có thể đổi phán quyết là **0** cho từng luật. Cả ba gold và hai biến thể Alternate/Chain Precedence của Điều 32 cũng cho 0. Kiểm độc lập trên 32 hồ sơ lấy mẫu cố định mỗi năm đối chiếu bộ phân tích với engine chính ở thứ tự ghi trong log. Cả 18.720 phép so hồ sơ–luật đều khớp.
+
+Đối chứng dương được chọn sau khi khảo sát tần suất. Lấy cặp hoạt động phổ biến nhất trong nhóm trùng giờ có đúng hai tên khác nhau, sắp tên theo thứ tự chữ cái và đặt quy tắc Precedence. Cặp được chọn là `Reference alignment / Main / initialize` và `Reference alignment / Main / performed`. Theo thứ tự trong tệp, engine đánh dấu 0 hồ sơ. Khi cho phép mọi thứ tự cùng timestamp, **43.454 hồ sơ phụ thuộc thứ tự**, 355 luôn thỏa và 0 luôn vi phạm. Đây là một luật thăm dò về cách ghi log. Tần suất trùng giờ cao chỉ dẫn đến bất định nếu hai hoạt động và cấu trúc của luật thực sự nhạy với thứ tự.
+
+### Kiểm chứng phần mềm và phạm vi kết quả
+
+Đã sửa cách so thời hạn lịch, đảo bên với điều kiện sự kiện, mẫu số T2 cho luật có phạm vi năm, chọn gold trước khi làm tròn, phát hiện bảng điểm cũ và đo đủ byte của tệp gán nhãn. Snapshot mới chấm đủ 10 cấu hình. Cả 10 đạt 0/3 EQ trên positive. N cho 5 luật sai trên 207 bẫy, Y cho 23. N được thiết kế sau khi đã xem CAP. Các số này thuộc tập phát triển. T2 trên snapshot mới có 0 vi phạm. Phát lại cache X/Y tái tạo đúng 436/436 dự đoán. Chủ dự án đã duyệt bộ nhãn Đức 255 khoản sau khi khóa tiêu chí. [Nguồn nhãn và kết quả đối chiếu tập Đức](DE_GAN_NHAN_BO_SUNG.md)
+
+### Tái lập
+
+Tạo snapshot vào thư mục mới để giữ đúng thời điểm quan sát. Snapshot ghi SHA-256 của từng tệp, tách cấu hình chưa đủ khoản. Trong lần này có 10 cấu hình đủ 218 khoản, Z có 46 khoản và Z-noLegal có 16 khoản. Các lệnh sau dùng Python trong môi trường đã cài theo README.
+
+```powershell
+python scripts/snapshot_cap_predictions.py --pred-dir results/cap_official --out-dir results/cap_audit_new
+python scripts/run_cap_pipeline.py post --pred-dir results/cap_audit_new --configs X Y --conformance
+python scripts/analyze_cap_sensitivity.py --pred-dir results/cap_audit_new --configs X Y R N Y-noDuty Y-noL12 Y-noL3 Y-noDomain Y-noVac Y-retry1 --out results/cap_audit_new/sensitivity.json
+python scripts/split_cap_sheet.py --out-dir results/cap_audit_new/cap_batches
+python -m pytest tests -q
+```
+
+### Nhật ký kiểm toán trước đây
+
 Ngày 2026-11-09. Phạm vi: mọi module **thực sự chạy** khi tạo số liệu TN5–TN8 cho CAP (vòng lặp sinh, Tầng 1–3,
 các kiểm B/C/D/E, engine DECLARE, điều kiện dữ liệu, ngữ cảnh đồ thị, gold, chấm điểm, TN7, báo cáo).
 Code BPIC2017 đang tắt không nằm trong phạm vi (chỉ ghi chú ở mục THẤP).

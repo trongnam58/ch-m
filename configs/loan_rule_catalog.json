@@ -1,0 +1,46 @@
+{
+  "Art5(1)": {
+    "kind": "precedence",
+    "roles": ["standard_precontract_information_provided", "consumer_bound"],
+    "component": "Information provided before the consumer is bound. An earlier timestamp alone cannot establish sufficient lead time, content or durable medium.",
+    "scope": "Verify product regime, the first binding offer or agreement, and whether the distance-communication derogation in Article 5(3) applies.",
+    "clause_specific_scope": true
+  },
+  "Art6(1)": {
+    "kind": "precedence",
+    "roles": ["special_precontract_information_provided", "consumer_bound"],
+    "component": "Order of the applicable pre-contractual disclosure and the first binding offer or agreement. Review content and sufficient lead time separately.",
+    "scope": "Establish the specific Article 6 credit regime and applicable derogations, including Article 6(7).",
+    "clause_specific_scope": true
+  },
+  "Art8(1)": {
+    "kind": "precedence",
+    "roles": ["assessment_completed", "agreement_concluded"],
+    "component": "Order of the creditworthiness assessment and conclusion. Review sufficiency of assessment information separately.",
+    "scope": "Confirm applicability to the credit product and agreement under review.",
+    "clause_specific_scope": false
+  },
+  "Art8(2)": {
+    "kind": "precedence",
+    "roles": ["increase_creditworthiness_assessed", "significant_increase_effective"],
+    "component": "Assessment before a specific significant increase in total credit. Review updating of financial information separately.",
+    "scope": "Confirm an agreed significant increase. Link both records to the same amendment. A second increase on the same offer requires separate review.",
+    "clause_specific_scope": true,
+    "single_trigger": true
+  },
+  "Art11(1)": {
+    "kind": "precedence",
+    "roles": ["rate_change_notice_provided", "new_rate_effective"],
+    "component": "Notice before the specific changed borrowing rate takes effect. Review delivery medium and notice contents separately.",
+    "scope": "Confirm rate change, matched notice, and whether the Article 11(2) periodic-notice arrangement applies. Review multiple changes separately.",
+    "clause_specific_scope": true,
+    "single_trigger": true
+  },
+  "Art14(1)": {
+    "kind": "right",
+    "roles": ["agreement_concluded", "terms_received", "withdrawal_dispatched"],
+    "component": "Review dated evidence of exercise against the nominal withdrawal window.",
+    "scope": "Verify applicable withdrawal regime, exceptions and deadline before legal interpretation.",
+    "clause_specific_scope": false
+  }
+}

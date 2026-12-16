@@ -1,22 +1,198 @@
-# Phiếu CAP — đợt 10/23 (13 khoản: R640:Art30(2) … R809:Art6(1))
+# Phiếu CAP — đợt 10/24 (9 khoản: R640:Art28(2) … R640:Art35(7))
 
-Gán nhãn đúng 13 khoản dưới đây theo `HUONG_DAN_GAN_NHAN_CAP.md`. Trả về đúng 13 dòng theo mẫu sau (thay `___`), mỗi khoản một dòng, không thêm dòng nào khác:
+Gán nhãn đúng 9 khoản dưới đây theo `HUONG_DAN_GAN_NHAN_CAP.md`. Trả về đúng 9 dòng theo mẫu sau (thay `___`), mỗi khoản một dòng, không thêm dòng nào khác:
 
 ```
+R640:Art28(2): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
+R640:Art28(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
+R640:Art28(4): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
+R640:Art29: **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R640:Art30(2): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R640:Art31(2): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R640:Art31(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R640:Art33(2): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 R640:Art35(7): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R640:Art38(1): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R640:Art39(1): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R640:Art39(2): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R640:Art39(3): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R640:Art41: **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R640:Art42(2): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R809:Art5: **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
-R809:Art6(1): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **Cần điều tham chiếu:** ___ · **Độ chắc chắn:** ___ · **Lý do:** ___
 ```
+
+---
+
+### R640:Art28(2) · Administrative penalties as regards the greening payment · Delegated Regulation (EU) No 640/2014 · có con số
+
+> 2. If the beneficiary does not declare all his area under arable land with the result that he would have been exempted from the obligations provided for in Articles 44, 45 and 46 of Regulation (EU) No 1307/2013, and/or he does not declare all his permanent grassland which is environmentally sensitive in accordance with Article 45(1) of that Regulation and the non-declared area is more than 0,1 ha, the area to be used for the calculation of the greening payment after application of Articles 24 to 27 of this Regulation shall be further reduced by 10 %.
+
+<details><summary>Khoản được dẫn chiếu: <b>R1307:Art44</b> (văn bản khác)</summary>
+
+> 1. Where the arable land of the farmer covers between 10 and 30 hectares and is not entirely cultivated with crops under water for a significant part of the year or for a significant part of the crop cycle, there shall be at least two different crops on that arable land. The main crop shall not cover more than 75 % of that arable land. Where the arable land of the farmer covers more than 30 hectares and is not entirely cultivated with crops under water for a significant part of the year or for a significant part of the crop cycle, there shall be at least three different crops on that arable land. The main crop shall not cover more than 75 % of that arable land and the two main crops together shall not cover more than 95 % of that arable land.
+>
+> 2. Without prejudice to the number of crops required pursuant to paragraph 1, the maximum thresholds set out therein shall not apply to holdings where grasses or other herbaceous forage or land lying fallow cover more than 75 % of the arable land. In such cases, the main crop on the remaining arable area shall not cover more than 75 % of that remaining arable land, except where this remaining area is covered by grasses or other herbaceous forage or land lying fallow.
+>
+> 3. Paragraphs 1 and 2 shall not apply to holdings: (a) where more than 75 % of the arable land is used for the production of grasses or other herbaceous forage, is land lying fallow, or is subject to a combination of these uses, provided that the arable area not covered by these uses does not exceed 30 hectares; (b) where more than 75 % of the eligible agricultural area is permanent grassland, is used for the production of grasses or other herbaceous forage or for the cultivation of crops under water for a significant part of the year or for a significant part of the crop cycle, or is subject to a combination of these uses, provided that the arable area not covered by these uses does not exceed 30 hectares; (c) where more than 50 % of the areas of arable land declared were not declared by the farmer in his aid application of the previous year and, where based on a comparison of the geospatial aid applications, all arable land is being cultivated with a different crop compared to that of the previous calendar year; (d) that are situated in areas north of 62nd parallel or certain adjacent areas. Where the arable land of such holdings covers more than 10 hectares, there shall be at least two crops on the arable land, and none of these crops shall cover more than 75 % of the arable land, unless the main crop is grasses or other herbaceous forage, or land lying fallow.
+>
+> 4. For the purposes of this Article, a "crop" means any of the following: (a) a culture of any of the different genera defined in the botanical classification of crops; (b) a culture of any of the species in the case of Brassicaceae, Solanaceae, and Cucurbitaceae; (c) land lying fallow; (d) grasses or other herbaceous forage. Winter crop and spring crop shall be considered to be distinct crops even if they belong to the same genus.
+>
+> 5. The Commission shall be empowered to adopt delegated acts in accordance with Article 70: (a) recognising other types of genera and species than those referred to in paragraph 4 of this Article; and (b) laying down the rules concerning the application of the precise calculation of shares of different crops.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R1307:Art45</b> (văn bản khác)</summary>
+
+> 1. Member States shall designate permanent grasslands which are environmentally sensitive in areas covered by Directives 92/43/EEC or 2009/147/EC, including in peat and wetlands situated in these areas, and which need strict protection in order to meet the objectives of those Directives. Member States may, in order to ensure the protection of environmentally valuable permanent grasslands, decide to designate further sensitive areas situated outside areas covered by Directives 92/43/EEC or 2009/147/EC, including permanent grasslands on carbon-rich soils. Farmers shall not convert or plough permanent grassland situated in areas designated by Member States under the first subparagraph and, where applicable, the second subparagraph.
+>
+> 2. Member States shall ensure that the ratio of areas of permanent grassland to the total agricultural area declared by the farmers in accordance with point (a) of the first subparagraph of Article 72(1) of Regulation (EU) No 1306/2013 does not decrease by more than 5 % compared to a reference ratio to be established by Member States in 2015 by dividing areas of permanent grassland referred to in point (a) of the second subparagraph of this paragraph by the total agricultural area referred to in point (b) of that subparagraph. For the purposes of establishing the reference ratio referred to in the first subparagraph: (a) "areas of permanent grassland" means the land under permanent pasture declared in 2012, or 2013 in the case of Croatia, in accordance with Regulation (EC) No 73/2009 by the farmers subject to the obligations under this Chapter, as well as the areas of permanent grassland declared in 2015 in accordance with point (a) of the first subparagraph of Article 72(1) of Regulation (EU) No 1306/2013 by the farmers subject to the obligations under this Chapter that have not been declared as land under permanent pasture in 2012 or, in the case of Croatia, 2013; (b) "total agricultural area" means the agricultural area declared in 2015 in accordance with point (a) of the first subparagraph of Article 72(1) of Regulation (EU) No 1306/2013 by farmers subject to the obligations under this Chapter. The reference ratio of permanent grassland shall be recalculated in cases where farmers subject to the obligations under this Chapter have an obligation to reconvert an area into permanent grassland in 2015 or in 2016 in accordance with Article 93 of Regulation (EU) No 1306/2013. In such cases, these areas shall be added to the areas of permanent grassland referred to in point (a) of the second subparagraph of this paragraph. The ratio of permanent grassland shall be established each year on the basis of the areas declared by the farmers subject to the obligations under this Chapter for that year in accordance with point (a) of the first subparagraph of Article 72(1) of Regulation (EU) No 1306/2013. The obligation under this paragraph shall apply at national, regional or the appropriate sub-regional level. Member States may decide to apply an obligation to maintain permanent grassland at holding level in order to ensure that the ratio of permanent grassland does not decrease by more than 5 %. Member States shall notify the Commission of any such decision by 1 August 2014. Member States shall notify the reference ratio and the ratio referred to in this paragraph to the Commission.
+>
+> 3. Where it is established that the ratio referred to in paragraph 2 has decreased by more than 5 % at regional or sub-regional level or, where applicable, at national level, the Member State concerned shall impose obligations at holding level to reconvert land into permanent grassland for those farmers who have land at their disposal which was converted from land under permanent pasture or from permanent grassland into land for other uses during a period in the past. However, where the amount of areas of permanent grassland in absolute terms established in accordance with point (a) of the second subparagraph of paragraph 2 is maintained within certain limits, the obligation set out in the first subparagraph of paragraph 2 shall be considered to have been complied with.
+>
+> 4. Paragraph 3 shall not apply where the decrease below the threshold is the result of afforestation that is compatible with the environment and does not include plantations of short rotation coppice, Christmas trees or fast growing trees for energy production.
+>
+> 5. In order to ensure that the ratio of permanent grassland is maintained, the Commission shall be empowered to adopt delegated acts in accordance with Article 70 laying down detailed rules on maintenance of permanent grassland, including rules on reconversion in the case of non-respect of the obligation in paragraph 1 of this Article, rules applying to Member States for setting up obligations at holding level for maintaining permanent grassland as referred to in paragraphs 2 and 3 and any adjustment of the reference ratio referred to in paragraph 2 that may become necessary.
+>
+> 6. The Commission shall be empowered to adopt delegated acts in accordance with Article 70: (a) laying down the framework for the designation of further sensitive areas referred to in the second subparagraph of paragraph 1 of this Article; (b) establishing detailed methods for the determination of the ratio of permanent grassland and of the total agricultural area that has to be maintained pursuant to paragraph 2 of this Article; (c) defining the period in the past referred to in the first subparagraph of paragraph 3 of this Article.
+>
+> 7. The Commission shall adopt implementing acts fixing the limits referred to in the second subparagraph of paragraph 3 of this Article. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 71(2).
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R1307:Art46</b> (văn bản khác)</summary>
+
+> 1. Where the arable land of a holding covers more than 15 hectares, the farmer shall ensure that, from 1 January 2015, an area corresponding to at least 5 % of the arable land of the holding that the farmer declared in accordance with point (a) of the first subparagraph of Article 72(1) of Regulation (EU) No 1306/2013 and, if they are considered to be ecological focus area by the Member State in accordance with paragraph 2 of this Article, including the areas mentioned in points (c), (d), (g) and (h) of that paragraph is ecological focus area. The percentage referred to in the first subparagraph of this paragraph shall be increased from 5 % to 7 % subject to a legislative act of the European Parliament and of the Council in accordance with Article 43(2) TFEU. By 31 March 2017, the Commission shall present an evaluation report on the implementation of the first subparagraph of this paragraph accompanied, where appropriate, by a proposal for a legislative act as referred to in the second subparagraph.
+>
+> 2. By 1 August 2014, Member States shall decide that one or more of the following are to be considered to be ecological focus area: (a) land lying fallow; (b) terraces; (c) landscape features, including such features adjacent to the arable land of the holding which, by way of derogation from Article 43(1) of this Regulation, may include landscape features that are not included in the eligible area in accordance with point (c) of Article 76(2) of Regulation (EU) No 1306/2013; (d) buffer strips, including buffer strips covered by permanent grassland, provided that these are distinct from adjacent eligible agricultural area; (e) hectares of agro-forestry that receive, or have received, support under Article 44 of Regulation (EC) No 1698/2005 and/or Article 23 of Regulation (EU) No 1305/2013; (f) strips of eligible hectares along forest edges; (g) areas with short rotation coppice with no use of mineral fertiliser and/or plant protection products; (h) afforested areas referred to in point (b)(ii) of Article 32(2) of this Regulation; (i) areas with catch crops, or green cover established by the planting and germination of seeds, subject to the application of weighting factors referred to in paragraph 3 of this Article; (j) areas with nitrogen-fixing crops. With the exception of the areas of the holding referred to in points (g) and (h) of the first subparagraph of this paragraph, the ecological focus area shall be located on the arable land of the holding. In the case of areas mentioned in points (c) and (d) of the first subparagraph of this paragraph, the ecological focus area may also be adjacent to the arable land of the holding the farmer declared in accordance with point (a) of the first subparagraph of Article 72(1) of Regulation (EU) No 1306/2013.
+>
+> 3. In order to simplify administration and to take account of the characteristics of the types of ecological focus area listed in the first subparagraph of paragraph 2, as well as to facilitate their measurement, Member States may, when calculating the total hectares represented by the ecological focus area of the holding, make use of the conversion and/or weighting factors set out in Annex X. If a Member State decides to consider to be ecological focus area the area under point (i) of the first subparagraph of paragraph 2 or any other area that is subject to a weighting of less than 1, the use of the weighting factors set out in Annex X shall be mandatory.
+>
+> 4. Paragraph 1 shall not apply to holdings: (a) where more than 75 % of the arable land is used for the production of grasses or other herbaceous forage, is land lying fallow, is used for cultivation of leguminous crops, or is subject to a combination of those uses, provided that the arable area not covered by those uses does not exceed 30 hectares; (b) where more than 75 % of the eligible agricultural area is permanent grassland, is used for the production of grasses or other herbaceous forage or for the cultivation of crops under water either for a significant part of the year or for a significant part of the crop cycle, or is subject to a combination of those uses, provided that the arable area not covered by these uses does not exceed 30 hectares.
+>
+> 5. Member States may decide to implement up to half of the percentage points of the ecological focus area referred to in paragraph 1 at regional level in order to obtain adjacent ecological focus areas. Member States shall designate the areas and the obligations of participating farmers or groups of farmers. The aim of the designation of areas and obligations shall be to underpin the implementation of Union policies on the environment, climate and biodiversity.
+>
+> 6. Member States may decide to allow farmers whose holdings are in close proximity to fulfil the obligation referred to in paragraph 1 collectively ("collective implementation"), provided that the ecological focus areas concerned are contiguous. In order to underpin the implementation of Union policies on the environment, climate and biodiversity, Member States may designate the areas on which collective implementation is possible and may impose further obligations upon farmers or groups of farmers participating in such collective implementation. Each farmer participating in collective implementation shall ensure that at least 50 % of the area subject to the obligation in paragraph 1 is located on the land of his holding and is in accordance with the second subparagraph of paragraph 2. The number of farmers participating in such collective implementation shall not exceed ten.
+>
+> 7. Member States with more than 50 % of their total land surface area covered by forest may decide that paragraph 1 of this Article shall not apply to holdings situated in areas designated by those Member States as areas facing natural constraints in accordance with point (a) or (b) of Article 32(1) of Regulation (EU) No 1305/2013, provided that more than 50 % of the land surface area of the unit referred to in the second subparagraph of this paragraph is covered by forest and the ratio of forest land to agricultural land is higher than 3:1. The area covered by forest and the ratio of forest land to agricultural land shall be assessed on an area level equivalent to the LAU2 level or on the level of another clearly delineated unit which covers a single clear contiguous geographical area having similar agricultural conditions.
+>
+> 8. Member States shall notify the Commission of the decisions referred to in paragraph 2 by 1 August 2014, and of any decisions referred to in paragraphs 3, 5, 6 or 7 by 1 August of the year preceding their application.
+>
+> 9. The Commission shall be empowered to adopt delegated acts in accordance with Article 70: (a) laying down further criteria for the types of areas referred to in paragraph 2 of this Article to qualify as ecological focus area; (b) adding other types of areas than those referred to in paragraph 2 that can be taken into account for the purpose of respecting the percentage referred to in paragraph 1; (c) adapting Annex X in order to establish the conversion and weighting factors referred to in paragraph 3 and in order to take into account the criteria and/or types of areas to be defined by the Commission under points (a) and (b) of this paragraph; (d) setting rules for the implementation referred to in paragraphs 5 and 6, including the minimum requirements on such implementation; (e) establishing the framework within which Member States are to define the criteria to be met by holdings in order to be considered to be in close proximity for the purposes of paragraph 6; (f) establishing the methods for determination of the percentage of total land surface area covered by forest and the ratio of forest land to agricultural land referred to in paragraph 7.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R1307:Art45(1)</b> (văn bản khác)</summary>
+
+> 1. Member States shall designate permanent grasslands which are environmentally sensitive in areas covered by Directives 92/43/EEC or 2009/147/EC, including in peat and wetlands situated in these areas, and which need strict protection in order to meet the objectives of those Directives. Member States may, in order to ensure the protection of environmentally valuable permanent grasslands, decide to designate further sensitive areas situated outside areas covered by Directives 92/43/EEC or 2009/147/EC, including permanent grasslands on carbon-rich soils. Farmers shall not convert or plough permanent grassland situated in areas designated by Member States under the first subparagraph and, where applicable, the second subparagraph.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R640:Art24</b> (cùng văn bản)</summary>
+
+> 1. Where Article 44 of Regulation (EU) No 1307/2013 requires that the main crop shall not cover more than 75 % of the total area of arable land, but the area that has been determined for the main crop group covers more than 75 %, the area to be used for the calculation of the greening payment in accordance with Article 23 of this Regulation shall be reduced by 50 % of the total area of arable land determined multiplied by the ratio of difference. The ratio of difference referred to in the first subparagraph shall be the share of the area of the main crop group that goes beyond 75 % of the total arable land determined in the total area required for the other crop groups.
+>
+> 2. Where Article 44 of Regulation (EU) No 1307/2013 requires that the two main crops shall not cover more than 95 % of the total area of arable land determined, but the area that has been determined for the two main crop groups covers more than 95 %, the area to be used for the calculation of the greening payment in accordance with Article 23 of this Regulation shall be reduced by 50 % of the total area of arable land determined multiplied by the ratio of difference. The ratio of difference referred to in the first subparagraph shall be the share of the area of the two main crop groups that goes beyond 95 % of the total area of arable land determined in the total area required for the other crop groups.
+>
+> 3. Where Article 44 of Regulation (EU) No 1307/2013 requires that the main crop shall not cover more than 75 % of the total area of arable land determined and the two main crops shall not cover more than 95 %, but the area that has been determined for the main crop group covers more than 75 % and the area that has been determined for the two main crop groups covers more than 95 %, the area to be used for the calculation of the greening payment in accordance with Article 23 of this Regulation shall be reduced by 50 % of the total area of arable land determined multiplied by the ratio of difference. The ratio of difference referred to in the first subparagraph shall be the sum of the ratios of difference calculated under paragraph 1 and 2. However, the value of this ratio shall not exceed 1.
+>
+> 4. Where a beneficiary has been found non-compliant with crop diversification as described in this Article for three years, the area by which the area to be used for the calculation of the greening payment is to be reduced in accordance with paragraphs 1, 2 and 3 for the subsequent years shall be the total area of arable land determined multiplied by the applicable ratio of difference.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R640:Art25</b> (cùng văn bản)</summary>
+
+> 1. If a non-compliance with the third subparagraph of Article 45(1) of Regulation (EU) No 1307/2013 has been determined, the area to be used for the calculation of the greening payment in accordance with Article 23 of this Regulation shall be reduced by the area determined as non-compliant with the requirements in the third subparagraph of Article 45(1) of Regulation (EU) No 1307/2013.
+>
+> 2. If a non-compliance with the obligations as referred to in Article 44 of Delegated Regulation (EU) No 639/2014 has been determined, the area to be used for the calculation of the greening payment in accord ance with Article 23 of this Regulation shall be reduced by the area determined as non-compliant with the obligations as referred to in Article 44 of Delegated Regulation (EU) No 639/2014.
+>
+> 3. Non-compliances shall be deemed to be ‘determined’ if they are established as a consequence of any kind of checks carried out in accordance with Article 74 of Regulation (EU) No 1306/2013 or after having been brought to the attention of the competent control authority or paying agency in whatever other way.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R640:Art26</b> (cùng văn bản)</summary>
+
+> 1. The ecological focus area required in accordance with Article 46(1) of Regulation (EU) No 1307/2013, hereinafter referred to as ‘the ecological focus area required’, shall be calculated on the basis of the total area of arable land determined and including, if applicable pursuant to Article 46(2) of Regulation (EU) No 1307/2013, the areas determined as referred to in points (c), (d), (g) and (h) of the first subparagraph of Article 46(2) of that Regulation.
+>
+> 2. If the ecological focus area required exceeds the ecological focus area determined taking account of the weighting of ecological focus areas provided for in Article 46(3) of Regulation (EU) No 1307/2013, the area to be used for the calculation of the greening payment in accordance with Article 23 of this Regulation shall be reduced by 50 % of the total arable land determined and including, if applicable pursuant to Article 46(2) of that Regulation (EU) No 1307/2013, the areas determined as referred to in points (c), (d), (g) and (h) of the first subparagraph of Article 46(2) of that Regulation, multiplied by the ratio of difference. The ratio of difference referred to in the first subparagraph shall be the share of the difference between the ecological focus area required and the ecological focus area determined in the ecological focus area required.
+>
+> 3. Where a beneficiary has been found non-compliant with the ecological focus area requirements as described in this Article for three years, the area by which the area to be used for the calculation of the greening payment is to be reduced in accordance with paragraph 2 for the subsequent years shall be the total area of arable land determined and including, if applicable pursuant to Article 46(2) of Regulation (EU) No 1307/2013, the areas determined as referred to in points (c), (d), (g) and (h) of the first subparagraph of Article 46(2) of that Regulation, multiplied by the ratio of difference.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R640:Art27</b> (cùng văn bản)</summary>
+
+> 1. The sum of the reductions calculated in accordance with Articles 24 and 26 expressed in hectares shall not exceed the total number of hectares of arable land determined including, if applicable pursuant to Article 46(2) of Regulation (EU) No 1307/2013, the areas determined as referred to in points (c), (d), (g) and (h) of the first subparagraph of Article 46(2) of that Regulation.
+>
+> 2. Without prejudice to the application of administrative penalties applicable in accordance with Article 28, the total reduction calculated in accordance with Articles 24 to 26 shall not exceed the greening payment calculated in accordance with Article 23.
+
+</details>
+
+---
+
+### R640:Art28(3) · Administrative penalties as regards the greening payment · Delegated Regulation (EU) No 640/2014 · có con số
+
+> 3. In accordance with Article 77(6) of Regulation (EU) No 1306/2013, the administrative penalty calculated in accordance with paragraphs 1 and 2 of this Article shall not be applied in claim years 2015 and 2016. The administrative penalty calculated in accordance with paragraph 1 and 2 shall be divided by 5 and limited to 20 % of the amount of the greening payment to which the farmer concerned would have been entitled in accordance with Article 23 in claim year 2017, and divided by 4 and limited to 25 % of the same amount for claim years 2018 and onwards.
+
+<details><summary>Khoản được dẫn chiếu: <b>R1306:Art77(6)</b> (văn bản khác)</summary>
+
+> 6. Notwithstanding paragraphs 4 and 5, as regards the payment referred to in Chapter 3 of Title III of Regulation (EU) No 1307/2013, administrative penalties shall take the form of a reduction in the amount of payments made or to be made under that Regulation. The administrative penalties referred to in this paragraph shall be proportionate and graduated according to the severity, extent, duration and reoccurrence of the non-compliance concerned. The amount of such administrative penalties for a given year shall not exceed 0 % for the first two years of application of Chapter 3 of Title III of Regulation (EU) No 1307/2013 (claim years 2015 and 2016), 20 % for the third year of application (claim year 2017) and 25 % starting with the fourth year of application (claim year 2018), of the amount of the payment referred to in Chapter 3 of Title III of Regulation (EU) No 1307/2013 to which the farmer concerned would be entitled if the farmer met the conditions for that payment.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R640:Art28(1)</b> (cùng văn bản)</summary>
+
+> 1. If the area to be used for the calculation of the greening payment in accordance with Article 23 differs from the area to be used for the calculation of the greening payment after application of Articles 24 to 27, the greening payment shall be calculated on this later area reduced by twice the difference established if that difference is more than either 3 % or two hectares, but no more than 20 % of the area to be used for the calculation of the greening payment after application of Articles 24 to 27. If the difference is more than 20 %, no aid shall be granted. If the difference is more than 50 %, no aid shall be granted. Moreover, the beneficiary shall be subject to an additional penalty equal to the amount of aid corresponding to the difference between the area to be used for the calculation of the greening payment in accordance with Article 23 and the area to be used for calculation of the greening payment after application of Articles 24 to 27.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R640:Art28(2)</b> (cùng văn bản)</summary>
+
+> 2. If the beneficiary does not declare all his area under arable land with the result that he would have been exempted from the obligations provided for in Articles 44, 45 and 46 of Regulation (EU) No 1307/2013, and/or he does not declare all his permanent grassland which is environmentally sensitive in accordance with Article 45(1) of that Regulation and the non-declared area is more than 0,1 ha, the area to be used for the calculation of the greening payment after application of Articles 24 to 27 of this Regulation shall be further reduced by 10 %.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R640:Art23</b> (cùng văn bản)</summary>
+
+> 1. Where the Member State applies the basic payment scheme, the following shall apply: (a) if the number of payment entitlements declared exceeds the number of payment entitlements at the beneficiary’s disposal, the number of payment entitlements declared shall be reduced to the number of payment entitlements at the beneficiary’s disposal; (b) if there is a difference between the number of payment entitlements declared and the area declared, the area declared shall be adjusted to the lowest figure.
+>
+> 2. Without prejudice to the administrative penalties applicable in accordance with Article 28, if the area declared in a single application for the basic payment or the single area payment exceeds the area determined, the area determined shall be used for the calculation of the greening payment for agricultural practices benefi cial for the climate and the environment hereinafter referred to as ‘the greening payment’. However, if the area determined for the basic payment scheme or the single area payment scheme is found to be greater than the area declared in the aid application, the area declared shall be used for the calculation of the greening payment.
+
+</details>
+
+---
+
+### R640:Art28(4) · Administrative penalties as regards the greening payment · Delegated Regulation (EU) No 640/2014
+
+> 4. If the amount of the administrative penalties calculated in accordance with paragraphs 1, 2 and 3 cannot be fully off-set in the course of the three calendar years following the calendar year of the finding, in accord ance with the rules laid down by the Commission on the basis of Article 57(2) of Regulation (EU) No 1306/2013, the outstanding balance shall be cancelled.
+
+<details><summary>Khoản được dẫn chiếu: <b>R640:Art28(1)</b> (cùng văn bản)</summary>
+
+> 1. If the area to be used for the calculation of the greening payment in accordance with Article 23 differs from the area to be used for the calculation of the greening payment after application of Articles 24 to 27, the greening payment shall be calculated on this later area reduced by twice the difference established if that difference is more than either 3 % or two hectares, but no more than 20 % of the area to be used for the calculation of the greening payment after application of Articles 24 to 27. If the difference is more than 20 %, no aid shall be granted. If the difference is more than 50 %, no aid shall be granted. Moreover, the beneficiary shall be subject to an additional penalty equal to the amount of aid corresponding to the difference between the area to be used for the calculation of the greening payment in accordance with Article 23 and the area to be used for calculation of the greening payment after application of Articles 24 to 27.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R640:Art28(2)</b> (cùng văn bản)</summary>
+
+> 2. If the beneficiary does not declare all his area under arable land with the result that he would have been exempted from the obligations provided for in Articles 44, 45 and 46 of Regulation (EU) No 1307/2013, and/or he does not declare all his permanent grassland which is environmentally sensitive in accordance with Article 45(1) of that Regulation and the non-declared area is more than 0,1 ha, the area to be used for the calculation of the greening payment after application of Articles 24 to 27 of this Regulation shall be further reduced by 10 %.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R640:Art28(3)</b> (cùng văn bản)</summary>
+
+> 3. In accordance with Article 77(6) of Regulation (EU) No 1306/2013, the administrative penalty calculated in accordance with paragraphs 1 and 2 of this Article shall not be applied in claim years 2015 and 2016. The administrative penalty calculated in accordance with paragraph 1 and 2 shall be divided by 5 and limited to 20 % of the amount of the greening payment to which the farmer concerned would have been entitled in accordance with Article 23 in claim year 2017, and divided by 4 and limited to 25 % of the same amount for claim years 2018 and onwards.
+
+</details>
+
+<details><summary>Khoản được dẫn chiếu: <b>R1306:Art57(2)</b> (văn bản khác)</summary>
+
+> 2. The Commission shall adopt implementing acts laying down rules on: (a) the procedures for the recovery of undue payments and interest as set out in this Section and for keeping the Commission apprised of pending recoveries; (b) the forms of notification and communication to be made by the Member States to the Commission in relation to the obligations set out in this Section. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 116(3).
+
+</details>
+
+---
+
+### R640:Art29 · Applicable rules for equivalent practices · Delegated Regulation (EU) No 640/2014
+
+> This Section shall apply mutatis mutandis to the equivalent practices referred to in Article 43(3) of Regulation (EU) No 1307/2013.
+
+<details><summary>Khoản được dẫn chiếu: <b>R1307:Art43(3)</b> (văn bản khác)</summary>
+
+> 3. The equivalent practices shall be those which include similar practices that yield an equivalent or higher level of benefit for the climate and the environment compared to one or several of the practices referred to in paragraph 2. Those equivalent practices and the practice or practices referred to in paragraph 2 to which they are equivalent are listed in Annex IX and shall be covered by any of the following: (a) commitments undertaken in accordance with either Article 39(2) of Regulation (EC) No 1698/2005 or Article 28(2) of Regulation (EU) No 1305/2013; (b) national or regional environmental certification schemes, including those for the certification of compliance with national environmental legislation, going beyond the relevant mandatory standards established pursuant to Chapter I of Title VI of Regulation (EU) No 1306/2013, which aim to meet objectives relating to soil and water quality, biodiversity, landscape preservation, and climate change mitigation and adaptation. Those certification schemes may include the practices listed in Annex IX to this Regulation, the practices referred to in paragraph 2 of this Article, or a combination of those practices.
+
+</details>
 
 ---
 
@@ -135,166 +311,6 @@ R809:Art6(1): **Quan sát được:** ___ · **Ràng buộc mới:** ___ · **C�
 <details><summary>Khoản được dẫn chiếu: <b>R1306:Art57(2)</b> (văn bản khác)</summary>
 
 > 2. The Commission shall adopt implementing acts laying down rules on: (a) the procedures for the recovery of undue payments and interest as set out in this Section and for keeping the Commission apprised of pending recoveries; (b) the forms of notification and communication to be made by the Member States to the Commission in relation to the obligations set out in this Section. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 116(3).
-
-</details>
-
----
-
-### R640:Art38(1) · General rules concerning non-compliance · Delegated Regulation (EU) No 640/2014 · có con số
-
-> 1. The ‘reoccurrence’ of a non-compliance means the non-compliance with the same requirement or standard determined more than once within a consecutive period of three calendar years, provided that the beneficiary has been informed of a previous non-compliance and, as the case may be, has had the possibility to take the necessary measures to terminate that previous non-compliance. For the purpose of determining the reoccurrence of a non-compliance, non-compliances determined in accordance with Regulation (EC) No 1122/2009 shall be taken into account and, in particular, GAEC 3, as listed in Annex II to Regulation (EU) No 1306/2013, shall be considered equivalent to SMR 2 of Annex II to Regulation (EC) No 73/2009 in its version in force on 21 December 2013.
-
-<details><summary>Khoản được dẫn chiếu: <b>R1306:AnnexII</b> (văn bản khác)</summary>
-
-> RULES ON CROSS-COMPLIANCE PURSUANT TO ARTICLE 93 SMR: Statutory management requirement GAEC: Standards for good agricultural and environmental condition of land Area Main Issue Requirements and standards Environment, climate change, good agricultural condition of land Water SMR 1 Council Directive 91/676/EEC of 12 December 1991 concerning the protection of waters against pollution caused by nitrates from agricultural sources (OJ L 375, 31.12.1991, p. 1) Articles 4 and 5 GAEC 1 Establishment of buffer strips along water courses ( 1 ) GAEC 2 Where use of water for irrigation is subject to authorisation, compliance with authorisation procedures GAEC 3 Protection of ground water against pollution: prohibition of direct discharge into groundwater and measures to prevent indirect pollution of groundwater through discharge on the ground and percolation through the soil of dangerous substances, as listed in the Annex to Directive 80/68/EEC in its version in force on the last day of its validity, as far as it relates to agricultural activity Soil and carbon stock GAEC 4 Minimum soil cover GAEC 5 Minimum land management reflecting site specific conditions to limit erosion GAEC 6 Maintenance of soil organic matter level through appropriate practices including ban on burning arable stubble, except for plant health reasons ( 2 ) Biodiversity SMR 2 Directive 2009/147/EC of the European Parliament and of the Council of 30 November 2009 on the conservation of wild birds (OJ L 20, 26.1.2010, p. 7) Article 3(1), Article 3(2)(b), Article 4(1), (2) and (4) SMR 3 Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild flora and fauna (OJ L 206, 22.7.1992, p. 7) Article 6(1) and (2) Landscape, minimum level of maintenance GAEC 7 Retention of landscape features, including where appropriate, hedges, ponds, ditches, trees in line, in group or isolated, field margins and terraces, and including a ban on cutting hedges and trees during the bird breeding and rearing season and, as an option, measures for avoiding invasive plant species Public health, animal health and plant health Food safety SMR 4 Regulation (EC) No 178/2002 of the European Parliament and of the Council of 28 January 2002 laying down the general principles and requirements of food law, establishing the European Food Safety Authority and laying down procedures in matters of food safety (OJ L 31, 1.2.2002, p. 1) Articles 14 and 15, Article17(1) ( 3 ) and Articles 18, 19 and 20 Area Main Issue Requirements and standards SMR 5 Council Directive 96/22/EC of 29 April 1996 concerning the prohibition on the use in stockfarming of certain substances having a hormonal or thyrostatic action and beta-agonists, and repealing Directives 81/602/EEC, 88/146/EEC and 88/299/EEC (OJ L 125, 23.5.1996, p. 3) Article 3(a), (b), (d) and (e) and Articles 4, 5 and 7 Identification and registration of animals SMR 6 Council Directive 2008/71/EC of 15 July 2008 on identification and registration of pigs (OJ L 213, 8.8.2005, p. 31) Articles 3, 4 and 5 SMR 7 Regulation (EC) No 1760/2000 of the European Parliament and of the Council of 17 July 2000 establishing a system for the identification and registration of bovine animals and regarding the labelling of beef and beef products and repealing Council Regulation (EC) No 820/97(OJ L 204, 11.8.2000, p. 1) Articles 4 and 7 SMR 8 Council Regulation (EC) No 21/2004 of 17 December 2003 establishing a system for the identification and registration of ovine and caprine animals and amending Regulation (EC) No 1782/2003 and Directives 92/102/EEC and 64/432/EEC (OJ L 5, 9.1.2004, p. 8) Articles 3, 4 and 5 Animal diseases SMR 9 Regulation (EC) No 999/2001 of the European Parliament and of the Council of 22 May 2001 laying down rules for the prevention, control and eradication of certain transmissible spongiform encephalopathies (OJ L 147, 31.5.2001, p. 1) Articles 7, 11, 12, 13 and 15 Plant protection products SMR 10 Regulation (EC) No 1107/2009 of the European Parliament and of the Council of 21 October 2009 concerning the placing of plant protection products on the market and repealing Council Directives 79/117/EEC and 91/414/EEC (OJ L 309, 24.11.2009, p. 1) Article 55, first and second sentence Animal welfare Animal welfare SMR 11 Council Directive 2008/119/EC of 18 December 2008 laying down minimum standards for the protection of calves (OJ L 10, 15.1.2009, p. 7) Articles 3 and 4 SMR 12 Council Directive 2008/120/EC of 18 December 2008 laying down minimum standards for the protection of pigs (OJ L 47, 18.2.2009, p. 5) Article 3 and Article 4 SMR 13 Council Directive 98/58/EC of 20 July 1998 concerning the protection of animals kept for farming purposes(OJ L 221, 8.8.1998, p. 23) Article 4 ( 1 ) The GAEC buffer strips must respect, both within and outside vulnerable zones designated pursuant to Article 3(2) of Directive 91/676/EEC, at least the requirements relating to the conditions for land application of fertiliser near water courses, referred to in point A.4 of Annex II to Directive 91/676/EEC to be applied in accordance with the action programmes of Member States established under Article 5(4) of Directive 91/676/EEC. ( 2 ) The requirement can be limited to a general ban on burning arable stubble, but a Member State may decide to prescribe further requirements. ( 3 ) As implemented in particular by: — Article 14 of Regulation (EC) No 470/2009 and the Annex of Regulation (EC) No 37/2010, — Regulation (EC) No 852/2004: Article 4(1) and Annex I part A (II 4 (g, h, j), 5 (f, h), 6; III 8 (a, b, d, e), 9 (a, c)), — Regulation (EC) No 853/2004: Article 3(1) and Annex III Section IX Chapter 1 (I-1 b, c, d, e; I-2 a (i, ii, iii), b (i, ii), c; I-3; I-4; I-5; II-A 1, 2, 3, 4; II-B 1(a, d), 2, 4 (a, b)), Annex III Section X Chapter 1(1), — Regulation (EC) No 183/2005: Article 5(1) and Annex I, part A (I-4 e, g; II-2 a, b, e), Article 5(5) and Annex III (1, 2), Article 5(6), and — Regulation (EC) No 396/2005: Article 18.
-
-</details>
-
-- Dẫn chiếu ra ngoài bộ 4 văn bản: **73/2009:AnnexII** (không kèm nguyên văn — tra EUR-Lex nếu cần)
-
----
-
-### R640:Art39(1) · Calculation and application of administrative penalties in the case of negligence · Delegated Regulation (EU) No 640/2014 · có con số
-
-> 1. Where a non-compliance determined results from the negligence of the beneficiary, a reduction shall be applied. That reduction shall, as a general rule, be 3 % of the total amount resulting from the payments and annual premiums indicated in Article 92 of Regulation (EU) No 1306/2013. However, the paying agency may, on the basis of the assessment of the importance of the non-compliance provided by the competent control authority in the evaluation part of the control report taking into account the criteria referred to in Article 38(1) to (4), decide either to reduce that percentage to 1 % or to increase it to 5 % of the total amount referred to in the first subparagraph or, in the cases where provisions relating to the requirement or standard in question leave a margin not to further pursue the non-compliance found or in the cases for which support is granted according to Article 17(5) and (6) of Regulation (EU) No 1305/2013, not to impose any reductions at all.
-
-<details><summary>Khoản được dẫn chiếu: <b>R1306:Art92</b> (văn bản khác)</summary>
-
-> Article 91 shall apply to beneficiaries receiving direct payments under Regulation (EU) No 1307/2013, payments under Articles 46 and 47 of Regulation (EU) No 1308/2013 and the annual premia under points (a) and (b) of Article 21(1), Articles 28 to 31, 33 and 34 of Regulation (EU) No 1305/2013. However, Article 91 shall not apply to beneficiaries participating in the small farmers scheme as referred to in Title V of Regulation (EU) No 1307/2013. The penalty provided for in that Article shall also not apply to the support as referred to in Article 28(9) of Regulation (EU) No 1305/2013.
-
-</details>
-
-<details><summary>Khoản được dẫn chiếu: <b>R640:Art38(1)</b> (cùng văn bản)</summary>
-
-> 1. The ‘reoccurrence’ of a non-compliance means the non-compliance with the same requirement or standard determined more than once within a consecutive period of three calendar years, provided that the beneficiary has been informed of a previous non-compliance and, as the case may be, has had the possibility to take the necessary measures to terminate that previous non-compliance. For the purpose of determining the reoccurrence of a non-compliance, non-compliances determined in accordance with Regulation (EC) No 1122/2009 shall be taken into account and, in particular, GAEC 3, as listed in Annex II to Regulation (EU) No 1306/2013, shall be considered equivalent to SMR 2 of Annex II to Regulation (EC) No 73/2009 in its version in force on 21 December 2013.
-
-</details>
-
-<details><summary>Khoản được dẫn chiếu: <b>R640:Art38(2)</b> (cùng văn bản)</summary>
-
-> 2. The ‘extent’ of a non-compliance shall be determined taking account, in particular, of whether the non-compliance has a far-reaching impact or whether it is limited to the farm itself.
-
-</details>
-
-<details><summary>Khoản được dẫn chiếu: <b>R640:Art38(3)</b> (cùng văn bản)</summary>
-
-> 3. The ‘severity’ of a non-compliance shall depend, in particular, on the importance of the consequences of the non-compliance taking account of the aims of the requirement or standard concerned.
-
-</details>
-
-<details><summary>Khoản được dẫn chiếu: <b>R640:Art38(4)</b> (cùng văn bản)</summary>
-
-> 4. Whether a non-compliance is of ‘permanence’ shall depend, in particular, on the length of time for which the effect lasts or the potential for terminating those effects by reasonable means.
-
-</details>
-
-- Dẫn chiếu ra ngoài bộ 4 văn bản: **1305/2013:Art17(5)** (không kèm nguyên văn — tra EUR-Lex nếu cần)
-
-- Dẫn chiếu ra ngoài bộ 4 văn bản: **1305/2013:Art17(6)** (không kèm nguyên văn — tra EUR-Lex nếu cần)
-
----
-
-### R640:Art39(2) · Calculation and application of administrative penalties in the case of negligence · Delegated Regulation (EU) No 640/2014
-
-> 2. Where a Member State decides not to apply an administrative penalty pursuant to Article 97(3) of Regulation (EU) No 1306/2013 and the beneficiary has not remedied the situation within a deadline set by the competent authority, the administrative penalty shall be applied. The deadline set by the competent authority shall not be later than the end of the year following the one in which the finding was made.
-
-<details><summary>Khoản được dẫn chiếu: <b>R1306:Art97(3)</b> (văn bản khác)</summary>
-
-> 3. Notwithstanding paragraph 1, and subject to the rules to be adopted pursuant to Article 101, Member States may decide not to apply an administrative penalty per beneficiary and per calendar year when the amount of the penalty is EUR 100 or less. Where a Member State decides to make use of the option provided for in the first subparagraph, the competent authority shall, for a sample of beneficiaries, take in the following year the actions necessary to verify that the beneficiary has remedied the findings of non-compliance concerned. The finding and the obligation to take remedial action shall be notified to the beneficiary.
-
-</details>
-
----
-
-### R640:Art39(3) · Calculation and application of administrative penalties in the case of negligence · Delegated Regulation (EU) No 640/2014 · có con số
-
-> 3. Where a Member State makes use of the option provided for in the second subparagraph of Article 99(2) of Regulation (EU) No 1306/2013 and the beneficiary has not remedied the situation within a deadline set by the competent authority, a reduction of at least 1 % as provided for in paragraph 1 of this Article shall be applied retroactively in relation to the year of the initial finding when the early warning system was applied, if the non-compliance is found not to have been remedied during a maximum period of three consecutive calendar years calculated from and including that year. The deadline set by the competent authority shall not be later than the end of the year following the one in which the finding was made. A non-compliance which has been remedied by the beneficiary within the deadline set shall not be considered as a non-compliance for the purpose of establishing reoccurrence in accordance with paragraph 4.
-
-<details><summary>Khoản được dẫn chiếu: <b>R1306:Art99(2)</b> (văn bản khác)</summary>
-
-> 2. In the case of non compliance due to negligence, the percentage of reduction shall not exceed 5 % and, in the case of reoccurrence, shall not exceed 15 %. Member States may set up an early warning system that applies to cases of non-compliance which, given their minor severity, extent and duration, shall not, in duly justified cases, lead to a reduction or exclusion. Where a Member State decides to make use of this option, the competent authority shall send an early warning to the beneficiary, notifying the beneficiary of the finding and the obligation to take remedial action. In case a subsequent check establishes that the non-compliance has not been remedied, the reduction pursuant to the first subparagraph shall be applied retroactively. However, cases of non-compliance which constitute a direct risk to public or animal health shall always lead to a reduction or exclusion. Member States may give priority access to the farm advisory system to the beneficiaries who have received for the first time an early warning.
-
-</details>
-
-<details><summary>Khoản được dẫn chiếu: <b>R640:Art39(1)</b> (cùng văn bản)</summary>
-
-> 1. Where a non-compliance determined results from the negligence of the beneficiary, a reduction shall be applied. That reduction shall, as a general rule, be 3 % of the total amount resulting from the payments and annual premiums indicated in Article 92 of Regulation (EU) No 1306/2013. However, the paying agency may, on the basis of the assessment of the importance of the non-compliance provided by the competent control authority in the evaluation part of the control report taking into account the criteria referred to in Article 38(1) to (4), decide either to reduce that percentage to 1 % or to increase it to 5 % of the total amount referred to in the first subparagraph or, in the cases where provisions relating to the requirement or standard in question leave a margin not to further pursue the non-compliance found or in the cases for which support is granted according to Article 17(5) and (6) of Regulation (EU) No 1305/2013, not to impose any reductions at all.
-
-</details>
-
-<details><summary>Khoản được dẫn chiếu: <b>R640:Art39(4)</b> (cùng văn bản)</summary>
-
-> 4. Without prejudice to cases of intentional non-compliance, the reduction to be applied in respect of the first reoccurrence of the same non-compliance in accordance with paragraph 1 shall be multiplied by the factor three. In case of further reoccurrences, the multiplication factor three shall be applied each time to the result of the reduction fixed in respect of the previous reoccurrence. The maximum reduction shall, however, not exceed 15 % of the total amount referred to in paragraph 1. Once the maximum percentage of 15 % has been reached, the paying agency shall inform the beneficiary concerned that if the same non-compliance is determined again, the beneficiary shall be considered to have acted intentionally within the meaning of Article 40.
-
-</details>
-
----
-
-### R640:Art41 · Cumulation of administrative penalties · Delegated Regulation (EU) No 640/2014
-
-> Where a case of non-compliance within the meaning of point (2)(b) of the second subparagraph of Article 2(1) also constitutes a non-compliance within the meaning of point (2)(a) of the second subparagraph of Article 2(1), the administrative penalties shall be applied in accordance with the rules laid down by the Commission on the basis of Article 77(8)(a) of Regulation (EU) No 1306/2013.
-
-<details><summary>Khoản được dẫn chiếu: <b>R640:Art2(1)</b> (cùng văn bản)</summary>
-
-> 1. For the purposes of the integrated system referred to in Article 67(1) of Regulation (EU) No 1306/2013, the definitions in Article 4(1) of Regulation (EU) No 1307/2013 and in Article 67(4) of Regulation (EU) No 1306/2013 shall apply. The following definitions shall also apply: (1) ‘beneficiary’ means a farmer as defined in Article 4(1)(a) of Regulation (EU) No 1307/2013 and referred to in Article 9 of that Regulation, the beneficiary subject to cross-compliance within the meaning of Article 92 of Regulation (EU) No 1306/2013 and/or the beneficiary receiving rural development support as referred to in Article 2(10) of Regulation (EU) No 1303/2013 of the European Parliament and of the Council (1); (2) ‘non-compliance’ means: (a) for eligibility criteria, commitments or other obligations relating to the conditions for the granting of the aid or support referred to in Article 67(2) of Regulation (EU) No 1306/2013, any non-respect of those eligibility criteria, commitments or other obligations; or (b) for cross-compliance, non-compliance with the statutory management requirements under Union legisla tion, with the standards for good agricultural and environmental condition of land defined by the Member States in accordance with Article 94 of Regulation (EU) No 1306/2013, or with the mainte nance of permanent pasture referred to in Article 93(3) of that Regulation; (3) ‘application for support’ means an application for support or to enter a measure under Regulation (EU) No 1305/2013; (4) ‘payment claim’ means an application by a beneficiary for payment by the national authorities under Regulation (EU) No 1305/2013; (5) ‘other declaration’ means any declaration or document, other than applications for support or payment claims, which has to be submitted or kept by a beneficiary or a third party in order to comply with specific requirements of certain rural development measures; (6) ‘rural development measures in the scope of the integrated system’ means the support measures granted in accordance with Article 21(1)(a) and (b) and Articles 28 to 31, 33, 34 and 40 of Regulation (EU) No 1305/2013 and where applicable Article 35(1)(b) and (c) of Regulation (EU) No 1303/2013, with the exception of measures referred to in Article 28(9) of Regulation (EU) No 1305/2013, and measures under Article 21(1)(a) and (b) of that Regulation as far as the establishment cost is concerned; (7) ‘system for the identification and registration of animals’ means the system for the identification and regis tration of bovine animals established by Regulation (EC) No 1760/2000 of the European Parliament and of the Council (2) and/or the system for the identification and registration of ovine and caprine animals estab lished by Council Regulation (EC) No 21/2004 (3) respectively; (8) ‘ear tag’ means the ear tag to identify bovine animals individually referred to in Article 3(a) and Article 4 of Regulation (EC) No 1760/2000 and/or the ear tag to identify ovine and caprine animals individually referred to in point A.3 of the Annex to Regulation (EC) No 21/2004 respectively; (9) ‘computerised database for animals’ means the computerised database referred to in Article 3(b) and Article 5 of Regulation (EC) No 1760/2000 and/or the central register or computerised database referred to in Article 3(1)(d), Article 7 and Article 8 of Regulation (EC) No 21/2004 respectively; (11) ‘register’ in relation to animals means the register kept by the animal keeper referred to in Article 3(d) and Article 7 of Regulation (EC) No 1760/2000 and/or the register referred to in Article 3(1)(b) and Article 5 of Regulation (EC) No 21/2004 respectively; (12) ‘identification code’ means the identification code referred to in Article 4(1) of Regulation (EC) No 1760/2000 and/or the codes referred to in point A.2 of the Annex to Regulation (EC) No 21/2004 respectively; (13) ‘animal aid scheme’ means a voluntary coupled support measure provided for in Chapter 1 of Title IV of Regulation (EU) No 1307/2013 where the annual payment to be granted within defined quantitative limits is based on a fixed number of animals; (14) ‘animal-related support measures’ means rural development measures or types of operations for which support is based on the number of animals or number of livestock units declared; (15) ‘livestock aid application’ means the applications for the payment of aid where the annual payment to be granted within defined quantitative limits is based on a fixed number of animals under the voluntary coupled support provided for in Chapter 1 of Title IV of Regulation (EU) No 1307/2013; (16) ‘declared animals’ means animals subject to a livestock aid application under the animal aid scheme or subject to a payment claim for an animal-related support measure; (17) ‘potentially eligible animal’ means an animal that could a priori potentially fulfil the eligibility criteria for receiving the aid under the animal aid scheme or support under an animal-related support measure in the claim year in question; (18) ‘animal determined’ means: (a) for an animal aid scheme, an animal for which all conditions laid down in the rules for granting the aid have been met; or (b) for an animal-related support measure, an animal identified by means of administrative or on-the-spot checks; (19) ‘animal keeper’ means any natural or legal person responsible for animals whether on a permanent or on a temporary basis, including during transportation or at a market; (20) ‘area-related aid schemes’ means the area-related direct payments within the meaning of Article 67(4)(b) of Regulation (EC) No 1306/2013, excluding specific measures for agriculture in the outermost regions of the Union as referred to in Chapter IV of Regulation (EU) No 228/2013 of the European Parliament and of the Council (1) and specific measures for agriculture in favour of the smaller Aegean islands as referred to in Chapter IV of Regulation (EU) No 229/2013 of the European Parliament and of the Council (2); (21) ‘area-related support measures’ means rural development measures or type of operations for which support is based on the size of the area declared; (23) ‘area determined’ means: (a) for area-related aid schemes, the area for which all eligibility criteria or other obligations relating to the conditions for the granting of the aid have been met, regardless of the number of the payment entitlements at the beneficiary’s disposal; or (b) for area-related support measures, the area of plots or parcels as identified by means of administrative or on-the-spot checks; (24) ‘Geographical Information System’ (hereinafter referred to as ‘GIS’) means the computerised geographical information system techniques referred to in Article 70 of Regulation (EU) No 1306/2013; (25) ‘reference parcel’ means a geographically delimited area retaining a unique identification as registered in the identification system for agricultural parcels referred to in Article 70 of Regulation (EU) No 1306/2013; (26) ‘geographical material’ means maps or other documents used to communicate the contents of the GIS between the applicants for aid or support and the Member States.
-
-</details>
-
-<details><summary>Khoản được dẫn chiếu: <b>R1306:Art77(8)</b> (văn bản khác)</summary>
-
-> 8. The Commission shall adopt implementing acts, laying down detailed procedural and technical rules for the uniform application of this Article on: (a) rules on the application and calculation of the administrative penalties; (b) the detailed rules for identifying a non-compliance as minor, including the setting of a quantitative threshold expressed as a nominal value or a percentage of the eligible amount of aid or support which shall not be less than 0,5 %. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 116(3).
-
-</details>
-
----
-
-### R640:Art42(2) · Transitional rules as regards cross-compliance · Delegated Regulation (EU) No 640/2014
-
-> 2. For non-compliances with cross-compliance obligations for which administrative penalties were not applied since they were falling under de minimis rule referred to in Article 23(2) of Regulation (EC) No 73/2009 or in Article 51(2) of Regulation (EC) No 1698/2005 respectively, the second subparagraph of Article 97(3) of Regulation (EU) No 1306/2013 shall apply as regards the obligation on the control authority to take actions necessary to verify that the beneficiary has remedied the findings of non-compliance.
-
-- Dẫn chiếu ra ngoài bộ 4 văn bản: **73/2009:Art23(2)** (không kèm nguyên văn — tra EUR-Lex nếu cần)
-
-- Dẫn chiếu ra ngoài bộ 4 văn bản: **1698/2005:Art51(2)** (không kèm nguyên văn — tra EUR-Lex nếu cần)
-
-<details><summary>Khoản được dẫn chiếu: <b>R1306:Art97(3)</b> (văn bản khác)</summary>
-
-> 3. Notwithstanding paragraph 1, and subject to the rules to be adopted pursuant to Article 101, Member States may decide not to apply an administrative penalty per beneficiary and per calendar year when the amount of the penalty is EUR 100 or less. Where a Member State decides to make use of the option provided for in the first subparagraph, the competent authority shall, for a sample of beneficiaries, take in the following year the actions necessary to verify that the beneficiary has remedied the findings of non-compliance concerned. The finding and the obligation to take remedial action shall be notified to the beneficiary.
-
-</details>
-
----
-
-### R809:Art5 · Application of reductions, refusals, withdrawals and penalties · Implementing Regulation (EU) No 809/2014 · có con số
-
-> Where a case of non-compliance which is subject to the application of penalties in accordance with Chapter II of Title IV of Commission Delegated Regulation (EU) No 640/2014 ( 1 ) is also subject to withdrawals or penalties in accordance with Chapters III and IV of Title II, or in accordance with Title III of that Regulation: (a) the reductions, refusals, withdrawals or penalties provided for in Chapters III and IV of Title II or in Title III of Delegated Regulation (EU) No 640/2014shall be applied with regard to the direct payment schemes or rural development measures in the scope of the integrated system; (b) the penalties provided for in Chapter II of Title IV of Delegated Regulation (EU) No 640/2014shall be applied to the total amount of payments to be granted to the beneficiary concerned in accordance with Article 92 of Regulation (EU) No 1306/2013 that are not subject to the reductions, refusals, withdrawals or penalties referred to in point (a). The reductions, refusals, withdrawals and penalties referred to in the first subparagraph shall be applied in accordance with Article 6 of this Regulation without prejudice to additional penalties pursuant to other provisions of Union or national law. ( 1 ) Commission Delegated Regulation (EU) No 640/2014 of 11 March 2014 supplementing Regulation (EU) No 1306/2013 of the European Parliament and of the Council with regard to the integrated administration and control system and conditions for refusal or withdrawal of payments and administrative penalties applicable to direct payments, rural development support and cross compliance (OJ L 181, 20.6.2014, p 48).
-
-<details><summary>Khoản được dẫn chiếu: <b>R1306:Art92</b> (văn bản khác)</summary>
-
-> Article 91 shall apply to beneficiaries receiving direct payments under Regulation (EU) No 1307/2013, payments under Articles 46 and 47 of Regulation (EU) No 1308/2013 and the annual premia under points (a) and (b) of Article 21(1), Articles 28 to 31, 33 and 34 of Regulation (EU) No 1305/2013. However, Article 91 shall not apply to beneficiaries participating in the small farmers scheme as referred to in Title V of Regulation (EU) No 1307/2013. The penalty provided for in that Article shall also not apply to the support as referred to in Article 28(9) of Regulation (EU) No 1305/2013.
-
-</details>
-
-<details><summary>Khoản được dẫn chiếu: <b>R809:Art6</b> (cùng văn bản)</summary>
-
-> 1. The amount of the payment to be granted to a beneficiary under a scheme listed in Annex I to Regulation (EU) No 1307/2013 shall be determined by the Member States on the basis of the conditions established in accordance with that Regulation and with the programmes for the outermost regions of the Union and the smaller Aegean islands established respectively by Regulations (EU) No 228/2013 ( 1 ) and (EU) No 229/2013 of the European Parliament and of the Council ( 2 ) for the direct support scheme in question.
->
-> 2. For each scheme listed in Annex I to Regulation (EU) No 1307/2013 and for each rural development measure in the scope of the integrated system as defined in point (6) of the second subparagraph of Article 2(1) of Delegated Regulation (EU) No 640/2014, the reductions, withdrawals and penalties shall be calculated, if relevant, in the following order: (a) the reductions and penalties provided for in Chapter IV of Title II of Delegated Regulation (EU) No 640/2014, except the penalties referred to in Article 16 of that Regulation, shall be applied to any case of non-compliance; (b) the amount resulting from the application of point (a) shall serve as a basis for the calculation of the refusals provided for in Title III of Delegated Regulation (EU) No 640/2014; (c) the amount resulting from the application of point (b) shall serve as a basis for the calculation of any reductions to be applied in case of late submission in accordance with Articles 13 and 14 of Delegated Regulation (EU) No 640/2014; (d) the amount resulting from the application of point (c) shall serve as a basis for the calculation of any reductions to be applied in cases of non-declaration of agricultural parcels in accordance with Article 16 of Delegated Regulation (EU) No 640/2014; (e) the amount resulting from the application of point (d) shall serve as a basis for the calculation of the withdrawals provided for in Title III of Delegated Regulation (EU) No 640/2014; (f) the amount resulting from the application of point (e) shall serve as a basis for applying: (i) the linear reduction provided for in Article 51(2) of Regulation (EU) No 1307/2013; (ii) the linear reduction provided for in Article 51(3) of Regulation (EU) No 1307/2013; (iii) the linear reduction provided for in Article 65(2)(c) of Regulation (EU) No 1307/2013; (iv) the linear reduction provided for in Article 65(4) of Regulation (EU) No 1307/2013; (v) the linear reduction to be applied in case the payments to be made in accordance with Article 41 of Regulation (EU) No 1307/2013 exceed the national ceiling fixed in accordance with Article 42(2) of that Regulation.
->
-> 3. The amount resulting from the application of point (f) of paragraph 2 shall serve as a basis for: (a) applying the reduction of payments provided for in Article 11 of Regulation (EU) No 1307/2013; (b) applying the linear reduction percentage established in accordance with the second subparagraph of Article 7(1) of Regulation (EU) No 1307/2013; (c) applying the adjustment rate referred to in Article 8 of Regulation (EU) No 1307/2013. ( 1 ) Regulation (EU) No 228/2013 of the European Parliament and of the Council of 13 March 2013 laying down specific measures for agriculture in the outermost regions of the Union and repealing Council Regulation (EC) No 247/2006 (OJ L 78, 20.3.2013, p. 23). ( 2 ) Regulation (EU) No 229/2013 of the European Parliament and of the Council of 13 March 2013 laying down specific measures for agriculture in favour of the smaller Aegean islands and repealing Council Regulation (EC) No 1405/2006 (OJ L 78, 20.3.2013, p. 41).
->
-> 4. The amount of the payment resulting from the application of paragraph 3 shall serve as a basis for the calculation of any reductions to be applied for the non-respect of cross-compliance in accordance with Chapter II of Title IV of Delegated Regulation (EU) No 640/2014.
-
-</details>
-
----
-
-### R809:Art6(1) · Order of reductions, refusals, withdrawals and penalties on each direct payment scheme or rural development measure · Implementing Regulation (EU) No 809/2014
-
-> 1. The amount of the payment to be granted to a beneficiary under a scheme listed in Annex I to Regulation (EU) No 1307/2013 shall be determined by the Member States on the basis of the conditions established in accordance with that Regulation and with the programmes for the outermost regions of the Union and the smaller Aegean islands established respectively by Regulations (EU) No 228/2013 ( 1 ) and (EU) No 229/2013 of the European Parliament and of the Council ( 2 ) for the direct support scheme in question.
-
-<details><summary>Khoản được dẫn chiếu: <b>R1307:AnnexI</b> (văn bản khác)</summary>
-
-> List of support schemes Sector Legal base Notes Basic payment scheme Title III, Chapter 1, Sections 1, 2, 3 and 5 of this Regulation Decoupled payment Single area payment scheme Article 36 of this Regulation Decoupled payment Redistributive payment Title III, Chapter 2 of this Regulation Decoupled payment Payment for agricultural practices beneficial for the climate and the environment Title III, Chapter 3 of this Regulation Decoupled payment Payment for areas with natural constraints Title III, Chapter 4 of this Regulation Decoupled payment Payment for young farmers Title III, Chapter 5 of this Regulation Decoupled payment Voluntary coupled support Title IV, Chapter 1 of this Regulation Crop-specific payment for cotton Title IV, Chapter 2 of this Regulation Area payment Small farmers scheme Title V of this Regulation Decoupled payment Posei Chapter IV of Regulation (EU) No 228/2013 Direct payments under measures established in the programmes Aegean islands Chapter IV of Regulation (EU) No 229/2013 Direct payments under measures established in the programmes
 
 </details>
 

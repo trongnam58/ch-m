@@ -35,14 +35,15 @@ def render_clause(rec: Mapping[str, Any]) -> str:
 
 def make_batches(records: Sequence[Mapping[str, Any]], max_items: int, max_bytes: int) -> List[List[Mapping[str, Any]]]:
     batches: List[List[Mapping[str, Any]]] = [[]]
-    size = 0
+    if max_items < 1 or max_bytes < 1:
+        raise ValueError("max_items và max_bytes phải dương")
     for rec in records:
-        n = len(render_clause(rec).encode("utf-8"))
-        if batches[-1] and (len(batches[-1]) >= max_items or size + n > max_bytes):
+        # len(records) bounds the width of the final total in the rendered header.
+        current = batches[-1]
+        if current and (len(current) >= max_items or
+                        len(render_batch([*current, rec], len(batches), len(records)).encode("utf-8")) > max_bytes):
             batches.append([])
-            size = 0
         batches[-1].append(rec)
-        size += n
     return [b for b in batches if b]
 
 
@@ -57,7 +58,7 @@ def render_batch(batch: Sequence[Mapping[str, Any]], k: int, total: int) -> str:
 
 
 def render_index(batches: Sequence[Sequence[Mapping[str, Any]]]) -> str:
-    rows = [f"| dot_{k:02d}.md | {len(b)} | {sum(len(render_clause(r).encode('utf-8')) for r in b) // 1024} KB | "
+    rows = [f"| dot_{k:02d}.md | {len(b)} | {len(render_batch(b, k, len(batches)).encode('utf-8'))} byte | "
             f"Đợt {'/'.join(sorted({str(r['round']) for r in b}))} | {', '.join(r['node_id'] for r in b)} |"
             for k, b in enumerate(batches, start=1)]
     return ("# Danh sách đợt gán nhãn CAP\n\nGửi cho MỌI AI đúng các file này, cùng `HUONG_DAN_GAN_NHAN_CAP.md`, "
@@ -77,11 +78,15 @@ def main() -> int:
     batches = make_batches(records, args.max_items, args.max_kb * 1024)
     out = Path(args.out_dir)
     out.mkdir(parents=True, exist_ok=True)
-    for old in out.glob("dot_*.md"):
-        old.unlink()  # chia lại → xoá các đợt cũ trong thư mục đợt (chỉ file dot_*.md)
+    written = set()
     for k, b in enumerate(batches, start=1):
-        (out / f"dot_{k:02d}.md").write_text(render_batch(b, k, len(batches)), encoding="utf-8")
-    (out / "DANH_SACH_DOT.md").write_text(render_index(batches), encoding="utf-8")
+        path = out / f"dot_{k:02d}.md"
+        path.write_bytes(render_batch(b, k, len(batches)).encode("utf-8"))
+        written.add(path)
+    (out / "DANH_SACH_DOT.md").write_bytes(render_index(batches).encode("utf-8"))
+    for old in out.glob("dot_*.md"):
+        if old.stem[4:].isdigit() and old not in written:
+            old.unlink()
     sizes: Dict[str, int] = {f"dot_{k:02d}": len(b) for k, b in enumerate(batches, start=1)}
     sys.stdout.write(f"{len(records)} khoản → {len(batches)} đợt trong {out}\n{sizes}\n")
     return 0

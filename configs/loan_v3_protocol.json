@@ -1,0 +1,118 @@
+{
+  "version": "bpic2017-v3.0",
+  "seed": "bpic2017-v3-D4-2026",
+  "v2_sha256": "1a8a36a9d6c53cf40b907e322ae7229154fae7c950b77a27e0725f1701c83856",
+  "dev_sha256": "f867c2b7575bb57ad6a88b4e11cb02df171429f6fa244c35928bb420c03a1a35",
+  "official_sha256": "da4d608c212dba2d3a23b6d52adb5fc7c36f7b4fd37b7f690b6fe17aeec834c9",
+  "official_applications": 512,
+  "unit": "First timestamped complete acceptance in application, unique earlier observed creation with finite non-negative score. Uniform hash order after exclusions. Keep all variants together.",
+  "population": "Dev is the 125 public real dev applications. Heldout excludes both public splits, pilot and independent legal sample.",
+  "visible": [
+    "activity",
+    "time",
+    "lifecycle",
+    "offer_id",
+    "event_id",
+    "score"
+  ],
+  "budget": 3,
+  "specificity_controls": ["G4", "G5", "G6", "G10"],
+  "pairing": "For each specificity control, keep the same competing offer and fields. Perturb either the target or only the competitor. Also pair G1 through G8 with irrelevant noise.",
+  "additional_controls": ["latest","one_returned","exact_name","sql_guard"],
+  "bootstrap": 500,
+  "interval": "paired by source application, 95% percentile. D4 metrics describe designed interventions.",
+  "primary": "B5 vs B3. Report supported status and correct requested evidence separately, condition on no unsafe confirmations. B6 exploratory.",
+  "scenarios": {
+    "G1": "Source prefix",
+    "G2": "Remove accepted owner",
+    "G3": "Also remove returns for original owner",
+    "G4": "Cross-assign creation offer while keeping creation identifier",
+    "G5": "Mask creation time",
+    "G6": "Opposite score for same creation",
+    "G7": "Unlinked acceptance plus another plausible return",
+    "G8": "Prefix ends immediately before acceptance",
+    "G9": "Paired irrelevant annotation for each G1-G8",
+    "G10": "Dev removes score and adds another creation. Reserved combination removes time and score, plus a distractor."
+  },
+  "statuses": [
+    "POSITIVE",
+    "ZERO",
+    "CONFLICT",
+    "INSUFFICIENT",
+    "NOT_ACTIVATED"
+  ],
+  "requirements": {
+    "identity": [
+      [
+        "acceptance_record"
+      ],
+      [
+        "signed_offer",
+        "transaction_bridge"
+      ]
+    ],
+    "conflicting_owner": [
+      [
+        "reconciled_ownership"
+      ]
+    ],
+    "time": [
+      [
+        "dated_creation"
+      ],
+      [
+        "source_timestamp",
+        "event_binding"
+      ]
+    ],
+    "score": [
+      [
+        "original_score"
+      ]
+    ],
+    "conflicting_score": [
+      [
+        "reconciled_score"
+      ]
+    ],
+    "creation": [
+      [
+        "original_creation"
+      ]
+    ],
+    "lifecycle": [
+      [
+        "source_lifecycle"
+      ]
+    ],
+    "trigger": [
+      [
+        "dated_acceptance"
+      ]
+    ]
+  },
+  "costs": {
+    "acceptance_record": 1,
+    "signed_offer": 1,
+    "transaction_bridge": 1,
+    "reconciled_ownership": 2,
+    "dated_creation": 1,
+    "source_timestamp": 1,
+    "event_binding": 1,
+    "original_score": 1,
+    "reconciled_score": 2,
+    "original_creation": 1,
+    "source_lifecycle": 1,
+    "dated_acceptance": 1
+  },
+  "cost_unit": "Illustrative lookup units only. No measured time or legal sufficiency implied.",
+  "neural_query": "Returned signed offer and evidence of customer acceptance",
+  "methods": {
+    "B1": "application time match",
+    "B2": "SQL exact",
+    "B3": "KG exact",
+    "B4": "MiniLM top 3 intersect B3",
+    "B5": "graph with symbolic alternatives and evidence requests",
+    "B6": "same proof as B5 with MiniLM ranking only on unresolved links"
+  }
+}

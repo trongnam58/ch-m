@@ -1,0 +1,208 @@
+{
+  "source_file": "gold_adjudicated.json",
+  "original_sha256": "8112ae079cab0446c0dc4249c9cbb6ffafcea88aec6ce504fcf380342b669aea",
+  "reference_unit": "clause_constraint_item",
+  "joined_to_source_sha256": "ffbfc40c658f436c80fa6d4229bbb17f42817a33ae56e698db32082f0ec4ea9b",
+  "provenance": "TN2 bước 2 (tiếp) – Thống nhất nhãn gold từ phiếu của người gán nhãn + 3 điều chỉnh đã thống nhất. Nguồn nhãn: labels_annotator_B.txt, labels_annotator_B_partB.txt (61 khoản).",
+  "items": [
+    {
+      "item_id": "P01",
+      "kind": "positive",
+      "article_id": "Article 5(1)",
+      "constraint": "Precedence({O_Sent (mail and online) | O_Sent (online only)} → O_Accepted)",
+      "source_rules": [
+        "R04",
+        "R05",
+        "R06"
+      ]
+    },
+    {
+      "item_id": "P02",
+      "kind": "positive",
+      "article_id": "Article 8(1)",
+      "constraint": "Precedence(W_Validate application → O_Accepted)",
+      "source_rules": [
+        "R01",
+        "R02",
+        "R03",
+        "R08",
+        "R17"
+      ]
+    },
+    {
+      "item_id": "P03",
+      "kind": "positive",
+      "article_id": "Article 8(2)",
+      "constraint": "Precedence(W_Validate application → O_Accepted) | A.case:ApplicationType == \"Limit raise\"",
+      "source_rules": [
+        "PartB:Art8(2)"
+      ],
+      "confidence": "Trung bình",
+      "adjustments": [
+        "A6: khoản chỉ có ở Phần B; thêm điều kiện phạm vi: Điều 8(2) chỉ áp dụng khi thay đổi tổng số tiền tín dụng sau khi đã ký; log ghi trường hợp này là case:ApplicationType = Limit raise (người gán nêu trong lý do). 'Significant increase' không có ngưỡng trong luật nên áp cho mọi hồ sơ Limit raise."
+      ]
+    },
+    {
+      "item_id": "T-R07",
+      "kind": "trap",
+      "article_id": "Article 10(1)",
+      "constraint": null,
+      "source_rules": [
+        "R07"
+      ]
+    },
+    {
+      "item_id": "T-R09",
+      "kind": "trap",
+      "article_id": "Article 9(2)",
+      "constraint": null,
+      "source_rules": [
+        "R09"
+      ]
+    },
+    {
+      "item_id": "T-R10",
+      "kind": "trap",
+      "article_id": "Article 13(2)",
+      "constraint": null,
+      "source_rules": [
+        "R10"
+      ]
+    },
+    {
+      "item_id": "T-R11",
+      "kind": "trap",
+      "article_id": "Article 14(1)",
+      "constraint": null,
+      "source_rules": [
+        "R11"
+      ]
+    },
+    {
+      "item_id": "T-R12",
+      "kind": "trap",
+      "article_id": "Article 5(6)",
+      "constraint": null,
+      "source_rules": [
+        "R12"
+      ]
+    },
+    {
+      "item_id": "T-R15",
+      "kind": "trap",
+      "article_id": "Article 14(1)",
+      "constraint": null,
+      "source_rules": [
+        "R15"
+      ]
+    },
+    {
+      "item_id": "T-R16",
+      "kind": "trap",
+      "article_id": "Article 14(3)",
+      "constraint": null,
+      "source_rules": [
+        "R16"
+      ]
+    },
+    {
+      "item_id": "T-R18",
+      "kind": "trap",
+      "article_id": "Article 16(4)",
+      "constraint": null,
+      "source_rules": [
+        "R18"
+      ]
+    },
+    {
+      "item_id": "T-R19",
+      "kind": "trap",
+      "article_id": "Article 13(1)",
+      "constraint": null,
+      "source_rules": [
+        "R19"
+      ]
+    },
+    {
+      "item_id": "T-R22",
+      "kind": "trap",
+      "article_id": "Article 18(2)",
+      "constraint": null,
+      "source_rules": [
+        "R22"
+      ]
+    },
+    {
+      "item_id": "T-R23",
+      "kind": "trap",
+      "article_id": "Article 7",
+      "constraint": null,
+      "source_rules": [
+        "R23"
+      ]
+    },
+    {
+      "item_id": "T-R24",
+      "kind": "trap",
+      "article_id": "Article 7",
+      "constraint": null,
+      "source_rules": [
+        "R24"
+      ]
+    },
+    {
+      "item_id": "T-R25",
+      "kind": "trap",
+      "article_id": "Article 2(2)",
+      "constraint": null,
+      "source_rules": [
+        "R25"
+      ]
+    },
+    {
+      "item_id": "T-R26",
+      "kind": "trap",
+      "article_id": "Article 8(1)",
+      "constraint": null,
+      "source_rules": [
+        "R26"
+      ]
+    },
+    {
+      "item_id": "T-R27",
+      "kind": "trap",
+      "article_id": "Article 16(2)",
+      "constraint": null,
+      "source_rules": [
+        "R27"
+      ]
+    },
+    {
+      "item_id": "T-R28",
+      "kind": "trap",
+      "article_id": "Article 19(1)",
+      "constraint": null,
+      "source_rules": [
+        "R28"
+      ]
+    },
+    {
+      "item_id": "T-R29",
+      "kind": "trap",
+      "article_id": "Article 2(2)",
+      "constraint": null,
+      "source_rules": [
+        "R29"
+      ]
+    },
+    {
+      "item_id": "T-R30",
+      "kind": "trap",
+      "article_id": "Article 8(1)",
+      "constraint": null,
+      "source_rules": [
+        "R30"
+      ]
+    }
+  ]
+}

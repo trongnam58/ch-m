@@ -287,3 +287,16 @@ cấu hình nhận các tín hiệu cố định (chốt ở đây, không chọ
   Mức nghi ngờ = số tín hiệu (0–5); REVIEW = mức ≥ 1. Báo cáo bảng *giữ lại — rủi ro* (selective prediction): với
   mỗi ngưỡng k = 1..5 (giữ luật có mức < k), số luật giữ lại và, theo gold, số luật sai trên bẫy / đúng (EQ) trên
   positive trong số đó. Không chọn một ngưỡng "tốt nhất" để báo cáo như kết quả chính.
+
+## 2026-12-04 · Tiêu chí cho lần đánh giá tập Đức tiếp theo
+
+Ghi sau khi xem CAP và trước khi chấm tập Đức trong lượt nghiên cứu này. Các phân tích CAP về ngày 15/5, cặp luật và thứ tự sự kiện là thăm dò. Giữ phiên bản gold CAP đã duyệt để đối chiếu các lần chạy.
+
+Phiếu đầu vào có 255 khoản trong `data/review/de_item_candidates.json`, SHA-256 `98837f64bc82ad01ce364f18a364947af5f8cecfa51cd008d136e42ec5c02df4`. Khi ghi các tiêu chí dưới đây, dự án mới có phiếu ứng viên.
+
+- Đơn vị đánh giá chính là khoản luật. Khóa gold Đức độc lập với dự đoán, ghi người duyệt, phạm vi năm, câu luật và căn cứ cho từng sự kiện đại diện. Công bố số positive, bẫy, không chắc và số khoản thiếu. Khoản không chắc nằm ngoài mẫu số chấm chính.
+- Giữ TN5–TN8 và B4/B6 như đã đăng ký. Báo riêng số đúng EQ trên positive, số RULE sai trên bẫy, FAILED, độ chính xác cân bằng và khoảng Wilson. Giữ baseline luôn BASELESS. Với TN7, mẫu số là hồ sơ thuộc năm áp dụng. Dùng số đếm nguyên để chọn gold trước khi làm tròn.
+- Dùng ngữ nghĩa lịch CAP cho chấm thời hạn. Một tuần bằng bảy ngày lịch. Giờ và ngày lịch là hai loại khác nhau. Với Not Co-Existence, đảo bên khi có điều kiện mức sự kiện có thể đổi nghĩa.
+- Độ nhạy thời hạn và proxy được báo bằng số hồ sơ đổi nhãn theo từng năm, số hồ sơ có sự kiện quan sát được và nguồn của mỗi giả định. Cặp luật phản ví dụ dùng nhãn kỳ vọng xác định trước khi chạy engine. Với thứ tự đồng thời, báo ba nhóm theo mọi hoán vị trong từng timestamp. Ghi riêng luật giả lập để thăm dò và luật do hệ thống sinh.
+
+Ghi nhận sau khi khóa tiêu chí cùng ngày. Chủ dự án cung cấp nhãn Claude và xác nhận đã duyệt. Tệp nguồn và gold đã duyệt được ghi trong hướng dẫn tập Đức. Sáu cảnh báo của công cụ được giữ trong bảng duyệt. Baseline và phán quyết của gold được chạy riêng khỏi so sánh mô hình.
