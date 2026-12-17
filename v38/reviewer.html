@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đối chiếu hồ sơ · BPIC 2017</title>
+<style>
+body{max-width:940px;margin:2em auto;padding:0 16px;font:17px/1.55 system-ui;color:#142733}
+button,input,select{padding:.6em;font:inherit;border:1px solid #abc;border-radius:6px}
+button{background:#08534b;color:white;cursor:pointer}aside{padding:1em;background:#e3f3f7}summary{cursor:pointer}
+details{padding:7px;border-bottom:1px solid #ddd;font-variant-numeric:tabular-nums}
+fieldset{margin:1em 0;border:1px solid #abc}label{display:block;margin:.6em 0} #clock{position:sticky;top:0;background:white;font-weight:bold}
+</style>
+<h1>Đối chiếu hồ sơ</h1>
+<p>Chỉ đánh giá quy tắc trên log được cung cấp. Chọn đạt nếu mọi sự kiện kích hoạt có bằng chứng cùng offer. Chọn không đạt khi có phản ví dụ trên log đã cho. Chọn chưa xác định nếu thiếu dữ kiện để đánh giá. Kết quả không xác nhận tuân thủ pháp luật. Gợi ý tự động có thể sai.</p>
+<p>Thời gian tính từ sự kiện đầu tiên, đơn vị giây. Mở từng dòng để xem mã sự kiện, offer và kỳ hạn. Khi tạo offer, mã sự kiện cũng là mã offer. Chỉ dùng sự kiện hoàn tất. Tối đa 5 phút mỗi câu. Giữ trang mở cho đến khi tải tệp trả lời.</p>
+<div id="clock"></div><main></main>
+<script type="application/json" id="packet">__PACKET__</script>
+<script>
+"use strict";
+const packet=JSON.parse(document.querySelector("#packet").textContent);
+const out={token:packet.token,answers:[]}, body=document.querySelector("main"), clock=document.querySelector("#clock");
+function add(tag,text,parent=body){const node=document.createElement(tag);node.textContent=text;parent.append(node);return node}
+function next(){
+ body.replaceChildren();clock.textContent="";
+ const i=out.answers.length,q=packet.tasks[i];
+ if(!q){const a=add("a","Tải tệp trả lời");a.download=packet.id+".json";
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(out)],{type:"application/json"}));return}
+ add("button","Bắt đầu câu "+(i+1)+" / "+packet.tasks.length).onclick=()=>{
+ body.replaceChildren();let opened=0;
+ add("h2",q.question); if(q.aid)add("aside",q.aid);
+ for(const r of q.log){const d=add("details","");add("summary",r.row+" · "+r.seconds+" s · "+r.act+" · "+r.life,d);
+ add("div","Event "+r.event+" | Offer "+(r.owner||"—")+" | NumberOfTerms "+(r.terms??"—"),d);
+ d.ontoggle=()=>{if(d.open)opened++}}
+ const form=add("form","");
+ const status=add("select","",add("label","Đánh giá ",form));
+ for(const [value,name] of [["","Chọn"],["SATISFIED","Đạt"],["VIOLATION","Không đạt"],["UNKNOWN","Chưa xác định"]])status.add(new Option(name,value));
+ status.required=true;
+ const refs=add("input","",add("label","Dòng bằng chứng, cách nhau bằng dấu phẩy ",form));
+ const confidence=add("select","",add("label","Độ tin cậy (1 thấp đến 5 cao) ",form));
+ for(const n of ["",1,2,3,4,5])confidence.add(new Option(n||"Chọn",n));confidence.required=true;
+ add("button","Ghi nhận",form);
+ const start=performance.now(),limit=packet.seconds*1000;
+ const timer=setInterval(()=>{const left=limit-(performance.now()-start);
+ clock.textContent="Còn "+Math.max(0,Math.ceil(left/1000))+" giây";if(left<=0)finish(true)},200);
+ function finish(timeout){
+ const rows=timeout||!refs.value.trim()?[]:refs.value.split(",").map(Number);
+ if(!timeout&&(rows.some(x=>!Number.isInteger(x)||x<1||x>q.log.length)||(!rows.length&&status.value!=="UNKNOWN"))){alert("Kiểm tra lại số dòng bằng chứng");return}
+ clearInterval(timer);
+ out.answers.push({task:q.task,status:timeout?"TIMEOUT":status.value,rows:[...new Set(rows)],confidence:timeout?0:Number(confidence.value),opened,ms:timeout?limit:Math.max(1,Math.round(performance.now()-start))});
+ next()}
+ form.onsubmit=e=>{e.preventDefault();finish(performance.now()-start>=limit)}
+ }}
+next()
+</script></html>
