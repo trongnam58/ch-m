@@ -1,5 +1,3 @@
 # Phiên bản GHIM đúng như venv đã sinh mọi kết quả (Python 3.11.9) — ghi ngày 2026-11-20.
 # Cài:  pip install -r requirements.txt        (công cụ phát triển: requirements-dev.txt)
 -r requirements-loan.txt
-rank-bm25==0.2.2         # cấu hình R (B4)
-neo4j==6.4.1             # nạp KG / M8

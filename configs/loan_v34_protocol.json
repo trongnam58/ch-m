@@ -1,0 +1,66 @@
+{
+  "version": "bpic2017-v3.4",
+  "dev_reference": "e51f0199fcccaa045b31cc4936d7727f07e7d45809b9605dd5efd71d7b2e1ab1",
+  "unit": "application",
+  "ranking_k": 3,
+  "read_budget": 2,
+  "synthetic_budgets": [
+    2,
+    3,
+    4
+  ],
+  "study": {
+    "baseline": "raw",
+    "unit": "First unambiguous acceptance, exclude simultaneous distinct earliest anchors",
+    "primary": "correctly resolved applications per allocated hour",
+    "safety": [
+      "unsafe_per_assigned",
+      "unsafe_per_claiming_application",
+      "initially_correct_retained",
+      "initially_wrong_corrected"
+    ],
+    "claim_policy": "Report both denominators. No safety or efficacy claim from zero claims or without a prespecified study threshold.",
+    "stages": [
+      "initial_blind",
+      "second_look"
+    ],
+    "uncertain": "Unknown lifecycle cannot establish a conflict. Require complete proof on the cited rows and check counterevidence on the entire prefix.",
+    "reliance": "Report both intention-to-treat and answered-only rates. Missing opportunities yield null."
+  },
+  "technical_scope": "Local evidence by default. In mandatory cross-check mode require receipt and matching transaction bridge and signed offer. No legal verdict.",
+  "synthetic_scope": "Finite equally weighted simulated worlds only. Maximize certificates first, then minimize reads, including unsuccessful ones. Never pool with natural data.",
+  "provenance": "Source and version scope event IDs. Offer IDs identify one offer per application. Distinct assessments without precedence require referral.",
+  "minimax": {
+    "budget": 3,
+    "independent": [
+      1,
+      1,
+      1
+    ],
+    "symmetric": [
+      1,
+      3,
+      0
+    ],
+    "default": "adaptive",
+    "objective": "Worst expected shortfall in certificates per case. Synthetic alternative sources only."
+  },
+  "baseline_v33": "452f44c56b8c2310697440ba22bbe69d6f82a74a798292679d409391279b55d4",
+  "ranking_study": {
+    "primary": "B6 vs B5, unique top-1 on natural masked multi-offer cases",
+    "comparators": [
+      "B5",
+      "last_return",
+      "latest",
+      "B1"
+    ],
+    "ablations": [
+      "natural",
+      "no_return",
+      "no_offer_links"
+    ],
+    "tie": "No top-1 credit for ties. Time-only methods abstain on indistinguishable leaders.",
+    "unit": "application",
+    "inference": "Exact two-sided paired sign test on discordances for the primary comparison only. All ablations are descriptive."
+  }
+}

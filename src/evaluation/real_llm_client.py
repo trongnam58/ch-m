@@ -310,17 +310,5 @@ class RealLLMClient:
         return content
 
     def chat(self, prompt_or_messages: Any, temperature: float = 0.0) -> str:
-        """
-        Phương thức phục vụ Bước 4.3 (diễn đạt Báo cáo Giải trình từ Justification Tree).
-        """
-        from src.evaluation.grounded_auditor import DeterministicAuditNarratorClient  # mã BPIC2017: nạp khi cần
-
-        return DeterministicAuditNarratorClient().chat(prompt_or_messages, temperature=temperature)
-
-
-def __getattr__(name):
-    # Historical CAP imports resolve only when the archived generator is requested.
-    if name in {"run_single_rule_with_real_llm", "constraint_key", "is_baseless_message", "ALLOWED_DECLARE_TEMPLATES"}:
-        from src.evaluation import legacy_rule_generation
-        return getattr(legacy_rule_generation, name)
-    raise AttributeError(name)
+        """Keep obsolete narrative requests offline after retiring the MDE narrator."""
+        raise NotImplementedError("Use the evidence report for loan reviews. Only chat_json supports rule generation.")

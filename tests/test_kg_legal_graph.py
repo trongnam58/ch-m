@@ -143,15 +143,25 @@ class TestBuildLegalGraph(unittest.TestCase):
         self.assertEqual(len(restored.edges), len(self.graph.edges))
 
 
-from src.datasets import skip_unless_bpic2017  # noqa: E402  (bộ BPIC2017 đang tạm vô hiệu)
-
-
-@skip_unless_bpic2017
-@unittest.skipUnless(CHUNKS_PATH.exists(), "cần data/processed/directive_chunks.json")
 class TestRealDirective(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        from tempfile import TemporaryDirectory
+        from src.preprocessing.parse_directive import parse_eu_directive
+
+        if CHUNKS_PATH.exists():
+            cls.chunks = json.loads(CHUNKS_PATH.read_text(encoding="utf-8"))
+            return
+        pdf = PROJECT_ROOT / "datasets/directive_2008_48_EC.pdf"
+        if not pdf.exists():
+            pdf = Path.home() / "nsai_archive_bpic2017/datasets/directive_2008_48_EC.pdf"
+        if not pdf.exists():
+            raise unittest.SkipTest("Directive PDF and chunks are unavailable")
+        with TemporaryDirectory() as tmp:
+            cls.chunks = parse_eu_directive(pdf, Path(tmp) / "chunks.json", require_full=True)
+
     def setUp(self) -> None:
-        with open(CHUNKS_PATH, encoding="utf-8") as f:
-            self.graph = build_legal_graph(json.load(f))
+        self.graph = build_legal_graph(self.chunks)
 
     def test_real_graph_is_valid(self) -> None:
         self.assertEqual(self.graph.validate(), [])

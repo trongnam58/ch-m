@@ -1,0 +1,23 @@
+{
+  "sources_lf": {
+    "configs/loan_v34_protocol.json": "23cb1b66f300b92a08728a7f5eb8c20bc02a741c3c5049aaf15af3f4d1bdffcb",
+    "qa/dev_loan_v34.py": "d204bf1247130dd5e35c0d18fbbb79849f460c565182c39d0a7944e00b08fe40",
+    "qa/package_loan_v34.py": "86e16cd251e6491285d060892c7f301a3e7474fe91660bc00d2b7722266486c6",
+    "requirements-v33.txt": "e08ffca87bca386af41d54a4c20dc0ea329dbd911287aeac2559a2b4de2206b6",
+    "scripts/run_loan_v34.py": "d60651d3e0b446a7cfe6a8aa0044e33e4b146a9f7dc1da3cff9a93eddd3e529f",
+    "src/loan_v34/__init__.py": "204beb09ca8a0769b624c0fb0dcfc583e6140d27f16168904fc316cd68b69391",
+    "src/loan_v34/acquisition.py": "4c0f047aa9ac936759700b4455a21c9d62057081f39e4f73f8d5dc0effc014b9",
+    "src/loan_v34/benchmark.py": "ae09ba9f146facc98a63c840630f411f4470a40a7a9b83fe0812d01d2c81d985",
+    "src/loan_v34/dataset.py": "8bc7bc9d6be5edf33bcf0d7934fdab20861d03165ca5af7194ca07aa9815b466",
+    "src/loan_v34/evidence.py": "2161e209d5849e08208c3aadbf0fd17a661fd6815fa4bad2c3a19ab1d400b831",
+    "src/loan_v34/human.py": "551d723be27c55778e0ef9e3a853a6718dbbf1119eae3ef2c214d25ebb263f1a",
+    "src/loan_v34/limits.py": "3364af1b5ba5abd1c2de8bb4a065716f5c4277deaf25ccb9d0d0740d4447a026",
+    "src/loan_v34/provenance.py": "b221ef9f908484e59e8bddd069864e0b74c949806ea9e3d76854db2dde0cb21b",
+    "src/loan_v34/release.py": "6cbddaa75961b24c46596ca496b7ffffa6a55dc805dd7d29362b98c17a2c7bcf",
+    "src/loan_v34/study.py": "4289079a31e568a13de2f5307cfc0840443cec0205ee72b97ed9bcd0c9a0ba34",
+    "src/loan_v34/workflow.py": "a05e5f4c932c1d0afd45fc35b33a2f600abdff60ea307715d883cbf8ac2ee86c",
+    "tests/test_v34_regression.py": "014f108c35598b1b418a8fda900785c22670a13da36bf581305a4a5ebab743a2"
+  },
+  "v33": "452f44c56b8c2310697440ba22bbe69d6f82a74a798292679d409391279b55d4",
+  "version": "bpic2017-v3.4"
+}

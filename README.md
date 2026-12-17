@@ -6,7 +6,7 @@ KG pháp lý giữ các điều khoản và dẫn chiếu. Ba chế độ gồm 
 
 ## Chạy hệ thống
 
-**Bản hiện tại là [BPIC2017 v3](docs/BPIC2017_WORKFLOW_V3.md)**. Dùng `python scripts/run_loan_v3.py preflight` để kiểm tra bản khóa và tái lập dev. V3 bổ sung D4, sáu phương pháp so sánh, các yêu cầu chứng cứ thay thế, [hàng đợi duyệt](docs/BPIC2017_V3_QUEUE.md) và [thử nghiệm người dùng](docs/BPIC2017_V3_HUMAN.md). Mở `results/loan/workflow_v3/queue_dev/index.html` để xem ví dụ cục bộ. Lệnh `workflow` chạy quy tắc chuyên gia, dựng đồ thị và xuất hàng đợi, không gọi LLM. Điểm D4 chỉ đo tác vụ kỹ thuật liên kết offer và nhận diện tình trạng bằng chứng.
+**[BPIC2017 v3.5](docs/BPIC2017_WORKFLOW_V35.md)** là luồng hiện tại. Chạy `python scripts/run_loan_v35.py preflight` để kiểm tra khóa và tái lập dev. Lệnh `workflow` dùng KG và quy tắc chuyên gia, không gọi LLM. B6 chỉ xếp hạng ứng viên. Báo cáo `neural_study` so sánh B6 với B5 và các đối chứng trên các hồ sơ có ít nhất hai offer phân biệt được tạo trước mốc chấp nhận. Nghiên cứu hai lượt khóa câu trả lời trước khi hiện hỗ trợ và dùng `human-finalize` để xử lý căn cứ bổ sung ở cả hai lượt. Dấu điểm không tự xác lập vi phạm. Các bản đối chứng [v3.4](docs/BPIC2017_WORKFLOW_V34.md), [v3.3](docs/BPIC2017_WORKFLOW_V33.md), [v3.2](docs/BPIC2017_WORKFLOW_V32.md), [v3.1](docs/BPIC2017_WORKFLOW_V31.md) và [v3.0](docs/BPIC2017_WORKFLOW_V3.md) chạy độc lập.
 
 ## Đối chứng v2 và các lệnh dùng chung
 
@@ -55,4 +55,4 @@ Thư mục của lần chạy chứa đồ thị bằng chứng, quy tắc, kế
 | Danh mục nguồn và các thành phần chờ thẩm định | `data/processed/loan_inventory_2008_48.json` |
 | Kiểm thử hồ sơ tổng hợp | `tests/test_loan_compliance.py` |
 
-Nhánh nghiên cứu CAP/BPIC2018 có điểm vào riêng tại `scripts/run_cap_pipeline.py`. Pilot SEC Form 4 được lưu trong `archive/sec/`. [Tài liệu lưu trữ CAP và tập Đức](docs/BPIC2018_CAP.md)
+[Thiết kế sau phản biện](docs/BPIC2017_V31_DESIGN_REVIEW.md) · [Kiểm thử mốc v3.0](docs/BPIC2017_V3_POSTLOCK_QA.md)

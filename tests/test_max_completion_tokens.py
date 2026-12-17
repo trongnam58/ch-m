@@ -60,12 +60,11 @@ class TestMaxCompletionTokens(unittest.TestCase):
         with self.assertRaises(ValueError):
             _client(0)
 
-    def test_cli_flag_reaches_meta(self) -> None:
-        import scripts.run_cap_generation as gen
-        with mock.patch.object(sys, "argv", ["x", "--config", "Y", "--provider", "cerebras", "--max-tokens", "8000"]):
-            args = gen._parse_args()
-        self.assertEqual(args.max_tokens, 8000)
-        self.assertIn('"max_completion_tokens": args.max_tokens', Path(gen.__file__).read_text(encoding="utf-8"))
+    def test_explicit_limit_reaches_each_distinct_request(self) -> None:
+        client = _client(8000)
+        client.chat_json(MSGS)
+        client.chat_json([{"role": "user", "content": "Check another loan"}])
+        self.assertEqual([c["max_completion_tokens"] for c in client.calls], [8000, 8000])
 
 
 if __name__ == "__main__":

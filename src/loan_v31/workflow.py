@@ -1,0 +1,253 @@
+"""Render a 3.1 review from a verified v2 experiment. Keep legal units untouched."""
+
+import json
+from collections import Counter
+
+from scripts.run_loan_compliance import main as pipeline
+from src.loan_v3 import adjudication, queue
+from src.loan_v3.common import (
+    digest,
+    dump,
+    encode,
+    fresh,
+    lines,
+    seal,
+    verify,
+    write_rows,
+)
+from src.loan_v3.queue import (
+    ACTIONS,
+    INLINE_LIMIT,
+    OBS,
+    PAGE,
+    REQUEST_LABELS,
+    SIGNAL_LABELS,
+    iter_cases,
+    sha,
+    verified_inputs,
+)
+from src.loan_v3.reasoning import clean
+
+from . import VERSION
+from .evidence import assess
+
+
+def output(run, folder, inputs, meta):
+    import hashlib
+
+    counts = Counter()
+    states = Counter()
+    by_action = Counter()
+    grouped = Counter()
+    signals = Counter()
+    mappings = {}
+    single_roles = set()
+    refs = 0
+    unique_refs = 0
+    index = []
+    queue = folder / "queue.jsonl"
+    with queue.open("xb") as stream:
+        for case in iter_cases(run, meta):
+            case["assistance"] = assess(case["events"])
+            counts["applications"] += 1
+            counts["events"] += len(case["events"])
+            counts["offers"] += sum(o["offer_id"] is not None for o in case["offers"])
+            for offer in case["offers"]:
+                states.update(c["status"] for c in offer["components"])
+            signals.update(a["status"] for a in case["assistance"])
+            linked = set()
+            for task in case["tasks"]:
+                req = task["request"]
+                action = req["action"]
+                n = len(task["targets"])
+                by_action[action] += n
+                grouped[action] += 1
+                if action == "verify_activity_mapping":
+                    token = task["mapping_key"]
+                    entry = mappings.setdefault(
+                        token,
+                        {
+                            "mapping_key": token,
+                            "context": task["mapping_context"],
+                            "applications": 0,
+                            "mentions": 0,
+                        },
+                    )
+                    entry["applications"] += 1
+                    entry["mentions"] += n
+                    single_roles.add(req["role"])
+                if action == "link_events_to_offer":
+                    refs += n * len(req["event_nodes"])
+                    linked.update(req["event_nodes"])
+            unique_refs += len(linked)
+            data = (encode(case) + "\n").encode("utf8")
+            index.append(
+                [
+                    case["case_id"],
+                    stream.tell(),
+                    len(data),
+                    hashlib.sha256(data).hexdigest(),
+                ]
+            )
+            stream.write(data)
+    if dict(states) != meta["counts"]:
+        raise ValueError("Input and queue status counts differ")
+    summary = {
+        **counts,
+        "components": states.total(),
+        "by_status": dict(states),
+        "signals": dict(signals),
+        "original_tasks": by_action.total(),
+        "grouped_tasks": grouped.total(),
+        "original_by_action": dict(by_action),
+        "groups_by_action": dict(grouped),
+        "mapping_roles": len(single_roles),
+        "mapping_contexts": len(mappings),
+        "link_event_mentions": refs,
+        "distinct_case_events_for_linkage": unique_refs,
+        "legal_decisions_added": 0,
+    }
+    dump(folder / "summary.json", summary)
+    with (folder / "mapping_review.jsonl").open("xb") as stream:
+        for token in sorted(mappings):
+            stream.write((encode(mappings[token]) + "\n").encode("utf8"))
+    inline = (
+        [json.loads(line) for line in queue.read_bytes().splitlines()]
+        if queue.stat().st_size <= INLINE_LIMIT
+        else None
+    )
+    payload = encode(
+        {
+            "summary": summary,
+            "index": index,
+            "inline": inline,
+            "actions": ACTIONS,
+            "obs": OBS,
+            "statuses": SIGNAL_LABELS,
+            "requests": REQUEST_LABELS,
+        }
+    ).replace("<", r"\u003c")
+    (folder / "index.html").write_text(
+        PAGE.replace("__DATA__", payload), encoding="utf8"
+    )
+    if any(sha(run / name) != value for name, value in inputs.items()):
+        raise ValueError("Input changed during queue generation")
+    seal(folder, "queue", inputs=inputs, version=VERSION)
+    return summary
+
+
+def check_queue(path):
+    if (
+        path.name != "queue.jsonl"
+        or verify(path.parent, "queue", queue.OUTPUTS).get("version") != VERSION
+    ):
+        raise ValueError("Use a sealed 3.1 queue")
+
+
+def workflow(args):
+    with fresh(args.out) as dest:
+        source = dest / "expert_run"
+        pipeline(
+            [
+                "experiment",
+                "--modes",
+                "expert",
+                "--events",
+                str(args.events),
+                "--out",
+                str(source),
+            ]
+        )
+        inputs, meta = verified_inputs(source)
+        folder = dest / "review"
+        folder.mkdir()
+        print(encode(output(source, folder, inputs, meta)))
+
+
+def build_queue(args):
+    inputs, meta = verified_inputs(args.run)
+    if (
+        args.experiment_sha256
+        and inputs["experiment.json"] != args.experiment_sha256.lower()
+    ):
+        raise ValueError("Unexpected v2 experiment fingerprint")
+    with fresh(args.out) as folder:
+        print(encode(output(args.run, folder, inputs, meta)))
+
+
+def resolution(case, forms, root):
+    before = {p["trigger"]: p for p in assess(case["events"])}
+    for form in forms:
+        for field in (
+            "reviewer",
+            "basis",
+            "transaction_id",
+            "event_id",
+            "offer_id",
+            "case_id",
+        ):
+            if not clean(form.get(field)):
+                raise ValueError(f"Missing attestation field {field}")
+        proof = before.get(form["event_node"])
+        if (
+            not proof
+            or "identity" not in proof["gaps"]
+            or form["offer_id"] not in proof["candidates"]
+        ):
+            raise ValueError("Unconfirmed candidate required")
+    # Keep the pinned document hashes, chronology, scope and per-transaction checks.
+    changes = adjudication.resolution(case, forms, root)
+    for item in changes:
+        link = item["review"]
+        node = link["event_node"]
+        item["before"] = before[node]
+        updated = [
+            dict(e, offer_id=link["offer_id"]) if e["event_node"] == node else e
+            for e in case["events"]
+        ]
+        item["after"] = next(p for p in assess(updated) if p["trigger"] == node)
+    return changes
+
+
+def recheck(args):
+    q = args.queue
+    if q.name != "queue.jsonl":
+        raise ValueError("Expected a sealed queue")
+    check_queue(q)
+    if args.out.resolve().is_relative_to(q.parent.resolve()):
+        raise ValueError("Keep review outside the sealed queue")
+    source = digest(q)
+    submitted = digest(args.links)
+    forms = {}
+    for line in lines(args.links):
+        if line["queue_sha256"] != source:
+            raise ValueError("Different review cohort")
+        forms.setdefault(line["case_id"], []).append(line)
+    if not forms:
+        raise ValueError("Empty review")
+    changes = []
+    with q.open(encoding="utf8") as f:
+        for line in f:
+            case = json.loads(line)
+            if match := forms.pop(case["case_id"], None):
+                changes.extend(resolution(case, match, args.links.parent))
+    if forms or digest(q) != source or digest(args.links) != submitted:
+        raise ValueError("Unmatched case or changed inputs")
+    with fresh(args.out) as out:
+        write_rows(out / "technical_rechecks.jsonl", changes)
+        dump(
+            out / "summary.json",
+            {
+                "links": len(changes),
+                "legal_decisions_added": 0,
+                "basis": "Reviewer attestation and file hashes. Document content and reviewer independence require human verification.",
+            },
+        )
+        seal(
+            out,
+            "technical-recheck",
+            version=VERSION,
+            queue_sha256=source,
+            submitted_sha256=submitted,
+        )
+    print(f"Rechecked {len(changes)} technical links")
