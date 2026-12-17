@@ -93,7 +93,7 @@ Nếu bản tạo có nguồn hoặc phiên bản, dùng đúng khóa `record/�
 
 **Minimax là chế độ thử nghiệm theo mô hình**. Với truy vấn hai offer phù hợp, thêm `--alternatives --budget 3 --model independent --allocation-seed study1`. Chọn `symmetric` nếu xác suất có cầu nối và bản ký bằng nhau. Giữ nguyên seed, mô hình và ngân sách trong mọi lượt. Phân bổ theo truy vấn và seed, lưu xác suất chọn đầu tiên. Phải tuân theo thứ tự đã phân bổ. Mặc định luôn là bộ tra thích ứng. Không suy diễn chứng từ từ xác suất. Kết quả cận chỉ đúng trong mô hình hai bản tạo luôn có, các tài liệu nhất quán và mỗi lượt giá 1.
 
-Trong `information_limits.alternative_sources`, từng kịch bản có tổng trọng số 128 từ 16 cấu hình, không dùng trọng số làm cỡ mẫu. Trên 27 kịch bản, mức hụt kỳ vọng lớn nhất của phối hợp đều là 16/128, mặc định 48/128. So sánh thêm lượt tra trong `expected` và `branches_R_B_S`.
+Trong `information_limits.alternative_sources`, từng kịch bản có tổng trọng số 128 từ 16 cấu hình, không dùng trọng số làm cỡ mẫu. Mô hình `independent` có 27 kịch bản: mức hụt kỳ vọng lớn nhất của phối hợp là 16/128, của mặc định 48/128. Mô hình `symmetric` có 9 kịch bản: tương ứng 12/128 và 48/128. So sánh thêm lượt tra trong `expected` và `branches_R_B_S`.
 
 ## Nghiên cứu người duyệt hai lượt
 

@@ -6,7 +6,7 @@ KG pháp lý giữ các điều khoản và dẫn chiếu. Ba chế độ gồm 
 
 ## Chạy hệ thống
 
-**[BPIC2017 v3.5](docs/BPIC2017_WORKFLOW_V35.md)** là luồng hiện tại. Chạy `python scripts/run_loan_v35.py preflight` để kiểm tra khóa và tái lập dev. Lệnh `workflow` dùng KG và quy tắc chuyên gia, không gọi LLM. B6 chỉ xếp hạng ứng viên. Báo cáo `neural_study` so sánh B6 với B5 và các đối chứng trên các hồ sơ có ít nhất hai offer phân biệt được tạo trước mốc chấp nhận. Nghiên cứu hai lượt khóa câu trả lời trước khi hiện hỗ trợ và dùng `human-finalize` để xử lý căn cứ bổ sung ở cả hai lượt. Dấu điểm không tự xác lập vi phạm. Các bản đối chứng [v3.4](docs/BPIC2017_WORKFLOW_V34.md), [v3.3](docs/BPIC2017_WORKFLOW_V33.md), [v3.2](docs/BPIC2017_WORKFLOW_V32.md), [v3.1](docs/BPIC2017_WORKFLOW_V31.md) và [v3.0](docs/BPIC2017_WORKFLOW_V3.md) chạy độc lập.
+**[BPIC2017 v3.5](docs/BPIC2017_WORKFLOW_V35.md)** là luồng hiện tại. Chạy `python scripts/run_loan_v35.py preflight --lock-sha256 d7b8ca7192991050ebfd06d625d5c7c48014972372edcf8666d135842f3a6cfa` để kiểm tra khóa và tái lập dev. Luôn truyền dấu khóa ghi ở đây: thiếu nó, một file khóa đã bị tạo lại cùng mã nguồn đã sửa vẫn qua được bước kiểm. Lệnh `workflow` dùng KG và quy tắc chuyên gia, không gọi LLM. B6 chỉ xếp hạng ứng viên. Báo cáo `neural_study` so sánh B6 với B5 và các đối chứng trên các hồ sơ có ít nhất hai offer phân biệt được tạo trước mốc chấp nhận. Nghiên cứu hai lượt khóa câu trả lời trước khi hiện hỗ trợ và dùng `human-finalize` để xử lý căn cứ bổ sung ở cả hai lượt. Dấu điểm không tự xác lập vi phạm. Các bản đối chứng [v3.4](docs/BPIC2017_WORKFLOW_V34.md), [v3.3](docs/BPIC2017_WORKFLOW_V33.md), [v3.2](docs/BPIC2017_WORKFLOW_V32.md), [v3.1](docs/BPIC2017_WORKFLOW_V31.md) và [v3.0](docs/BPIC2017_WORKFLOW_V3.md) chạy độc lập.
 
 ## Đối chứng v2 và các lệnh dùng chung
 
@@ -17,7 +17,7 @@ KG pháp lý giữ các điều khoản và dẫn chiếu. Ba chế độ gồm 
 Từ thư mục gốc, dùng môi trường Python 3.11.9 đã kiểm thử. Tệp KG đã dựng có tại `data/processed/loan_policy_2008_48.json`. Nếu muốn dựng lại, lệnh `prepare` nhận PDF hoặc các khoản đã tách cùng lược đồ hoạt động.
 
 ```powershell
-python -m pip install -r requirements-loan.txt
+python -m pip install -r requirements.txt
 python scripts/run_pipeline.py --help
 ```
 

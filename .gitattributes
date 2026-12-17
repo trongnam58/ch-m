@@ -1,7 +1,5 @@
-docs/cap_batches/*.md text eol=lf
-data/review/de_labels/*.txt -text
 configs/loan_benchmark*json text eol=lf
-archive/bpic2017-workflow-v1.zip -text
-archive/bpic2017-workflow-v2.zip -text
+configs/loan_*.json text eol=lf
+data/processed/*.json text eol=lf
+archive/bpic2017-workflow-*.zip -text
 configs/loan_v3*.json text eol=lf
-archive/bpic2017-workflow-v3.zip -text

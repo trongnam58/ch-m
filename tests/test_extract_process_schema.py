@@ -104,5 +104,48 @@ class TestExtractProcessSchema(unittest.TestCase):
             )
 
 
+class TestParquetCacheWrite(unittest.TestCase):
+    """A failed cache write must not leave a partial file that later reads as a valid cache."""
+
+    def test_failed_write_leaves_no_cache_file(self) -> None:
+        from unittest import mock
+
+        from src.preprocessing import extract_process_schema as eps
+
+        with tempfile.TemporaryDirectory() as tmp:
+            xes = Path(tmp) / "log.xes"
+            xes.write_text("<log/>", encoding="utf-8")
+            cache = Path(tmp) / "cache" / "events.parquet"
+            frame = pd.DataFrame({"concept:name": ["A"]})
+
+            def broken_write(self, path, *args, **kwargs):
+                Path(path).write_bytes(b"PAR1-partial")
+                raise OSError("disk full")
+
+            with mock.patch.object(eps.pm4py, "read_xes", return_value=frame), mock.patch.object(
+                pd.DataFrame, "to_parquet", broken_write
+            ):
+                result = eps.load_bpic2017_dataframe(xes, cache)
+
+            self.assertEqual(list(result["concept:name"]), ["A"])
+            self.assertFalse(cache.exists())
+            self.assertEqual(list(cache.parent.iterdir()), [])
+
+    def test_successful_write_creates_cache(self) -> None:
+        from unittest import mock
+
+        from src.preprocessing import extract_process_schema as eps
+
+        with tempfile.TemporaryDirectory() as tmp:
+            xes = Path(tmp) / "log.xes"
+            xes.write_text("<log/>", encoding="utf-8")
+            cache = Path(tmp) / "events.parquet"
+            frame = pd.DataFrame({"concept:name": ["A", "B"]})
+            with mock.patch.object(eps.pm4py, "read_xes", return_value=frame):
+                eps.load_bpic2017_dataframe(xes, cache)
+            self.assertEqual(list(pd.read_parquet(cache)["concept:name"]), ["A", "B"])
+            self.assertEqual(sorted(p.name for p in Path(tmp).iterdir()), ["events.parquet", "log.xes"])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -1,4 +1,5 @@
 import json
+import os
 import sys
 from pathlib import Path
 from typing import Any, Dict, Optional, Union
@@ -36,14 +37,23 @@ def load_bpic2017_dataframe(
     df = pm4py.read_xes(str(xes_path))
 
     if parquet_cache_path is not None:
-        try:
-            parquet_cache_path.parent.mkdir(parents=True, exist_ok=True)
-            df.to_parquet(parquet_cache_path, index=False)
-            print(f"Đã lưu bản đệm Parquet tại: {parquet_cache_path}")
-        except Exception as exc:
-            print(f"Cảnh báo: Không thể lưu cache Parquet ({exc})")
+        _write_cache(df, parquet_cache_path)
 
     return df
+
+
+def _write_cache(df: pd.DataFrame, cache_path: Path) -> None:
+    """Ghi bộ đệm nguyên tử: ghi ra file tạm rồi os.replace. Ghi lỗi thì xoá file tạm, không để lại cache dở."""
+    cache_path.parent.mkdir(parents=True, exist_ok=True)
+    tmp_path = cache_path.with_name(f".{cache_path.name}.tmp")
+    try:
+        df.to_parquet(tmp_path, index=False)
+        os.replace(tmp_path, cache_path)
+    except (OSError, ValueError, TypeError, ImportError) as exc:
+        tmp_path.unlink(missing_ok=True)
+        print(f"Cảnh báo: Không thể lưu cache Parquet ({exc})")
+        return
+    print(f"Đã lưu bản đệm Parquet tại: {cache_path}")
 
 
 def extract_bpic2017_schema(
