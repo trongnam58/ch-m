@@ -1,0 +1,3 @@
+# Complete offline benchmark runtime, including the local neural encoder.
+-r requirements-v33.txt
+-r requirements-loan-neural.txt

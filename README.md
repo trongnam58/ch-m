@@ -6,7 +6,17 @@ KG pháp lý giữ các điều khoản và dẫn chiếu. Ba chế độ gồm 
 
 ## Chạy hệ thống
 
-**[BPIC2017 v3.5](docs/BPIC2017_WORKFLOW_V35.md)** là luồng hiện tại. Chạy `python scripts/run_loan_v35.py preflight --lock-sha256 d7b8ca7192991050ebfd06d625d5c7c48014972372edcf8666d135842f3a6cfa` để kiểm tra khóa và tái lập dev. Luôn truyền dấu khóa ghi ở đây: thiếu nó, một file khóa đã bị tạo lại cùng mã nguồn đã sửa vẫn qua được bước kiểm. Lệnh `workflow` dùng KG và quy tắc chuyên gia, không gọi LLM. B6 chỉ xếp hạng ứng viên. Báo cáo `neural_study` so sánh B6 với B5 và các đối chứng trên các hồ sơ có ít nhất hai offer phân biệt được tạo trước mốc chấp nhận. Nghiên cứu hai lượt khóa câu trả lời trước khi hiện hỗ trợ và dùng `human-finalize` để xử lý căn cứ bổ sung ở cả hai lượt. Dấu điểm không tự xác lập vi phạm. Các bản đối chứng [v3.4](docs/BPIC2017_WORKFLOW_V34.md), [v3.3](docs/BPIC2017_WORKFLOW_V33.md), [v3.2](docs/BPIC2017_WORKFLOW_V32.md), [v3.1](docs/BPIC2017_WORKFLOW_V31.md) và [v3.0](docs/BPIC2017_WORKFLOW_V3.md) chạy độc lập.
+**[BPIC2017 v3.6](docs/BPIC2017_WORKFLOW_V36.md)** là phiên bản hiện tại. Lệnh `workflow` chạy bộ kiểm ký hiệu cho sáu nghĩa vụ trên KG và kiểm tra 22 quy tắc quy trình. Với R12, hệ thống phân biệt lịch gọi, hoạt động đã bắt đầu và hoàn tất. Mở `technical/review/index.html` để rà soát hồ sơ, xem `screen/r12_review.jsonl` để biết cần bổ sung bằng chứng gì cho từng hồ sơ. Luồng này không gọi LLM.
+
+Trên môi trường có dữ liệu dev và encoder cục bộ, kiểm tra nguồn và tái lập dev bằng lệnh sau.
+
+```powershell
+python scripts/run_loan_v36.py preflight --lock-sha256 24c97758d3c806d26408950d2abe2a558b1a2ad9ade966589a8724d250f184f0
+```
+
+[Giao thức v3.6](configs/loan_v36_protocol.json) tách riêng kết quả quan sát, kết luận khi log có thể thiếu và yêu cầu cho người duyệt. B6 chỉ xếp hạng ứng viên. Không dùng kết quả kỹ thuật làm nhãn pháp lý. Xem [hướng dẫn cài đặt, kiểm thử và đóng gói](docs/BPIC2017_WORKFLOW_V36.md).
+
+**[BPIC2017 v3.5](docs/BPIC2017_WORKFLOW_V35.md)** là bản đối chứng đã lưu tại tag cục bộ `v3.5-frozen`. Chạy `python scripts/run_loan_v35.py preflight --lock-sha256 d7b8ca7192991050ebfd06d625d5c7c48014972372edcf8666d135842f3a6cfa` để kiểm tra khóa và tái lập dev. Luôn truyền dấu khóa ghi ở đây: thiếu nó, một file khóa đã bị tạo lại cùng mã nguồn đã sửa vẫn qua được bước kiểm. Lệnh `workflow` dùng KG và quy tắc chuyên gia, không gọi LLM. B6 chỉ xếp hạng ứng viên. Báo cáo `neural_study` so sánh B6 với B5 và các đối chứng trên các hồ sơ có ít nhất hai offer phân biệt được tạo trước mốc chấp nhận. Nghiên cứu hai lượt khóa câu trả lời trước khi hiện hỗ trợ và dùng `human-finalize` để xử lý căn cứ bổ sung ở cả hai lượt. Dấu điểm không tự xác lập vi phạm. Các bản đối chứng [v3.4](docs/BPIC2017_WORKFLOW_V34.md), [v3.3](docs/BPIC2017_WORKFLOW_V33.md), [v3.2](docs/BPIC2017_WORKFLOW_V32.md), [v3.1](docs/BPIC2017_WORKFLOW_V31.md) và [v3.0](docs/BPIC2017_WORKFLOW_V3.md) chạy độc lập.
 
 ## Đối chứng v2 và các lệnh dùng chung
 

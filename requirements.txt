@@ -2,4 +2,4 @@
 # Cài:  pip install -r requirements.txt        (công cụ phát triển: requirements-dev.txt)
 # requirements-v33.txt = requirements-loan.txt + networkx, scipy (v3.3–v3.5 nạp hai thư viện này ngay khi import).
 # Hai file kia đang được ghim trong các file khoá nên không sửa trực tiếp.
--r requirements-v33.txt
+-r requirements-v36.txt

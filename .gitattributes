@@ -1,5 +1,4 @@
-configs/loan_benchmark*json text eol=lf
 configs/loan_*.json text eol=lf
 data/processed/*.json text eol=lf
 archive/bpic2017-workflow-*.zip -text
-configs/loan_v3*.json text eol=lf
+archive/bpic2017-workflow-*.zip.sha256 text eol=lf

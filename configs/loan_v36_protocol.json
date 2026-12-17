@@ -1,0 +1,60 @@
+{
+  "version": "bpic2017-v3.6",
+  "baseline_v35": "d7b8ca7192991050ebfd06d625d5c7c48014972372edcf8666d135842f3a6cfa",
+  "unit": "application",
+  "dev_checks": {
+    "applications": 125,
+    "events": 4800,
+    "active": 91,
+    "different": 85
+  },
+  "screen": {
+    "controls": 22,
+    "primary": "completed",
+    "activity": "W_Call after offers",
+    "anchor": "A_Validating",
+    "policies": {
+      "any": null,
+      "scheduled": [
+        "schedule"
+      ],
+      "initiated": [
+        "start",
+        "resume",
+        "complete"
+      ],
+      "completed": [
+        "complete"
+      ]
+    },
+    "known_lifecycles": [
+      "schedule",
+      "start",
+      "resume",
+      "suspend",
+      "ate_abort",
+      "complete"
+    ],
+    "unknown": "Evaluate with and without unclassified calls. Refer if conclusions differ.",
+    "content": "REVIEW",
+    "tie_limit": 128,
+    "order": "Strict temporal order. Compare admissible orderings inside each relevant timestamp band. Refer on ambiguity or enumeration limit.",
+    "coverage": "Keep observed and open-world results separate. Inactive applications are never counted as satisfied."
+  },
+  "d4": {
+    "primary": "Inherit the preregistered B6 vs B5 comparison from v3.5 on identical masked queries. No new claim from dev.",
+    "control": "Latest completed return strictly before acceptance. Missing identifiers, ambiguous co-leaders or unmatched creations withhold the return proposal. Use the fixed policy without a return preference when unresolved.",
+    "denominator": "Report all applications and the prespecified competing subset separately. Abstentions remain in both denominators.",
+    "read_budget": 2
+  },
+  "synthetic": {
+    "fee_boundaries": [
+      0,
+      1,
+      2,
+      null
+    ],
+    "scope": "Independent single-trigger boundary checks. Never pool with natural data."
+  },
+  "scope": "No legal conclusions or estimated human benefit. Refer content and missing evidence for manual review."
+}
