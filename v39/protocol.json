@@ -1,0 +1,89 @@
+{
+  "version": "BPIC2017-v3.9",
+  "dev_v38_metrics": "483e3b1381634e940474c1d727d38004ea712b9e7009948ecc3d714072fab185",
+  "dev_v38_ledger": "3f2dd5a9d9f70d1c97dd471f401ce615d12654bfc34c2e56d8ba3e1de40b0b0f",
+  "decision_controls": ["application","SQL","KG","KG_checked","KG_return"],
+  "return_check": "Exploratory, identified on dev. For multiple creations seek a unique completed matching O_Returned strictly before acceptance on one candidate still open. Flag ambiguity. Always request independent identity validation even when it agrees. Test single swaps, return loss, ties, joint swaps and swaps with deletion. Count each possible alternative separately.",
+  "support": "Only visible anchors, no completeness guarantee. An absent counter-event, missing required witness or global adjacency requires review. Direct failed guards and witnessed forbidden pairs may support negative observations.",
+  "baseline": "93990ab7bb585a085e4d51626c4ade58ec5d0d07d5829486c5a56062895fe4c5",
+  "codes": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20",
+    "R21",
+    "R22"
+  ],
+  "direct": [
+    "R04",
+    "R05",
+    "R07",
+    "R09",
+    "R16",
+    "R18"
+  ],
+  "bridge": [
+    "R14",
+    "R17",
+    "R19"
+  ],
+  "auxiliary": [
+    "R03",
+    "R06",
+    "R11",
+    "R21",
+    "R22"
+  ],
+  "channels": [
+    "mail_and_online",
+    "either"
+  ],
+  "scope": "Technical claims about observed activations only. All legal determinations require external review. Absence alone does not prove a breach. Secondary probes never replace the original predicate.",
+  "identity": "Within one source version and application. A_Pending -> one completed earlier O_Accepted -> O_Create Offer by EventID. Selected is retrospective R19 only. Do not choose links from flags.",
+  "review": "Minimum cost document union per case and channel for observed review tasks. Costs are model units. Candidate links are never silently applied.",
+  "benchmark": "Reuse pinned v3.8 full, matched original six plus common absence gate for scoped SQL and KG, KG consistency ablation. Separately assess the three pending rules and their witness identity. Application-level evidence mismatches are reference changes, not original rule errors.",
+  "controls": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "SQL_open",
+    "KG_open",
+    "KG_checked"
+  ],
+  "impact": "Paired outcomes by application, not independent rules. E12 split per changed application into plausible past, impossible future or mixed. Coverage based on clean triggers. No credit for missing anchors.",
+  "learning": "Five-fold cross-fitted on dev. Freeze all dev for another population. No post-outcome flags, reference links, future observations or document IDs as model features. Chronological default. Report recall@1, @2 and opens on E03 MCAR 20% over three seeds.",
+  "study": "Frozen v3.8 pilot measures the six-rule log checker only. No transfer to 22 rules, no claims on humans.",
+  "reserved": "Reuse v3.8 deterministic 512 before exclusions. Also reject time-shifted duplicate graphs for learned ranking. Never replace excluded cases.",
+  "costs": {
+    "log_coverage": 2,
+    "offer_file": 2,
+    "link_register": 2,
+    "call_record": 1,
+    "transcript": 2,
+    "call_content": 1,
+    "event_audit": 1,
+    "attributes": 1,
+    "chronology": 1,
+    "manual": 1
+  }
+}
