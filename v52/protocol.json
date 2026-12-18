@@ -1,0 +1,67 @@
+{
+  "version": "5.2",
+  "engine": "624f59191042913efb93e9b81f3d8dbb7fdaead5feb232f20027229fac3a08fc",
+  "baseline": "f521b7407ece08bf5d298d734ee077a2783302480982f915df88163cdeaad41a",
+  "pilot": "36bcf18a41634658dd849debbf382e5bc65aec8394a7aea51cdf42337f183ce4",
+  "cohort": "357917c6565c132480f5ba6a70225f01b28ba40115d64e326351c8432539df10",
+  "sampled": 512,
+  "channel": "mail_and_online",
+  "primary": "kg_neuro_symbolic",
+  "methods": [
+    "github",
+    "sql_flat",
+    "sql_object",
+    "kg_trace",
+    "kg_observed",
+    "kg_symbolic",
+    "kg_neuro_symbolic"
+  ],
+  "upstream": "1310a415d62762b0df2e1bc46ebd0692ad97dd23",
+  "stress": {
+    "faults": 9,
+    "rates": [
+      5,
+      10,
+      20,
+      30,
+      50
+    ],
+    "seeds": [
+      401,
+      402,
+      403
+    ],
+    "scenarios": 136
+  },
+  "retrieval": {
+    "rates": [
+      5,
+      10,
+      20,
+      30,
+      50
+    ],
+    "seeds": [
+      5101,
+      5102,
+      5103
+    ],
+    "horizons": [
+      "prefix",
+      "retrospective"
+    ],
+    "additional": [
+      "single",
+      "all"
+    ],
+    "bootstrap": 10000
+  },
+  "profile": {
+    "peak_cases": 12
+  },
+  "study": "BPIC52",
+  "bootstrap": {
+    "draws": 1000,
+    "seed": 40117
+  }
+}

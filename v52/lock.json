@@ -1,0 +1,25 @@
+{
+  "sources_lf": {
+    "Run-V52.ps1": "a759f4421310af8e101526c660404d16d6a6644152862e55547eeec72c9183f6",
+    "V5.2.md": "da158b22424b394a592619861afa183827335d268d589711702b59f445f5e07e",
+    "v52/__init__.py": "70a7cb83ad61f2e117766d10553957e8dec415d9547eb2147332557ac45e6168",
+    "v52/__main__.py": "022445ebdec6ba8db7cc795fafc58ea652158a1814d4463e424347298c12c331",
+    "v52/benchmark.py": "f16bb77e701adb0500bf7b58da9da25fb2839092a337ed6e35a9576a0b0ff27a",
+    "v52/controls.py": "e6a43f0339022de8138a59ef0e7b8b26c5b08e104d5bc6fbd16c2fba5c7a6600",
+    "v52/experiment.py": "fb2ab72bbb4d7731e0b1b0e586d2db20a59f2258a5cf6455a687dcb4989ce1b0",
+    "v52/links.py": "a8cfd884072aabb46afcdc5c31080b3247e90faad68f502885c3d7a9214cffb1",
+    "v52/protocol.json": "4d3630b296cc322ea938504bece59105a725b45e908a8dff760e8e400b645cc4",
+    "v52/publication.py": "dd24713c81da50db8b74efa01622743b2183b871624c6c79051f97f371bd9e22",
+    "v52/release.py": "f19d5f35674b0e9db79353fc3de799b17307b66f209f6df43cd6a803d9d142a9",
+    "v52/report.py": "5611908a93405ea0523de96e2e273f382a457cb806dabf799be2f06715ec0a7b",
+    "v52/study.py": "61a84d8f98c6787992e0333f496aeb776d1d7fa93ec9fde06914a0845801ed42",
+    "v52/tests/__init__.py": "c33e1635405bf80d681e095b1dd93896201483ab6102bd61b424595e3835123a",
+    "v52/tests/test_benchmark.py": "8b267516dc32ec93e70623d8cb72ead50a88c02342fe84463df6f58d0a725102",
+    "v52/tests/test_controls.py": "b9d675a896cbbbb6e6ed483108d5944867db5767472b11c8dd1617c483a74f92",
+    "v52/tests/test_links.py": "4981da8ba6b2f826a1a13f03bcb875532ef57d15adefce1274f4cfc8980ee73d",
+    "v52/tests/test_publish.py": "e1fdfcb0640498832260a62b3cef458c35e9680d22be6968d41889be1e9bb3ed",
+    "v52/tests/test_release.py": "adddcfa8944ca379030e26246aad0cb2db15d0f722dce2e4b598161fb01ec15a",
+    "v52/tests/test_study.py": "edb0d83a74574d43668342ef5db0e3344f4b92a3cf57b3b6b43ec1d0f29f067e"
+  },
+  "version": "5.2"
+}
