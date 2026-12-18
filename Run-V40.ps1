@@ -1,3 +1,4 @@
+#requires -Version 7.0
 # Local convenience commands for the frozen BPIC2017 v4.0 release
 [CmdletBinding()]
 param(
@@ -7,6 +8,7 @@ param(
     [string]$GoldSHA256
 )
 $ErrorActionPreference = 'Stop'
+. (Join-Path $PSScriptRoot 'Bpic-Runtime.ps1')
 $pin = '0bf62955603f4a5cd68983b30525f4e9d42a990d59e45b0b2334de062e47983e'
 $design = '38887b170d30d656ec993f0a017da272fe29b8586fd15162f627596cb8d1786d'
 $arguments = @('-X','utf8','-B','-m','v40','--lock-sha256',$pin)
@@ -14,10 +16,7 @@ $studyOptions = @('--design-sha256',$design)
 $protocols = @('--review-protocols','results/loan/art8_pilot_v1/packet/protocol.json','results/loan/art8_holdout_v1/packet/protocol.json')
 
 function Invoke-BpicV40Stage([string]$Stage, [string[]]$Options = @()) {
-    & $Python @arguments $Stage @Options
-    if ($LASTEXITCODE -ne 0) {
-        throw "Stage $Stage exited with code $LASTEXITCODE"
-    }
+    Invoke-BpicPython $Python ($arguments + @($Stage) + $Options)
 }
 
 Push-Location -LiteralPath $PSScriptRoot
