@@ -1,0 +1,108 @@
+{
+  "version": "BPIC2017-v4.0.1",
+  "baseline": "0bf62955603f4a5cd68983b30525f4e9d42a990d59e45b0b2334de062e47983e",
+  "legacy_ledger": "3327719ed56d7bb343a938455a3871fbdff8b0ca9c87c5430152daa3055cfe05",
+  "primary": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20",
+    "R21",
+    "R22"
+  ],
+  "confirmation_only": [
+    "R03",
+    "R06",
+    "R11",
+    "R22"
+  ],
+  "positive_existence": [
+    "R20"
+  ],
+  "traps": {
+    "R25": [
+      "rule",
+      "UNSUPPORTED_BY_DIRECTIVE_TEXT"
+    ],
+    "R29": [
+      "trace",
+      "INAPPLICABLE_TRACE_NO_ACTIVATION"
+    ],
+    "R30": [
+      "trace",
+      "MISSING_LOG_EVIDENCE_PHI_VIOLATION"
+    ]
+  },
+  "channels": [
+    "mail_and_online",
+    "either"
+  ],
+  "levels": [
+    5,
+    10,
+    20,
+    30,
+    50
+  ],
+  "stress_seeds": [
+    401,
+    402,
+    403
+  ],
+  "faults": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9"
+  ],
+  "bootstrap": {
+    "seed": 40117,
+    "draws": 1000
+  },
+  "training_seeds": [
+    4007,
+    4008,
+    4009,
+    4010,
+    4011,
+    4012,
+    4013,
+    4014,
+    4015,
+    4016
+  ],
+  "rank": "mlp",
+  "min_confidence": 0.7,
+  "blind": {
+    "study": "BPIC401",
+    "seed": 40125,
+    "unit": "one distinct development application per primary rule, assigned by trigger only",
+    "size": 22
+  },
+  "reserved": {
+    "seed": "bp17-v38-heldout",
+    "size": 512
+  },
+  "approved_receipts": []
+}
