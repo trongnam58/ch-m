@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>BPIC 2017 · Đối chiếu bằng chứng</title>
+<style>
+:root{font:16px/1.5 system-ui,sans-serif;color:#132f3b;background:#f1f5f5}
+body{max-width:1240px;margin:auto;padding:1rem}header,section{background:white;padding:1rem 1.25rem;border-radius:12px;margin:0 0 1rem}
+h1,h2{margin:.3em 0}h1{font-size:1.55rem}h2{font-size:1.15rem}p{margin:.4em 0}
+nav{display:flex;gap:1em;flex-wrap:wrap;margin:.7em 0}
+select,button{background:#fbfdfd;font:inherit;color:inherit;padding:.45em;border:1px solid #98b4ba;border-radius:6px;max-width:100%}
+button{cursor:pointer}button:hover,button:focus{background:#daeeee}label{display:grid;gap:.25rem;max-width:100%}
+table{border-collapse:collapse;text-align:left;min-width:100%;font-size:.91rem}td,th{border-bottom:1px solid #e2e9eb;padding:.45em .7em;vertical-align:top}
+th{background:#edf6f6}section{overflow:auto}details{padding:.4rem 0;overflow-wrap:anywhere}summary{cursor:pointer;color:#145364;font-weight:600}
+mark{background:#fff0c7;color:#633b08;padding:.15em .45em}tr.hit{background:#ffe2aa}
+.SATISFIED{color:#07664e}.UNKNOWN,.CONFLICT{color:#804900}.VIOLATION{color:#a12a24}.INACTIVE{color:#596972}
+#trace{max-height:440px}#trace th{position:sticky;top:0}
+</style></head><body>
+<header><h1>Đối chiếu bằng chứng · BPIC 2017 · v4.0</h1>
+<p>Vết ghi lại kết quả khi chỉ xét log hiện có. Cột bằng chứng yêu cầu căn cứ cho mốc đã thấy. Mọi kết luận pháp lý cần người duyệt xem xét riêng.</p>
+<nav><label>Hồ sơ<select id="case"></select></label>
+<label>Kênh gửi<select id="channel"><option value="mail_and_online">Thư và trực tuyến</option><option value="either">Kể cả chỉ trực tuyến</option></select></label>
+<label>Lọc theo bằng chứng<select id="filter"><option value="">Tất cả</option><option value="UNKNOWN">Thiếu bằng chứng</option><option value="CONFLICT">Mâu thuẫn</option><option value="VIOLATION">Có phản ví dụ</option><option value="SATISFIED">Đạt</option><option value="INACTIVE">Không kích hoạt</option></select></label></nav>
+<p id="totals"></p><p id="integrity"></p><p id="absent"></p></header>
+<section><h2>Quy tắc và bằng chứng</h2><div id="rules"></div></section>
+<section><h2>Yêu cầu kiểm duyệt</h2><p id="cost"></p><div id="requests"></div></section>
+
+<section id="trace"><h2>Sự kiện theo dòng nguồn · UTC</h2><div id="events"></div></section>
+<script id="dataset" type="application/json">__PAYLOAD__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),data=JSON.parse($("dataset").textContent);
+const states={SATISFIED:"Đạt",UNKNOWN:"Chưa rõ",CONFLICT:"Mâu thuẫn",VIOLATION:"Phản ví dụ",INACTIVE:"Không kích hoạt"};
+const scope={application:"Hồ sơ",accepted_offer:"Offer được chấp nhận",offer:"Offer"};
+const docNames={log_coverage:"Đối chiếu độ đầy đủ của log",link_register:"Kiểm tra sổ liên kết độc lập",event_audit:"Xác minh sự kiện",attributes:"Xác minh thuộc tính",offer_file:"Hồ sơ offer",call_record:"Bản ghi cuộc gọi",transcript:"Bản chép cuộc gọi",call_content:"Nội dung liên hệ",chronology:"Xác minh thời gian",manual:"Đối chiếu thủ công"};
+function add(parent,tag,text=""){const node=document.createElement(tag);node.textContent=text;parent.append(node);return node}
+function table(name,labels){const wrap=$(name);wrap.replaceChildren();const t=add(wrap,"table"),h=add(t,"tr");for(const text of labels)add(h,"th",text);return t}
+function show(ids){for(const node of document.querySelectorAll("#events tr"))node.classList.remove("hit");for(const pos of ids)$("e"+pos)?.classList.add("hit");$("e"+ids[0])?.scrollIntoView({block:"center"})}
+function draw(){
+ const match=x=>x.case===$("case").value&&x.channel===$("channel").value,rec=data.records.find(match),plan=data.queue.find(match);
+ const tab=table("rules",["Mã","Phạm vi","Vết","Bằng chứng","Mốc và đường dẫn"]);
+ let n=0;
+ for(const [k,r] of Object.entries(rec.rules)){
+   if($("filter").value&&r.supported!==$("filter").value)continue;
+   n++;const tr=add(tab,"tr");add(tr,"td",k+" · "+r.clause);add(tr,"td",scope[r.scope]+(r.target_scope?" · Liên hệ ở cấp hồ sơ":""));
+   for(const s of [r.status,r.supported])add(tr,"td",states[s]).className=s;
+   const cell=add(tr,"td");add(cell,"p",data.questions[k]);
+   if(!r.anchors.length)continue;
+   const detail=add(cell,"details");add(detail,"summary",r.anchors.length+" mốc");
+   for(const a of r.anchors){
+     const block=add(detail,"div"),ids=[...new Set([a.anchor,...(a.path||[]),...(a.related||[]),a.witness,...(a.corroboration?.return_rows||[])].filter(x=>x!=null))];
+     if(ids.length)add(block,"button",ids.join(" → ")).onclick=()=>show(ids);
+     if(a.proof_sha256){const proof=add(block,"details");add(proof,"summary","Đối chiếu SHA-256");add(proof,"p",a.proof_sha256);for(const id of a.citations)add(proof,"p","UID · "+id)}
+     add(block,"p",states[a.supported]+" · "+a.reason);
+     if(a.owner)add(block,"p","Offer "+a.owner);
+     if(a.requires_external_reconciliation)add(block,"mark","Cần đối chiếu định danh độc lập");
+     for(const flag of [...(a.structural_warning||[]),...(a.alerts||[])])add(block,"p",flag);
+     if(a.unverified_candidates?.length)add(block,"p","Gợi ý chưa xác minh · "+a.unverified_candidates.join(", "));
+   }
+ }
+ $("totals").textContent=n+" / "+Object.keys(rec.rules).length+" quy tắc · "+data.traces[rec.case].length+" sự kiện";
+ $("cost").textContent=plan?"Chi phí giả định khi lấy riêng "+plan.independent_cost+" · Dùng chung "+plan.joint_cost+" đơn vị":"Không có yêu cầu";
+ const req=table("requests",["Việc cần làm","Đối tượng","Quy tắc cùng sử dụng"]);
+ for(const d of plan?.documents||[]){
+   const tr=add(req,"tr");add(tr,"td",docNames[d[0]]||d[0]);add(tr,"td",d.slice(1).join(" · "));
+   add(tr,"td",[...new Set(plan.demands.filter(t=>t.selected.some(s=>JSON.stringify(d)===JSON.stringify(s))).map(t=>t.rule))].join(", "));
+ }
+ const messages={unavailable:"Chưa có bản đối soát",unlisted:"Hồ sơ ngoài danh sách đối soát",matched:"Khớp dữ liệu xuất, chưa xác nhận độ đầy đủ",attested:"Khớp dữ liệu xuất có tham chiếu xác nhận độ đầy đủ",mismatch:"Cảnh báo · Dữ liệu khác bản đối soát"};
+ $("integrity").textContent=messages[rec.export_integrity]+" · "+rec.coverage_requests.length+" quy tắc cần kiểm tra độ đầy đủ.";
+ $("absent").textContent=data.missing?"Thiếu "+data.missing+" hồ sơ so với bản đối soát. Xem summary.json để lấy mã băm.":"";
+ const events=table("events",["Dòng","Thời gian","Hoạt động","Vòng đời","EventID","Offer","Thuộc tính"]);
+ for(const xs of data.traces[rec.case]){const tr=add(events,"tr");tr.id="e"+xs[0];for(const val of xs)add(tr,"td",val??"—")}
+}
+for(const id of Object.keys(data.traces))$("case").add(new Option(id,id));
+for(const id of ["case","channel","filter"])$(id).onchange=draw;
+draw();
+</script></body></html>

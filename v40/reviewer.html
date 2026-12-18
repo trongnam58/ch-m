@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>BPIC40 · Đọc hồ sơ</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;color:#163346;background:#f2f5f8;margin:0}main{max-width:1250px;margin:auto;padding:1.1rem}header,.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{font-weight:650;margin-bottom:12px}progress{width:100%;accent-color:#007164}article,aside,.box{background:white;border:1px solid #d4dee6;border-radius:14px;padding:1.2rem}.box{max-width:735px;margin:4vh auto}h1{font-size:1.65rem;line-height:1.28}h2{font-size:1.12rem;margin-top:0}
+button,select{border:1px solid #91a7b8;padding:10px 15px;border-radius:8px;background:#fff;font:inherit;cursor:pointer;color:#163346}button.primary{color:white;background:#00665a;border-color:#00665a;font-weight:650}button:hover{filter:brightness(.94)}:focus-visible{outline:3px solid #e78d17;outline-offset:3px}select{width:100%}label{display:block;margin:16px 0 5px;font-weight:600}.grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:14px}.scroll{max-height:64vh;overflow:auto}table{border-collapse:collapse;width:100%;text-align:left;font-size:14px;font-variant-numeric:tabular-nums}th{position:sticky;top:0;background:#e3ebf1;z-index:1}th,td{padding:8px;border-bottom:1px solid #dce5ec}input{width:20px;height:20px;accent-color:#00665a}tr:has(input:checked){background:#e2f5f1}summary{cursor:pointer;color:#005766;font-weight:600}details{max-width:240px}#clock{font:700 20px monospace;color:#973b10}#aid{background:#ecf3ff;color:#1a4472;padding:12px;border-radius:8px;margin-bottom:12px}#error{color:#952d23}small,.hint{color:#465d70}#question{font-size:1.22rem;margin:16px 0}.bar{margin-bottom:10px}
+@media(max-width:880px){.grid{grid-template-columns:1fr}article,aside{padding:.8rem}.scroll{max-height:50vh}main{padding:.6rem}.box{margin-top:0}}
+</style></head><body><main>
+<header><span id="name"></span><span id="count"></span><span id="clock"></span></header><progress id="progress"></progress>
+<section class="box" id="intro">
+<h1 id="heading">Đánh giá hồ sơ vay</h1>
+<div id="instructions"><p id="role"></p><p>Mỗi câu có tối đa 5 phút, tính khi mở hồ sơ và tab hiển thị. Có thể nghỉ giữa các câu. Hãy làm độc lập. Không ghi thông tin cá nhân. Bạn có thể dừng bất cứ lúc nào.</p>
+<p>Đánh giá điều kiện kỹ thuật trên các dòng đã cho. Không suy diễn hành vi thực tế hoặc kết luận pháp lý. Nếu có gợi ý, bạn vẫn tự quyết định.</p>
+<ol><li>Đọc câu hỏi. Mở “Chi tiết” để xem thuộc tính. Dòng E là mã sự kiện trong phiếu. Mã offer trỏ đến dòng tạo offer. Một ngày bằng 86.400 giây.</li>
+<li>Đánh dấu các dòng làm căn cứ, kể cả dòng kích hoạt khi một sự kiện khác bị thiếu. Với nhiều lần kích hoạt, kiểm tra tất cả.</li>
+<li>Nếu điều kiện rõ ràng không đạt trên dấu vết, chọn “Không đạt”. Nếu không xác định được liên kết hoặc dữ kiện, chọn “Chưa đủ dữ kiện”. Ưu tiên mâu thuẫn, tiếp đến không đạt, thiếu dữ kiện rồi mới đạt.</li></ol>
+<p><strong>Giữ trang này mở đến khi tải tệp trả lời.</strong> Tải lại trang sẽ xóa tiến độ. Phiếu chạy trên máy, không tự gửi dữ liệu.</p></div>
+<button class="primary" id="start">Đồng ý tham gia và mở câu đầu</button></section>
+<section id="trial" hidden><h1 id="question"></h1><div class="grid"><article>
+<div class="bar"><strong>Nhật ký hồ sơ</strong><small>Thời gian từ sự kiện đầu tiên</small></div>
+<div class="scroll" id="scroll"><table><thead><tr><th>Chọn</th><th>Dòng</th><th>Giây</th><th>Hoạt động</th><th>Trạng thái</th><th>Offer</th><th>Thuộc tính</th></tr></thead><tbody id="rows"></tbody></table></div>
+</article><aside><div id="aid" hidden></div>
+<h2>Đánh giá của bạn</h2>
+<label for="answer">Kết luận trên nhật ký</label><select id="answer"><option value="">Chọn kết luận</option></select>
+<label for="certainty">Mức tự tin</label><select id="certainty"><option value="">Chọn từ 1 đến 5</option><option value="1">1 · Rất thấp</option><option>2</option><option>3</option><option>4</option><option value="5">5 · Rất cao</option></select>
+<p id="chosen" class="hint"></p><p id="error" role="alert"></p><button class="primary" id="next">Lưu câu trả lời</button><p class="hint">Đã lưu thì không sửa lại được. Chỉ hoạt động có trạng thái complete mới xác nhận công việc đã hoàn tất.</p>
+</aside></div></section>
+<section id="done" hidden class="box"><h1>Đã hoàn thành</h1><p>Hãy tải và trả tệp JSON cho điều phối viên. Giữ nguyên tên và nội dung tệp.</p><button class="primary" id="download">Tải câu trả lời</button></section>
+</main><script>
+"use strict";
+const packet=__PACKET__;
+const el=id=>document.getElementById(id), labels={SATISFIED:"Đạt",VIOLATION:"Không đạt",UNKNOWN:"Chưa đủ dữ kiện",CONFLICT:"Mâu thuẫn",INACTIVE:"Không có tình huống áp dụng"};
+const answers=[], limit=packet.seconds*1000, n=packet.tasks.length;
+let active=false, last=null, spent=0, opens=0, marked=new Set();
+el("name").textContent=packet.study+" / "+packet.person;
+el("role").textContent=packet.person==="P006"?"Bạn phân xử độc lập các câu cần xem lại.":packet.tasks[0].arm==="blind"?"Bạn đọc độc lập để lập đáp án tham chiếu.":"Bạn thử nghiệm cách đọc hồ sơ. Các câu có thể có mức hỗ trợ khác nhau.";
+for (const [key,value] of Object.entries(labels)) el("answer").add(new Option(value,key));
+function progress(){
+ el("progress").max=n; el("progress").value=answers.length;
+ el("count").textContent="Đã lưu "+answers.length+" / "+n;
+}
+function selection(){el("chosen").textContent="Căn cứ đã chọn · "+([...marked].sort((a,b)=>a-b).map(i=>"E"+i).join(", ")||"Chưa có")}
+function show(){
+ if(active||answers.length>=n)return;
+ const t=packet.tasks[answers.length]; opens=spent=0; marked=new Set(); selection();
+ el("question").textContent=t.rule+" · "+t.question; el("error").textContent="";
+ el("answer").value=""; el("certainty").value="";
+ el("aid").hidden=!t.suggestion;
+ el("aid").textContent=t.suggestion?"Hệ thống gợi ý · "+labels[t.suggestion]:"";
+ if(t.proof)el("aid").textContent+=". Dòng liên quan · "+(t.proof.map(group=>group.map(i=>"E"+i).join(" → ")).filter(Boolean).join(" | ")||"Chưa có dòng xác nhận");
+ el("rows").replaceChildren();
+ t.log.forEach((r,j)=>{
+   const tr=el("rows").insertRow(), i=j+1, box=document.createElement("input");
+   box.type="checkbox";box.setAttribute("aria-label","Trích dẫn dòng "+i);
+   box.onchange=()=>{if(box.checked)marked.add(i);else marked.delete(i);selection()};
+   tr.insertCell().append(box);
+   for(const v of ["E"+i,r.seconds,r.activity,r.life,r.offer||"–"])tr.insertCell().textContent=v;
+   const cell=tr.insertCell(),detail=document.createElement("details"), title=document.createElement("summary");
+   title.textContent="Chi tiết";detail.append(title);
+   for(const [k,v] of Object.entries(r.details)){const line=document.createElement("div");line.textContent=k+" = "+v;detail.append(line)}
+   detail.ontoggle=()=>{if(detail.open&&active&&packet.tasks[answers.length]===t)opens++};cell.append(detail);
+ });
+ el("intro").hidden=true;el("trial").hidden=false;el("scroll").scrollTop=0;window.scrollTo(0,0);
+ last=document.hidden?null:performance.now();active=true;tick();
+}
+function tick(){
+ if(!active)return;
+ const now=performance.now();
+ if(last!==null)spent+=now-last;
+ last=document.hidden?null:now;
+ if(spent>=limit){save(true);return}
+ const s=Math.ceil((limit-spent)/1000);
+ el("clock").textContent=Math.floor(s/60)+"∶"+String(s%60).padStart(2,"0");
+}
+function save(timeout){
+ if(!active)return;
+ const label=timeout?"TIMEOUT":el("answer").value, confidence=timeout?0:Number(el("certainty").value);
+ if(!timeout&&(!label||!confidence||(!marked.size&&!["UNKNOWN","INACTIVE"].includes(label)))){
+ el("error").textContent="Chọn kết luận, mức tự tin và dòng căn cứ cho kết luận đạt, không đạt hoặc mâu thuẫn.";return}
+ active=false; answers.push({task:packet.tasks[answers.length].task,label,confidence,rows:timeout?[]:[...marked].sort((a,b)=>a-b),opened:opens,ms:timeout?limit:Math.max(1,Math.floor(spent))});
+ el("trial").hidden=true;el("clock").textContent="";progress();window.scrollTo(0,0);
+ if(answers.length===n){el("done").hidden=false;return}
+ el("heading").textContent=timeout?"Hết giờ cho câu vừa rồi":"Đã lưu câu trả lời";
+ el("instructions").hidden=true;el("intro").hidden=false;el("start").textContent="Mở câu tiếp theo";
+}
+el("start").onclick=show;el("next").onclick=()=>{tick();if(active)save(false)};
+document.addEventListener("visibilitychange",tick);setInterval(tick,200);progress();
+window.addEventListener("beforeunload",e=>{if(active||answers.length&&answers.length<n){e.preventDefault();e.returnValue=""}});
+el("download").onclick=()=>{
+ if(answers.length!==n)return;
+ const {study,person,token}=packet;
+ const url=URL.createObjectURL(new Blob([JSON.stringify({study,person,token,answers})],{type:"application/json"}));
+ const a=document.createElement("a");a.href=url;a.download=study+"-"+person+".json";a.click();setTimeout(()=>URL.revokeObjectURL(url),5000);
+};
+</script></body></html>
