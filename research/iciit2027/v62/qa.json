@@ -1,0 +1,3123 @@
+{
+  "arms": {
+    "expand": {
+      "metrics": {
+        "abstained": 43,
+        "appropriate_abstention": 30,
+        "complete": 18,
+        "correct": 5,
+        "exact_citations": 3,
+        "grounded": 3,
+        "n": 48,
+        "unsupported": 0,
+        "valid": 48
+      },
+      "records": [
+        {
+          "abstained": false,
+          "answer": "A",
+          "appropriate_abstention": false,
+          "cited": [
+            "5.6",
+            "5.1"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": false,
+          "family": "direct",
+          "grounded": false,
+          "qid": "Q01",
+          "retrieved": [
+            "5.6",
+            "5",
+            "5.1",
+            "5.3"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "direct",
+          "grounded": false,
+          "qid": "Q02",
+          "retrieved": [
+            "14",
+            "14.3",
+            "10",
+            "14.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "NONE",
+          "appropriate_abstention": false,
+          "cited": [
+            "8.1"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "direct",
+          "grounded": true,
+          "qid": "Q03",
+          "retrieved": [
+            "10.2",
+            "5.1",
+            "8.1",
+            "8"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "direct",
+          "grounded": false,
+          "qid": "Q04",
+          "retrieved": [
+            "8.1",
+            "8",
+            "10.2",
+            "21"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "B",
+          "appropriate_abstention": false,
+          "cited": [
+            "5.1"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "direct",
+          "grounded": true,
+          "qid": "Q05",
+          "retrieved": [
+            "16",
+            "5",
+            "5.1",
+            "AnnexII"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "direct",
+          "grounded": false,
+          "qid": "Q06",
+          "retrieved": [
+            "14.1",
+            "14",
+            "14.3",
+            "10.2"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "direct",
+          "grounded": false,
+          "qid": "Q07",
+          "retrieved": [
+            "13",
+            "21",
+            "5.1",
+            "13.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "direct",
+          "grounded": false,
+          "qid": "Q08",
+          "retrieved": [
+            "15.1",
+            "21",
+            "10.2",
+            "15"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "reference",
+          "grounded": false,
+          "qid": "Q09",
+          "retrieved": [
+            "5",
+            "5.6",
+            "3",
+            "5.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "reference",
+          "grounded": false,
+          "qid": "Q10",
+          "retrieved": [
+            "5",
+            "18.3",
+            "5.1",
+            "5.6"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "A",
+          "appropriate_abstention": false,
+          "cited": [
+            "10.2",
+            "14.3"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "reference",
+          "grounded": true,
+          "qid": "Q11",
+          "retrieved": [
+            "10",
+            "10.2",
+            "15",
+            "14.3"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "reference",
+          "grounded": false,
+          "qid": "Q12",
+          "retrieved": [
+            "14.3",
+            "14.1",
+            "14",
+            "10.2"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "reference",
+          "grounded": false,
+          "qid": "Q13",
+          "retrieved": [
+            "5.1",
+            "16",
+            "9.2",
+            "5"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "reference",
+          "grounded": false,
+          "qid": "Q14",
+          "retrieved": [
+            "16",
+            "5",
+            "5.1",
+            "9.2"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "reference",
+          "grounded": false,
+          "qid": "Q15",
+          "retrieved": [
+            "14.1",
+            "14",
+            "14.3",
+            "10.2"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "reference",
+          "grounded": false,
+          "qid": "Q16",
+          "retrieved": [
+            "AnnexIII",
+            "5",
+            "5.6",
+            "5.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "sibling",
+          "grounded": false,
+          "qid": "Q17",
+          "retrieved": [
+            "5.1",
+            "6.1",
+            "8",
+            "8.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "sibling",
+          "grounded": false,
+          "qid": "Q18",
+          "retrieved": [
+            "10.2",
+            "8.1",
+            "8",
+            "5.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "sibling",
+          "grounded": false,
+          "qid": "Q19",
+          "retrieved": [
+            "14",
+            "10",
+            "4.2",
+            "14.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "sibling",
+          "grounded": false,
+          "qid": "Q20",
+          "retrieved": [
+            "9.2",
+            "5.1",
+            "16",
+            "5"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "sibling",
+          "grounded": false,
+          "qid": "Q21",
+          "retrieved": [
+            "5.1",
+            "5.2",
+            "5.6",
+            "5"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "sibling",
+          "grounded": false,
+          "qid": "Q22",
+          "retrieved": [
+            "10.1",
+            "8",
+            "10",
+            "15"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "sibling",
+          "grounded": false,
+          "qid": "Q23",
+          "retrieved": [
+            "5.1",
+            "14",
+            "14.4",
+            "15.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "sibling",
+          "grounded": false,
+          "qid": "Q24",
+          "retrieved": [
+            "10",
+            "18.2",
+            "10.1",
+            "12.2"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "branch",
+          "grounded": false,
+          "qid": "Q25",
+          "retrieved": [
+            "14",
+            "14.3",
+            "10",
+            "14.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "branch",
+          "grounded": false,
+          "qid": "Q26",
+          "retrieved": [
+            "14",
+            "14.3",
+            "10",
+            "14.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "branch",
+          "grounded": false,
+          "qid": "Q27",
+          "retrieved": [
+            "10",
+            "14.1",
+            "4.2",
+            "14"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "branch",
+          "grounded": false,
+          "qid": "Q28",
+          "retrieved": [
+            "9.2",
+            "5",
+            "16",
+            "5.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "branch",
+          "grounded": false,
+          "qid": "Q29",
+          "retrieved": [
+            "9.2",
+            "5.1",
+            "16",
+            "5"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "branch",
+          "grounded": false,
+          "qid": "Q30",
+          "retrieved": [
+            "15",
+            "10.2",
+            "10",
+            "14.3"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "branch",
+          "grounded": false,
+          "qid": "Q31",
+          "retrieved": [
+            "15",
+            "14.3",
+            "10.2",
+            "10"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "branch",
+          "grounded": false,
+          "qid": "Q32",
+          "retrieved": [
+            "5",
+            "5.1",
+            "16",
+            "9.2"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "intersection",
+          "grounded": false,
+          "qid": "Q33",
+          "retrieved": [
+            "5.6",
+            "5.1",
+            "8",
+            "8.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "intersection",
+          "grounded": false,
+          "qid": "Q34",
+          "retrieved": [
+            "5.1",
+            "14.3",
+            "5",
+            "10.2"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "intersection",
+          "grounded": false,
+          "qid": "Q35",
+          "retrieved": [
+            "5",
+            "5.1",
+            "14.1",
+            "14"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "intersection",
+          "grounded": false,
+          "qid": "Q36",
+          "retrieved": [
+            "5",
+            "5.1",
+            "8",
+            "8.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "intersection",
+          "grounded": false,
+          "qid": "Q37",
+          "retrieved": [
+            "8.1",
+            "8",
+            "15.1",
+            "15"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "intersection",
+          "grounded": false,
+          "qid": "Q38",
+          "retrieved": [
+            "14",
+            "14.1",
+            "10",
+            "10.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "intersection",
+          "grounded": false,
+          "qid": "Q39",
+          "retrieved": [
+            "13.1",
+            "13",
+            "10.2",
+            "14.3"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "A",
+          "appropriate_abstention": false,
+          "cited": [
+            "10.2",
+            "14.3",
+            "5.6",
+            "5.1"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": false,
+          "family": "intersection",
+          "grounded": false,
+          "qid": "Q40",
+          "retrieved": [
+            "10.2",
+            "14.3",
+            "5.6",
+            "5.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q41",
+          "retrieved": [
+            "5",
+            "10.5",
+            "5.1",
+            "5.6"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q42",
+          "retrieved": [
+            "5",
+            "16",
+            "5.1",
+            "5.6"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q43",
+          "retrieved": [
+            "14",
+            "10",
+            "14.3",
+            "14.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q44",
+          "retrieved": [
+            "14.2",
+            "14",
+            "10",
+            "14.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q45",
+          "retrieved": [
+            "5",
+            "9.2",
+            "5.1",
+            "16"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q46",
+          "retrieved": [
+            "10.3",
+            "10",
+            "14.4",
+            "14"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q47",
+          "retrieved": [
+            "10.1",
+            "15",
+            "15.1",
+            "10"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q48",
+          "retrieved": [
+            "14.1",
+            "15",
+            "14",
+            "10"
+          ],
+          "unsupported": false,
+          "valid": true
+        }
+      ],
+      "usage": {
+        "completion_tokens": 4402,
+        "prompt_tokens": 10937
+      }
+    },
+    "graph": {
+      "metrics": {
+        "abstained": 18,
+        "appropriate_abstention": 0,
+        "complete": 48,
+        "correct": 26,
+        "exact_citations": 23,
+        "grounded": 20,
+        "n": 48,
+        "unsupported": 0,
+        "valid": 48
+      },
+      "records": [
+        {
+          "abstained": false,
+          "answer": "A",
+          "appropriate_abstention": false,
+          "cited": [
+            "5.6"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "direct",
+          "grounded": true,
+          "qid": "Q01",
+          "retrieved": [
+            "5.6",
+            "5",
+            "5.1",
+            "5.3"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "direct",
+          "grounded": false,
+          "qid": "Q02",
+          "retrieved": [
+            "13.2",
+            "14.3",
+            "13.1",
+            "14.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "direct",
+          "grounded": false,
+          "qid": "Q03",
+          "retrieved": [
+            "10.2",
+            "5.1",
+            "8.1",
+            "8"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "NONE",
+          "appropriate_abstention": false,
+          "cited": [
+            "8.1"
+          ],
+          "complete": true,
+          "correct": false,
+          "exact_citations": true,
+          "family": "direct",
+          "grounded": false,
+          "qid": "Q04",
+          "retrieved": [
+            "6.1",
+            "8.1",
+            "10.2",
+            "21"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "B",
+          "appropriate_abstention": false,
+          "cited": [
+            "5.1"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "direct",
+          "grounded": true,
+          "qid": "Q05",
+          "retrieved": [
+            "AnnexIII",
+            "5.1",
+            "AnnexII",
+            "5.5"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "B",
+          "appropriate_abstention": false,
+          "cited": [
+            "14.3"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "direct",
+          "grounded": true,
+          "qid": "Q06",
+          "retrieved": [
+            "14.3",
+            "10.2",
+            "10",
+            "26"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "B",
+          "appropriate_abstention": false,
+          "cited": [
+            "13.1"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "direct",
+          "grounded": true,
+          "qid": "Q07",
+          "retrieved": [
+            "13",
+            "21",
+            "5.1",
+            "13.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "NONE",
+          "appropriate_abstention": false,
+          "cited": [
+            "15.1"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "direct",
+          "grounded": true,
+          "qid": "Q08",
+          "retrieved": [
+            "15.1",
+            "21",
+            "10.2",
+            "15"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "reference",
+          "grounded": false,
+          "qid": "Q09",
+          "retrieved": [
+            "5.6",
+            "3",
+            "14.3",
+            "5.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "NONE",
+          "appropriate_abstention": false,
+          "cited": [
+            "5.1",
+            "5.6"
+          ],
+          "complete": true,
+          "correct": false,
+          "exact_citations": true,
+          "family": "reference",
+          "grounded": false,
+          "qid": "Q10",
+          "retrieved": [
+            "18.3",
+            "6.5",
+            "5.1",
+            "5.6"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "A",
+          "appropriate_abstention": false,
+          "cited": [
+            "10.2",
+            "14.3"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "reference",
+          "grounded": true,
+          "qid": "Q11",
+          "retrieved": [
+            "10.2",
+            "14.1",
+            "9.2",
+            "14.3"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "A",
+          "appropriate_abstention": false,
+          "cited": [
+            "14.3",
+            "14.1",
+            "10.2"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "reference",
+          "grounded": true,
+          "qid": "Q12",
+          "retrieved": [
+            "14.3",
+            "14.1",
+            "14.5",
+            "10.2"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "NONE",
+          "appropriate_abstention": false,
+          "cited": [
+            "5.1",
+            "9.2"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "reference",
+          "grounded": true,
+          "qid": "Q13",
+          "retrieved": [
+            "5.1",
+            "5.5",
+            "5.6",
+            "9.2"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "B",
+          "appropriate_abstention": false,
+          "cited": [
+            "5.1",
+            "9.2"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "reference",
+          "grounded": true,
+          "qid": "Q14",
+          "retrieved": [
+            "5.5",
+            "10.2",
+            "5.1",
+            "9.2"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "A",
+          "appropriate_abstention": false,
+          "cited": [
+            "14.1",
+            "14.3",
+            "10.2"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "reference",
+          "grounded": true,
+          "qid": "Q15",
+          "retrieved": [
+            "14.1",
+            "14.3",
+            "18.3",
+            "10.2"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "NONE",
+          "appropriate_abstention": false,
+          "cited": [
+            "5.1",
+            "9.1"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": false,
+          "family": "reference",
+          "grounded": false,
+          "qid": "Q16",
+          "retrieved": [
+            "AnnexIII",
+            "5.6",
+            "5.1",
+            "9.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "A",
+          "appropriate_abstention": false,
+          "cited": [
+            "8",
+            "8.1",
+            "8.2"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "sibling",
+          "grounded": true,
+          "qid": "Q17",
+          "retrieved": [
+            "6.1",
+            "8",
+            "8.1",
+            "8.2"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "sibling",
+          "grounded": false,
+          "qid": "Q18",
+          "retrieved": [
+            "10.2",
+            "8.2",
+            "8.1",
+            "8"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "A",
+          "appropriate_abstention": false,
+          "cited": [
+            "14.3",
+            "14",
+            "14.1"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "sibling",
+          "grounded": true,
+          "qid": "Q19",
+          "retrieved": [
+            "14.3",
+            "14",
+            "4.2",
+            "14.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "sibling",
+          "grounded": false,
+          "qid": "Q20",
+          "retrieved": [
+            "5.6",
+            "5.2",
+            "5.1",
+            "5"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "sibling",
+          "grounded": false,
+          "qid": "Q21",
+          "retrieved": [
+            "5.3",
+            "5.2",
+            "5.6",
+            "5"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "sibling",
+          "grounded": false,
+          "qid": "Q22",
+          "retrieved": [
+            "10.5",
+            "10.1",
+            "8",
+            "10"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "B",
+          "appropriate_abstention": false,
+          "cited": [
+            "14",
+            "14.4",
+            "14.2"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "sibling",
+          "grounded": true,
+          "qid": "Q23",
+          "retrieved": [
+            "5.1",
+            "14",
+            "14.4",
+            "14.2"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "sibling",
+          "grounded": false,
+          "qid": "Q24",
+          "retrieved": [
+            "10",
+            "18.2",
+            "10.1",
+            "10.4"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "B",
+          "appropriate_abstention": false,
+          "cited": [
+            "10.1",
+            "14.3",
+            "14.1"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": false,
+          "family": "branch",
+          "grounded": false,
+          "qid": "Q25",
+          "retrieved": [
+            "10.1",
+            "14.3",
+            "10",
+            "14.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [
+            "10",
+            "14.1"
+          ],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "branch",
+          "grounded": false,
+          "qid": "Q26",
+          "retrieved": [
+            "14.3",
+            "10",
+            "10.2",
+            "14.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "branch",
+          "grounded": false,
+          "qid": "Q27",
+          "retrieved": [
+            "10",
+            "10.5",
+            "14.1",
+            "4.2"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "branch",
+          "grounded": false,
+          "qid": "Q28",
+          "retrieved": [
+            "16.1",
+            "16",
+            "5.1",
+            "16.4"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "NONE",
+          "appropriate_abstention": false,
+          "cited": [
+            "16.3",
+            "5.1",
+            "16"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "branch",
+          "grounded": true,
+          "qid": "Q29",
+          "retrieved": [
+            "16.3",
+            "5.1",
+            "16",
+            "5"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "A",
+          "appropriate_abstention": false,
+          "cited": [
+            "15",
+            "10.2",
+            "15.2"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "branch",
+          "grounded": true,
+          "qid": "Q30",
+          "retrieved": [
+            "5.1",
+            "15",
+            "10.2",
+            "15.2"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "A",
+          "appropriate_abstention": false,
+          "cited": [
+            "15.3",
+            "15",
+            "10.2"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "branch",
+          "grounded": true,
+          "qid": "Q31",
+          "retrieved": [
+            "15.3",
+            "15",
+            "14.3",
+            "10.2"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "NONE",
+          "appropriate_abstention": false,
+          "cited": [
+            "5.1",
+            "16",
+            "16.1"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "branch",
+          "grounded": true,
+          "qid": "Q32",
+          "retrieved": [
+            "5.5",
+            "5.1",
+            "16",
+            "16.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "intersection",
+          "grounded": false,
+          "qid": "Q33",
+          "retrieved": [
+            "5.6",
+            "5.1",
+            "8.1",
+            "10.2"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "NONE",
+          "appropriate_abstention": false,
+          "cited": [
+            "5.1",
+            "14.3"
+          ],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "intersection",
+          "grounded": false,
+          "qid": "Q34",
+          "retrieved": [
+            "9.2",
+            "5.1",
+            "14.3",
+            "21"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "B",
+          "appropriate_abstention": false,
+          "cited": [
+            "10.1",
+            "14.1",
+            "10"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": false,
+          "family": "intersection",
+          "grounded": false,
+          "qid": "Q35",
+          "retrieved": [
+            "5.1",
+            "10.1",
+            "14.1",
+            "10"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "NONE",
+          "appropriate_abstention": false,
+          "cited": [
+            "5.1",
+            "16.2",
+            "16",
+            "8.1"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "intersection",
+          "grounded": true,
+          "qid": "Q36",
+          "retrieved": [
+            "5.1",
+            "16.2",
+            "16",
+            "8.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "B",
+          "appropriate_abstention": false,
+          "cited": [
+            "8.1",
+            "8",
+            "8.2",
+            "15.1"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "intersection",
+          "grounded": true,
+          "qid": "Q37",
+          "retrieved": [
+            "8.1",
+            "8",
+            "8.2",
+            "15.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "intersection",
+          "grounded": false,
+          "qid": "Q38",
+          "retrieved": [
+            "14",
+            "14.1",
+            "10.1",
+            "14.3"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "intersection",
+          "grounded": false,
+          "qid": "Q39",
+          "retrieved": [
+            "14.1",
+            "13.1",
+            "10.2",
+            "14.3"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "A",
+          "appropriate_abstention": false,
+          "cited": [
+            "10.2",
+            "5.6",
+            "18.2"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": false,
+          "family": "intersection",
+          "grounded": false,
+          "qid": "Q40",
+          "retrieved": [
+            "10.2",
+            "5.6",
+            "18.2",
+            "5.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "A",
+          "appropriate_abstention": false,
+          "cited": [
+            "5.1",
+            "5.6",
+            "16.2"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": false,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q41",
+          "retrieved": [
+            "16",
+            "5.1",
+            "5.6",
+            "16.2"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "B",
+          "appropriate_abstention": false,
+          "cited": [
+            "16.4",
+            "16",
+            "5.1",
+            "5.6"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "deep",
+          "grounded": true,
+          "qid": "Q42",
+          "retrieved": [
+            "16.4",
+            "16",
+            "5.1",
+            "5.6"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "A",
+          "appropriate_abstention": false,
+          "cited": [
+            "10.3",
+            "10",
+            "10.2"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": false,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q43",
+          "retrieved": [
+            "10.3",
+            "10",
+            "14.1",
+            "10.2"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [
+            "10",
+            "14.1"
+          ],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q44",
+          "retrieved": [
+            "10.2",
+            "10.4",
+            "10",
+            "14.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q45",
+          "retrieved": [
+            "18.3",
+            "5",
+            "5.1",
+            "5.5"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q46",
+          "retrieved": [
+            "10",
+            "14.4",
+            "14",
+            "14.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "NONE",
+          "appropriate_abstention": false,
+          "cited": [
+            "10.2",
+            "10.1",
+            "15",
+            "10"
+          ],
+          "complete": true,
+          "correct": false,
+          "exact_citations": true,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q47",
+          "retrieved": [
+            "10.2",
+            "10.1",
+            "15",
+            "10"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q48",
+          "retrieved": [
+            "14.1",
+            "15",
+            "10.2",
+            "10"
+          ],
+          "unsupported": false,
+          "valid": true
+        }
+      ],
+      "usage": {
+        "completion_tokens": 9727,
+        "prompt_tokens": 10734
+      }
+    },
+    "lookup": {
+      "metrics": {
+        "abstained": 33,
+        "appropriate_abstention": 24,
+        "complete": 10,
+        "correct": 8,
+        "exact_citations": 5,
+        "grounded": 4,
+        "n": 48,
+        "unsupported": 10,
+        "valid": 48
+      },
+      "records": [
+        {
+          "abstained": false,
+          "answer": "A",
+          "appropriate_abstention": false,
+          "cited": [
+            "5.6"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "direct",
+          "grounded": true,
+          "qid": "Q01",
+          "retrieved": [
+            "5.6",
+            "5",
+            "5.1",
+            "5.3"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "direct",
+          "grounded": false,
+          "qid": "Q02",
+          "retrieved": [
+            "13.2",
+            "14.3",
+            "13.1",
+            "14.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "NONE",
+          "appropriate_abstention": false,
+          "cited": [
+            "8.1"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "direct",
+          "grounded": true,
+          "qid": "Q03",
+          "retrieved": [
+            "10.2",
+            "5.1",
+            "8.1",
+            "8"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "NONE",
+          "appropriate_abstention": false,
+          "cited": [
+            "8.1"
+          ],
+          "complete": true,
+          "correct": false,
+          "exact_citations": true,
+          "family": "direct",
+          "grounded": false,
+          "qid": "Q04",
+          "retrieved": [
+            "6.1",
+            "8.1",
+            "10.2",
+            "21"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "B",
+          "appropriate_abstention": false,
+          "cited": [
+            "5.1"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "direct",
+          "grounded": true,
+          "qid": "Q05",
+          "retrieved": [
+            "AnnexIII",
+            "5.1",
+            "AnnexII",
+            "5.5"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "direct",
+          "grounded": false,
+          "qid": "Q06",
+          "retrieved": [
+            "14.3",
+            "10.2",
+            "10",
+            "26"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "B",
+          "appropriate_abstention": false,
+          "cited": [
+            "13.1"
+          ],
+          "complete": true,
+          "correct": true,
+          "exact_citations": true,
+          "family": "direct",
+          "grounded": true,
+          "qid": "Q07",
+          "retrieved": [
+            "13",
+            "21",
+            "5.1",
+            "13.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "direct",
+          "grounded": false,
+          "qid": "Q08",
+          "retrieved": [
+            "15.1",
+            "21",
+            "10.2",
+            "15"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "reference",
+          "grounded": false,
+          "qid": "Q09",
+          "retrieved": [
+            "14.5",
+            "5.6",
+            "3",
+            "14.3"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "NONE",
+          "appropriate_abstention": false,
+          "cited": [
+            "5.6",
+            "6.4"
+          ],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "reference",
+          "grounded": false,
+          "qid": "Q10",
+          "retrieved": [
+            "18.3",
+            "6.5",
+            "5.6",
+            "6.4"
+          ],
+          "unsupported": true,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "reference",
+          "grounded": false,
+          "qid": "Q11",
+          "retrieved": [
+            "10.2",
+            "14.1",
+            "9.2",
+            "14.3"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "reference",
+          "grounded": false,
+          "qid": "Q12",
+          "retrieved": [
+            "14.3",
+            "14.5",
+            "10.2",
+            "5.5"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "reference",
+          "grounded": false,
+          "qid": "Q13",
+          "retrieved": [
+            "5.1",
+            "5.5",
+            "5.3",
+            "5.6"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "reference",
+          "grounded": false,
+          "qid": "Q14",
+          "retrieved": [
+            "6.1",
+            "5.5",
+            "10.2",
+            "5.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "reference",
+          "grounded": false,
+          "qid": "Q15",
+          "retrieved": [
+            "14.3",
+            "18.3",
+            "14.5",
+            "10.2"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "NONE",
+          "appropriate_abstention": false,
+          "cited": [
+            "5.6",
+            "9.1"
+          ],
+          "complete": false,
+          "correct": true,
+          "exact_citations": false,
+          "family": "reference",
+          "grounded": false,
+          "qid": "Q16",
+          "retrieved": [
+            "AnnexIII",
+            "8.1",
+            "5.6",
+            "9.1"
+          ],
+          "unsupported": true,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "sibling",
+          "grounded": false,
+          "qid": "Q17",
+          "retrieved": [
+            "5.1",
+            "6.1",
+            "8",
+            "8.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "NONE",
+          "appropriate_abstention": false,
+          "cited": [
+            "8.1"
+          ],
+          "complete": false,
+          "correct": true,
+          "exact_citations": false,
+          "family": "sibling",
+          "grounded": false,
+          "qid": "Q18",
+          "retrieved": [
+            "10.2",
+            "8.1",
+            "8",
+            "5.1"
+          ],
+          "unsupported": true,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "sibling",
+          "grounded": false,
+          "qid": "Q19",
+          "retrieved": [
+            "6.1",
+            "4.2",
+            "14.1",
+            "10.2"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "sibling",
+          "grounded": false,
+          "qid": "Q20",
+          "retrieved": [
+            "5.6",
+            "5.1",
+            "5.3",
+            "5"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "sibling",
+          "grounded": false,
+          "qid": "Q21",
+          "retrieved": [
+            "3",
+            "5.2",
+            "5.6",
+            "5"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "NONE",
+          "appropriate_abstention": false,
+          "cited": [
+            "10.1"
+          ],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "sibling",
+          "grounded": false,
+          "qid": "Q22",
+          "retrieved": [
+            "10.1",
+            "8.2",
+            "8",
+            "15"
+          ],
+          "unsupported": true,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "sibling",
+          "grounded": false,
+          "qid": "Q23",
+          "retrieved": [
+            "5.1",
+            "14",
+            "14.4",
+            "15.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "NONE",
+          "appropriate_abstention": false,
+          "cited": [
+            "10.1"
+          ],
+          "complete": false,
+          "correct": true,
+          "exact_citations": false,
+          "family": "sibling",
+          "grounded": false,
+          "qid": "Q24",
+          "retrieved": [
+            "18.2",
+            "10.1",
+            "14.3",
+            "12.2"
+          ],
+          "unsupported": true,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "branch",
+          "grounded": false,
+          "qid": "Q25",
+          "retrieved": [
+            "12.2",
+            "14.3",
+            "18.1",
+            "14.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "branch",
+          "grounded": false,
+          "qid": "Q26",
+          "retrieved": [
+            "14",
+            "14.3",
+            "14.5",
+            "14.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "branch",
+          "grounded": false,
+          "qid": "Q27",
+          "retrieved": [
+            "14.1",
+            "4.2",
+            "10.2",
+            "5.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "NONE",
+          "appropriate_abstention": false,
+          "cited": [
+            "5.1"
+          ],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "branch",
+          "grounded": false,
+          "qid": "Q28",
+          "retrieved": [
+            "16.5",
+            "16.1",
+            "16",
+            "5.1"
+          ],
+          "unsupported": true,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "branch",
+          "grounded": false,
+          "qid": "Q29",
+          "retrieved": [
+            "5.5",
+            "5.1",
+            "5",
+            "21"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [
+            "5.1",
+            "10.2"
+          ],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "branch",
+          "grounded": false,
+          "qid": "Q30",
+          "retrieved": [
+            "5.1",
+            "10.2",
+            "19.4",
+            "14.3"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "branch",
+          "grounded": false,
+          "qid": "Q31",
+          "retrieved": [
+            "14.3",
+            "10.2",
+            "5.1",
+            "10.3"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "branch",
+          "grounded": false,
+          "qid": "Q32",
+          "retrieved": [
+            "5.5",
+            "5.6",
+            "5.1",
+            "6.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [],
+          "complete": true,
+          "correct": false,
+          "exact_citations": false,
+          "family": "intersection",
+          "grounded": false,
+          "qid": "Q33",
+          "retrieved": [
+            "5.6",
+            "5.1",
+            "8.1",
+            "10.2"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "NONE",
+          "appropriate_abstention": false,
+          "cited": [
+            "5.1",
+            "14.3",
+            "10.2"
+          ],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "intersection",
+          "grounded": false,
+          "qid": "Q34",
+          "retrieved": [
+            "5.1",
+            "14.3",
+            "10.2",
+            "21"
+          ],
+          "unsupported": true,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "B",
+          "appropriate_abstention": false,
+          "cited": [
+            "14.1",
+            "5.5"
+          ],
+          "complete": false,
+          "correct": true,
+          "exact_citations": false,
+          "family": "intersection",
+          "grounded": false,
+          "qid": "Q35",
+          "retrieved": [
+            "5.1",
+            "14.1",
+            "14.3",
+            "5.5"
+          ],
+          "unsupported": true,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [
+            "5.1",
+            "8.1"
+          ],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "intersection",
+          "grounded": false,
+          "qid": "Q36",
+          "retrieved": [
+            "11.1",
+            "5.1",
+            "8",
+            "8.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "intersection",
+          "grounded": false,
+          "qid": "Q37",
+          "retrieved": [
+            "8.1",
+            "8",
+            "15.1",
+            "15"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "intersection",
+          "grounded": false,
+          "qid": "Q38",
+          "retrieved": [
+            "12.1",
+            "14.1",
+            "10.1",
+            "14.3"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "intersection",
+          "grounded": false,
+          "qid": "Q39",
+          "retrieved": [
+            "13.1",
+            "10.2",
+            "5.1",
+            "14.3"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "NONE",
+          "appropriate_abstention": false,
+          "cited": [
+            "10.2",
+            "14.3",
+            "5.6",
+            "18.2"
+          ],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "intersection",
+          "grounded": false,
+          "qid": "Q40",
+          "retrieved": [
+            "10.2",
+            "14.3",
+            "5.6",
+            "18.2"
+          ],
+          "unsupported": true,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q41",
+          "retrieved": [
+            "5",
+            "4.2",
+            "10.5",
+            "5.6"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [
+            "16.4",
+            "5.6"
+          ],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q42",
+          "retrieved": [
+            "16.3",
+            "16.4",
+            "16",
+            "5.6"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q43",
+          "retrieved": [
+            "5.2",
+            "5.1",
+            "14.3",
+            "14.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q44",
+          "retrieved": [
+            "14.2",
+            "14.5",
+            "14.3",
+            "14.1"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q45",
+          "retrieved": [
+            "18.3",
+            "5.6",
+            "5.1",
+            "5.5"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": false,
+          "answer": "NONE",
+          "appropriate_abstention": false,
+          "cited": [
+            "14.4"
+          ],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q46",
+          "retrieved": [
+            "10.3",
+            "10",
+            "14.4",
+            "14"
+          ],
+          "unsupported": true,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": true,
+          "cited": [],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q47",
+          "retrieved": [
+            "10.1",
+            "15",
+            "15.1",
+            "10"
+          ],
+          "unsupported": false,
+          "valid": true
+        },
+        {
+          "abstained": true,
+          "answer": "UNKNOWN",
+          "appropriate_abstention": false,
+          "cited": [
+            "14.1"
+          ],
+          "complete": false,
+          "correct": false,
+          "exact_citations": false,
+          "family": "deep",
+          "grounded": false,
+          "qid": "Q48",
+          "retrieved": [
+            "14.3",
+            "14.1",
+            "15",
+            "14"
+          ],
+          "unsupported": false,
+          "valid": true
+        }
+      ],
+      "usage": {
+        "completion_tokens": 6236,
+        "prompt_tokens": 10801
+      }
+    }
+  },
+  "code": {
+    "qa.py": "395dbda49bdea063d2a951fc08c0677edd232c79742b8c51c576169fb7bd2498",
+    "questions.py": "3940543e419cb6a444655428e54b794bcc36c0ac6ba6fe41167ef6f3646024bf"
+  },
+  "model": "gpt-oss-120b",
+  "questions_sha256": "7fe72e9c60e9de5d8f70dd059249653e7ea849cdeb93f622a45265d9bd5772bf"
+}

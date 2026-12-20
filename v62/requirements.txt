@@ -1,0 +1,3 @@
+# Add to the project's existing nsai-loan-311 environment.
+cryptography==48.0.1
+pytest==9.2.0
