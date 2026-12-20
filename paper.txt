@@ -1,0 +1,64 @@
+Danh sách các tài liệu liên quan
+
+Quyền riêng tư và bảo mật trong process mining 
+
+Privacy and Confidentiality in Process Mining: Threats and Research Challenges, ACM TMIS, 2021 (arXiv 2106.00388). Bài phân biệt confidentiality (chỉ người được phép truy cập dữ liệu) với privacy (quyền của cá nhân). Đây là khung khái niệm tốt cho phần "kiểm tra quyền xem giải thích". 
+
+https://arxiv.org/pdf/2106.00388
+
+Privacy for Process Mining: A Systematic Literature Review, IEEE Access. Tổng quan 39 bài, nhận xét phần lớn tập trung ẩn danh hoá log thay vì xây phương pháp tuân thủ quyền riêng tư cho chính kỹ thuật process mining. 
+
+https://library.kab.ac.ug/Record/doaj-art-ee52020be14141cfb66fff193576c8e8/Description
+Privacy-Preserving Data Publishing in Process Mining (Rafiei và van der Aalst, arXiv 2101.02627). Đề xuất siêu dữ liệu quyền riêng tư và một phần mở rộng quyền riêng tư cho chuẩn XES. 
+https://ar5iv.arxiv.org/html/2101.02627
+Group-Based Privacy Preservation Techniques for Process Mining (arXiv 2105.11983). Kỹ thuật theo nhóm bao phủ các góc nhìn luồng điều khiển, thời gian, hồ sơ và tổ chức. 
+https://ar5iv.labs.arxiv.org/html/2105.11983
+Quantifying the Re-identification Risk of Event Logs for Process Mining (arXiv 2003.10707). Kết quả cho thấy có thể gần như mọi hồ sơ trong log bị xác định lại danh tính. Rất đáng trích cho lập luận "log công khai như BPIC không an toàn như tưởng". 
+https://arxiv.org/pdf/2003.10707
+arXiv 2507.06008 (mình chưa lấy được tiêu đề): dùng trừu tượng hoá sự kiện để chia log thành nhiều phần rồi ẩn danh riêng từng phần.
+https://arxiv.org/html/2507.06008v1
+
+II. LLM trong process mining và vấn đề riêng tư 
+PMAx: An Agentic Framework for AI-Driven Process Mining (arXiv 2603.15351). Kiến trúc đa tác tử bảo vệ riêng tư, chỉ phân tích siêu dữ liệu của log và sinh mã chạy cục bộ thay vì gửi log nhạy cảm cho dịch vụ AI ngoài. 
+https://arxiv.org/pdf/2603.15351
+
+PM-LLM-Benchmark (arXiv 2407.13244). Có nhóm kiểm tra khả năng nhận diện thuộc tính nhạy cảm cho công bằng, và nhóm hiểu mô hình khai báo như DECLARE. 
+https://arxiv.org/pdf/2407.13244
+
+Abstractions, Scenarios, and Prompt Definitions for Process Mining with LLMs: A Case Study (arXiv 2307.02194). Nêu mối lo nhiều công ty không muốn đưa dữ liệu lõi lên LLM công khai và nhu cầu LLM riêng. 
+https://arxiv.org/pdf/2307.02194
+
+LLM-based process explanations under behavioral-input reduction (van Oerle, Bemthuis, Bukhsh, arXiv 2510.09732). Tạo giải thích văn bản từ mô hình khám phá được và dùng LLM thứ hai để đánh giá. Bài này nhắc tới công trình của Kubrak et al. về giải thích do LLM sinh cho giám sát quy trình (mình chỉ thấy qua trích dẫn của bài khác, chưa mở bản gốc). 
+https://arxiv.org/html/2510.09732v1
+
+
+
+III. Rủi ro riêng tư của GraphRAG 
+Exposing Privacy Risks in Graph Retrieval-Augmented Generation (Liu, Zhang, Wang; arXiv 2508.17222; Findings của ACL 2026). Graph RAG có thể giảm rò rỉ văn bản gốc nhưng dễ bị trích xuất thông tin có cấu trúc (thực thể và quan hệ) hơn. Rất liên quan vì KG của bạn lưu thực thể như org:resource và quan hệ giữa hoạt động. 
+https://arxiv.org/abs/2508.17222v1
+
+AGEA (agentic graph extraction attack, ACL 2026 long paper, arXiv 2601.14662). Cho thấy các GraphRAG rất dễ bị tấn công trích xuất có cấu trúc, ngay cả khi giới hạn số truy vấn. 
+https://aclanthology.org/2026.acl-long.727.pdf
+
+arXiv 2605.28645 (mình chưa lấy được tiêu đề). Tấn công buộc LLM dần dần khôi phục toàn bộ đồ thị tri thức, tái dựng hơn 90% đồ thị từ các hệ GraphRAG đại diện. 
+https://arxiv.org/html/2605.28645
+
+Zeng et al. (2024) và Qi et al.: hai công trình trước đó cho thấy prompt có chủ đích khiến hệ RAG làm lộ nguyên văn từ kho truy xuất. Mình chưa mở các bài này, và tên bài của Zeng et al. mình nhớ là "The Good and The Bad: Exploring Privacy Issues in RAG", cần xác minh. 
+https://arxiv.org/pdf/2601.14662
+
+
+IV. Kiểm soát truy cập cho RAG và LLM (phần gần nhất với ý "kiểm tra quyền xem") 
+Knowledge Access Control for Large Language Models: Foundations, Frameworks, and Techniques (arXiv 2612.15133). Tổng quan có mục kiểm soát khâu truy xuất, bao gồm lọc theo quyền của chủ thể, và kiểm soát "tiết lộ phát sinh" qua theo dõi nguồn gốc dữ liệu đằng sau kết quả. Đây là cầu nối thẳng đến việc kiểm quyền cho phần giải thích. 
+https://arxiv.org/pdf/2612.15133
+
+Towards Secure Retrieval-Augmented Generation: A Comprehensive Review of Threats, Defenses and Benchmarks (arXiv 2603.21654). Chỉ ra xu hướng chuyển từ RBAC thô sang kiểm soát tinh theo ngữ cảnh, kiểm lại quyền ở cấp thực thể trước khi nội dung vào LLM. 
+https://arxiv.org/pdf/2603.21654
+
+A Simple Architecture for Enterprise LLM Applications based on Role based security and Clearance Levels using RAG or Mixture of Experts (arXiv 2407.06718). Gắn vai trò được phép vào từng tài liệu và chỉ tìm trong tài liệu người hỏi có quyền. 
+https://arxiv.org/pdf/2407.06718
+
+Tài liệu kỹ thuật (không phải bài báo): Auth0 FGA cho RAG và bài của Elastic về ReBAC với SpiceDB. ReBAC lưu quan hệ dưới dạng đồ thị và kiểm quyền bằng việc có đường đi trong đồ thị hay không, khớp tự nhiên với KG. 
+https://www.elastic.co/search-labs/blog/fine-grained-authorization-elasticsearch-rag-spicedb
+
+
+không thấy bài nào kết hợp ngữ nghĩa kiểm soát truy cập (RBAC/ABAC) trong nhật ký sự kiện với giải thích do GraphRAG sinh ra cho kiểm tra tuân thủ

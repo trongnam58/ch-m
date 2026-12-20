@@ -1,0 +1,1086 @@
+{
+  "baseline": {
+    "code": {
+      "__init__.py": "84ed6160b1fab9e8f0381274b61afe129aeaa18b2fd5b4255ee4f9b96c3a43ea",
+      "data.py": "e9856468f82995c21b27fcea4a3c420ff9d967bb429dbde0b6e509cbde385586",
+      "run.py": "8dc85f1621e1c57d116e4375b9281e09fcc65fa800266f52b8116c9f29ced734"
+    },
+    "cohort": {
+      "baseline_lock": "aba1e923263c94f9ed169a0556355aba56dceca798269269f2410c2f1f9b7fc8",
+      "cases": 30645,
+      "events": 1168710,
+      "public_and_review_excluded": 352,
+      "reserved_excluded": 512,
+      "reserved_verified": true,
+      "selection": "1cc9e352f0132c060005a70e4eefeefb7da0644a90307a17fb9f87fbefb59c02",
+      "source_sha256": "da4d608c212dba2d3a23b6d52adb5fc7c36f7b4fd37b7f690b6fe17aeec834c9",
+      "split": "external"
+    },
+    "decision_digest": "bd6d78e2bba472305779e1df14f9d233928466aaeaa5304070a3bc9dc3662402",
+    "elapsed_seconds": 148.28,
+    "python": "3.11.9",
+    "technical_counts": {
+      "R01/SATISFIED": 30645,
+      "R02/INACTIVE": 27019,
+      "R02/UNKNOWN": 3626,
+      "R03/INACTIVE": 13875,
+      "R03/UNKNOWN": 16770,
+      "R04/UNKNOWN": 30645,
+      "R05/SATISFIED": 27891,
+      "R05/UNKNOWN": 2754,
+      "R06/INACTIVE": 13875,
+      "R06/UNKNOWN": 16770,
+      "R07/INACTIVE": 13875,
+      "R07/SATISFIED": 15871,
+      "R07/UNKNOWN": 899,
+      "R08/SATISFIED": 30645,
+      "R09/SATISFIED": 27891,
+      "R09/UNKNOWN": 2754,
+      "R10/INACTIVE": 3722,
+      "R10/UNKNOWN": 26923,
+      "R11/INACTIVE": 20641,
+      "R11/UNKNOWN": 10004,
+      "R12/CONFLICT": 2161,
+      "R12/INACTIVE": 9387,
+      "R12/SATISFIED": 198,
+      "R12/UNKNOWN": 18899,
+      "R13/INACTIVE": 27353,
+      "R13/SATISFIED": 3292,
+      "R14/INACTIVE": 13875,
+      "R14/SATISFIED": 11866,
+      "R14/UNKNOWN": 4904,
+      "R15/INACTIVE": 20492,
+      "R15/SATISFIED": 1472,
+      "R15/UNKNOWN": 8681,
+      "R16/INACTIVE": 15393,
+      "R16/SATISFIED": 5114,
+      "R16/UNKNOWN": 10138,
+      "R17/INACTIVE": 13875,
+      "R17/SATISFIED": 10192,
+      "R17/UNKNOWN": 6578,
+      "R18/INACTIVE": 430,
+      "R18/SATISFIED": 30215,
+      "R19/INACTIVE": 13875,
+      "R19/SATISFIED": 11866,
+      "R19/UNKNOWN": 4904,
+      "R20/SATISFIED": 27655,
+      "R20/UNKNOWN": 2990,
+      "R21/SATISFIED": 30645,
+      "R22/INACTIVE": 20641,
+      "R22/UNKNOWN": 10004
+    }
+  },
+  "comparison": {
+    "assignment": "v60-scope-1",
+    "code": {
+      "__init__.py": "84ed6160b1fab9e8f0381274b61afe129aeaa18b2fd5b4255ee4f9b96c3a43ea",
+      "data.py": "e9856468f82995c21b27fcea4a3c420ff9d967bb429dbde0b6e509cbde385586",
+      "experiment.py": "fd600155cc9f1ba39a8d155e605bd0e995feb0551924151aa30a96dc681a95f7",
+      "policy.py": "69306242bd3a7600c325fa8316a8f77ead206d8209337e6048a30a4723ada215",
+      "run.py": "8dc85f1621e1c57d116e4375b9281e09fcc65fa800266f52b8116c9f29ced734"
+    },
+    "cohort": {
+      "baseline_lock": "aba1e923263c94f9ed169a0556355aba56dceca798269269f2410c2f1f9b7fc8",
+      "cases": 30645,
+      "events": 1168710,
+      "public_and_review_excluded": 352,
+      "reserved_excluded": 512,
+      "reserved_verified": true,
+      "selection": "1cc9e352f0132c060005a70e4eefeefb7da0644a90307a17fb9f87fbefb59c02",
+      "source_sha256": "da4d608c212dba2d3a23b6d52adb5fc7c36f7b4fd37b7f690b6fe17aeec834c9",
+      "split": "external"
+    },
+    "decision_differences": 0,
+    "decision_digest": "bd6d78e2bba472305779e1df14f9d233928466aaeaa5304070a3bc9dc3662402",
+    "elapsed_seconds": 382.14,
+    "metrics": {
+      "R12/P0/CONFLICT/status": 2161,
+      "R12/P0/INACTIVE/status": 9387,
+      "R12/P0/SATISFIED/status": 198,
+      "R12/P0/UNKNOWN/status": 18899,
+      "R12/P1/CONFLICT/status": 2161,
+      "R12/P1/INACTIVE/status": 9387,
+      "R12/P1/SATISFIED/status": 198,
+      "R12/P1/UNKNOWN/status": 18899,
+      "R12/P2/CONFLICT/status": 2161,
+      "R12/P2/INACTIVE/status": 9387,
+      "R12/P2/SATISFIED/exact": 61,
+      "R12/P2/SATISFIED/status": 137,
+      "R12/P2/UNKNOWN/status": 18899,
+      "R12/replay_changed": 1642,
+      "R12/replay_lost_yes": 136,
+      "R12/replay_match_yes": 62,
+      "R12/replay_wrong_support": 1,
+      "R12/single_out_of_scope": 137,
+      "R12/single_visible": 61,
+      "R12/v60_exact": 61,
+      "R12/yes": 198,
+      "R15/P0/INACTIVE/status": 20492,
+      "R15/P0/SATISFIED/status": 1472,
+      "R15/P0/UNKNOWN/status": 8681,
+      "R15/P1/INACTIVE/status": 20492,
+      "R15/P1/SATISFIED/either": 73,
+      "R15/P1/SATISFIED/exact": 701,
+      "R15/P1/SATISFIED/exists": 6,
+      "R15/P1/SATISFIED/status": 692,
+      "R15/P1/UNKNOWN/status": 8681,
+      "R15/P2/INACTIVE/status": 20492,
+      "R15/P2/SATISFIED/exact": 780,
+      "R15/P2/SATISFIED/status": 692,
+      "R15/P2/UNKNOWN/status": 8681,
+      "R15/alternatives": 79,
+      "R15/gained": 52,
+      "R15/replay_changed": 692,
+      "R15/replay_lost_yes": 692,
+      "R15/replay_match_yes": 780,
+      "R15/single_out_of_scope": 744,
+      "R15/single_visible": 728,
+      "R15/v60_exact": 780,
+      "R15/yes": 1472,
+      "R17/P0/INACTIVE/status": 13875,
+      "R17/P0/SATISFIED/status": 10192,
+      "R17/P0/UNKNOWN/status": 6578,
+      "R17/P1/INACTIVE/status": 13875,
+      "R17/P1/SATISFIED/status": 10192,
+      "R17/P1/UNKNOWN/status": 6578,
+      "R17/P2/INACTIVE/status": 13875,
+      "R17/P2/SATISFIED/exact": 5030,
+      "R17/P2/SATISFIED/status": 5162,
+      "R17/P2/UNKNOWN/status": 6578,
+      "R17/replay_changed": 6177,
+      "R17/replay_false_yes": 1015,
+      "R17/replay_lost_yes": 5162,
+      "R17/replay_match_yes": 5030,
+      "R17/single_out_of_scope": 5162,
+      "R17/single_visible": 5030,
+      "R17/v60_exact": 5030,
+      "R17/yes": 10192,
+      "R20/P0/SATISFIED/status": 27655,
+      "R20/P0/UNKNOWN/status": 2990,
+      "R20/P1/SATISFIED/status": 27655,
+      "R20/P1/UNKNOWN/status": 2990,
+      "R20/P2/SATISFIED/exact": 27655,
+      "R20/P2/UNKNOWN/status": 2990,
+      "R20/replay_match_yes": 27655,
+      "R20/single_visible": 27655,
+      "R20/v60_exact": 27655,
+      "R20/yes": 27655,
+      "R21/P0/SATISFIED/status": 30645,
+      "R21/P1/SATISFIED/status": 30645,
+      "R21/P2/SATISFIED/exact": 12959,
+      "R21/P2/SATISFIED/status": 17686,
+      "R21/replay_changed": 12985,
+      "R21/replay_lost_yes": 12985,
+      "R21/replay_match_yes": 17660,
+      "R21/replay_wrong_support": 4701,
+      "R21/single_out_of_scope": 17686,
+      "R21/single_visible": 12959,
+      "R21/v60_exact": 12959,
+      "R21/yes": 30645,
+      "denied": 153225
+    },
+    "paired": {
+      "R12": {
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "delta_pp": 0.0,
+        "valid_draws": 2000
+      },
+      "R15": {
+        "ci95_pp": [
+          2.6162644471480045,
+          4.507669682175875
+        ],
+        "delta_pp": 3.532608695652174,
+        "valid_draws": 2000
+      },
+      "R17": {
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "delta_pp": 0.0,
+        "valid_draws": 2000
+      },
+      "R20": {
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "delta_pp": 0.0,
+        "valid_draws": 2000
+      },
+      "R21": {
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "delta_pp": 0.0,
+        "valid_draws": 2000
+      },
+      "all": {
+        "ci95_pp": [
+          0.05404019541827093,
+          0.09545121535109596
+        ],
+        "delta_pp": 0.0741141928679342,
+        "valid_draws": 2000
+      }
+    },
+    "python": "3.11.9",
+    "target": [
+      "R12",
+      "R15",
+      "R17",
+      "R20",
+      "R21"
+    ],
+    "technical_counts": {
+      "R01/SATISFIED": 30645,
+      "R02/INACTIVE": 27019,
+      "R02/UNKNOWN": 3626,
+      "R03/INACTIVE": 13875,
+      "R03/UNKNOWN": 16770,
+      "R04/UNKNOWN": 30645,
+      "R05/SATISFIED": 27891,
+      "R05/UNKNOWN": 2754,
+      "R06/INACTIVE": 13875,
+      "R06/UNKNOWN": 16770,
+      "R07/INACTIVE": 13875,
+      "R07/SATISFIED": 15871,
+      "R07/UNKNOWN": 899,
+      "R08/SATISFIED": 30645,
+      "R09/SATISFIED": 27891,
+      "R09/UNKNOWN": 2754,
+      "R10/INACTIVE": 3722,
+      "R10/UNKNOWN": 26923,
+      "R11/INACTIVE": 20641,
+      "R11/UNKNOWN": 10004,
+      "R12/CONFLICT": 2161,
+      "R12/INACTIVE": 9387,
+      "R12/SATISFIED": 198,
+      "R12/UNKNOWN": 18899,
+      "R13/INACTIVE": 27353,
+      "R13/SATISFIED": 3292,
+      "R14/INACTIVE": 13875,
+      "R14/SATISFIED": 11866,
+      "R14/UNKNOWN": 4904,
+      "R15/INACTIVE": 20492,
+      "R15/SATISFIED": 1472,
+      "R15/UNKNOWN": 8681,
+      "R16/INACTIVE": 15393,
+      "R16/SATISFIED": 5114,
+      "R16/UNKNOWN": 10138,
+      "R17/INACTIVE": 13875,
+      "R17/SATISFIED": 10192,
+      "R17/UNKNOWN": 6578,
+      "R18/INACTIVE": 430,
+      "R18/SATISFIED": 30215,
+      "R19/INACTIVE": 13875,
+      "R19/SATISFIED": 11866,
+      "R19/UNKNOWN": 4904,
+      "R20/SATISFIED": 27655,
+      "R20/UNKNOWN": 2990,
+      "R21/SATISFIED": 30645,
+      "R22/INACTIVE": 20641,
+      "R22/UNKNOWN": 10004
+    }
+  },
+  "language": {
+    "arms": {
+      "graph": {
+        "entries": {
+          "R12/CONFLICT/status": {
+            "accepted": true,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R12/INACTIVE/status": {
+            "accepted": true,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R12/SATISFIED/exact": {
+            "accepted": true,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R12/SATISFIED/status": {
+            "accepted": true,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R12/UNKNOWN/status": {
+            "accepted": true,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R15/INACTIVE/status": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R15/SATISFIED/either": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R15/SATISFIED/exact": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R15/SATISFIED/exists": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R15/SATISFIED/status": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R15/UNKNOWN/status": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R17/INACTIVE/status": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R17/SATISFIED/exact": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R17/SATISFIED/status": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R17/UNKNOWN/status": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R20/SATISFIED/exact": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R20/SATISFIED/status": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R20/UNKNOWN/status": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R21/SATISFIED/exact": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R21/SATISFIED/status": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          }
+        },
+        "totals": {
+          "accepted": 5,
+          "clause": 20,
+          "completion_tokens": 870,
+          "format": 20,
+          "mode": 20,
+          "prompt_tokens": 2253,
+          "represented_accepted": 91935,
+          "requests_represented": 459675,
+          "signatures": 20,
+          "source": 5,
+          "state": 20
+        }
+      },
+      "indicator": {
+        "entries": {
+          "R12/CONFLICT/status": {
+            "accepted": false,
+            "checks": {
+              "clause": false,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R12/INACTIVE/status": {
+            "accepted": false,
+            "checks": {
+              "clause": false,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R12/SATISFIED/exact": {
+            "accepted": false,
+            "checks": {
+              "clause": false,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R12/SATISFIED/status": {
+            "accepted": false,
+            "checks": {
+              "clause": false,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R12/UNKNOWN/status": {
+            "accepted": false,
+            "checks": {
+              "clause": false,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R15/INACTIVE/status": {
+            "accepted": false,
+            "checks": {
+              "clause": false,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R15/SATISFIED/either": {
+            "accepted": false,
+            "checks": {
+              "clause": false,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R15/SATISFIED/exact": {
+            "accepted": false,
+            "checks": {
+              "clause": false,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R15/SATISFIED/exists": {
+            "accepted": false,
+            "checks": {
+              "clause": false,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R15/SATISFIED/status": {
+            "accepted": false,
+            "checks": {
+              "clause": false,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R15/UNKNOWN/status": {
+            "accepted": false,
+            "checks": {
+              "clause": false,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R17/INACTIVE/status": {
+            "accepted": false,
+            "checks": {
+              "clause": false,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R17/SATISFIED/exact": {
+            "accepted": false,
+            "checks": {
+              "clause": false,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R17/SATISFIED/status": {
+            "accepted": false,
+            "checks": {
+              "clause": false,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R17/UNKNOWN/status": {
+            "accepted": false,
+            "checks": {
+              "clause": false,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R20/SATISFIED/exact": {
+            "accepted": true,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R20/SATISFIED/status": {
+            "accepted": true,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R20/UNKNOWN/status": {
+            "accepted": true,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R21/SATISFIED/exact": {
+            "accepted": false,
+            "checks": {
+              "clause": false,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R21/SATISFIED/status": {
+            "accepted": false,
+            "checks": {
+              "clause": false,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          }
+        },
+        "totals": {
+          "accepted": 3,
+          "clause": 3,
+          "completion_tokens": 729,
+          "format": 20,
+          "mode": 20,
+          "prompt_tokens": 1500,
+          "represented_accepted": 91935,
+          "requests_represented": 459675,
+          "signatures": 20,
+          "source": 20,
+          "state": 20
+        }
+      },
+      "lookup": {
+        "entries": {
+          "R12/CONFLICT/status": {
+            "accepted": true,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R12/INACTIVE/status": {
+            "accepted": true,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R12/SATISFIED/exact": {
+            "accepted": true,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R12/SATISFIED/status": {
+            "accepted": true,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R12/UNKNOWN/status": {
+            "accepted": true,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": true,
+              "state": true
+            },
+            "style": 0
+          },
+          "R15/INACTIVE/status": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R15/SATISFIED/either": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R15/SATISFIED/exact": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R15/SATISFIED/exists": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R15/SATISFIED/status": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R15/UNKNOWN/status": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R17/INACTIVE/status": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R17/SATISFIED/exact": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R17/SATISFIED/status": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R17/UNKNOWN/status": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R20/SATISFIED/exact": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R20/SATISFIED/status": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R20/UNKNOWN/status": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R21/SATISFIED/exact": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          },
+          "R21/SATISFIED/status": {
+            "accepted": false,
+            "checks": {
+              "clause": true,
+              "format": true,
+              "mode": true,
+              "source": false,
+              "state": true
+            },
+            "style": 0
+          }
+        },
+        "totals": {
+          "accepted": 5,
+          "clause": 20,
+          "completion_tokens": 717,
+          "format": 20,
+          "mode": 20,
+          "prompt_tokens": 1550,
+          "represented_accepted": 91935,
+          "requests_represented": 459675,
+          "signatures": 20,
+          "source": 5,
+          "state": 20
+        }
+      }
+    },
+    "model": "gpt-oss-120b",
+    "selection": "1cc9e352f0132c060005a70e4eefeefb7da0644a90307a17fb9f87fbefb59c02"
+  },
+  "sensitivity": {
+    "cohort": {
+      "baseline_lock": "aba1e923263c94f9ed169a0556355aba56dceca798269269f2410c2f1f9b7fc8",
+      "cases": 30645,
+      "events": 1168710,
+      "public_and_review_excluded": 352,
+      "reserved_excluded": 512,
+      "reserved_verified": true,
+      "selection": "1cc9e352f0132c060005a70e4eefeefb7da0644a90307a17fb9f87fbefb59c02",
+      "source_sha256": "da4d608c212dba2d3a23b6d52adb5fc7c36f7b4fd37b7f690b6fe17aeec834c9",
+      "split": "external"
+    },
+    "counts": {
+      "25/1/search": 394,
+      "25/1/single": 362,
+      "25/10/search": 406,
+      "25/10/single": 352,
+      "25/2/search": 401,
+      "25/2/single": 348,
+      "25/3/search": 408,
+      "25/3/single": 354,
+      "25/4/search": 408,
+      "25/4/single": 360,
+      "25/5/search": 419,
+      "25/5/single": 366,
+      "25/6/search": 404,
+      "25/6/single": 357,
+      "25/7/search": 413,
+      "25/7/single": 361,
+      "25/8/search": 415,
+      "25/8/single": 357,
+      "25/9/search": 441,
+      "25/9/single": 397,
+      "50/1/search": 780,
+      "50/1/single": 728,
+      "50/10/search": 812,
+      "50/10/single": 748,
+      "50/2/search": 795,
+      "50/2/single": 733,
+      "50/3/search": 800,
+      "50/3/single": 738,
+      "50/4/search": 802,
+      "50/4/single": 746,
+      "50/5/search": 798,
+      "50/5/single": 731,
+      "50/6/search": 809,
+      "50/6/single": 755,
+      "50/7/search": 788,
+      "50/7/single": 734,
+      "50/8/search": 776,
+      "50/8/single": 705,
+      "50/9/search": 825,
+      "50/9/single": 756,
+      "75/1/search": 1156,
+      "75/1/single": 1118,
+      "75/10/search": 1176,
+      "75/10/single": 1123,
+      "75/2/search": 1133,
+      "75/2/single": 1087,
+      "75/3/search": 1163,
+      "75/3/single": 1120,
+      "75/4/search": 1163,
+      "75/4/single": 1127,
+      "75/5/search": 1172,
+      "75/5/single": 1123,
+      "75/6/search": 1155,
+      "75/6/single": 1120,
+      "75/7/search": 1122,
+      "75/7/single": 1076,
+      "75/8/search": 1120,
+      "75/8/single": 1082,
+      "75/9/search": 1169,
+      "75/9/single": 1116,
+      "cases": 1472,
+      "multi": 242
+    },
+    "post_hoc": true
+  }
+}
