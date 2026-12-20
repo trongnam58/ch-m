@@ -1,0 +1,32 @@
+{
+  "api_attempts": 45,
+  "checks": {
+    "accepted": 243,
+    "bad_fact": 4,
+    "disagreement": 53
+  },
+  "completion_tokens": 35679,
+  "distinct_contexts": 199,
+  "end": "2026-12-20T13:05:14.845974+00:00",
+  "finishes": {
+    "": 2,
+    "stop": 42
+  },
+  "inconsistent_old_groups": 6,
+  "inconsistent_raw_groups": 8,
+  "median_ms": 898.5,
+  "posts": 44,
+  "prompt_tokens": 115470,
+  "repeated_groups": 23,
+  "rows": 300,
+  "start": "2026-12-20T12:55:29.358862+00:00",
+  "status": {
+    "200": 42,
+    "None": 2
+  },
+  "total_tokens": 151149,
+  "unique_responses": 42,
+  "viewer": {
+    "withheld": 300
+  }
+}
