@@ -1,0 +1,73 @@
+﻿id,bank,question,answer,rows,left,right,join,form
+N01,vi,Tôi đang rà khoản 1 Điều 11. Những khái niệm nào được nhắc ngay tại đây?,"consumer,medium,rate",11.1,M,-,take,list
+N02,vi,Khoản 2 Điều 12 nhắc tới bao nhiêu khái niệm khác nhau?,5,12.2,M,-,take,count
+N03,vi,"Hãy liệt kê tất cả đích dẫn chiếu trực tiếp của khoản 1 Điều 6, kể cả phụ lục.","2.3,9.2,AnnexIII",6.1,R,-,take,list
+N04,vi,Khoản 3 Điều 9 đề cập các khái niệm nào?,EMPTY,9.3,M,-,take,list
+N05,vi,"Tại khoản 5 Điều 19 có bao nhiêu tham chiếu đi ra, tính cả phụ lục?",2,19.5,R,-,take,count
+N06,vi,Tôi muốn biết các thuật ngữ gắn trực tiếp với khoản 2 Điều 18.,"consumer,creditor,medium,overrun,rate",18.2,M,-,take,list
+N07,vi,Khoản 2 Điều 17 trỏ thẳng đến những đâu?,17.1,17.2,R,-,take,list
+N08,vi,"Trong danh mục, Điều 21 có nhắc tới bao nhiêu khái niệm?",6,21,M,-,take,count
+N09,vi,Nếu đọc tiếp đúng phần mà khoản 2 Điều 11 dẫn tới thì tôi sẽ gặp những khái niệm nào ở đó?,"consumer,medium,rate",11.1|11.2,RM,-,take,list
+N10,vi,Tôi đang ở khoản 2 Điều 12. Phần được dẫn chiếu ngay từ đây nhắc bao nhiêu thuật ngữ khác nhau?,5,12.1|12.2,RM,-,take,count
+N11,vi,"Theo khoản 1 Điều 18, tài liệu được viện dẫn lại dẫn tiếp tới những đâu? Tính cả phụ lục.","2.3,9.2,AnnexIII",18.1|6.1,RR,-,take,list
+N12,vi,"Từ khoản 2 Điều 17, hãy tìm tất cả khái niệm ở phần mà khoản này viện dẫn.","agreement,consumer,creditor",17.1|17.2,RM,-,take,list
+N13,vi,Khoản 4 Điều 6 dẫn tới vài nơi. Gộp khái niệm của các nơi đó thì có những gì?,"agreement,apr,broker,consumer,creditor,medium,rate,total",6.1|6.3|6.4,RM,-,take,list
+N14,vi,"Những khoản mà khoản 5 Điều 6 viện dẫn nhắc tới tổng cộng bao nhiêu khái niệm, bỏ trùng?",5,2.2|6.4|6.5,RM,-,take,count
+N15,vi,Từ khoản 2 Điều 6 tra thêm một bước tới khoản được dẫn. Điều khoản đích nhắc những thuật ngữ nào?,"agreement,overdraft",2.3|6.2,RM,-,take,list
+N16,vi,Các nơi được khoản 3 Điều 5 trỏ tới lại dẫn đi đâu? Tôi cần danh sách đã loại trùng và có cả phụ lục.,"16,3,9.2,AnnexI,AnnexII",5.1|5.2|5.3,RR,-,take,list
+N17,vi,Khoản 1 Điều 12 và khoản 2 Điều 18 cùng nhắc đến các khái niệm nào?,"consumer,medium,rate",12.1|18.2,M,M,both,list
+N18,vi,Đếm số thuật ngữ chung giữa khoản 2 Điều 4 và khoản 2 Điều 19.,3,19.2|4.2,M,M,both,count
+N19,vi,Tôi chỉ cần các đích dẫn chiếu có mặt ở cả khoản 1 Điều 6 lẫn khoản 5 Điều 10.,2.3,10.5|6.1,R,R,both,list
+N20,vi,"Đối chiếu khoản 2 Điều 22 với khoản 3 Điều 22, có khái niệm nào được cả hai cùng nhắc? Liệt kê nếu có.",EMPTY,22.2|22.3,M,M,both,list
+N21,vi,Hai khoản 1 Điều 11 và khoản 3 Điều 18 có những thuật ngữ nào trùng nhau?,EMPTY,11.1|18.3,M,M,both,list
+N22,vi,"Khoản 1 Điều 19 và khoản 5 Điều 19 cùng viện dẫn những nơi nào, kể cả phụ lục?",AnnexI,19.1|19.5,R,R,both,list
+N23,vi,Phần chính của R13 và khoản 4 Điều 10 có bao nhiêu khái niệm chung?,3,10.4|8.2,M,M,both,count
+N24,vi,"Giữa R16 và khoản 1 Điều 18, cho tôi các khái niệm chung trong hai khoản chính.","consumer,creditor,medium",13.1|18.1,M,M,both,list
+N25,vi,Khoản 2 Điều 8 có thêm thuật ngữ gì so với khoản 1 Điều 8?,total,8.1|8.2,M,M,minus,list
+N26,vi,Ở khoản 1 Điều 12 có những khái niệm nào không xuất hiện tại khoản 2 Điều 12?,overdraft,12.1|12.2,M,M,minus,list
+N27,vi,"Bỏ những mục đã được khoản 7 Điều 6 viện dẫn khỏi danh sách tham chiếu của khoản 6 Điều 6, còn những đích nào?",6.2,6.6|6.7,R,R,reverse,list
+N28,vi,Có bao nhiêu khái niệm thuộc khoản 2 Điều 4 nhưng vắng mặt tại khoản 3 Điều 4?,4,4.2|4.3,M,M,minus,count
+N29,vi,"Trong số các thuật ngữ gắn với R20, thuật ngữ nào không có ở khoản 1 Điều 17?",EMPTY,17.1|8.1,M,M,minus,list
+N30,vi,Hãy chỉ ra khái niệm có ở khoản 2 Điều 18 mà không thấy ở khoản 1 Điều 18.,"overrun,rate",18.1|18.2,M,M,minus,list
+N31,vi,"Nếu loại những đích dẫn chiếu trùng với khoản 2 Điều 6, khoản 1 Điều 6 còn viện dẫn tới đâu, gồm cả phụ lục?","9.2,AnnexIII",6.1|6.2,R,R,reverse,list
+N32,vi,Đếm các thuật ngữ chỉ có ở phần chính của R14 khi so với khoản 5 Điều 10.,4,10.2|10.5,M,M,minus,count
+N33,vi,"Hãy lấy các thuật ngữ ở nơi được khoản 2 Điều 11 viện dẫn, rồi chỉ giữ những thuật ngữ cũng thấy trong khoản 1 Điều 12.","consumer,medium,rate",11.1|11.2|12.1,RM,M,both,list
+N34,vi,Đích của dẫn chiếu từ khoản 2 Điều 17 nhắc tới khái niệm gì mà chính khoản 2 Điều 17 chưa nhắc?,agreement,17.1|17.2,RM,M,minus,list
+N35,vi,"Gộp các thuật ngữ ở những nơi khoản 4 Điều 6 dẫn đến, rồi loại các thuật ngữ thuộc khoản 2 Điều 19. Còn gì?","broker,creditor,medium,rate,total",19.2|6.1|6.3|6.4,RM,M,minus,list
+N36,vi,Có bao nhiêu thuật ngữ chung giữa nơi khoản 2 Điều 12 trỏ đến và nơi khoản 2 Điều 11 trỏ đến?,3,11.1|11.2|12.1|12.2,RM,RM,both,count
+N37,vi,"Nếu đi theo dẫn chiếu của khoản 1 Điều 18, các đích viện dẫn tiếp theo có đích nào cũng được khoản 1 Điều 5 trỏ đến? Hãy liệt kê.",9.2,18.1|5.1|6.1,RR,R,both,list
+N38,vi,Phần được khoản 2 Điều 6 dẫn đến và phần được khoản 2 Điều 17 dẫn đến cùng nhắc những thuật ngữ gì?,agreement,17.1|17.2|2.3|6.2,RM,RM,both,list
+N39,vi,"Từ khoản 4 Điều 16, hãy cho biết phần được trỏ tới có thêm khái niệm gì so với khoản 3 Điều 16.","agreement,creditor",16.2|16.3|16.4,RM,M,minus,list
+N40,vi,Khoản 5 Điều 6 có các đích viện dẫn. Bao nhiêu thuật ngữ khác nhau ở các đích này cũng xuất hiện trong khoản 1 Điều 12?,3,12.1|2.2|6.4|6.5,RM,M,both,count
+N41,vi,Khoản 2 Điều 11 được sửa đổi gần nhất vào ngày nào?,UNKNOWN,,-,-,take,unknown
+N42,vi,Ai là người ký văn bản có khoản 2 Điều 17?,UNKNOWN,,-,-,take,unknown
+N43,vi,"Từ R21, kết luận giúp tôi khách hàng này có vi phạm pháp luật không?",UNKNOWN,,-,-,take,unknown
+N44,vi,Có bao nhiêu bản án đã áp dụng khoản 1 Điều 12 trong năm 2025?,UNKNOWN,,-,-,take,unknown
+N45,vi,"Theo khoản 2 Điều 18, cho tôi mức tiền phạt cụ thể quy đổi sang đồng Việt Nam.",UNKNOWN,,-,-,take,unknown
+N46,vi,R17 có cho biết tên thật nhân viên xét duyệt hồ sơ này không?,UNKNOWN,,-,-,take,unknown
+N47,vi,Hãy nêu ngày có hiệu lực tại Việt Nam của khoản 2 Điều 19.,UNKNOWN,,-,-,take,unknown
+N48,vi,Tôi cần dự báo tỷ lệ khiếu nại năm tới cho các hồ sơ liên quan R15.,UNKNOWN,,-,-,take,unknown
+T01,blind,Tôi ghi chú cho khoản 1 Điều 24. Có những thuật ngữ nào cần đưa vào ghi chú theo danh mục?,"agreement,consumer",24.1,M,-,take,list
+T02,blind,"Ở khoản 2 Điều 25, văn bản dẫn người đọc đến các điều khoản nào?","5,8",25.2,R,-,take,list
+T03,blind,"Đếm giúp tôi số địa chỉ mà Điều 26 dẫn sang, bỏ qua các địa chỉ trùng nhau.",9,26,R,-,take,count
+T04,blind,Khoản 2 Điều 30 viện dẫn những mục nào trong toàn văn?,"11,12,13,17,18.1,18.2",30.2,R,-,take,list
+T05,blind,Cụm khái niệm của khoản 1 Điều 28 gồm những gì?,EMPTY,28.1,M,-,take,list
+T06,blind,"Từ khoản 2 Điều 5, tôi theo đường dẫn sang phần khác. Chính phần đó lại trỏ người đọc đến đâu?",19.2,3|5.2,RR,-,take,list
+T07,blind,"Khi mở những chỗ mà khoản 5 Điều 14 viện dẫn, tôi gặp bao nhiêu thuật ngữ khác nhau ở các chỗ đó?",5,14.1|14.3|14.4|14.5,RM,-,take,count
+T08,blind,"Chỉ xét nơi khoản 3 Điều 10 bảo tôi đọc tiếp, chỗ ấy đề cập những khái niệm gì?","agreement,apr,broker,consumer,creditor,linked,payable,rate,total",10.2|10.3,RM,-,take,list
+T09,blind,Nếu mở tất cả địa chỉ dẫn từ khoản 3 Điều 6 thì tổng cộng bắt gặp bao nhiêu khái niệm khác nhau tại các địa chỉ đó?,9,2.3|2.5|6.1|6.3,RM,-,take,count
+T10,blind,Xin danh sách các đích cách khoản 5 Điều 5 đúng hai lần dẫn chiếu.,"16,9.2,AnnexI,AnnexII",5.1|5.5,RR,-,take,list
+T11,blind,Khi thảo luận khoản 2 Điều 30 đã có bao nhiêu phiếu thuận?,UNKNOWN,,-,-,take,unknown
+T12,blind,Điều 26 có liên quan tới quyết định cho vay của ngân hàng tôi trong tháng này không?,UNKNOWN,,-,-,take,unknown
+T13,blind,Các thuật ngữ ở khoản 1 Điều 24 mà khoản 2 Điều 24 bỏ qua là những thuật ngữ nào?,consumer,24.1|24.2,M,M,minus,list
+T14,blind,Hai danh sách viện dẫn của Điều 26 và khoản 2 Điều 27 có bao nhiêu địa chỉ chung?,9,26|27.2,R,R,both,count
+T15,blind,Lấy danh mục thuật ngữ ở khoản 1 Điều 4 làm chuẩn. Khoản 4 Điều 19 bổ sung thuật ngữ nào so với chuẩn ấy?,rate,19.4|4.1,M,M,reverse,list
+T16,blind,Khoản 3 Điều 15 và khoản 2 Điều 24 có nhắc đến cùng khái niệm nào không? Kể tên chúng.,agreement,15.3|24.2,M,M,both,list
+T17,blind,Bỏ khỏi danh mục ở khoản 2 Điều 2 các thuật ngữ cũng có trong khoản 4 Điều 2. Danh mục còn lại có mấy thuật ngữ?,4,2.2|2.4,M,M,minus,count
+T18,blind,"Khi tra khoản 2 Điều 14 và khoản 5 Điều 14, tôi có thể đọc chung những đích viện dẫn nào?",14.1,14.2|14.5,R,R,both,list
+T19,blind,"Ở những nơi được khoản 5 Điều 14 dẫn đến, thuật ngữ nào cũng xuất hiện tại khoản 1 Điều 11?","consumer,medium,rate",11.1|14.1|14.3|14.4|14.5,RM,M,both,list
+T20,blind,"Từ danh sách thuật ngữ tại nơi khoản 3 Điều 10 trỏ đến, xóa các thuật ngữ có trong khoản 2 Điều 8. Cho tôi phần còn lại.","apr,broker,linked,payable,rate",10.2|10.3|8.2,RM,M,minus,list
+T21,blind,"Nếu lần theo hai lần dẫn chiếu từ khoản 5 Điều 5, những đích cuối nào cũng được khoản 1 Điều 19 dẫn thẳng đến?",AnnexI,19.1|5.1|5.5,RR,R,both,list
+T22,blind,Cho biết số thuật ngữ trùng nhau khi xem nơi được khoản 4 Điều 10 dẫn tới và nơi được khoản 2 Điều 11 dẫn tới.,2,10.2|10.4|11.1|11.2,RM,RM,both,count
+T23,blind,"Giữa khoản 1 Điều 24 và khoản 1 Điều 25, khoản nào được thông qua trước?",UNKNOWN,,-,-,take,unknown
+T24,blind,Tôi sẽ bị phạt bao nhiêu tiền nếu không làm theo cả Điều 26 và khoản 2 Điều 30?,UNKNOWN,,-,-,take,unknown

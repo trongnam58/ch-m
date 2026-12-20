@@ -1,0 +1,529 @@
+{
+  "calls": [
+    {
+      "batch": 0,
+      "completion_tokens": 635,
+      "pin": "af13008601838eec0a685e92bcd7feda8e8f4f0f90fec49a60b70640fd06cd5d",
+      "prompt_tokens": 997,
+      "topic": "blind"
+    },
+    {
+      "batch": 1,
+      "completion_tokens": 551,
+      "pin": "b48af2e9ab99069485886b47a517948baaf9fe554b98d204cc7f74b5be74aa0b",
+      "prompt_tokens": 976,
+      "topic": "blind"
+    },
+    {
+      "batch": 2,
+      "completion_tokens": 817,
+      "pin": "37fbb3fdef53a043334f5343e4c689a1a30e27a5a8b37a1c03bade8d9c71b477",
+      "prompt_tokens": 1138,
+      "topic": "blind"
+    },
+    {
+      "batch": 3,
+      "completion_tokens": 1043,
+      "pin": "34729af90d6ab98a099c704f4b265bb72aea25d7dd0bb386dbdd5bc3e1bec737",
+      "prompt_tokens": 1164,
+      "topic": "blind"
+    },
+    {
+      "batch": 0,
+      "completion_tokens": 277,
+      "pin": "b17afea2ab9138a8b4cfd82287c01fdb3aae4dce19a14f6ae83df6eb7d4ea659",
+      "prompt_tokens": 957,
+      "topic": "vi"
+    },
+    {
+      "batch": 1,
+      "completion_tokens": 582,
+      "pin": "dc03246db373889f157590112ee46b78bcf04039b9d8480a149999ce2d8e868f",
+      "prompt_tokens": 991,
+      "topic": "vi"
+    },
+    {
+      "batch": 2,
+      "completion_tokens": 476,
+      "pin": "f93073dc9060009be6f2e2481059fa80fc547073ab2bbc740790dc5bd6d525cb",
+      "prompt_tokens": 987,
+      "topic": "vi"
+    },
+    {
+      "batch": 3,
+      "completion_tokens": 575,
+      "pin": "4d6ca5ca90ba7fc64854ab1e4ed820750fe1a0ebfed3bb3bd7ab936b7946de5c",
+      "prompt_tokens": 992,
+      "topic": "vi"
+    },
+    {
+      "batch": 4,
+      "completion_tokens": 736,
+      "pin": "e4f1494cee2f37a0143dd2823826b4367ae559e4b05e47f43ad7f20dcc1362bb",
+      "prompt_tokens": 1133,
+      "topic": "vi"
+    },
+    {
+      "batch": 5,
+      "completion_tokens": 532,
+      "pin": "369a8c313379447799e41f182d2c718b8c94b80f373e330287c68d18ec115433",
+      "prompt_tokens": 1142,
+      "topic": "vi"
+    },
+    {
+      "batch": 6,
+      "completion_tokens": 761,
+      "pin": "f903f3fb0fd7424e547f74bec86422aa72cea0953332a0f07f6de5461138b472",
+      "prompt_tokens": 1150,
+      "topic": "vi"
+    },
+    {
+      "batch": 7,
+      "completion_tokens": 924,
+      "pin": "eb186ae657a0146f3bfecb02c4a2485726fb62258ebffeddbee562a956506b59",
+      "prompt_tokens": 1166,
+      "topic": "vi"
+    }
+  ],
+  "code": {
+    "blind.txt": "4593db315b6926cdd2e67e23ecf85e552ba92e68c00f801c59a18789812f69db",
+    "engine.py": "902048cacd37e480a006b227064e75f50c64598dd95466e1e263e80133bfff96",
+    "planner.py": "3e0e1529ebc5381f838d65418272edb4da5242643296c26d05128a1e7774d4a8",
+    "vi.txt": "cab9d060fbd59b37067a23300613342d2c7b1a6958c793f4a75a0945691a5f4a"
+  },
+  "model": "gpt-oss-120b",
+  "plans": {
+    "N01": {
+      "form": "unknown",
+      "join": "take",
+      "left": "-",
+      "right": "-"
+    },
+    "N02": {
+      "form": "count",
+      "join": "take",
+      "left": "M",
+      "right": "-"
+    },
+    "N03": {
+      "form": "list",
+      "join": "take",
+      "left": "R",
+      "right": "-"
+    },
+    "N04": {
+      "form": "unknown",
+      "join": "take",
+      "left": "-",
+      "right": "-"
+    },
+    "N05": {
+      "form": "count",
+      "join": "take",
+      "left": "R",
+      "right": "-"
+    },
+    "N06": {
+      "form": "list",
+      "join": "take",
+      "left": "M",
+      "right": "-"
+    },
+    "N07": {
+      "form": "unknown",
+      "join": "take",
+      "left": "-",
+      "right": "-"
+    },
+    "N08": {
+      "form": "count",
+      "join": "take",
+      "left": "M",
+      "right": "-"
+    },
+    "N09": {
+      "form": "list",
+      "join": "take",
+      "left": "RR",
+      "right": "-"
+    },
+    "N10": {
+      "form": "count",
+      "join": "take",
+      "left": "M",
+      "right": "-"
+    },
+    "N11": {
+      "form": "list",
+      "join": "take",
+      "left": "RR",
+      "right": "-"
+    },
+    "N12": {
+      "form": "list",
+      "join": "take",
+      "left": "M",
+      "right": "-"
+    },
+    "N13": {
+      "form": "list",
+      "join": "take",
+      "left": "RM",
+      "right": "-"
+    },
+    "N14": {
+      "form": "count",
+      "join": "take",
+      "left": "RM",
+      "right": "-"
+    },
+    "N15": {
+      "form": "list",
+      "join": "take",
+      "left": "RM",
+      "right": "-"
+    },
+    "N16": {
+      "form": "list",
+      "join": "take",
+      "left": "R",
+      "right": "-"
+    },
+    "N17": {
+      "form": "list",
+      "join": "both",
+      "left": "M",
+      "right": "M"
+    },
+    "N18": {
+      "form": "count",
+      "join": "both",
+      "left": "M",
+      "right": "M"
+    },
+    "N19": {
+      "form": "list",
+      "join": "both",
+      "left": "R",
+      "right": "R"
+    },
+    "N20": {
+      "form": "list",
+      "join": "both",
+      "left": "M",
+      "right": "M"
+    },
+    "N21": {
+      "form": "list",
+      "join": "both",
+      "left": "M",
+      "right": "M"
+    },
+    "N22": {
+      "form": "list",
+      "join": "both",
+      "left": "M",
+      "right": "M"
+    },
+    "N23": {
+      "form": "count",
+      "join": "both",
+      "left": "M",
+      "right": "M"
+    },
+    "N24": {
+      "form": "list",
+      "join": "both",
+      "left": "M",
+      "right": "M"
+    },
+    "N25": {
+      "form": "list",
+      "join": "minus",
+      "left": "RM",
+      "right": "RM"
+    },
+    "N26": {
+      "form": "list",
+      "join": "minus",
+      "left": "M",
+      "right": "M"
+    },
+    "N27": {
+      "form": "list",
+      "join": "both",
+      "left": "M",
+      "right": "M"
+    },
+    "N28": {
+      "form": "count",
+      "join": "minus",
+      "left": "M",
+      "right": "M"
+    },
+    "N29": {
+      "form": "list",
+      "join": "minus",
+      "left": "RM",
+      "right": "RM"
+    },
+    "N30": {
+      "form": "list",
+      "join": "minus",
+      "left": "M",
+      "right": "M"
+    },
+    "N31": {
+      "form": "list",
+      "join": "minus",
+      "left": "RM",
+      "right": "RM"
+    },
+    "N32": {
+      "form": "count",
+      "join": "minus",
+      "left": "M",
+      "right": "M"
+    },
+    "N33": {
+      "form": "list",
+      "join": "both",
+      "left": "RM",
+      "right": "M"
+    },
+    "N34": {
+      "form": "list",
+      "join": "both",
+      "left": "M",
+      "right": "M"
+    },
+    "N35": {
+      "form": "list",
+      "join": "minus",
+      "left": "RM",
+      "right": "RM"
+    },
+    "N36": {
+      "form": "count",
+      "join": "both",
+      "left": "M",
+      "right": "M"
+    },
+    "N37": {
+      "form": "list",
+      "join": "both",
+      "left": "R",
+      "right": "R"
+    },
+    "N38": {
+      "form": "list",
+      "join": "both",
+      "left": "R",
+      "right": "R"
+    },
+    "N39": {
+      "form": "list",
+      "join": "minus",
+      "left": "RM",
+      "right": "RM"
+    },
+    "N40": {
+      "form": "count",
+      "join": "both",
+      "left": "R",
+      "right": "R"
+    },
+    "N41": {
+      "form": "unknown",
+      "join": "take",
+      "left": "-",
+      "right": "-"
+    },
+    "N42": {
+      "form": "list",
+      "join": "take",
+      "left": "M",
+      "right": "-"
+    },
+    "N43": {
+      "form": "unknown",
+      "join": "take",
+      "left": "-",
+      "right": "-"
+    },
+    "N44": {
+      "form": "unknown",
+      "join": "take",
+      "left": "-",
+      "right": "-"
+    },
+    "N45": {
+      "form": "unknown",
+      "join": "take",
+      "left": "-",
+      "right": "-"
+    },
+    "N46": {
+      "form": "unknown",
+      "join": "take",
+      "left": "-",
+      "right": "-"
+    },
+    "N47": {
+      "form": "unknown",
+      "join": "take",
+      "left": "-",
+      "right": "-"
+    },
+    "N48": {
+      "form": "unknown",
+      "join": "take",
+      "left": "-",
+      "right": "-"
+    },
+    "T01": {
+      "form": "list",
+      "join": "take",
+      "left": "M",
+      "right": "-"
+    },
+    "T02": {
+      "form": "list",
+      "join": "take",
+      "left": "R",
+      "right": "-"
+    },
+    "T03": {
+      "form": "count",
+      "join": "take",
+      "left": "R",
+      "right": "-"
+    },
+    "T04": {
+      "form": "list",
+      "join": "take",
+      "left": "R",
+      "right": "-"
+    },
+    "T05": {
+      "form": "list",
+      "join": "take",
+      "left": "M",
+      "right": "-"
+    },
+    "T06": {
+      "form": "list",
+      "join": "take",
+      "left": "RR",
+      "right": "-"
+    },
+    "T07": {
+      "form": "count",
+      "join": "take",
+      "left": "M",
+      "right": "-"
+    },
+    "T08": {
+      "form": "list",
+      "join": "take",
+      "left": "RM",
+      "right": "-"
+    },
+    "T09": {
+      "form": "count",
+      "join": "take",
+      "left": "RM",
+      "right": "-"
+    },
+    "T10": {
+      "form": "list",
+      "join": "take",
+      "left": "R",
+      "right": "-"
+    },
+    "T11": {
+      "form": "unknown",
+      "join": "take",
+      "left": "-",
+      "right": "-"
+    },
+    "T12": {
+      "form": "unknown",
+      "join": "take",
+      "left": "-",
+      "right": "-"
+    },
+    "T13": {
+      "form": "list",
+      "join": "minus",
+      "left": "M",
+      "right": "M"
+    },
+    "T14": {
+      "form": "count",
+      "join": "both",
+      "left": "R",
+      "right": "R"
+    },
+    "T15": {
+      "form": "list",
+      "join": "reverse",
+      "left": "M",
+      "right": "M"
+    },
+    "T16": {
+      "form": "list",
+      "join": "both",
+      "left": "M",
+      "right": "M"
+    },
+    "T17": {
+      "form": "count",
+      "join": "minus",
+      "left": "M",
+      "right": "M"
+    },
+    "T18": {
+      "form": "list",
+      "join": "both",
+      "left": "R",
+      "right": "R"
+    },
+    "T19": {
+      "form": "list",
+      "join": "both",
+      "left": "RM",
+      "right": "M"
+    },
+    "T20": {
+      "form": "list",
+      "join": "minus",
+      "left": "RM",
+      "right": "M"
+    },
+    "T21": {
+      "form": "list",
+      "join": "both",
+      "left": "RR",
+      "right": "R"
+    },
+    "T22": {
+      "form": "count",
+      "join": "both",
+      "left": "RM",
+      "right": "RM"
+    },
+    "T23": {
+      "form": "unknown",
+      "join": "take",
+      "left": "-",
+      "right": "-"
+    },
+    "T24": {
+      "form": "unknown",
+      "join": "take",
+      "left": "-",
+      "right": "-"
+    }
+  }
+}

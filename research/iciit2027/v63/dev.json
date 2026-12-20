@@ -1,0 +1,120 @@
+{
+  "code": {
+    "bpic.py": "40a6f775799ef98576df3dfd07ad7796b406597ee04757f7dfefd8978f21ed12",
+    "case_gold.txt": "a9133e62b241c76bcead251e979a95557eed7cd17d58d6552bdd9919d27ca48c",
+    "case_vi.txt": "8da024d3f2050684c03a70f3475204ac6d362250c06623abaa5f8c6ddb9d50bb",
+    "caseqa.py": "41ea4757f9ac282620211fc38b625179caa01fdb1188c036aeb5fd82ff56a122",
+    "engine.py": "902048cacd37e480a006b227064e75f50c64598dd95466e1e263e80133bfff96"
+  },
+  "cohort": {
+    "baseline_lock": "aba1e923263c94f9ed169a0556355aba56dceca798269269f2410c2f1f9b7fc8",
+    "cases": 125,
+    "events": 4800,
+    "public_and_review_excluded": 0,
+    "reserved_excluded": 512,
+    "reserved_verified": true,
+    "selection": "14bf639370c161ee6e35ed05e5f06a2f38aaf6e89e01f09894a7903e7cb6915f",
+    "source_sha256": "da4d608c212dba2d3a23b6d52adb5fc7c36f7b4fd37b7f690b6fe17aeec834c9",
+    "split": "dev"
+  },
+  "decision_digest": "f7dcda2ae7515665607c53c20b4f4b70332beea8f9a7b2b5544adffffa38239e",
+  "elapsed_seconds": 11.8,
+  "metrics": {
+    "B01/has_refs": 2,
+    "B01/match": 125,
+    "B01/matched_refs": 2,
+    "B01/withheld": 0,
+    "B02/has_refs": 20,
+    "B02/match": 125,
+    "B02/matched_refs": 20,
+    "B02/withheld": 0,
+    "B03/has_refs": 0,
+    "B03/match": 125,
+    "B03/matched_refs": 0,
+    "B03/withheld": 0,
+    "B04/has_refs": 17,
+    "B04/match": 125,
+    "B04/matched_refs": 17,
+    "B04/withheld": 0,
+    "B05/has_refs": 4,
+    "B05/match": 125,
+    "B05/matched_refs": 4,
+    "B05/withheld": 0,
+    "B06/has_refs": 0,
+    "B06/match": 125,
+    "B06/matched_refs": 0,
+    "B06/withheld": 0,
+    "B07/has_refs": 20,
+    "B07/match": 125,
+    "B07/matched_refs": 20,
+    "B07/withheld": 0,
+    "B08/has_refs": 15,
+    "B08/match": 125,
+    "B08/matched_refs": 15,
+    "B08/withheld": 0,
+    "B09/has_refs": 0,
+    "B09/match": 125,
+    "B09/matched_refs": 0,
+    "B09/withheld": 0,
+    "B10/has_refs": 4,
+    "B10/match": 125,
+    "B10/matched_refs": 4,
+    "B10/withheld": 0,
+    "B11/has_refs": 0,
+    "B11/match": 125,
+    "B11/matched_refs": 0,
+    "B11/withheld": 0,
+    "B12/has_refs": 49,
+    "B12/match": 125,
+    "B12/matched_refs": 49,
+    "B12/withheld": 0,
+    "direct/R12": 2,
+    "direct/R15": 4,
+    "direct/R17": 15,
+    "direct/R20": 105,
+    "direct/R21": 49,
+    "yes/R12": 6,
+    "yes/R15": 7,
+    "yes/R17": 36,
+    "yes/R20": 105,
+    "yes/R21": 125
+  },
+  "predictions": {
+    "B01": {
+      "intent": "exact"
+    },
+    "B02": {
+      "intent": "diagnostic"
+    },
+    "B03": {
+      "intent": "status"
+    },
+    "B04": {
+      "intent": "partial"
+    },
+    "B05": {
+      "intent": "exact"
+    },
+    "B06": {
+      "intent": "status"
+    },
+    "B07": {
+      "intent": "diagnostic"
+    },
+    "B08": {
+      "intent": "exact"
+    },
+    "B09": {
+      "intent": "status"
+    },
+    "B10": {
+      "intent": "partial"
+    },
+    "B11": {
+      "intent": "status"
+    },
+    "B12": {
+      "intent": "exact"
+    }
+  }
+}

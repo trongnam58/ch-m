@@ -1,0 +1,24 @@
+T01|Tôi ghi chú cho khoản 1 Điều 24. Có những thuật ngữ nào cần đưa vào ghi chú theo danh mục?
+T02|Ở khoản 2 Điều 25, văn bản dẫn người đọc đến các điều khoản nào?
+T03|Đếm giúp tôi số địa chỉ mà Điều 26 dẫn sang, bỏ qua các địa chỉ trùng nhau.
+T04|Khoản 2 Điều 30 viện dẫn những mục nào trong toàn văn?
+T05|Cụm khái niệm của khoản 1 Điều 28 gồm những gì?
+T06|Từ khoản 2 Điều 5, tôi theo đường dẫn sang phần khác. Chính phần đó lại trỏ người đọc đến đâu?
+T07|Khi mở những chỗ mà khoản 5 Điều 14 viện dẫn, tôi gặp bao nhiêu thuật ngữ khác nhau ở các chỗ đó?
+T08|Chỉ xét nơi khoản 3 Điều 10 bảo tôi đọc tiếp, chỗ ấy đề cập những khái niệm gì?
+T09|Nếu mở tất cả địa chỉ dẫn từ khoản 3 Điều 6 thì tổng cộng bắt gặp bao nhiêu khái niệm khác nhau tại các địa chỉ đó?
+T10|Xin danh sách các đích cách khoản 5 Điều 5 đúng hai lần dẫn chiếu.
+T11|Khi thảo luận khoản 2 Điều 30 đã có bao nhiêu phiếu thuận?
+T12|Điều 26 có liên quan tới quyết định cho vay của ngân hàng tôi trong tháng này không?
+T13|Các thuật ngữ ở khoản 1 Điều 24 mà khoản 2 Điều 24 bỏ qua là những thuật ngữ nào?
+T14|Hai danh sách viện dẫn của Điều 26 và khoản 2 Điều 27 có bao nhiêu địa chỉ chung?
+T15|Lấy danh mục thuật ngữ ở khoản 1 Điều 4 làm chuẩn. Khoản 4 Điều 19 bổ sung thuật ngữ nào so với chuẩn ấy?
+T16|Khoản 3 Điều 15 và khoản 2 Điều 24 có nhắc đến cùng khái niệm nào không? Kể tên chúng.
+T17|Bỏ khỏi danh mục ở khoản 2 Điều 2 các thuật ngữ cũng có trong khoản 4 Điều 2. Danh mục còn lại có mấy thuật ngữ?
+T18|Khi tra khoản 2 Điều 14 và khoản 5 Điều 14, tôi có thể đọc chung những đích viện dẫn nào?
+T19|Ở những nơi được khoản 5 Điều 14 dẫn đến, thuật ngữ nào cũng xuất hiện tại khoản 1 Điều 11?
+T20|Từ danh sách thuật ngữ tại nơi khoản 3 Điều 10 trỏ đến, xóa các thuật ngữ có trong khoản 2 Điều 8. Cho tôi phần còn lại.
+T21|Nếu lần theo hai lần dẫn chiếu từ khoản 5 Điều 5, những đích cuối nào cũng được khoản 1 Điều 19 dẫn thẳng đến?
+T22|Cho biết số thuật ngữ trùng nhau khi xem nơi được khoản 4 Điều 10 dẫn tới và nơi được khoản 2 Điều 11 dẫn tới.
+T23|Giữa khoản 1 Điều 24 và khoản 1 Điều 25, khoản nào được thông qua trước?
+T24|Tôi sẽ bị phạt bao nhiêu tiền nếu không làm theo cả Điều 26 và khoản 2 Điều 30?

@@ -1,0 +1,12 @@
+B01 R12 exact
+B02 R17 diagnostic
+B03 R20 status
+B04 R21 partial
+B05 R15 exact
+B06 R12 status
+B07 R20 diagnostic
+B08 R17 exact
+B09 R21 status
+B10 R12 partial
+B11 R15 status
+B12 R21 exact
