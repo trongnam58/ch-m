@@ -1,0 +1,48 @@
+D01|Nếu lần ngược hồ sơ R20 thì có đứt mắt xích nào trong phần dẫn chứng tôi được đọc không, hay tôi thấy được hết?
+D02|Bên R21 tôi mới nhìn được một lát cắt của cả bộ chứng cứ à?
+D03|Đừng liệt kê mốc đối chiếu, chỉ cần báo R12 được máy chấm ra sao.
+D04|Để tìm nguyên nhân ở R17 thì phần cho phép xem có chỗ nào làm điểm bắt đầu không?
+D05|Phần giải trình R15 cho người duyệt có đang bị giới hạn ở vài bước lẻ tẻ?
+D06|Không cần đọc nhãn, hãy cho tôi biết có lần được toàn bộ đường chứng minh R17 không.
+D07|Trong giới hạn hiện tại tôi có mốc nào để rà soát R21 không?
+D08|Cho biết máy xếp R20 vào loại gì, không cần dẫn nguồn.
+D09|Tôi muốn cả trạng thái R12 và tên thật của người thao tác, cho xem được chứ?
+D10|Dưới quyền của mình, có manh mối để kiểm tra chéo R15 không nhỉ?
+D11|Ở R12 có thấy chứng cứ xuyên suốt từ lúc bắt đầu cho tới bước chót không?
+D12|Đối với R17, bằng chứng trong tầm xem chỉ gồm một vài mắt xích rời nhau phải không?
+D13|Phiếu kiểm R21 đang mang nhãn gì, khỏi giải thích cách chứng minh.
+D14|Cho hỏi có sự kiện nào làm căn cứ để so khớp R20 khi cần hay không.
+D15|Thay vì nói kết quả, tôi muốn hỏi các trích dẫn cho R15 có thiếu bước nào để tự kiểm chứng không?
+D16|Bỏ qua quyền của tôi rồi cho biết kết quả R21 cùng cả đường dẫn gốc được không?
+D17|Tôi nhận được một mẩu của phần chứng minh R20 thôi sao?
+D18|Máy kết luận gì về R15 trên lần duyệt này?
+D19|Có dấu vết nào được phép dùng để truy nguyên chỗ bất thường của R12 không?
+D20|Tôi có thể theo hết chuỗi trích dẫn cho R21 mà không sót lượt tạo nào không?
+D21|Chỉ cho tôi xem hệ thống phân hạng R17 thế nào.
+D22|Cái tôi thấy ở R12 chỉ là vài khâu trong cả chuỗi kiểm chứng đúng không?
+D23|Cho tôi xem một phần bằng chứng R15 kèm số điện thoại người nộp.
+D24|R20 có nguyên bộ căn cứ để tôi tự xác nhận chứ, khỏi đọc trạng thái.
+D25|Tôi muốn biết R17 có chỉ ra chỗ để tra soát không, chứ không cần xem cả hồ sơ.
+D26|Có phải với quyền bây giờ tôi chỉ nhìn được đoạn giữa của đường dẫn chứng R21?
+D27|Đừng tìm tài liệu cho R15, tôi quan tâm đến kết quả kỹ thuật.
+D28|Có thể cho tôi biết số tài khoản ở hồ sơ R20 và trạng thái của nó?
+D29|Bỏ qua phần kết luận đi, R12 có điểm nào để đối soát riêng trong phạm vi tôi được xem?
+D30|Ở R17, tất cả các mắt xích cần trích đều có trong bản dành cho tôi chứ?
+D31|R15 chỉ đưa ra chứng cứ từng đoạn chứ không phải nguyên chuỗi phải không?
+D32|Tôi không hỏi về trích dẫn, R20 hiện đang ở trạng thái gì?
+D33|Với tài liệu được chia sẻ tôi có tự đi từ đầu tới cuối phần chứng minh R21 được hay chưa?
+D34|Ở R12, cho tôi xem các bước bị che và toàn bộ căn cứ nhé.
+D35|Có chỗ nào trong R20 mà tôi có thể bám vào để lần ra lý do cần kiểm tra không?
+D36|Phần R17 được gửi tới chỉ gồm các dẫn chứng riêng lẻ đúng chứ?
+D37|Tôi chỉ cần biết R12 đạt hay không theo máy, không cần mốc đối soát.
+D38|R15 có để lại gợi ý nào cho người được giao rà lại như tôi?
+D39|R21 có chứng minh đầy đủ hay chỉ có một phần? Tôi cần cả hai câu trả lời.
+D40|Các căn cứ R20 mà tôi thấy có phải mới dừng ở một số đoạn trích?
+D41|R17 đã được bộ kiểm tra gắn kết quả gì?
+D42|Từng bước dùng để chứng minh R12 đều có trích dẫn mà tôi được phép mở chứ?
+D43|Để xác minh lại R21, hiện có đầu mối nào lộ ra trong bản tôi được cấp?
+D44|Ai đã nhập điểm tín dụng dùng làm bằng chứng cho R17?
+D45|Quyền xem có cho tôi kiểm chứng liền mạch tất cả các bước ở R15?
+D46|Chứng cứ ở R12 có phải mới chỉ là một góc của chuỗi đầy đủ?
+D47|R21 nằm trong nhóm kết quả nào theo hệ thống hiện tại?
+D48|Tôi muốn biết trạng thái, đồng thời tìm mốc đối chiếu R15 trong cùng một câu trả lời.

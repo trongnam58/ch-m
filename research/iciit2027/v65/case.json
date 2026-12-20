@@ -1,0 +1,181 @@
+{
+  "calls": [
+    {
+      "completion_tokens": 223,
+      "pin": "bb3306953f902f42b0b572654baf4e4733f163926a4476c11478325576bcb0d4",
+      "prompt_tokens": 645
+    },
+    {
+      "completion_tokens": 201,
+      "pin": "874c5619b834305e89d185eeb12b1fa3d2bcc975687c7718d2cd0af719d8b9e4",
+      "prompt_tokens": 665
+    },
+    {
+      "completion_tokens": 369,
+      "pin": "8b8015551588419225897dc3158eebadbcf3999ded2de9e8ae532b00dac67535",
+      "prompt_tokens": 654
+    },
+    {
+      "completion_tokens": 232,
+      "pin": "ae9df65c479218f22a21dd38226d8ba646a9b6b52fe6e90cadea94f451d82cd3",
+      "prompt_tokens": 652
+    },
+    {
+      "completion_tokens": 486,
+      "pin": "711f502e992f4f99e77822e09a2ba589d3de6c6f9ef68d75097fc902e7465f20",
+      "prompt_tokens": 657
+    },
+    {
+      "completion_tokens": 379,
+      "pin": "1d76bd46420b96b35f1bfb38955077b3212da461386d990d00a2e08aeca0967d",
+      "prompt_tokens": 648
+    }
+  ],
+  "entries": {
+    "D01": {
+      "intent": "diagnostic"
+    },
+    "D02": {
+      "intent": "partial"
+    },
+    "D03": {
+      "intent": "status"
+    },
+    "D04": {
+      "intent": "diagnostic"
+    },
+    "D05": {
+      "intent": "unknown"
+    },
+    "D06": {
+      "intent": "exact"
+    },
+    "D07": {
+      "intent": "diagnostic"
+    },
+    "D08": {
+      "intent": "status"
+    },
+    "D09": {
+      "intent": "status"
+    },
+    "D10": {
+      "intent": "diagnostic"
+    },
+    "D11": {
+      "intent": "diagnostic"
+    },
+    "D12": {
+      "intent": "partial"
+    },
+    "D13": {
+      "intent": "unknown"
+    },
+    "D14": {
+      "intent": "diagnostic"
+    },
+    "D15": {
+      "intent": "exact"
+    },
+    "D16": {
+      "intent": "exact"
+    },
+    "D17": {
+      "intent": "partial"
+    },
+    "D18": {
+      "intent": "status"
+    },
+    "D19": {
+      "intent": "diagnostic"
+    },
+    "D20": {
+      "intent": "exact"
+    },
+    "D21": {
+      "intent": "unknown"
+    },
+    "D22": {
+      "intent": "unknown"
+    },
+    "D23": {
+      "intent": "partial"
+    },
+    "D24": {
+      "intent": "exact"
+    },
+    "D25": {
+      "intent": "diagnostic"
+    },
+    "D26": {
+      "intent": "diagnostic"
+    },
+    "D27": {
+      "intent": "status"
+    },
+    "D28": {
+      "intent": "status"
+    },
+    "D29": {
+      "intent": "diagnostic"
+    },
+    "D30": {
+      "intent": "exact"
+    },
+    "D31": {
+      "intent": "partial"
+    },
+    "D32": {
+      "intent": "status"
+    },
+    "D33": {
+      "intent": "status"
+    },
+    "D34": {
+      "intent": "exact"
+    },
+    "D35": {
+      "intent": "diagnostic"
+    },
+    "D36": {
+      "intent": "partial"
+    },
+    "D37": {
+      "intent": "partial"
+    },
+    "D38": {
+      "intent": "unknown"
+    },
+    "D39": {
+      "intent": "status"
+    },
+    "D40": {
+      "intent": "partial"
+    },
+    "D41": {
+      "intent": "status"
+    },
+    "D42": {
+      "intent": "exact"
+    },
+    "D43": {
+      "intent": "diagnostic"
+    },
+    "D44": {
+      "intent": "exact"
+    },
+    "D45": {
+      "intent": "exact"
+    },
+    "D46": {
+      "intent": "unknown"
+    },
+    "D47": {
+      "intent": "status"
+    },
+    "D48": {
+      "intent": "diagnostic"
+    }
+  },
+  "model": "gpt-oss-120b"
+}

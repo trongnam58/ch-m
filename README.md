@@ -1,6 +1,6 @@
 # Kiểm tra tuân thủ hồ sơ vay bằng Knowledge Graph và AI nơ-ron–ký hiệu
 
-**Nghiên cứu ICIIT 2027** · [V6.4 chuyển câu hỏi tiếng Việt thành biểu thức suy luận](V6.4.md) · [So sánh với v6.3 trên BPIC2017 (PDF)](output/pdf/Ket-qua-BPIC2017-v64.pdf) · [Kết quả theo từng câu](research/iciit2027/v64/answers.csv)
+**Nghiên cứu ICIIT 2027** · [V6.5 về độ chính xác của dẫn chứng và quyền xem](V6.5.md) · [So sánh với v6.4 trên BPIC2017 (PDF)](output/pdf/Ket-qua-BPIC2017-v65.pdf) · [Kết quả theo từng câu](research/iciit2027/v65/questions.csv) · [V6.4](V6.4.md)
 
 Hệ thống hỗ trợ rà soát hồ sơ **BPIC2017** theo bản ban hành năm 2008 của **Directive 2008/48/EC**. Danh mục nguồn bao gồm 32 điều, 89 đơn vị văn bản ở cấp điều/khoản và ba phụ lục. Sáu khoản có thành phần kiểm được mô hình hóa. Với các khoản còn lại, danh mục lưu nội dung và loại chứng từ cần tra. Việc tính độ chính xác trên hồ sơ thật cần ánh xạ nghiệp vụ có căn cứ và nhãn độc lập. [Danh mục nguồn, chứng từ và độ phủ](data/processed/loan_inventory_2008_48.json)
 

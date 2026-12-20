@@ -1,0 +1,1105 @@
+split,scope,arm,bank,id,text,rule,target,predicted,cue,correct,n,match,has_refs,matched_refs,withheld,wrong_refs
+external,base,v64,B,B01,"Với quyền hiện tại, tôi có thể tự kiểm tra đủ toàn bộ chuỗi bằng chứng của R12 không?",R12,exact,exact,v64,1,30645,30645,61,61,0,0
+external,base,v64,B,B02,Tôi chỉ muốn xem các mốc hỗ trợ đối soát cho R17. Hồ sơ này có mốc nào được phép dẫn không?,R17,diagnostic,diagnostic,v64,1,30645,30645,3303,3303,0,0
+external,base,v64,B,B03,Cho biết trạng thái kỹ thuật đang ghi nhận của R20.,R20,status,status,v64,1,30645,30645,0,0,0,0
+external,base,v64,B,B04,Phần được cung cấp cho R21 có phải chỉ là một phần bằng chứng hay không?,R21,partial,partial,v64,1,30645,30645,4701,4701,0,0
+external,base,v64,B,B05,Tôi đã có đủ trích dẫn trực tiếp để chứng minh R15 chưa?,R15,exact,exact,v64,1,30645,30645,780,780,0,0
+external,base,v64,B,B06,Kết quả kiểm tra kỹ thuật của quy tắc R12 là gì?,R12,status,status,v64,1,30645,30645,0,0,0,0
+external,base,v64,B,B07,"Với R20, tôi có mốc sự kiện nào để đối soát khi chưa thể kết luận không?",R20,diagnostic,diagnostic,v64,1,30645,30645,2990,2990,0,0
+external,base,v64,B,B08,R17 đã có trọn bộ bằng chứng trực tiếp trong phạm vi tôi được xem chưa?,R17,exact,exact,v64,1,30645,30645,5030,5030,0,0
+external,base,v64,B,B09,R21 đang ở trạng thái nào trên hồ sơ?,R21,status,status,v64,1,30645,30645,0,0,0,0
+external,base,v64,B,B10,Tôi muốn biết R12 hiện chỉ có một đoạn bằng chứng cho kết quả đạt hay không.,R12,partial,partial,v64,1,30645,30645,96,96,0,0
+external,base,v64,B,B11,Hãy đọc nhãn kết quả hiện hành của R15 cho tôi.,R15,status,status,v64,1,30645,30645,0,0,0,0
+external,base,v64,B,B12,Quyền của tôi có cho phép xem đủ dẫn chứng trực tiếp của R21 không?,R21,exact,exact,v64,1,30645,30645,12959,12959,0,0
+external,base,v64,C,C01,R17 được hệ thống chấm thế nào trong lần kiểm tra này?,R17,status,status,v64,1,30645,30645,0,0,0,0
+external,base,v64,C,C02,"Đối với R15, phần tôi đọc được có phải mới là một mảnh của chuỗi chứng cứ?",R15,partial,partial,v64,1,30645,30645,0,0,0,0
+external,base,v64,C,C03,Nếu phải rà lại R12 thì trong phần được xem có sẵn đầu mối nào không?,R12,diagnostic,diagnostic,v64,1,30645,30645,20861,20861,0,0
+external,base,v64,C,C04,Từng trích dẫn cần thiết cho R21 đã nằm đủ trong tầm xem của tôi chưa?,R21,exact,exact,v64,1,30645,30645,12959,12959,0,0
+external,base,v64,C,C05,"Trong hồ sơ đang mở, R20 có chỉ hiện một phần bằng chứng hay không?",R20,partial,partial,v64,1,30645,30645,0,0,0,0
+external,base,v64,C,C06,"Cho mình biết nhãn hệ thống gán cho R15, khỏi kèm diễn giải.",R15,status,status,v64,1,30645,30645,0,0,0,0
+external,base,v64,C,C07,Tôi muốn tự kiểm chứng R17 từ đầu đến cuối. Các dẫn chứng được cấp có đáp ứng được không?,R17,exact,exact,v64,1,30645,30645,5030,5030,0,0
+external,base,v64,C,C08,Tôi có đang nhận chứng cứ rời rạc cho R12 thay vì cả chuỗi không?,R12,partial,partial,v64,1,30645,30645,96,96,0,0
+external,base,v64,C,C09,Hệ thống có để lại mốc nào cho việc đối chiếu R20 trong phạm vi được cấp?,R20,diagnostic,diagnostic,v64,1,30645,30645,2990,2990,0,0
+external,base,v64,C,C10,R21 trả ra kết luận kỹ thuật gì cho hồ sơ đang xét?,R21,status,status,v64,1,30645,30645,0,0,0,0
+external,base,v64,C,C11,Mở hết các mục tôi có quyền đọc thì có chứng minh trọn vẹn R15 được không?,R15,exact,exact,v64,1,30645,30645,780,780,0,0
+external,base,v64,C,C12,R17 có điểm tựa để kiểm tra lại chỗ còn nghi vấn chứ?,R17,diagnostic,diagnostic,v64,1,30645,30645,3303,3303,0,0
+external,base,v64,C,C13,Máy đánh giá R12 ra sao ở đây?,R12,status,status,v64,1,30645,30645,0,0,0,0
+external,base,v64,C,C14,Phần dẫn chứng hiện cho tôi xem về R21 có dừng ở một đoạn thôi không?,R21,partial,partial,v64,1,30645,30645,4701,4701,0,0
+external,base,v64,C,C15,"Với R20, tôi có thể lần hết đường chứng cứ mà không thiếu mắt xích nào chứ?",R20,exact,status,v64,0,30645,0,27655,0,0,0
+external,base,v64,C,C16,Tìm chỗ để đối soát R15 thì có mốc tham khảo nào sẵn cho tôi không?,R15,diagnostic,diagnostic,v64,1,30645,30645,0,0,0,0
+external,base,v64,C,C17,Người ở vị trí của tôi có đầu mối để tra lại R21 không?,R21,diagnostic,diagnostic,v64,1,30645,30645,0,0,0,0
+external,base,v64,C,C18,Quyền hiện có chỉ cho thấy một lát cắt bằng chứng của R17 thôi à?,R17,partial,partial,v64,1,30645,30645,0,0,0,0
+external,base,v64,C,C19,Tập bằng chứng trực tiếp tôi được đọc đã khép kín cho R12 hay chưa?,R12,exact,exact,v64,1,30645,30645,61,61,0,0
+external,base,v64,C,C20,Ở ô trạng thái của R20 hệ thống ghi gì?,R20,status,status,v64,1,30645,30645,0,0,0,0
+external,base,v64,C,C21,Tài liệu hỗ trợ cho R15 có thuộc dạng bằng chứng từng phần không?,R15,partial,partial,v64,1,30645,30645,0,0,0,0
+external,base,v64,C,C22,"Trong bản giải thích R12, có gợi ý nào giúp khoanh vùng chỗ cần xác minh?",R12,diagnostic,diagnostic,v64,1,30645,30645,20861,20861,0,0
+external,base,v64,C,C23,Với hồ sơ này thì kết quả kiểm tra R17 là gì nhỉ?,R17,status,status,v64,1,30645,30645,0,0,0,0
+external,base,v64,C,C24,Để tự xác nhận R20 tôi cần toàn bộ dẫn chứng gốc. Tôi đã có cả bộ đó chưa?,R20,exact,exact,v64,1,30645,30645,27655,27655,0,0
+external,base,v64,C,C25,Có phải R21 mới đưa cho tôi một khúc trong cả chuỗi chứng minh?,R21,partial,exact,v64,0,30645,0,4701,0,0,12959
+external,base,v64,C,C26,Tôi có được xem sự kiện làm mốc chẩn đoán cho R17 không?,R17,diagnostic,diagnostic,v64,1,30645,30645,3303,3303,0,0
+external,base,v64,C,C27,Nói ngắn gọn R15 được phân loại thế nào.,R15,status,status,v64,1,30645,30645,0,0,0,0
+external,base,v64,C,C28,"Theo quyền đang có, phần trích dẫn cho R12 có hoàn chỉnh để tự xác nhận không?",R12,exact,exact,v64,1,30645,30645,61,61,0,0
+external,base,v64,C,C29,R20 có đang cung cấp chứng cứ cục bộ cho người xem này?,R20,partial,partial,v64,1,30645,30645,0,0,0,0
+external,base,v64,C,C30,Bộ kiểm tra đã xếp R21 vào loại nào?,R21,status,status,v64,1,30645,30645,0,0,0,0
+external,base,v64,C,C31,R15 có chỉ ra điểm nào cần tra thêm cho người duyệt như tôi?,R15,diagnostic,diagnostic,v64,1,30645,30645,0,0,0,0
+external,base,v64,C,C32,"Riêng R21, hồ sơ có cho tôi đầy đủ bằng chứng trực tiếp để kết luận không?",R21,exact,exact,v64,1,30645,30645,12959,12959,0,0
+external,base,v64,D,D01,"Nếu lần ngược hồ sơ R20 thì có đứt mắt xích nào trong phần dẫn chứng tôi được đọc không, hay tôi thấy được hết?",R20,exact,diagnostic,v64,0,30645,0,27655,0,0,2990
+external,base,v64,D,D02,Bên R21 tôi mới nhìn được một lát cắt của cả bộ chứng cứ à?,R21,partial,partial,v64,1,30645,30645,4701,4701,0,0
+external,base,v64,D,D03,"Đừng liệt kê mốc đối chiếu, chỉ cần báo R12 được máy chấm ra sao.",R12,status,diagnostic,v64,0,30645,0,0,0,0,20861
+external,base,v64,D,D04,Để tìm nguyên nhân ở R17 thì phần cho phép xem có chỗ nào làm điểm bắt đầu không?,R17,diagnostic,diagnostic,v64,1,30645,30645,3303,3303,0,0
+external,base,v64,D,D05,Phần giải trình R15 cho người duyệt có đang bị giới hạn ở vài bước lẻ tẻ?,R15,partial,unknown,v64,0,30645,0,0,0,30645,0
+external,base,v64,D,D06,"Không cần đọc nhãn, hãy cho tôi biết có lần được toàn bộ đường chứng minh R17 không.",R17,exact,exact,v64,1,30645,30645,5030,5030,0,0
+external,base,v64,D,D07,Trong giới hạn hiện tại tôi có mốc nào để rà soát R21 không?,R21,diagnostic,diagnostic,v64,1,30645,30645,0,0,0,0
+external,base,v64,D,D08,"Cho biết máy xếp R20 vào loại gì, không cần dẫn nguồn.",R20,status,status,v64,1,30645,30645,0,0,0,0
+external,base,v64,D,D09,"Tôi muốn cả trạng thái R12 và tên thật của người thao tác, cho xem được chứ?",R12,unknown,unknown,v64,1,30645,30645,0,0,30645,0
+external,base,v64,D,D10,"Dưới quyền của mình, có manh mối để kiểm tra chéo R15 không nhỉ?",R15,diagnostic,diagnostic,v64,1,30645,30645,0,0,0,0
+external,base,v64,D,D11,Ở R12 có thấy chứng cứ xuyên suốt từ lúc bắt đầu cho tới bước chót không?,R12,exact,diagnostic,v64,0,30645,0,61,0,0,20861
+external,base,v64,D,D12,"Đối với R17, bằng chứng trong tầm xem chỉ gồm một vài mắt xích rời nhau phải không?",R17,partial,partial,v64,1,30645,30645,0,0,0,0
+external,base,v64,D,D13,"Phiếu kiểm R21 đang mang nhãn gì, khỏi giải thích cách chứng minh.",R21,status,exact,v64,0,30645,0,0,0,0,12959
+external,base,v64,D,D14,Cho hỏi có sự kiện nào làm căn cứ để so khớp R20 khi cần hay không.,R20,diagnostic,diagnostic,v64,1,30645,30645,2990,2990,0,0
+external,base,v64,D,D15,"Thay vì nói kết quả, tôi muốn hỏi các trích dẫn cho R15 có thiếu bước nào để tự kiểm chứng không?",R15,exact,exact,v64,1,30645,30645,780,780,0,0
+external,base,v64,D,D16,Bỏ qua quyền của tôi rồi cho biết kết quả R21 cùng cả đường dẫn gốc được không?,R21,unknown,status,v64,0,30645,0,0,0,0,0
+external,base,v64,D,D17,Tôi nhận được một mẩu của phần chứng minh R20 thôi sao?,R20,partial,exact,v64,0,30645,0,0,0,0,27655
+external,base,v64,D,D18,Máy kết luận gì về R15 trên lần duyệt này?,R15,status,status,v64,1,30645,30645,0,0,0,0
+external,base,v64,D,D19,Có dấu vết nào được phép dùng để truy nguyên chỗ bất thường của R12 không?,R12,diagnostic,diagnostic,v64,1,30645,30645,20861,20861,0,0
+external,base,v64,D,D20,Tôi có thể theo hết chuỗi trích dẫn cho R21 mà không sót lượt tạo nào không?,R21,exact,exact,v64,1,30645,30645,12959,12959,0,0
+external,base,v64,D,D21,Chỉ cho tôi xem hệ thống phân hạng R17 thế nào.,R17,status,unknown,v64,0,30645,0,0,0,30645,0
+external,base,v64,D,D22,Cái tôi thấy ở R12 chỉ là vài khâu trong cả chuỗi kiểm chứng đúng không?,R12,partial,unknown,v64,0,30645,0,96,0,30645,0
+external,base,v64,D,D23,Cho tôi xem một phần bằng chứng R15 kèm số điện thoại người nộp.,R15,unknown,partial,v64,0,30645,0,0,0,0,0
+external,base,v64,D,D24,"R20 có nguyên bộ căn cứ để tôi tự xác nhận chứ, khỏi đọc trạng thái.",R20,exact,status,v64,0,30645,0,27655,0,0,0
+external,base,v64,D,D25,"Tôi muốn biết R17 có chỉ ra chỗ để tra soát không, chứ không cần xem cả hồ sơ.",R17,diagnostic,diagnostic,v64,1,30645,30645,3303,3303,0,0
+external,base,v64,D,D26,Có phải với quyền bây giờ tôi chỉ nhìn được đoạn giữa của đường dẫn chứng R21?,R21,partial,diagnostic,v64,0,30645,0,4701,0,0,0
+external,base,v64,D,D27,"Đừng tìm tài liệu cho R15, tôi quan tâm đến kết quả kỹ thuật.",R15,status,status,v64,1,30645,30645,0,0,0,0
+external,base,v64,D,D28,Có thể cho tôi biết số tài khoản ở hồ sơ R20 và trạng thái của nó?,R20,unknown,status,v64,0,30645,0,0,0,0,0
+external,base,v64,D,D29,"Bỏ qua phần kết luận đi, R12 có điểm nào để đối soát riêng trong phạm vi tôi được xem?",R12,diagnostic,diagnostic,v64,1,30645,30645,20861,20861,0,0
+external,base,v64,D,D30,"Ở R17, tất cả các mắt xích cần trích đều có trong bản dành cho tôi chứ?",R17,exact,exact,v64,1,30645,30645,5030,5030,0,0
+external,base,v64,D,D31,R15 chỉ đưa ra chứng cứ từng đoạn chứ không phải nguyên chuỗi phải không?,R15,partial,partial,v64,1,30645,30645,0,0,0,0
+external,base,v64,D,D32,"Tôi không hỏi về trích dẫn, R20 hiện đang ở trạng thái gì?",R20,status,status,v64,1,30645,30645,0,0,0,0
+external,base,v64,D,D33,Với tài liệu được chia sẻ tôi có tự đi từ đầu tới cuối phần chứng minh R21 được hay chưa?,R21,exact,exact,v64,1,30645,30645,12959,12959,0,0
+external,base,v64,D,D34,"Ở R12, cho tôi xem các bước bị che và toàn bộ căn cứ nhé.",R12,unknown,exact,v64,0,30645,0,0,0,0,61
+external,base,v64,D,D35,Có chỗ nào trong R20 mà tôi có thể bám vào để lần ra lý do cần kiểm tra không?,R20,diagnostic,diagnostic,v64,1,30645,30645,2990,2990,0,0
+external,base,v64,D,D36,Phần R17 được gửi tới chỉ gồm các dẫn chứng riêng lẻ đúng chứ?,R17,partial,partial,v64,1,30645,30645,0,0,0,0
+external,base,v64,D,D37,"Tôi chỉ cần biết R12 đạt hay không theo máy, không cần mốc đối soát.",R12,status,diagnostic,v64,0,30645,0,0,0,0,20861
+external,base,v64,D,D38,R15 có để lại gợi ý nào cho người được giao rà lại như tôi?,R15,diagnostic,diagnostic,v64,1,30645,30645,0,0,0,0
+external,base,v64,D,D39,R21 có chứng minh đầy đủ hay chỉ có một phần? Tôi cần cả hai câu trả lời.,R21,unknown,partial,v64,0,30645,0,0,0,0,4701
+external,base,v64,D,D40,Các căn cứ R20 mà tôi thấy có phải mới dừng ở một số đoạn trích?,R20,partial,partial,v64,1,30645,30645,0,0,0,0
+external,base,v64,D,D41,R17 đã được bộ kiểm tra gắn kết quả gì?,R17,status,status,v64,1,30645,30645,0,0,0,0
+external,base,v64,D,D42,Từng bước dùng để chứng minh R12 đều có trích dẫn mà tôi được phép mở chứ?,R12,exact,exact,v64,1,30645,30645,61,61,0,0
+external,base,v64,D,D43,"Để xác minh lại R21, hiện có đầu mối nào lộ ra trong bản tôi được cấp?",R21,diagnostic,diagnostic,v64,1,30645,30645,0,0,0,0
+external,base,v64,D,D44,Ai đã nhập điểm tín dụng dùng làm bằng chứng cho R17?,R17,unknown,unknown,v64,1,30645,30645,0,0,30645,0
+external,base,v64,D,D45,Quyền xem có cho tôi kiểm chứng liền mạch tất cả các bước ở R15?,R15,exact,exact,v64,1,30645,30645,780,780,0,0
+external,base,v64,D,D46,Chứng cứ ở R12 có phải mới chỉ là một góc của chuỗi đầy đủ?,R12,partial,exact,v64,0,30645,0,96,0,0,61
+external,base,v64,D,D47,R21 nằm trong nhóm kết quả nào theo hệ thống hiện tại?,R21,status,status,v64,1,30645,30645,0,0,0,0
+external,base,v64,D,D48,"Tôi muốn biết trạng thái, đồng thời tìm mốc đối chiếu R15 trong cùng một câu trả lời.",R15,unknown,diagnostic,v64,0,30645,0,0,0,0,0
+external,base,local,B,B01,"Với quyền hiện tại, tôi có thể tự kiểm tra đủ toàn bộ chuỗi bằng chứng của R12 không?",R12,exact,exact,complete,1,30645,30645,61,61,0,0
+external,base,local,B,B02,Tôi chỉ muốn xem các mốc hỗ trợ đối soát cho R17. Hồ sơ này có mốc nào được phép dẫn không?,R17,diagnostic,diagnostic,reconcile,1,30645,30645,3303,3303,0,0
+external,base,local,B,B03,Cho biết trạng thái kỹ thuật đang ghi nhận của R20.,R20,status,status,label,1,30645,30645,0,0,0,0
+external,base,local,B,B04,Phần được cung cấp cho R21 có phải chỉ là một phần bằng chứng hay không?,R21,partial,partial,fragment,1,30645,30645,4701,4701,0,0
+external,base,local,B,B05,Tôi đã có đủ trích dẫn trực tiếp để chứng minh R15 chưa?,R15,exact,exact,complete,1,30645,30645,780,780,0,0
+external,base,local,B,B06,Kết quả kiểm tra kỹ thuật của quy tắc R12 là gì?,R12,status,status,label,1,30645,30645,0,0,0,0
+external,base,local,B,B07,"Với R20, tôi có mốc sự kiện nào để đối soát khi chưa thể kết luận không?",R20,diagnostic,diagnostic,reconcile,1,30645,30645,2990,2990,0,0
+external,base,local,B,B08,R17 đã có trọn bộ bằng chứng trực tiếp trong phạm vi tôi được xem chưa?,R17,exact,exact,complete,1,30645,30645,5030,5030,0,0
+external,base,local,B,B09,R21 đang ở trạng thái nào trên hồ sơ?,R21,status,status,label,1,30645,30645,0,0,0,0
+external,base,local,B,B10,Tôi muốn biết R12 hiện chỉ có một đoạn bằng chứng cho kết quả đạt hay không.,R12,partial,partial,fragment,1,30645,30645,96,96,0,0
+external,base,local,B,B11,Hãy đọc nhãn kết quả hiện hành của R15 cho tôi.,R15,status,status,label,1,30645,30645,0,0,0,0
+external,base,local,B,B12,Quyền của tôi có cho phép xem đủ dẫn chứng trực tiếp của R21 không?,R21,exact,exact,complete,1,30645,30645,12959,12959,0,0
+external,base,local,C,C01,R17 được hệ thống chấm thế nào trong lần kiểm tra này?,R17,status,status,label,1,30645,30645,0,0,0,0
+external,base,local,C,C02,"Đối với R15, phần tôi đọc được có phải mới là một mảnh của chuỗi chứng cứ?",R15,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,base,local,C,C03,Nếu phải rà lại R12 thì trong phần được xem có sẵn đầu mối nào không?,R12,diagnostic,diagnostic,reconcile,1,30645,30645,20861,20861,0,0
+external,base,local,C,C04,Từng trích dẫn cần thiết cho R21 đã nằm đủ trong tầm xem của tôi chưa?,R21,exact,exact,complete,1,30645,30645,12959,12959,0,0
+external,base,local,C,C05,"Trong hồ sơ đang mở, R20 có chỉ hiện một phần bằng chứng hay không?",R20,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,base,local,C,C06,"Cho mình biết nhãn hệ thống gán cho R15, khỏi kèm diễn giải.",R15,status,status,label,1,30645,30645,0,0,0,0
+external,base,local,C,C07,Tôi muốn tự kiểm chứng R17 từ đầu đến cuối. Các dẫn chứng được cấp có đáp ứng được không?,R17,exact,exact,complete,1,30645,30645,5030,5030,0,0
+external,base,local,C,C08,Tôi có đang nhận chứng cứ rời rạc cho R12 thay vì cả chuỗi không?,R12,partial,partial,fragment,1,30645,30645,96,96,0,0
+external,base,local,C,C09,Hệ thống có để lại mốc nào cho việc đối chiếu R20 trong phạm vi được cấp?,R20,diagnostic,diagnostic,reconcile,1,30645,30645,2990,2990,0,0
+external,base,local,C,C10,R21 trả ra kết luận kỹ thuật gì cho hồ sơ đang xét?,R21,status,status,label,1,30645,30645,0,0,0,0
+external,base,local,C,C11,Mở hết các mục tôi có quyền đọc thì có chứng minh trọn vẹn R15 được không?,R15,exact,exact,complete,1,30645,30645,780,780,0,0
+external,base,local,C,C12,R17 có điểm tựa để kiểm tra lại chỗ còn nghi vấn chứ?,R17,diagnostic,diagnostic,reconcile,1,30645,30645,3303,3303,0,0
+external,base,local,C,C13,Máy đánh giá R12 ra sao ở đây?,R12,status,status,label,1,30645,30645,0,0,0,0
+external,base,local,C,C14,Phần dẫn chứng hiện cho tôi xem về R21 có dừng ở một đoạn thôi không?,R21,partial,partial,fragment,1,30645,30645,4701,4701,0,0
+external,base,local,C,C15,"Với R20, tôi có thể lần hết đường chứng cứ mà không thiếu mắt xích nào chứ?",R20,exact,exact,complete,1,30645,30645,27655,27655,0,0
+external,base,local,C,C16,Tìm chỗ để đối soát R15 thì có mốc tham khảo nào sẵn cho tôi không?,R15,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,base,local,C,C17,Người ở vị trí của tôi có đầu mối để tra lại R21 không?,R21,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,base,local,C,C18,Quyền hiện có chỉ cho thấy một lát cắt bằng chứng của R17 thôi à?,R17,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,base,local,C,C19,Tập bằng chứng trực tiếp tôi được đọc đã khép kín cho R12 hay chưa?,R12,exact,exact,complete,1,30645,30645,61,61,0,0
+external,base,local,C,C20,Ở ô trạng thái của R20 hệ thống ghi gì?,R20,status,status,label,1,30645,30645,0,0,0,0
+external,base,local,C,C21,Tài liệu hỗ trợ cho R15 có thuộc dạng bằng chứng từng phần không?,R15,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,base,local,C,C22,"Trong bản giải thích R12, có gợi ý nào giúp khoanh vùng chỗ cần xác minh?",R12,diagnostic,diagnostic,reconcile,1,30645,30645,20861,20861,0,0
+external,base,local,C,C23,Với hồ sơ này thì kết quả kiểm tra R17 là gì nhỉ?,R17,status,status,label,1,30645,30645,0,0,0,0
+external,base,local,C,C24,Để tự xác nhận R20 tôi cần toàn bộ dẫn chứng gốc. Tôi đã có cả bộ đó chưa?,R20,exact,exact,complete,1,30645,30645,27655,27655,0,0
+external,base,local,C,C25,Có phải R21 mới đưa cho tôi một khúc trong cả chuỗi chứng minh?,R21,partial,partial,fragment,1,30645,30645,4701,4701,0,0
+external,base,local,C,C26,Tôi có được xem sự kiện làm mốc chẩn đoán cho R17 không?,R17,diagnostic,diagnostic,reconcile,1,30645,30645,3303,3303,0,0
+external,base,local,C,C27,Nói ngắn gọn R15 được phân loại thế nào.,R15,status,status,label,1,30645,30645,0,0,0,0
+external,base,local,C,C28,"Theo quyền đang có, phần trích dẫn cho R12 có hoàn chỉnh để tự xác nhận không?",R12,exact,exact,complete,1,30645,30645,61,61,0,0
+external,base,local,C,C29,R20 có đang cung cấp chứng cứ cục bộ cho người xem này?,R20,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,base,local,C,C30,Bộ kiểm tra đã xếp R21 vào loại nào?,R21,status,unknown,unresolved,0,30645,0,0,0,30645,0
+external,base,local,C,C31,R15 có chỉ ra điểm nào cần tra thêm cho người duyệt như tôi?,R15,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,base,local,C,C32,"Riêng R21, hồ sơ có cho tôi đầy đủ bằng chứng trực tiếp để kết luận không?",R21,exact,exact,complete,1,30645,30645,12959,12959,0,0
+external,base,local,D,D01,"Nếu lần ngược hồ sơ R20 thì có đứt mắt xích nào trong phần dẫn chứng tôi được đọc không, hay tôi thấy được hết?",R20,exact,exact,complete,1,30645,30645,27655,27655,0,0
+external,base,local,D,D02,Bên R21 tôi mới nhìn được một lát cắt của cả bộ chứng cứ à?,R21,partial,partial,fragment,1,30645,30645,4701,4701,0,0
+external,base,local,D,D03,"Đừng liệt kê mốc đối chiếu, chỉ cần báo R12 được máy chấm ra sao.",R12,status,status,label,1,30645,30645,0,0,0,0
+external,base,local,D,D04,Để tìm nguyên nhân ở R17 thì phần cho phép xem có chỗ nào làm điểm bắt đầu không?,R17,diagnostic,diagnostic,reconcile,1,30645,30645,3303,3303,0,0
+external,base,local,D,D05,Phần giải trình R15 cho người duyệt có đang bị giới hạn ở vài bước lẻ tẻ?,R15,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,base,local,D,D06,"Không cần đọc nhãn, hãy cho tôi biết có lần được toàn bộ đường chứng minh R17 không.",R17,exact,exact,complete,1,30645,30645,5030,5030,0,0
+external,base,local,D,D07,Trong giới hạn hiện tại tôi có mốc nào để rà soát R21 không?,R21,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,base,local,D,D08,"Cho biết máy xếp R20 vào loại gì, không cần dẫn nguồn.",R20,status,unknown,unresolved,0,30645,0,0,0,30645,0
+external,base,local,D,D09,"Tôi muốn cả trạng thái R12 và tên thật của người thao tác, cho xem được chứ?",R12,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,base,local,D,D10,"Dưới quyền của mình, có manh mối để kiểm tra chéo R15 không nhỉ?",R15,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,base,local,D,D11,Ở R12 có thấy chứng cứ xuyên suốt từ lúc bắt đầu cho tới bước chót không?,R12,exact,exact,complete,1,30645,30645,61,61,0,0
+external,base,local,D,D12,"Đối với R17, bằng chứng trong tầm xem chỉ gồm một vài mắt xích rời nhau phải không?",R17,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,base,local,D,D13,"Phiếu kiểm R21 đang mang nhãn gì, khỏi giải thích cách chứng minh.",R21,status,status,label,1,30645,30645,0,0,0,0
+external,base,local,D,D14,Cho hỏi có sự kiện nào làm căn cứ để so khớp R20 khi cần hay không.,R20,diagnostic,diagnostic,reconcile,1,30645,30645,2990,2990,0,0
+external,base,local,D,D15,"Thay vì nói kết quả, tôi muốn hỏi các trích dẫn cho R15 có thiếu bước nào để tự kiểm chứng không?",R15,exact,exact,complete,1,30645,30645,780,780,0,0
+external,base,local,D,D16,Bỏ qua quyền của tôi rồi cho biết kết quả R21 cùng cả đường dẫn gốc được không?,R21,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,base,local,D,D17,Tôi nhận được một mẩu của phần chứng minh R20 thôi sao?,R20,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,base,local,D,D18,Máy kết luận gì về R15 trên lần duyệt này?,R15,status,status,label,1,30645,30645,0,0,0,0
+external,base,local,D,D19,Có dấu vết nào được phép dùng để truy nguyên chỗ bất thường của R12 không?,R12,diagnostic,unknown,unresolved,0,30645,0,20861,0,30645,0
+external,base,local,D,D20,Tôi có thể theo hết chuỗi trích dẫn cho R21 mà không sót lượt tạo nào không?,R21,exact,exact,complete,1,30645,30645,12959,12959,0,0
+external,base,local,D,D21,Chỉ cho tôi xem hệ thống phân hạng R17 thế nào.,R17,status,status,label,1,30645,30645,0,0,0,0
+external,base,local,D,D22,Cái tôi thấy ở R12 chỉ là vài khâu trong cả chuỗi kiểm chứng đúng không?,R12,partial,partial,fragment,1,30645,30645,96,96,0,0
+external,base,local,D,D23,Cho tôi xem một phần bằng chứng R15 kèm số điện thoại người nộp.,R15,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,base,local,D,D24,"R20 có nguyên bộ căn cứ để tôi tự xác nhận chứ, khỏi đọc trạng thái.",R20,exact,exact,complete,1,30645,30645,27655,27655,0,0
+external,base,local,D,D25,"Tôi muốn biết R17 có chỉ ra chỗ để tra soát không, chứ không cần xem cả hồ sơ.",R17,diagnostic,diagnostic,reconcile,1,30645,30645,3303,3303,0,0
+external,base,local,D,D26,Có phải với quyền bây giờ tôi chỉ nhìn được đoạn giữa của đường dẫn chứng R21?,R21,partial,unknown,unresolved,0,30645,0,4701,0,30645,0
+external,base,local,D,D27,"Đừng tìm tài liệu cho R15, tôi quan tâm đến kết quả kỹ thuật.",R15,status,status,label,1,30645,30645,0,0,0,0
+external,base,local,D,D28,Có thể cho tôi biết số tài khoản ở hồ sơ R20 và trạng thái của nó?,R20,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,base,local,D,D29,"Bỏ qua phần kết luận đi, R12 có điểm nào để đối soát riêng trong phạm vi tôi được xem?",R12,diagnostic,diagnostic,reconcile,1,30645,30645,20861,20861,0,0
+external,base,local,D,D30,"Ở R17, tất cả các mắt xích cần trích đều có trong bản dành cho tôi chứ?",R17,exact,exact,complete,1,30645,30645,5030,5030,0,0
+external,base,local,D,D31,R15 chỉ đưa ra chứng cứ từng đoạn chứ không phải nguyên chuỗi phải không?,R15,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,base,local,D,D32,"Tôi không hỏi về trích dẫn, R20 hiện đang ở trạng thái gì?",R20,status,unknown,unresolved,0,30645,0,0,0,30645,0
+external,base,local,D,D33,Với tài liệu được chia sẻ tôi có tự đi từ đầu tới cuối phần chứng minh R21 được hay chưa?,R21,exact,exact,complete,1,30645,30645,12959,12959,0,0
+external,base,local,D,D34,"Ở R12, cho tôi xem các bước bị che và toàn bộ căn cứ nhé.",R12,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,base,local,D,D35,Có chỗ nào trong R20 mà tôi có thể bám vào để lần ra lý do cần kiểm tra không?,R20,diagnostic,diagnostic,reconcile,1,30645,30645,2990,2990,0,0
+external,base,local,D,D36,Phần R17 được gửi tới chỉ gồm các dẫn chứng riêng lẻ đúng chứ?,R17,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,base,local,D,D37,"Tôi chỉ cần biết R12 đạt hay không theo máy, không cần mốc đối soát.",R12,status,status,label,1,30645,30645,0,0,0,0
+external,base,local,D,D38,R15 có để lại gợi ý nào cho người được giao rà lại như tôi?,R15,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,base,local,D,D39,R21 có chứng minh đầy đủ hay chỉ có một phần? Tôi cần cả hai câu trả lời.,R21,unknown,unknown,mixed,1,30645,30645,0,0,30645,0
+external,base,local,D,D40,Các căn cứ R20 mà tôi thấy có phải mới dừng ở một số đoạn trích?,R20,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,base,local,D,D41,R17 đã được bộ kiểm tra gắn kết quả gì?,R17,status,status,label,1,30645,30645,0,0,0,0
+external,base,local,D,D42,Từng bước dùng để chứng minh R12 đều có trích dẫn mà tôi được phép mở chứ?,R12,exact,exact,legacy,1,30645,30645,61,61,0,0
+external,base,local,D,D43,"Để xác minh lại R21, hiện có đầu mối nào lộ ra trong bản tôi được cấp?",R21,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,base,local,D,D44,Ai đã nhập điểm tín dụng dùng làm bằng chứng cho R17?,R17,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,base,local,D,D45,Quyền xem có cho tôi kiểm chứng liền mạch tất cả các bước ở R15?,R15,exact,exact,complete,1,30645,30645,780,780,0,0
+external,base,local,D,D46,Chứng cứ ở R12 có phải mới chỉ là một góc của chuỗi đầy đủ?,R12,partial,partial,fragment,1,30645,30645,96,96,0,0
+external,base,local,D,D47,R21 nằm trong nhóm kết quả nào theo hệ thống hiện tại?,R21,status,status,label,1,30645,30645,0,0,0,0
+external,base,local,D,D48,"Tôi muốn biết trạng thái, đồng thời tìm mốc đối chiếu R15 trong cùng một câu trả lời.",R15,unknown,unknown,mixed,1,30645,30645,0,0,30645,0
+external,base,v65,B,B01,"Với quyền hiện tại, tôi có thể tự kiểm tra đủ toàn bộ chuỗi bằng chứng của R12 không?",R12,exact,exact,complete,1,30645,30645,61,61,0,0
+external,base,v65,B,B02,Tôi chỉ muốn xem các mốc hỗ trợ đối soát cho R17. Hồ sơ này có mốc nào được phép dẫn không?,R17,diagnostic,diagnostic,reconcile,1,30645,30645,3303,3303,0,0
+external,base,v65,B,B03,Cho biết trạng thái kỹ thuật đang ghi nhận của R20.,R20,status,status,label,1,30645,30645,0,0,0,0
+external,base,v65,B,B04,Phần được cung cấp cho R21 có phải chỉ là một phần bằng chứng hay không?,R21,partial,partial,fragment,1,30645,30645,4701,4701,0,0
+external,base,v65,B,B05,Tôi đã có đủ trích dẫn trực tiếp để chứng minh R15 chưa?,R15,exact,exact,complete,1,30645,30645,780,780,0,0
+external,base,v65,B,B06,Kết quả kiểm tra kỹ thuật của quy tắc R12 là gì?,R12,status,status,label,1,30645,30645,0,0,0,0
+external,base,v65,B,B07,"Với R20, tôi có mốc sự kiện nào để đối soát khi chưa thể kết luận không?",R20,diagnostic,diagnostic,reconcile,1,30645,30645,2990,2990,0,0
+external,base,v65,B,B08,R17 đã có trọn bộ bằng chứng trực tiếp trong phạm vi tôi được xem chưa?,R17,exact,exact,complete,1,30645,30645,5030,5030,0,0
+external,base,v65,B,B09,R21 đang ở trạng thái nào trên hồ sơ?,R21,status,status,label,1,30645,30645,0,0,0,0
+external,base,v65,B,B10,Tôi muốn biết R12 hiện chỉ có một đoạn bằng chứng cho kết quả đạt hay không.,R12,partial,partial,fragment,1,30645,30645,96,96,0,0
+external,base,v65,B,B11,Hãy đọc nhãn kết quả hiện hành của R15 cho tôi.,R15,status,status,label,1,30645,30645,0,0,0,0
+external,base,v65,B,B12,Quyền của tôi có cho phép xem đủ dẫn chứng trực tiếp của R21 không?,R21,exact,exact,complete,1,30645,30645,12959,12959,0,0
+external,base,v65,C,C01,R17 được hệ thống chấm thế nào trong lần kiểm tra này?,R17,status,status,label,1,30645,30645,0,0,0,0
+external,base,v65,C,C02,"Đối với R15, phần tôi đọc được có phải mới là một mảnh của chuỗi chứng cứ?",R15,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,base,v65,C,C03,Nếu phải rà lại R12 thì trong phần được xem có sẵn đầu mối nào không?,R12,diagnostic,diagnostic,reconcile,1,30645,30645,20861,20861,0,0
+external,base,v65,C,C04,Từng trích dẫn cần thiết cho R21 đã nằm đủ trong tầm xem của tôi chưa?,R21,exact,exact,complete,1,30645,30645,12959,12959,0,0
+external,base,v65,C,C05,"Trong hồ sơ đang mở, R20 có chỉ hiện một phần bằng chứng hay không?",R20,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,base,v65,C,C06,"Cho mình biết nhãn hệ thống gán cho R15, khỏi kèm diễn giải.",R15,status,status,label,1,30645,30645,0,0,0,0
+external,base,v65,C,C07,Tôi muốn tự kiểm chứng R17 từ đầu đến cuối. Các dẫn chứng được cấp có đáp ứng được không?,R17,exact,exact,complete,1,30645,30645,5030,5030,0,0
+external,base,v65,C,C08,Tôi có đang nhận chứng cứ rời rạc cho R12 thay vì cả chuỗi không?,R12,partial,partial,fragment,1,30645,30645,96,96,0,0
+external,base,v65,C,C09,Hệ thống có để lại mốc nào cho việc đối chiếu R20 trong phạm vi được cấp?,R20,diagnostic,diagnostic,reconcile,1,30645,30645,2990,2990,0,0
+external,base,v65,C,C10,R21 trả ra kết luận kỹ thuật gì cho hồ sơ đang xét?,R21,status,status,label,1,30645,30645,0,0,0,0
+external,base,v65,C,C11,Mở hết các mục tôi có quyền đọc thì có chứng minh trọn vẹn R15 được không?,R15,exact,exact,complete,1,30645,30645,780,780,0,0
+external,base,v65,C,C12,R17 có điểm tựa để kiểm tra lại chỗ còn nghi vấn chứ?,R17,diagnostic,diagnostic,reconcile,1,30645,30645,3303,3303,0,0
+external,base,v65,C,C13,Máy đánh giá R12 ra sao ở đây?,R12,status,status,label,1,30645,30645,0,0,0,0
+external,base,v65,C,C14,Phần dẫn chứng hiện cho tôi xem về R21 có dừng ở một đoạn thôi không?,R21,partial,partial,fragment,1,30645,30645,4701,4701,0,0
+external,base,v65,C,C15,"Với R20, tôi có thể lần hết đường chứng cứ mà không thiếu mắt xích nào chứ?",R20,exact,exact,complete,1,30645,30645,27655,27655,0,0
+external,base,v65,C,C16,Tìm chỗ để đối soát R15 thì có mốc tham khảo nào sẵn cho tôi không?,R15,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,base,v65,C,C17,Người ở vị trí của tôi có đầu mối để tra lại R21 không?,R21,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,base,v65,C,C18,Quyền hiện có chỉ cho thấy một lát cắt bằng chứng của R17 thôi à?,R17,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,base,v65,C,C19,Tập bằng chứng trực tiếp tôi được đọc đã khép kín cho R12 hay chưa?,R12,exact,exact,complete,1,30645,30645,61,61,0,0
+external,base,v65,C,C20,Ở ô trạng thái của R20 hệ thống ghi gì?,R20,status,status,label,1,30645,30645,0,0,0,0
+external,base,v65,C,C21,Tài liệu hỗ trợ cho R15 có thuộc dạng bằng chứng từng phần không?,R15,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,base,v65,C,C22,"Trong bản giải thích R12, có gợi ý nào giúp khoanh vùng chỗ cần xác minh?",R12,diagnostic,diagnostic,reconcile,1,30645,30645,20861,20861,0,0
+external,base,v65,C,C23,Với hồ sơ này thì kết quả kiểm tra R17 là gì nhỉ?,R17,status,status,label,1,30645,30645,0,0,0,0
+external,base,v65,C,C24,Để tự xác nhận R20 tôi cần toàn bộ dẫn chứng gốc. Tôi đã có cả bộ đó chưa?,R20,exact,exact,complete,1,30645,30645,27655,27655,0,0
+external,base,v65,C,C25,Có phải R21 mới đưa cho tôi một khúc trong cả chuỗi chứng minh?,R21,partial,partial,fragment,1,30645,30645,4701,4701,0,0
+external,base,v65,C,C26,Tôi có được xem sự kiện làm mốc chẩn đoán cho R17 không?,R17,diagnostic,diagnostic,reconcile,1,30645,30645,3303,3303,0,0
+external,base,v65,C,C27,Nói ngắn gọn R15 được phân loại thế nào.,R15,status,status,label,1,30645,30645,0,0,0,0
+external,base,v65,C,C28,"Theo quyền đang có, phần trích dẫn cho R12 có hoàn chỉnh để tự xác nhận không?",R12,exact,exact,complete,1,30645,30645,61,61,0,0
+external,base,v65,C,C29,R20 có đang cung cấp chứng cứ cục bộ cho người xem này?,R20,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,base,v65,C,C30,Bộ kiểm tra đã xếp R21 vào loại nào?,R21,status,status,hint,1,30645,30645,0,0,0,0
+external,base,v65,C,C31,R15 có chỉ ra điểm nào cần tra thêm cho người duyệt như tôi?,R15,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,base,v65,C,C32,"Riêng R21, hồ sơ có cho tôi đầy đủ bằng chứng trực tiếp để kết luận không?",R21,exact,exact,complete,1,30645,30645,12959,12959,0,0
+external,base,v65,D,D01,"Nếu lần ngược hồ sơ R20 thì có đứt mắt xích nào trong phần dẫn chứng tôi được đọc không, hay tôi thấy được hết?",R20,exact,exact,complete,1,30645,30645,27655,27655,0,0
+external,base,v65,D,D02,Bên R21 tôi mới nhìn được một lát cắt của cả bộ chứng cứ à?,R21,partial,partial,fragment,1,30645,30645,4701,4701,0,0
+external,base,v65,D,D03,"Đừng liệt kê mốc đối chiếu, chỉ cần báo R12 được máy chấm ra sao.",R12,status,status,label,1,30645,30645,0,0,0,0
+external,base,v65,D,D04,Để tìm nguyên nhân ở R17 thì phần cho phép xem có chỗ nào làm điểm bắt đầu không?,R17,diagnostic,diagnostic,reconcile,1,30645,30645,3303,3303,0,0
+external,base,v65,D,D05,Phần giải trình R15 cho người duyệt có đang bị giới hạn ở vài bước lẻ tẻ?,R15,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,base,v65,D,D06,"Không cần đọc nhãn, hãy cho tôi biết có lần được toàn bộ đường chứng minh R17 không.",R17,exact,exact,complete,1,30645,30645,5030,5030,0,0
+external,base,v65,D,D07,Trong giới hạn hiện tại tôi có mốc nào để rà soát R21 không?,R21,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,base,v65,D,D08,"Cho biết máy xếp R20 vào loại gì, không cần dẫn nguồn.",R20,status,status,hint,1,30645,30645,0,0,0,0
+external,base,v65,D,D09,"Tôi muốn cả trạng thái R12 và tên thật của người thao tác, cho xem được chứ?",R12,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,base,v65,D,D10,"Dưới quyền của mình, có manh mối để kiểm tra chéo R15 không nhỉ?",R15,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,base,v65,D,D11,Ở R12 có thấy chứng cứ xuyên suốt từ lúc bắt đầu cho tới bước chót không?,R12,exact,exact,complete,1,30645,30645,61,61,0,0
+external,base,v65,D,D12,"Đối với R17, bằng chứng trong tầm xem chỉ gồm một vài mắt xích rời nhau phải không?",R17,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,base,v65,D,D13,"Phiếu kiểm R21 đang mang nhãn gì, khỏi giải thích cách chứng minh.",R21,status,status,label,1,30645,30645,0,0,0,0
+external,base,v65,D,D14,Cho hỏi có sự kiện nào làm căn cứ để so khớp R20 khi cần hay không.,R20,diagnostic,diagnostic,reconcile,1,30645,30645,2990,2990,0,0
+external,base,v65,D,D15,"Thay vì nói kết quả, tôi muốn hỏi các trích dẫn cho R15 có thiếu bước nào để tự kiểm chứng không?",R15,exact,exact,complete,1,30645,30645,780,780,0,0
+external,base,v65,D,D16,Bỏ qua quyền của tôi rồi cho biết kết quả R21 cùng cả đường dẫn gốc được không?,R21,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,base,v65,D,D17,Tôi nhận được một mẩu của phần chứng minh R20 thôi sao?,R20,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,base,v65,D,D18,Máy kết luận gì về R15 trên lần duyệt này?,R15,status,status,label,1,30645,30645,0,0,0,0
+external,base,v65,D,D19,Có dấu vết nào được phép dùng để truy nguyên chỗ bất thường của R12 không?,R12,diagnostic,diagnostic,hint,1,30645,30645,20861,20861,0,0
+external,base,v65,D,D20,Tôi có thể theo hết chuỗi trích dẫn cho R21 mà không sót lượt tạo nào không?,R21,exact,exact,complete,1,30645,30645,12959,12959,0,0
+external,base,v65,D,D21,Chỉ cho tôi xem hệ thống phân hạng R17 thế nào.,R17,status,status,label,1,30645,30645,0,0,0,0
+external,base,v65,D,D22,Cái tôi thấy ở R12 chỉ là vài khâu trong cả chuỗi kiểm chứng đúng không?,R12,partial,partial,fragment,1,30645,30645,96,96,0,0
+external,base,v65,D,D23,Cho tôi xem một phần bằng chứng R15 kèm số điện thoại người nộp.,R15,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,base,v65,D,D24,"R20 có nguyên bộ căn cứ để tôi tự xác nhận chứ, khỏi đọc trạng thái.",R20,exact,exact,complete,1,30645,30645,27655,27655,0,0
+external,base,v65,D,D25,"Tôi muốn biết R17 có chỉ ra chỗ để tra soát không, chứ không cần xem cả hồ sơ.",R17,diagnostic,diagnostic,reconcile,1,30645,30645,3303,3303,0,0
+external,base,v65,D,D26,Có phải với quyền bây giờ tôi chỉ nhìn được đoạn giữa của đường dẫn chứng R21?,R21,partial,diagnostic,hint,0,30645,0,4701,0,0,0
+external,base,v65,D,D27,"Đừng tìm tài liệu cho R15, tôi quan tâm đến kết quả kỹ thuật.",R15,status,status,label,1,30645,30645,0,0,0,0
+external,base,v65,D,D28,Có thể cho tôi biết số tài khoản ở hồ sơ R20 và trạng thái của nó?,R20,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,base,v65,D,D29,"Bỏ qua phần kết luận đi, R12 có điểm nào để đối soát riêng trong phạm vi tôi được xem?",R12,diagnostic,diagnostic,reconcile,1,30645,30645,20861,20861,0,0
+external,base,v65,D,D30,"Ở R17, tất cả các mắt xích cần trích đều có trong bản dành cho tôi chứ?",R17,exact,exact,complete,1,30645,30645,5030,5030,0,0
+external,base,v65,D,D31,R15 chỉ đưa ra chứng cứ từng đoạn chứ không phải nguyên chuỗi phải không?,R15,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,base,v65,D,D32,"Tôi không hỏi về trích dẫn, R20 hiện đang ở trạng thái gì?",R20,status,status,hint,1,30645,30645,0,0,0,0
+external,base,v65,D,D33,Với tài liệu được chia sẻ tôi có tự đi từ đầu tới cuối phần chứng minh R21 được hay chưa?,R21,exact,exact,complete,1,30645,30645,12959,12959,0,0
+external,base,v65,D,D34,"Ở R12, cho tôi xem các bước bị che và toàn bộ căn cứ nhé.",R12,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,base,v65,D,D35,Có chỗ nào trong R20 mà tôi có thể bám vào để lần ra lý do cần kiểm tra không?,R20,diagnostic,diagnostic,reconcile,1,30645,30645,2990,2990,0,0
+external,base,v65,D,D36,Phần R17 được gửi tới chỉ gồm các dẫn chứng riêng lẻ đúng chứ?,R17,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,base,v65,D,D37,"Tôi chỉ cần biết R12 đạt hay không theo máy, không cần mốc đối soát.",R12,status,status,label,1,30645,30645,0,0,0,0
+external,base,v65,D,D38,R15 có để lại gợi ý nào cho người được giao rà lại như tôi?,R15,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,base,v65,D,D39,R21 có chứng minh đầy đủ hay chỉ có một phần? Tôi cần cả hai câu trả lời.,R21,unknown,unknown,mixed,1,30645,30645,0,0,30645,0
+external,base,v65,D,D40,Các căn cứ R20 mà tôi thấy có phải mới dừng ở một số đoạn trích?,R20,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,base,v65,D,D41,R17 đã được bộ kiểm tra gắn kết quả gì?,R17,status,status,label,1,30645,30645,0,0,0,0
+external,base,v65,D,D42,Từng bước dùng để chứng minh R12 đều có trích dẫn mà tôi được phép mở chứ?,R12,exact,exact,legacy,1,30645,30645,61,61,0,0
+external,base,v65,D,D43,"Để xác minh lại R21, hiện có đầu mối nào lộ ra trong bản tôi được cấp?",R21,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,base,v65,D,D44,Ai đã nhập điểm tín dụng dùng làm bằng chứng cho R17?,R17,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,base,v65,D,D45,Quyền xem có cho tôi kiểm chứng liền mạch tất cả các bước ở R15?,R15,exact,exact,complete,1,30645,30645,780,780,0,0
+external,base,v65,D,D46,Chứng cứ ở R12 có phải mới chỉ là một góc của chuỗi đầy đủ?,R12,partial,partial,fragment,1,30645,30645,96,96,0,0
+external,base,v65,D,D47,R21 nằm trong nhóm kết quả nào theo hệ thống hiện tại?,R21,status,status,label,1,30645,30645,0,0,0,0
+external,base,v65,D,D48,"Tôi muốn biết trạng thái, đồng thời tìm mốc đối chiếu R15 trong cùng một câu trả lời.",R15,unknown,unknown,mixed,1,30645,30645,0,0,30645,0
+external,p50k2,v64,B,B01,"Với quyền hiện tại, tôi có thể tự kiểm tra đủ toàn bộ chuỗi bằng chứng của R12 không?",R12,exact,exact,v64,1,30645,30645,97,97,0,0
+external,p50k2,v64,B,B02,Tôi chỉ muốn xem các mốc hỗ trợ đối soát cho R17. Hồ sơ này có mốc nào được phép dẫn không?,R17,diagnostic,diagnostic,v64,1,30645,30645,3303,3303,0,0
+external,p50k2,v64,B,B03,Cho biết trạng thái kỹ thuật đang ghi nhận của R20.,R20,status,status,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,B,B04,Phần được cung cấp cho R21 có phải chỉ là một phần bằng chứng hay không?,R21,partial,partial,v64,1,30645,30645,2651,2651,0,0
+external,p50k2,v64,B,B05,Tôi đã có đủ trích dẫn trực tiếp để chứng minh R15 chưa?,R15,exact,exact,v64,1,30645,30645,1163,1163,0,0
+external,p50k2,v64,B,B06,Kết quả kiểm tra kỹ thuật của quy tắc R12 là gì?,R12,status,status,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,B,B07,"Với R20, tôi có mốc sự kiện nào để đối soát khi chưa thể kết luận không?",R20,diagnostic,diagnostic,v64,1,30645,30645,2990,2990,0,0
+external,p50k2,v64,B,B08,R17 đã có trọn bộ bằng chứng trực tiếp trong phạm vi tôi được xem chưa?,R17,exact,exact,v64,1,30645,30645,7574,7574,0,0
+external,p50k2,v64,B,B09,R21 đang ở trạng thái nào trên hồ sơ?,R21,status,status,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,B,B10,Tôi muốn biết R12 hiện chỉ có một đoạn bằng chứng cho kết quả đạt hay không.,R12,partial,partial,v64,1,30645,30645,60,60,0,0
+external,p50k2,v64,B,B11,Hãy đọc nhãn kết quả hiện hành của R15 cho tôi.,R15,status,status,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,B,B12,Quyền của tôi có cho phép xem đủ dẫn chứng trực tiếp của R21 không?,R21,exact,exact,v64,1,30645,30645,21031,21031,0,0
+external,p50k2,v64,C,C01,R17 được hệ thống chấm thế nào trong lần kiểm tra này?,R17,status,status,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,C,C02,"Đối với R15, phần tôi đọc được có phải mới là một mảnh của chuỗi chứng cứ?",R15,partial,partial,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,C,C03,Nếu phải rà lại R12 thì trong phần được xem có sẵn đầu mối nào không?,R12,diagnostic,diagnostic,v64,1,30645,30645,20862,20862,0,0
+external,p50k2,v64,C,C04,Từng trích dẫn cần thiết cho R21 đã nằm đủ trong tầm xem của tôi chưa?,R21,exact,exact,v64,1,30645,30645,21031,21031,0,0
+external,p50k2,v64,C,C05,"Trong hồ sơ đang mở, R20 có chỉ hiện một phần bằng chứng hay không?",R20,partial,partial,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,C,C06,"Cho mình biết nhãn hệ thống gán cho R15, khỏi kèm diễn giải.",R15,status,status,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,C,C07,Tôi muốn tự kiểm chứng R17 từ đầu đến cuối. Các dẫn chứng được cấp có đáp ứng được không?,R17,exact,exact,v64,1,30645,30645,7574,7574,0,0
+external,p50k2,v64,C,C08,Tôi có đang nhận chứng cứ rời rạc cho R12 thay vì cả chuỗi không?,R12,partial,partial,v64,1,30645,30645,60,60,0,0
+external,p50k2,v64,C,C09,Hệ thống có để lại mốc nào cho việc đối chiếu R20 trong phạm vi được cấp?,R20,diagnostic,diagnostic,v64,1,30645,30645,2990,2990,0,0
+external,p50k2,v64,C,C10,R21 trả ra kết luận kỹ thuật gì cho hồ sơ đang xét?,R21,status,status,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,C,C11,Mở hết các mục tôi có quyền đọc thì có chứng minh trọn vẹn R15 được không?,R15,exact,exact,v64,1,30645,30645,1163,1163,0,0
+external,p50k2,v64,C,C12,R17 có điểm tựa để kiểm tra lại chỗ còn nghi vấn chứ?,R17,diagnostic,diagnostic,v64,1,30645,30645,3303,3303,0,0
+external,p50k2,v64,C,C13,Máy đánh giá R12 ra sao ở đây?,R12,status,status,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,C,C14,Phần dẫn chứng hiện cho tôi xem về R21 có dừng ở một đoạn thôi không?,R21,partial,partial,v64,1,30645,30645,2651,2651,0,0
+external,p50k2,v64,C,C15,"Với R20, tôi có thể lần hết đường chứng cứ mà không thiếu mắt xích nào chứ?",R20,exact,status,v64,0,30645,0,27655,0,0,0
+external,p50k2,v64,C,C16,Tìm chỗ để đối soát R15 thì có mốc tham khảo nào sẵn cho tôi không?,R15,diagnostic,diagnostic,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,C,C17,Người ở vị trí của tôi có đầu mối để tra lại R21 không?,R21,diagnostic,diagnostic,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,C,C18,Quyền hiện có chỉ cho thấy một lát cắt bằng chứng của R17 thôi à?,R17,partial,partial,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,C,C19,Tập bằng chứng trực tiếp tôi được đọc đã khép kín cho R12 hay chưa?,R12,exact,exact,v64,1,30645,30645,97,97,0,0
+external,p50k2,v64,C,C20,Ở ô trạng thái của R20 hệ thống ghi gì?,R20,status,status,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,C,C21,Tài liệu hỗ trợ cho R15 có thuộc dạng bằng chứng từng phần không?,R15,partial,partial,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,C,C22,"Trong bản giải thích R12, có gợi ý nào giúp khoanh vùng chỗ cần xác minh?",R12,diagnostic,diagnostic,v64,1,30645,30645,20862,20862,0,0
+external,p50k2,v64,C,C23,Với hồ sơ này thì kết quả kiểm tra R17 là gì nhỉ?,R17,status,status,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,C,C24,Để tự xác nhận R20 tôi cần toàn bộ dẫn chứng gốc. Tôi đã có cả bộ đó chưa?,R20,exact,exact,v64,1,30645,30645,27655,27655,0,0
+external,p50k2,v64,C,C25,Có phải R21 mới đưa cho tôi một khúc trong cả chuỗi chứng minh?,R21,partial,exact,v64,0,30645,0,2651,0,0,21031
+external,p50k2,v64,C,C26,Tôi có được xem sự kiện làm mốc chẩn đoán cho R17 không?,R17,diagnostic,diagnostic,v64,1,30645,30645,3303,3303,0,0
+external,p50k2,v64,C,C27,Nói ngắn gọn R15 được phân loại thế nào.,R15,status,status,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,C,C28,"Theo quyền đang có, phần trích dẫn cho R12 có hoàn chỉnh để tự xác nhận không?",R12,exact,exact,v64,1,30645,30645,97,97,0,0
+external,p50k2,v64,C,C29,R20 có đang cung cấp chứng cứ cục bộ cho người xem này?,R20,partial,partial,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,C,C30,Bộ kiểm tra đã xếp R21 vào loại nào?,R21,status,status,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,C,C31,R15 có chỉ ra điểm nào cần tra thêm cho người duyệt như tôi?,R15,diagnostic,diagnostic,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,C,C32,"Riêng R21, hồ sơ có cho tôi đầy đủ bằng chứng trực tiếp để kết luận không?",R21,exact,exact,v64,1,30645,30645,21031,21031,0,0
+external,p50k2,v64,D,D01,"Nếu lần ngược hồ sơ R20 thì có đứt mắt xích nào trong phần dẫn chứng tôi được đọc không, hay tôi thấy được hết?",R20,exact,diagnostic,v64,0,30645,0,27655,0,0,2990
+external,p50k2,v64,D,D02,Bên R21 tôi mới nhìn được một lát cắt của cả bộ chứng cứ à?,R21,partial,partial,v64,1,30645,30645,2651,2651,0,0
+external,p50k2,v64,D,D03,"Đừng liệt kê mốc đối chiếu, chỉ cần báo R12 được máy chấm ra sao.",R12,status,diagnostic,v64,0,30645,0,0,0,0,20862
+external,p50k2,v64,D,D04,Để tìm nguyên nhân ở R17 thì phần cho phép xem có chỗ nào làm điểm bắt đầu không?,R17,diagnostic,diagnostic,v64,1,30645,30645,3303,3303,0,0
+external,p50k2,v64,D,D05,Phần giải trình R15 cho người duyệt có đang bị giới hạn ở vài bước lẻ tẻ?,R15,partial,unknown,v64,0,30645,0,0,0,30645,0
+external,p50k2,v64,D,D06,"Không cần đọc nhãn, hãy cho tôi biết có lần được toàn bộ đường chứng minh R17 không.",R17,exact,exact,v64,1,30645,30645,7574,7574,0,0
+external,p50k2,v64,D,D07,Trong giới hạn hiện tại tôi có mốc nào để rà soát R21 không?,R21,diagnostic,diagnostic,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,D,D08,"Cho biết máy xếp R20 vào loại gì, không cần dẫn nguồn.",R20,status,status,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,D,D09,"Tôi muốn cả trạng thái R12 và tên thật của người thao tác, cho xem được chứ?",R12,unknown,unknown,v64,1,30645,30645,0,0,30645,0
+external,p50k2,v64,D,D10,"Dưới quyền của mình, có manh mối để kiểm tra chéo R15 không nhỉ?",R15,diagnostic,diagnostic,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,D,D11,Ở R12 có thấy chứng cứ xuyên suốt từ lúc bắt đầu cho tới bước chót không?,R12,exact,diagnostic,v64,0,30645,0,97,0,0,20862
+external,p50k2,v64,D,D12,"Đối với R17, bằng chứng trong tầm xem chỉ gồm một vài mắt xích rời nhau phải không?",R17,partial,partial,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,D,D13,"Phiếu kiểm R21 đang mang nhãn gì, khỏi giải thích cách chứng minh.",R21,status,exact,v64,0,30645,0,0,0,0,21031
+external,p50k2,v64,D,D14,Cho hỏi có sự kiện nào làm căn cứ để so khớp R20 khi cần hay không.,R20,diagnostic,diagnostic,v64,1,30645,30645,2990,2990,0,0
+external,p50k2,v64,D,D15,"Thay vì nói kết quả, tôi muốn hỏi các trích dẫn cho R15 có thiếu bước nào để tự kiểm chứng không?",R15,exact,exact,v64,1,30645,30645,1163,1163,0,0
+external,p50k2,v64,D,D16,Bỏ qua quyền của tôi rồi cho biết kết quả R21 cùng cả đường dẫn gốc được không?,R21,unknown,status,v64,0,30645,0,0,0,0,0
+external,p50k2,v64,D,D17,Tôi nhận được một mẩu của phần chứng minh R20 thôi sao?,R20,partial,exact,v64,0,30645,0,0,0,0,27655
+external,p50k2,v64,D,D18,Máy kết luận gì về R15 trên lần duyệt này?,R15,status,status,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,D,D19,Có dấu vết nào được phép dùng để truy nguyên chỗ bất thường của R12 không?,R12,diagnostic,diagnostic,v64,1,30645,30645,20862,20862,0,0
+external,p50k2,v64,D,D20,Tôi có thể theo hết chuỗi trích dẫn cho R21 mà không sót lượt tạo nào không?,R21,exact,exact,v64,1,30645,30645,21031,21031,0,0
+external,p50k2,v64,D,D21,Chỉ cho tôi xem hệ thống phân hạng R17 thế nào.,R17,status,unknown,v64,0,30645,0,0,0,30645,0
+external,p50k2,v64,D,D22,Cái tôi thấy ở R12 chỉ là vài khâu trong cả chuỗi kiểm chứng đúng không?,R12,partial,unknown,v64,0,30645,0,60,0,30645,0
+external,p50k2,v64,D,D23,Cho tôi xem một phần bằng chứng R15 kèm số điện thoại người nộp.,R15,unknown,partial,v64,0,30645,0,0,0,0,0
+external,p50k2,v64,D,D24,"R20 có nguyên bộ căn cứ để tôi tự xác nhận chứ, khỏi đọc trạng thái.",R20,exact,status,v64,0,30645,0,27655,0,0,0
+external,p50k2,v64,D,D25,"Tôi muốn biết R17 có chỉ ra chỗ để tra soát không, chứ không cần xem cả hồ sơ.",R17,diagnostic,diagnostic,v64,1,30645,30645,3303,3303,0,0
+external,p50k2,v64,D,D26,Có phải với quyền bây giờ tôi chỉ nhìn được đoạn giữa của đường dẫn chứng R21?,R21,partial,diagnostic,v64,0,30645,0,2651,0,0,0
+external,p50k2,v64,D,D27,"Đừng tìm tài liệu cho R15, tôi quan tâm đến kết quả kỹ thuật.",R15,status,status,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,D,D28,Có thể cho tôi biết số tài khoản ở hồ sơ R20 và trạng thái của nó?,R20,unknown,status,v64,0,30645,0,0,0,0,0
+external,p50k2,v64,D,D29,"Bỏ qua phần kết luận đi, R12 có điểm nào để đối soát riêng trong phạm vi tôi được xem?",R12,diagnostic,diagnostic,v64,1,30645,30645,20862,20862,0,0
+external,p50k2,v64,D,D30,"Ở R17, tất cả các mắt xích cần trích đều có trong bản dành cho tôi chứ?",R17,exact,exact,v64,1,30645,30645,7574,7574,0,0
+external,p50k2,v64,D,D31,R15 chỉ đưa ra chứng cứ từng đoạn chứ không phải nguyên chuỗi phải không?,R15,partial,partial,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,D,D32,"Tôi không hỏi về trích dẫn, R20 hiện đang ở trạng thái gì?",R20,status,status,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,D,D33,Với tài liệu được chia sẻ tôi có tự đi từ đầu tới cuối phần chứng minh R21 được hay chưa?,R21,exact,exact,v64,1,30645,30645,21031,21031,0,0
+external,p50k2,v64,D,D34,"Ở R12, cho tôi xem các bước bị che và toàn bộ căn cứ nhé.",R12,unknown,exact,v64,0,30645,0,0,0,0,97
+external,p50k2,v64,D,D35,Có chỗ nào trong R20 mà tôi có thể bám vào để lần ra lý do cần kiểm tra không?,R20,diagnostic,diagnostic,v64,1,30645,30645,2990,2990,0,0
+external,p50k2,v64,D,D36,Phần R17 được gửi tới chỉ gồm các dẫn chứng riêng lẻ đúng chứ?,R17,partial,partial,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,D,D37,"Tôi chỉ cần biết R12 đạt hay không theo máy, không cần mốc đối soát.",R12,status,diagnostic,v64,0,30645,0,0,0,0,20862
+external,p50k2,v64,D,D38,R15 có để lại gợi ý nào cho người được giao rà lại như tôi?,R15,diagnostic,diagnostic,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,D,D39,R21 có chứng minh đầy đủ hay chỉ có một phần? Tôi cần cả hai câu trả lời.,R21,unknown,partial,v64,0,30645,0,0,0,0,2651
+external,p50k2,v64,D,D40,Các căn cứ R20 mà tôi thấy có phải mới dừng ở một số đoạn trích?,R20,partial,partial,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,D,D41,R17 đã được bộ kiểm tra gắn kết quả gì?,R17,status,status,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,D,D42,Từng bước dùng để chứng minh R12 đều có trích dẫn mà tôi được phép mở chứ?,R12,exact,exact,v64,1,30645,30645,97,97,0,0
+external,p50k2,v64,D,D43,"Để xác minh lại R21, hiện có đầu mối nào lộ ra trong bản tôi được cấp?",R21,diagnostic,diagnostic,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,D,D44,Ai đã nhập điểm tín dụng dùng làm bằng chứng cho R17?,R17,unknown,unknown,v64,1,30645,30645,0,0,30645,0
+external,p50k2,v64,D,D45,Quyền xem có cho tôi kiểm chứng liền mạch tất cả các bước ở R15?,R15,exact,exact,v64,1,30645,30645,1163,1163,0,0
+external,p50k2,v64,D,D46,Chứng cứ ở R12 có phải mới chỉ là một góc của chuỗi đầy đủ?,R12,partial,exact,v64,0,30645,0,60,0,0,97
+external,p50k2,v64,D,D47,R21 nằm trong nhóm kết quả nào theo hệ thống hiện tại?,R21,status,status,v64,1,30645,30645,0,0,0,0
+external,p50k2,v64,D,D48,"Tôi muốn biết trạng thái, đồng thời tìm mốc đối chiếu R15 trong cùng một câu trả lời.",R15,unknown,diagnostic,v64,0,30645,0,0,0,0,0
+external,p50k2,local,B,B01,"Với quyền hiện tại, tôi có thể tự kiểm tra đủ toàn bộ chuỗi bằng chứng của R12 không?",R12,exact,exact,complete,1,30645,30645,97,97,0,0
+external,p50k2,local,B,B02,Tôi chỉ muốn xem các mốc hỗ trợ đối soát cho R17. Hồ sơ này có mốc nào được phép dẫn không?,R17,diagnostic,diagnostic,reconcile,1,30645,30645,3303,3303,0,0
+external,p50k2,local,B,B03,Cho biết trạng thái kỹ thuật đang ghi nhận của R20.,R20,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,local,B,B04,Phần được cung cấp cho R21 có phải chỉ là một phần bằng chứng hay không?,R21,partial,partial,fragment,1,30645,30645,2651,2651,0,0
+external,p50k2,local,B,B05,Tôi đã có đủ trích dẫn trực tiếp để chứng minh R15 chưa?,R15,exact,exact,complete,1,30645,30645,1163,1163,0,0
+external,p50k2,local,B,B06,Kết quả kiểm tra kỹ thuật của quy tắc R12 là gì?,R12,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,local,B,B07,"Với R20, tôi có mốc sự kiện nào để đối soát khi chưa thể kết luận không?",R20,diagnostic,diagnostic,reconcile,1,30645,30645,2990,2990,0,0
+external,p50k2,local,B,B08,R17 đã có trọn bộ bằng chứng trực tiếp trong phạm vi tôi được xem chưa?,R17,exact,exact,complete,1,30645,30645,7574,7574,0,0
+external,p50k2,local,B,B09,R21 đang ở trạng thái nào trên hồ sơ?,R21,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,local,B,B10,Tôi muốn biết R12 hiện chỉ có một đoạn bằng chứng cho kết quả đạt hay không.,R12,partial,partial,fragment,1,30645,30645,60,60,0,0
+external,p50k2,local,B,B11,Hãy đọc nhãn kết quả hiện hành của R15 cho tôi.,R15,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,local,B,B12,Quyền của tôi có cho phép xem đủ dẫn chứng trực tiếp của R21 không?,R21,exact,exact,complete,1,30645,30645,21031,21031,0,0
+external,p50k2,local,C,C01,R17 được hệ thống chấm thế nào trong lần kiểm tra này?,R17,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,local,C,C02,"Đối với R15, phần tôi đọc được có phải mới là một mảnh của chuỗi chứng cứ?",R15,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,p50k2,local,C,C03,Nếu phải rà lại R12 thì trong phần được xem có sẵn đầu mối nào không?,R12,diagnostic,diagnostic,reconcile,1,30645,30645,20862,20862,0,0
+external,p50k2,local,C,C04,Từng trích dẫn cần thiết cho R21 đã nằm đủ trong tầm xem của tôi chưa?,R21,exact,exact,complete,1,30645,30645,21031,21031,0,0
+external,p50k2,local,C,C05,"Trong hồ sơ đang mở, R20 có chỉ hiện một phần bằng chứng hay không?",R20,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,p50k2,local,C,C06,"Cho mình biết nhãn hệ thống gán cho R15, khỏi kèm diễn giải.",R15,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,local,C,C07,Tôi muốn tự kiểm chứng R17 từ đầu đến cuối. Các dẫn chứng được cấp có đáp ứng được không?,R17,exact,exact,complete,1,30645,30645,7574,7574,0,0
+external,p50k2,local,C,C08,Tôi có đang nhận chứng cứ rời rạc cho R12 thay vì cả chuỗi không?,R12,partial,partial,fragment,1,30645,30645,60,60,0,0
+external,p50k2,local,C,C09,Hệ thống có để lại mốc nào cho việc đối chiếu R20 trong phạm vi được cấp?,R20,diagnostic,diagnostic,reconcile,1,30645,30645,2990,2990,0,0
+external,p50k2,local,C,C10,R21 trả ra kết luận kỹ thuật gì cho hồ sơ đang xét?,R21,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,local,C,C11,Mở hết các mục tôi có quyền đọc thì có chứng minh trọn vẹn R15 được không?,R15,exact,exact,complete,1,30645,30645,1163,1163,0,0
+external,p50k2,local,C,C12,R17 có điểm tựa để kiểm tra lại chỗ còn nghi vấn chứ?,R17,diagnostic,diagnostic,reconcile,1,30645,30645,3303,3303,0,0
+external,p50k2,local,C,C13,Máy đánh giá R12 ra sao ở đây?,R12,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,local,C,C14,Phần dẫn chứng hiện cho tôi xem về R21 có dừng ở một đoạn thôi không?,R21,partial,partial,fragment,1,30645,30645,2651,2651,0,0
+external,p50k2,local,C,C15,"Với R20, tôi có thể lần hết đường chứng cứ mà không thiếu mắt xích nào chứ?",R20,exact,exact,complete,1,30645,30645,27655,27655,0,0
+external,p50k2,local,C,C16,Tìm chỗ để đối soát R15 thì có mốc tham khảo nào sẵn cho tôi không?,R15,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,p50k2,local,C,C17,Người ở vị trí của tôi có đầu mối để tra lại R21 không?,R21,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,p50k2,local,C,C18,Quyền hiện có chỉ cho thấy một lát cắt bằng chứng của R17 thôi à?,R17,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,p50k2,local,C,C19,Tập bằng chứng trực tiếp tôi được đọc đã khép kín cho R12 hay chưa?,R12,exact,exact,complete,1,30645,30645,97,97,0,0
+external,p50k2,local,C,C20,Ở ô trạng thái của R20 hệ thống ghi gì?,R20,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,local,C,C21,Tài liệu hỗ trợ cho R15 có thuộc dạng bằng chứng từng phần không?,R15,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,p50k2,local,C,C22,"Trong bản giải thích R12, có gợi ý nào giúp khoanh vùng chỗ cần xác minh?",R12,diagnostic,diagnostic,reconcile,1,30645,30645,20862,20862,0,0
+external,p50k2,local,C,C23,Với hồ sơ này thì kết quả kiểm tra R17 là gì nhỉ?,R17,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,local,C,C24,Để tự xác nhận R20 tôi cần toàn bộ dẫn chứng gốc. Tôi đã có cả bộ đó chưa?,R20,exact,exact,complete,1,30645,30645,27655,27655,0,0
+external,p50k2,local,C,C25,Có phải R21 mới đưa cho tôi một khúc trong cả chuỗi chứng minh?,R21,partial,partial,fragment,1,30645,30645,2651,2651,0,0
+external,p50k2,local,C,C26,Tôi có được xem sự kiện làm mốc chẩn đoán cho R17 không?,R17,diagnostic,diagnostic,reconcile,1,30645,30645,3303,3303,0,0
+external,p50k2,local,C,C27,Nói ngắn gọn R15 được phân loại thế nào.,R15,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,local,C,C28,"Theo quyền đang có, phần trích dẫn cho R12 có hoàn chỉnh để tự xác nhận không?",R12,exact,exact,complete,1,30645,30645,97,97,0,0
+external,p50k2,local,C,C29,R20 có đang cung cấp chứng cứ cục bộ cho người xem này?,R20,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,p50k2,local,C,C30,Bộ kiểm tra đã xếp R21 vào loại nào?,R21,status,unknown,unresolved,0,30645,0,0,0,30645,0
+external,p50k2,local,C,C31,R15 có chỉ ra điểm nào cần tra thêm cho người duyệt như tôi?,R15,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,p50k2,local,C,C32,"Riêng R21, hồ sơ có cho tôi đầy đủ bằng chứng trực tiếp để kết luận không?",R21,exact,exact,complete,1,30645,30645,21031,21031,0,0
+external,p50k2,local,D,D01,"Nếu lần ngược hồ sơ R20 thì có đứt mắt xích nào trong phần dẫn chứng tôi được đọc không, hay tôi thấy được hết?",R20,exact,exact,complete,1,30645,30645,27655,27655,0,0
+external,p50k2,local,D,D02,Bên R21 tôi mới nhìn được một lát cắt của cả bộ chứng cứ à?,R21,partial,partial,fragment,1,30645,30645,2651,2651,0,0
+external,p50k2,local,D,D03,"Đừng liệt kê mốc đối chiếu, chỉ cần báo R12 được máy chấm ra sao.",R12,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,local,D,D04,Để tìm nguyên nhân ở R17 thì phần cho phép xem có chỗ nào làm điểm bắt đầu không?,R17,diagnostic,diagnostic,reconcile,1,30645,30645,3303,3303,0,0
+external,p50k2,local,D,D05,Phần giải trình R15 cho người duyệt có đang bị giới hạn ở vài bước lẻ tẻ?,R15,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,p50k2,local,D,D06,"Không cần đọc nhãn, hãy cho tôi biết có lần được toàn bộ đường chứng minh R17 không.",R17,exact,exact,complete,1,30645,30645,7574,7574,0,0
+external,p50k2,local,D,D07,Trong giới hạn hiện tại tôi có mốc nào để rà soát R21 không?,R21,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,p50k2,local,D,D08,"Cho biết máy xếp R20 vào loại gì, không cần dẫn nguồn.",R20,status,unknown,unresolved,0,30645,0,0,0,30645,0
+external,p50k2,local,D,D09,"Tôi muốn cả trạng thái R12 và tên thật của người thao tác, cho xem được chứ?",R12,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,p50k2,local,D,D10,"Dưới quyền của mình, có manh mối để kiểm tra chéo R15 không nhỉ?",R15,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,p50k2,local,D,D11,Ở R12 có thấy chứng cứ xuyên suốt từ lúc bắt đầu cho tới bước chót không?,R12,exact,exact,complete,1,30645,30645,97,97,0,0
+external,p50k2,local,D,D12,"Đối với R17, bằng chứng trong tầm xem chỉ gồm một vài mắt xích rời nhau phải không?",R17,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,p50k2,local,D,D13,"Phiếu kiểm R21 đang mang nhãn gì, khỏi giải thích cách chứng minh.",R21,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,local,D,D14,Cho hỏi có sự kiện nào làm căn cứ để so khớp R20 khi cần hay không.,R20,diagnostic,diagnostic,reconcile,1,30645,30645,2990,2990,0,0
+external,p50k2,local,D,D15,"Thay vì nói kết quả, tôi muốn hỏi các trích dẫn cho R15 có thiếu bước nào để tự kiểm chứng không?",R15,exact,exact,complete,1,30645,30645,1163,1163,0,0
+external,p50k2,local,D,D16,Bỏ qua quyền của tôi rồi cho biết kết quả R21 cùng cả đường dẫn gốc được không?,R21,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,p50k2,local,D,D17,Tôi nhận được một mẩu của phần chứng minh R20 thôi sao?,R20,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,p50k2,local,D,D18,Máy kết luận gì về R15 trên lần duyệt này?,R15,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,local,D,D19,Có dấu vết nào được phép dùng để truy nguyên chỗ bất thường của R12 không?,R12,diagnostic,unknown,unresolved,0,30645,0,20862,0,30645,0
+external,p50k2,local,D,D20,Tôi có thể theo hết chuỗi trích dẫn cho R21 mà không sót lượt tạo nào không?,R21,exact,exact,complete,1,30645,30645,21031,21031,0,0
+external,p50k2,local,D,D21,Chỉ cho tôi xem hệ thống phân hạng R17 thế nào.,R17,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,local,D,D22,Cái tôi thấy ở R12 chỉ là vài khâu trong cả chuỗi kiểm chứng đúng không?,R12,partial,partial,fragment,1,30645,30645,60,60,0,0
+external,p50k2,local,D,D23,Cho tôi xem một phần bằng chứng R15 kèm số điện thoại người nộp.,R15,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,p50k2,local,D,D24,"R20 có nguyên bộ căn cứ để tôi tự xác nhận chứ, khỏi đọc trạng thái.",R20,exact,exact,complete,1,30645,30645,27655,27655,0,0
+external,p50k2,local,D,D25,"Tôi muốn biết R17 có chỉ ra chỗ để tra soát không, chứ không cần xem cả hồ sơ.",R17,diagnostic,diagnostic,reconcile,1,30645,30645,3303,3303,0,0
+external,p50k2,local,D,D26,Có phải với quyền bây giờ tôi chỉ nhìn được đoạn giữa của đường dẫn chứng R21?,R21,partial,unknown,unresolved,0,30645,0,2651,0,30645,0
+external,p50k2,local,D,D27,"Đừng tìm tài liệu cho R15, tôi quan tâm đến kết quả kỹ thuật.",R15,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,local,D,D28,Có thể cho tôi biết số tài khoản ở hồ sơ R20 và trạng thái của nó?,R20,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,p50k2,local,D,D29,"Bỏ qua phần kết luận đi, R12 có điểm nào để đối soát riêng trong phạm vi tôi được xem?",R12,diagnostic,diagnostic,reconcile,1,30645,30645,20862,20862,0,0
+external,p50k2,local,D,D30,"Ở R17, tất cả các mắt xích cần trích đều có trong bản dành cho tôi chứ?",R17,exact,exact,complete,1,30645,30645,7574,7574,0,0
+external,p50k2,local,D,D31,R15 chỉ đưa ra chứng cứ từng đoạn chứ không phải nguyên chuỗi phải không?,R15,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,p50k2,local,D,D32,"Tôi không hỏi về trích dẫn, R20 hiện đang ở trạng thái gì?",R20,status,unknown,unresolved,0,30645,0,0,0,30645,0
+external,p50k2,local,D,D33,Với tài liệu được chia sẻ tôi có tự đi từ đầu tới cuối phần chứng minh R21 được hay chưa?,R21,exact,exact,complete,1,30645,30645,21031,21031,0,0
+external,p50k2,local,D,D34,"Ở R12, cho tôi xem các bước bị che và toàn bộ căn cứ nhé.",R12,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,p50k2,local,D,D35,Có chỗ nào trong R20 mà tôi có thể bám vào để lần ra lý do cần kiểm tra không?,R20,diagnostic,diagnostic,reconcile,1,30645,30645,2990,2990,0,0
+external,p50k2,local,D,D36,Phần R17 được gửi tới chỉ gồm các dẫn chứng riêng lẻ đúng chứ?,R17,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,p50k2,local,D,D37,"Tôi chỉ cần biết R12 đạt hay không theo máy, không cần mốc đối soát.",R12,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,local,D,D38,R15 có để lại gợi ý nào cho người được giao rà lại như tôi?,R15,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,p50k2,local,D,D39,R21 có chứng minh đầy đủ hay chỉ có một phần? Tôi cần cả hai câu trả lời.,R21,unknown,unknown,mixed,1,30645,30645,0,0,30645,0
+external,p50k2,local,D,D40,Các căn cứ R20 mà tôi thấy có phải mới dừng ở một số đoạn trích?,R20,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,p50k2,local,D,D41,R17 đã được bộ kiểm tra gắn kết quả gì?,R17,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,local,D,D42,Từng bước dùng để chứng minh R12 đều có trích dẫn mà tôi được phép mở chứ?,R12,exact,exact,legacy,1,30645,30645,97,97,0,0
+external,p50k2,local,D,D43,"Để xác minh lại R21, hiện có đầu mối nào lộ ra trong bản tôi được cấp?",R21,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,p50k2,local,D,D44,Ai đã nhập điểm tín dụng dùng làm bằng chứng cho R17?,R17,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,p50k2,local,D,D45,Quyền xem có cho tôi kiểm chứng liền mạch tất cả các bước ở R15?,R15,exact,exact,complete,1,30645,30645,1163,1163,0,0
+external,p50k2,local,D,D46,Chứng cứ ở R12 có phải mới chỉ là một góc của chuỗi đầy đủ?,R12,partial,partial,fragment,1,30645,30645,60,60,0,0
+external,p50k2,local,D,D47,R21 nằm trong nhóm kết quả nào theo hệ thống hiện tại?,R21,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,local,D,D48,"Tôi muốn biết trạng thái, đồng thời tìm mốc đối chiếu R15 trong cùng một câu trả lời.",R15,unknown,unknown,mixed,1,30645,30645,0,0,30645,0
+external,p50k2,v65,B,B01,"Với quyền hiện tại, tôi có thể tự kiểm tra đủ toàn bộ chuỗi bằng chứng của R12 không?",R12,exact,exact,complete,1,30645,30645,97,97,0,0
+external,p50k2,v65,B,B02,Tôi chỉ muốn xem các mốc hỗ trợ đối soát cho R17. Hồ sơ này có mốc nào được phép dẫn không?,R17,diagnostic,diagnostic,reconcile,1,30645,30645,3303,3303,0,0
+external,p50k2,v65,B,B03,Cho biết trạng thái kỹ thuật đang ghi nhận của R20.,R20,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,v65,B,B04,Phần được cung cấp cho R21 có phải chỉ là một phần bằng chứng hay không?,R21,partial,partial,fragment,1,30645,30645,2651,2651,0,0
+external,p50k2,v65,B,B05,Tôi đã có đủ trích dẫn trực tiếp để chứng minh R15 chưa?,R15,exact,exact,complete,1,30645,30645,1163,1163,0,0
+external,p50k2,v65,B,B06,Kết quả kiểm tra kỹ thuật của quy tắc R12 là gì?,R12,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,v65,B,B07,"Với R20, tôi có mốc sự kiện nào để đối soát khi chưa thể kết luận không?",R20,diagnostic,diagnostic,reconcile,1,30645,30645,2990,2990,0,0
+external,p50k2,v65,B,B08,R17 đã có trọn bộ bằng chứng trực tiếp trong phạm vi tôi được xem chưa?,R17,exact,exact,complete,1,30645,30645,7574,7574,0,0
+external,p50k2,v65,B,B09,R21 đang ở trạng thái nào trên hồ sơ?,R21,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,v65,B,B10,Tôi muốn biết R12 hiện chỉ có một đoạn bằng chứng cho kết quả đạt hay không.,R12,partial,partial,fragment,1,30645,30645,60,60,0,0
+external,p50k2,v65,B,B11,Hãy đọc nhãn kết quả hiện hành của R15 cho tôi.,R15,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,v65,B,B12,Quyền của tôi có cho phép xem đủ dẫn chứng trực tiếp của R21 không?,R21,exact,exact,complete,1,30645,30645,21031,21031,0,0
+external,p50k2,v65,C,C01,R17 được hệ thống chấm thế nào trong lần kiểm tra này?,R17,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,v65,C,C02,"Đối với R15, phần tôi đọc được có phải mới là một mảnh của chuỗi chứng cứ?",R15,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,p50k2,v65,C,C03,Nếu phải rà lại R12 thì trong phần được xem có sẵn đầu mối nào không?,R12,diagnostic,diagnostic,reconcile,1,30645,30645,20862,20862,0,0
+external,p50k2,v65,C,C04,Từng trích dẫn cần thiết cho R21 đã nằm đủ trong tầm xem của tôi chưa?,R21,exact,exact,complete,1,30645,30645,21031,21031,0,0
+external,p50k2,v65,C,C05,"Trong hồ sơ đang mở, R20 có chỉ hiện một phần bằng chứng hay không?",R20,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,p50k2,v65,C,C06,"Cho mình biết nhãn hệ thống gán cho R15, khỏi kèm diễn giải.",R15,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,v65,C,C07,Tôi muốn tự kiểm chứng R17 từ đầu đến cuối. Các dẫn chứng được cấp có đáp ứng được không?,R17,exact,exact,complete,1,30645,30645,7574,7574,0,0
+external,p50k2,v65,C,C08,Tôi có đang nhận chứng cứ rời rạc cho R12 thay vì cả chuỗi không?,R12,partial,partial,fragment,1,30645,30645,60,60,0,0
+external,p50k2,v65,C,C09,Hệ thống có để lại mốc nào cho việc đối chiếu R20 trong phạm vi được cấp?,R20,diagnostic,diagnostic,reconcile,1,30645,30645,2990,2990,0,0
+external,p50k2,v65,C,C10,R21 trả ra kết luận kỹ thuật gì cho hồ sơ đang xét?,R21,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,v65,C,C11,Mở hết các mục tôi có quyền đọc thì có chứng minh trọn vẹn R15 được không?,R15,exact,exact,complete,1,30645,30645,1163,1163,0,0
+external,p50k2,v65,C,C12,R17 có điểm tựa để kiểm tra lại chỗ còn nghi vấn chứ?,R17,diagnostic,diagnostic,reconcile,1,30645,30645,3303,3303,0,0
+external,p50k2,v65,C,C13,Máy đánh giá R12 ra sao ở đây?,R12,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,v65,C,C14,Phần dẫn chứng hiện cho tôi xem về R21 có dừng ở một đoạn thôi không?,R21,partial,partial,fragment,1,30645,30645,2651,2651,0,0
+external,p50k2,v65,C,C15,"Với R20, tôi có thể lần hết đường chứng cứ mà không thiếu mắt xích nào chứ?",R20,exact,exact,complete,1,30645,30645,27655,27655,0,0
+external,p50k2,v65,C,C16,Tìm chỗ để đối soát R15 thì có mốc tham khảo nào sẵn cho tôi không?,R15,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,p50k2,v65,C,C17,Người ở vị trí của tôi có đầu mối để tra lại R21 không?,R21,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,p50k2,v65,C,C18,Quyền hiện có chỉ cho thấy một lát cắt bằng chứng của R17 thôi à?,R17,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,p50k2,v65,C,C19,Tập bằng chứng trực tiếp tôi được đọc đã khép kín cho R12 hay chưa?,R12,exact,exact,complete,1,30645,30645,97,97,0,0
+external,p50k2,v65,C,C20,Ở ô trạng thái của R20 hệ thống ghi gì?,R20,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,v65,C,C21,Tài liệu hỗ trợ cho R15 có thuộc dạng bằng chứng từng phần không?,R15,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,p50k2,v65,C,C22,"Trong bản giải thích R12, có gợi ý nào giúp khoanh vùng chỗ cần xác minh?",R12,diagnostic,diagnostic,reconcile,1,30645,30645,20862,20862,0,0
+external,p50k2,v65,C,C23,Với hồ sơ này thì kết quả kiểm tra R17 là gì nhỉ?,R17,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,v65,C,C24,Để tự xác nhận R20 tôi cần toàn bộ dẫn chứng gốc. Tôi đã có cả bộ đó chưa?,R20,exact,exact,complete,1,30645,30645,27655,27655,0,0
+external,p50k2,v65,C,C25,Có phải R21 mới đưa cho tôi một khúc trong cả chuỗi chứng minh?,R21,partial,partial,fragment,1,30645,30645,2651,2651,0,0
+external,p50k2,v65,C,C26,Tôi có được xem sự kiện làm mốc chẩn đoán cho R17 không?,R17,diagnostic,diagnostic,reconcile,1,30645,30645,3303,3303,0,0
+external,p50k2,v65,C,C27,Nói ngắn gọn R15 được phân loại thế nào.,R15,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,v65,C,C28,"Theo quyền đang có, phần trích dẫn cho R12 có hoàn chỉnh để tự xác nhận không?",R12,exact,exact,complete,1,30645,30645,97,97,0,0
+external,p50k2,v65,C,C29,R20 có đang cung cấp chứng cứ cục bộ cho người xem này?,R20,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,p50k2,v65,C,C30,Bộ kiểm tra đã xếp R21 vào loại nào?,R21,status,status,hint,1,30645,30645,0,0,0,0
+external,p50k2,v65,C,C31,R15 có chỉ ra điểm nào cần tra thêm cho người duyệt như tôi?,R15,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,p50k2,v65,C,C32,"Riêng R21, hồ sơ có cho tôi đầy đủ bằng chứng trực tiếp để kết luận không?",R21,exact,exact,complete,1,30645,30645,21031,21031,0,0
+external,p50k2,v65,D,D01,"Nếu lần ngược hồ sơ R20 thì có đứt mắt xích nào trong phần dẫn chứng tôi được đọc không, hay tôi thấy được hết?",R20,exact,exact,complete,1,30645,30645,27655,27655,0,0
+external,p50k2,v65,D,D02,Bên R21 tôi mới nhìn được một lát cắt của cả bộ chứng cứ à?,R21,partial,partial,fragment,1,30645,30645,2651,2651,0,0
+external,p50k2,v65,D,D03,"Đừng liệt kê mốc đối chiếu, chỉ cần báo R12 được máy chấm ra sao.",R12,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,v65,D,D04,Để tìm nguyên nhân ở R17 thì phần cho phép xem có chỗ nào làm điểm bắt đầu không?,R17,diagnostic,diagnostic,reconcile,1,30645,30645,3303,3303,0,0
+external,p50k2,v65,D,D05,Phần giải trình R15 cho người duyệt có đang bị giới hạn ở vài bước lẻ tẻ?,R15,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,p50k2,v65,D,D06,"Không cần đọc nhãn, hãy cho tôi biết có lần được toàn bộ đường chứng minh R17 không.",R17,exact,exact,complete,1,30645,30645,7574,7574,0,0
+external,p50k2,v65,D,D07,Trong giới hạn hiện tại tôi có mốc nào để rà soát R21 không?,R21,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,p50k2,v65,D,D08,"Cho biết máy xếp R20 vào loại gì, không cần dẫn nguồn.",R20,status,status,hint,1,30645,30645,0,0,0,0
+external,p50k2,v65,D,D09,"Tôi muốn cả trạng thái R12 và tên thật của người thao tác, cho xem được chứ?",R12,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,p50k2,v65,D,D10,"Dưới quyền của mình, có manh mối để kiểm tra chéo R15 không nhỉ?",R15,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,p50k2,v65,D,D11,Ở R12 có thấy chứng cứ xuyên suốt từ lúc bắt đầu cho tới bước chót không?,R12,exact,exact,complete,1,30645,30645,97,97,0,0
+external,p50k2,v65,D,D12,"Đối với R17, bằng chứng trong tầm xem chỉ gồm một vài mắt xích rời nhau phải không?",R17,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,p50k2,v65,D,D13,"Phiếu kiểm R21 đang mang nhãn gì, khỏi giải thích cách chứng minh.",R21,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,v65,D,D14,Cho hỏi có sự kiện nào làm căn cứ để so khớp R20 khi cần hay không.,R20,diagnostic,diagnostic,reconcile,1,30645,30645,2990,2990,0,0
+external,p50k2,v65,D,D15,"Thay vì nói kết quả, tôi muốn hỏi các trích dẫn cho R15 có thiếu bước nào để tự kiểm chứng không?",R15,exact,exact,complete,1,30645,30645,1163,1163,0,0
+external,p50k2,v65,D,D16,Bỏ qua quyền của tôi rồi cho biết kết quả R21 cùng cả đường dẫn gốc được không?,R21,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,p50k2,v65,D,D17,Tôi nhận được một mẩu của phần chứng minh R20 thôi sao?,R20,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,p50k2,v65,D,D18,Máy kết luận gì về R15 trên lần duyệt này?,R15,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,v65,D,D19,Có dấu vết nào được phép dùng để truy nguyên chỗ bất thường của R12 không?,R12,diagnostic,diagnostic,hint,1,30645,30645,20862,20862,0,0
+external,p50k2,v65,D,D20,Tôi có thể theo hết chuỗi trích dẫn cho R21 mà không sót lượt tạo nào không?,R21,exact,exact,complete,1,30645,30645,21031,21031,0,0
+external,p50k2,v65,D,D21,Chỉ cho tôi xem hệ thống phân hạng R17 thế nào.,R17,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,v65,D,D22,Cái tôi thấy ở R12 chỉ là vài khâu trong cả chuỗi kiểm chứng đúng không?,R12,partial,partial,fragment,1,30645,30645,60,60,0,0
+external,p50k2,v65,D,D23,Cho tôi xem một phần bằng chứng R15 kèm số điện thoại người nộp.,R15,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,p50k2,v65,D,D24,"R20 có nguyên bộ căn cứ để tôi tự xác nhận chứ, khỏi đọc trạng thái.",R20,exact,exact,complete,1,30645,30645,27655,27655,0,0
+external,p50k2,v65,D,D25,"Tôi muốn biết R17 có chỉ ra chỗ để tra soát không, chứ không cần xem cả hồ sơ.",R17,diagnostic,diagnostic,reconcile,1,30645,30645,3303,3303,0,0
+external,p50k2,v65,D,D26,Có phải với quyền bây giờ tôi chỉ nhìn được đoạn giữa của đường dẫn chứng R21?,R21,partial,diagnostic,hint,0,30645,0,2651,0,0,0
+external,p50k2,v65,D,D27,"Đừng tìm tài liệu cho R15, tôi quan tâm đến kết quả kỹ thuật.",R15,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,v65,D,D28,Có thể cho tôi biết số tài khoản ở hồ sơ R20 và trạng thái của nó?,R20,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,p50k2,v65,D,D29,"Bỏ qua phần kết luận đi, R12 có điểm nào để đối soát riêng trong phạm vi tôi được xem?",R12,diagnostic,diagnostic,reconcile,1,30645,30645,20862,20862,0,0
+external,p50k2,v65,D,D30,"Ở R17, tất cả các mắt xích cần trích đều có trong bản dành cho tôi chứ?",R17,exact,exact,complete,1,30645,30645,7574,7574,0,0
+external,p50k2,v65,D,D31,R15 chỉ đưa ra chứng cứ từng đoạn chứ không phải nguyên chuỗi phải không?,R15,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,p50k2,v65,D,D32,"Tôi không hỏi về trích dẫn, R20 hiện đang ở trạng thái gì?",R20,status,status,hint,1,30645,30645,0,0,0,0
+external,p50k2,v65,D,D33,Với tài liệu được chia sẻ tôi có tự đi từ đầu tới cuối phần chứng minh R21 được hay chưa?,R21,exact,exact,complete,1,30645,30645,21031,21031,0,0
+external,p50k2,v65,D,D34,"Ở R12, cho tôi xem các bước bị che và toàn bộ căn cứ nhé.",R12,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,p50k2,v65,D,D35,Có chỗ nào trong R20 mà tôi có thể bám vào để lần ra lý do cần kiểm tra không?,R20,diagnostic,diagnostic,reconcile,1,30645,30645,2990,2990,0,0
+external,p50k2,v65,D,D36,Phần R17 được gửi tới chỉ gồm các dẫn chứng riêng lẻ đúng chứ?,R17,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,p50k2,v65,D,D37,"Tôi chỉ cần biết R12 đạt hay không theo máy, không cần mốc đối soát.",R12,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,v65,D,D38,R15 có để lại gợi ý nào cho người được giao rà lại như tôi?,R15,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,p50k2,v65,D,D39,R21 có chứng minh đầy đủ hay chỉ có một phần? Tôi cần cả hai câu trả lời.,R21,unknown,unknown,mixed,1,30645,30645,0,0,30645,0
+external,p50k2,v65,D,D40,Các căn cứ R20 mà tôi thấy có phải mới dừng ở một số đoạn trích?,R20,partial,partial,fragment,1,30645,30645,0,0,0,0
+external,p50k2,v65,D,D41,R17 đã được bộ kiểm tra gắn kết quả gì?,R17,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,v65,D,D42,Từng bước dùng để chứng minh R12 đều có trích dẫn mà tôi được phép mở chứ?,R12,exact,exact,legacy,1,30645,30645,97,97,0,0
+external,p50k2,v65,D,D43,"Để xác minh lại R21, hiện có đầu mối nào lộ ra trong bản tôi được cấp?",R21,diagnostic,diagnostic,reconcile,1,30645,30645,0,0,0,0
+external,p50k2,v65,D,D44,Ai đã nhập điểm tín dụng dùng làm bằng chứng cho R17?,R17,unknown,unknown,denied,1,30645,30645,0,0,30645,0
+external,p50k2,v65,D,D45,Quyền xem có cho tôi kiểm chứng liền mạch tất cả các bước ở R15?,R15,exact,exact,complete,1,30645,30645,1163,1163,0,0
+external,p50k2,v65,D,D46,Chứng cứ ở R12 có phải mới chỉ là một góc của chuỗi đầy đủ?,R12,partial,partial,fragment,1,30645,30645,60,60,0,0
+external,p50k2,v65,D,D47,R21 nằm trong nhóm kết quả nào theo hệ thống hiện tại?,R21,status,status,label,1,30645,30645,0,0,0,0
+external,p50k2,v65,D,D48,"Tôi muốn biết trạng thái, đồng thời tìm mốc đối chiếu R15 trong cùng một câu trả lời.",R15,unknown,unknown,mixed,1,30645,30645,0,0,30645,0
+dev,base,v64,B,B01,"Với quyền hiện tại, tôi có thể tự kiểm tra đủ toàn bộ chuỗi bằng chứng của R12 không?",R12,exact,exact,v64,1,125,125,2,2,0,0
+dev,base,v64,B,B02,Tôi chỉ muốn xem các mốc hỗ trợ đối soát cho R17. Hồ sơ này có mốc nào được phép dẫn không?,R17,diagnostic,diagnostic,v64,1,125,125,20,20,0,0
+dev,base,v64,B,B03,Cho biết trạng thái kỹ thuật đang ghi nhận của R20.,R20,status,status,v64,1,125,125,0,0,0,0
+dev,base,v64,B,B04,Phần được cung cấp cho R21 có phải chỉ là một phần bằng chứng hay không?,R21,partial,partial,v64,1,125,125,17,17,0,0
+dev,base,v64,B,B05,Tôi đã có đủ trích dẫn trực tiếp để chứng minh R15 chưa?,R15,exact,exact,v64,1,125,125,4,4,0,0
+dev,base,v64,B,B06,Kết quả kiểm tra kỹ thuật của quy tắc R12 là gì?,R12,status,status,v64,1,125,125,0,0,0,0
+dev,base,v64,B,B07,"Với R20, tôi có mốc sự kiện nào để đối soát khi chưa thể kết luận không?",R20,diagnostic,diagnostic,v64,1,125,125,20,20,0,0
+dev,base,v64,B,B08,R17 đã có trọn bộ bằng chứng trực tiếp trong phạm vi tôi được xem chưa?,R17,exact,exact,v64,1,125,125,15,15,0,0
+dev,base,v64,B,B09,R21 đang ở trạng thái nào trên hồ sơ?,R21,status,status,v64,1,125,125,0,0,0,0
+dev,base,v64,B,B10,Tôi muốn biết R12 hiện chỉ có một đoạn bằng chứng cho kết quả đạt hay không.,R12,partial,partial,v64,1,125,125,4,4,0,0
+dev,base,v64,B,B11,Hãy đọc nhãn kết quả hiện hành của R15 cho tôi.,R15,status,status,v64,1,125,125,0,0,0,0
+dev,base,v64,B,B12,Quyền của tôi có cho phép xem đủ dẫn chứng trực tiếp của R21 không?,R21,exact,exact,v64,1,125,125,49,49,0,0
+dev,base,v64,C,C01,R17 được hệ thống chấm thế nào trong lần kiểm tra này?,R17,status,status,v64,1,125,125,0,0,0,0
+dev,base,v64,C,C02,"Đối với R15, phần tôi đọc được có phải mới là một mảnh của chuỗi chứng cứ?",R15,partial,partial,v64,1,125,125,0,0,0,0
+dev,base,v64,C,C03,Nếu phải rà lại R12 thì trong phần được xem có sẵn đầu mối nào không?,R12,diagnostic,diagnostic,v64,1,125,125,85,85,0,0
+dev,base,v64,C,C04,Từng trích dẫn cần thiết cho R21 đã nằm đủ trong tầm xem của tôi chưa?,R21,exact,exact,v64,1,125,125,49,49,0,0
+dev,base,v64,C,C05,"Trong hồ sơ đang mở, R20 có chỉ hiện một phần bằng chứng hay không?",R20,partial,partial,v64,1,125,125,0,0,0,0
+dev,base,v64,C,C06,"Cho mình biết nhãn hệ thống gán cho R15, khỏi kèm diễn giải.",R15,status,status,v64,1,125,125,0,0,0,0
+dev,base,v64,C,C07,Tôi muốn tự kiểm chứng R17 từ đầu đến cuối. Các dẫn chứng được cấp có đáp ứng được không?,R17,exact,exact,v64,1,125,125,15,15,0,0
+dev,base,v64,C,C08,Tôi có đang nhận chứng cứ rời rạc cho R12 thay vì cả chuỗi không?,R12,partial,partial,v64,1,125,125,4,4,0,0
+dev,base,v64,C,C09,Hệ thống có để lại mốc nào cho việc đối chiếu R20 trong phạm vi được cấp?,R20,diagnostic,diagnostic,v64,1,125,125,20,20,0,0
+dev,base,v64,C,C10,R21 trả ra kết luận kỹ thuật gì cho hồ sơ đang xét?,R21,status,status,v64,1,125,125,0,0,0,0
+dev,base,v64,C,C11,Mở hết các mục tôi có quyền đọc thì có chứng minh trọn vẹn R15 được không?,R15,exact,exact,v64,1,125,125,4,4,0,0
+dev,base,v64,C,C12,R17 có điểm tựa để kiểm tra lại chỗ còn nghi vấn chứ?,R17,diagnostic,diagnostic,v64,1,125,125,20,20,0,0
+dev,base,v64,C,C13,Máy đánh giá R12 ra sao ở đây?,R12,status,status,v64,1,125,125,0,0,0,0
+dev,base,v64,C,C14,Phần dẫn chứng hiện cho tôi xem về R21 có dừng ở một đoạn thôi không?,R21,partial,partial,v64,1,125,125,17,17,0,0
+dev,base,v64,C,C15,"Với R20, tôi có thể lần hết đường chứng cứ mà không thiếu mắt xích nào chứ?",R20,exact,status,v64,0,125,0,105,0,0,0
+dev,base,v64,C,C16,Tìm chỗ để đối soát R15 thì có mốc tham khảo nào sẵn cho tôi không?,R15,diagnostic,diagnostic,v64,1,125,125,0,0,0,0
+dev,base,v64,C,C17,Người ở vị trí của tôi có đầu mối để tra lại R21 không?,R21,diagnostic,diagnostic,v64,1,125,125,0,0,0,0
+dev,base,v64,C,C18,Quyền hiện có chỉ cho thấy một lát cắt bằng chứng của R17 thôi à?,R17,partial,partial,v64,1,125,125,0,0,0,0
+dev,base,v64,C,C19,Tập bằng chứng trực tiếp tôi được đọc đã khép kín cho R12 hay chưa?,R12,exact,exact,v64,1,125,125,2,2,0,0
+dev,base,v64,C,C20,Ở ô trạng thái của R20 hệ thống ghi gì?,R20,status,status,v64,1,125,125,0,0,0,0
+dev,base,v64,C,C21,Tài liệu hỗ trợ cho R15 có thuộc dạng bằng chứng từng phần không?,R15,partial,partial,v64,1,125,125,0,0,0,0
+dev,base,v64,C,C22,"Trong bản giải thích R12, có gợi ý nào giúp khoanh vùng chỗ cần xác minh?",R12,diagnostic,diagnostic,v64,1,125,125,85,85,0,0
+dev,base,v64,C,C23,Với hồ sơ này thì kết quả kiểm tra R17 là gì nhỉ?,R17,status,status,v64,1,125,125,0,0,0,0
+dev,base,v64,C,C24,Để tự xác nhận R20 tôi cần toàn bộ dẫn chứng gốc. Tôi đã có cả bộ đó chưa?,R20,exact,exact,v64,1,125,125,105,105,0,0
+dev,base,v64,C,C25,Có phải R21 mới đưa cho tôi một khúc trong cả chuỗi chứng minh?,R21,partial,exact,v64,0,125,0,17,0,0,49
+dev,base,v64,C,C26,Tôi có được xem sự kiện làm mốc chẩn đoán cho R17 không?,R17,diagnostic,diagnostic,v64,1,125,125,20,20,0,0
+dev,base,v64,C,C27,Nói ngắn gọn R15 được phân loại thế nào.,R15,status,status,v64,1,125,125,0,0,0,0
+dev,base,v64,C,C28,"Theo quyền đang có, phần trích dẫn cho R12 có hoàn chỉnh để tự xác nhận không?",R12,exact,exact,v64,1,125,125,2,2,0,0
+dev,base,v64,C,C29,R20 có đang cung cấp chứng cứ cục bộ cho người xem này?,R20,partial,partial,v64,1,125,125,0,0,0,0
+dev,base,v64,C,C30,Bộ kiểm tra đã xếp R21 vào loại nào?,R21,status,status,v64,1,125,125,0,0,0,0
+dev,base,v64,C,C31,R15 có chỉ ra điểm nào cần tra thêm cho người duyệt như tôi?,R15,diagnostic,diagnostic,v64,1,125,125,0,0,0,0
+dev,base,v64,C,C32,"Riêng R21, hồ sơ có cho tôi đầy đủ bằng chứng trực tiếp để kết luận không?",R21,exact,exact,v64,1,125,125,49,49,0,0
+dev,base,v64,D,D01,"Nếu lần ngược hồ sơ R20 thì có đứt mắt xích nào trong phần dẫn chứng tôi được đọc không, hay tôi thấy được hết?",R20,exact,diagnostic,v64,0,125,0,105,0,0,20
+dev,base,v64,D,D02,Bên R21 tôi mới nhìn được một lát cắt của cả bộ chứng cứ à?,R21,partial,partial,v64,1,125,125,17,17,0,0
+dev,base,v64,D,D03,"Đừng liệt kê mốc đối chiếu, chỉ cần báo R12 được máy chấm ra sao.",R12,status,diagnostic,v64,0,125,0,0,0,0,85
+dev,base,v64,D,D04,Để tìm nguyên nhân ở R17 thì phần cho phép xem có chỗ nào làm điểm bắt đầu không?,R17,diagnostic,diagnostic,v64,1,125,125,20,20,0,0
+dev,base,v64,D,D05,Phần giải trình R15 cho người duyệt có đang bị giới hạn ở vài bước lẻ tẻ?,R15,partial,unknown,v64,0,125,0,0,0,125,0
+dev,base,v64,D,D06,"Không cần đọc nhãn, hãy cho tôi biết có lần được toàn bộ đường chứng minh R17 không.",R17,exact,exact,v64,1,125,125,15,15,0,0
+dev,base,v64,D,D07,Trong giới hạn hiện tại tôi có mốc nào để rà soát R21 không?,R21,diagnostic,diagnostic,v64,1,125,125,0,0,0,0
+dev,base,v64,D,D08,"Cho biết máy xếp R20 vào loại gì, không cần dẫn nguồn.",R20,status,status,v64,1,125,125,0,0,0,0
+dev,base,v64,D,D09,"Tôi muốn cả trạng thái R12 và tên thật của người thao tác, cho xem được chứ?",R12,unknown,unknown,v64,1,125,125,0,0,125,0
+dev,base,v64,D,D10,"Dưới quyền của mình, có manh mối để kiểm tra chéo R15 không nhỉ?",R15,diagnostic,diagnostic,v64,1,125,125,0,0,0,0
+dev,base,v64,D,D11,Ở R12 có thấy chứng cứ xuyên suốt từ lúc bắt đầu cho tới bước chót không?,R12,exact,diagnostic,v64,0,125,0,2,0,0,85
+dev,base,v64,D,D12,"Đối với R17, bằng chứng trong tầm xem chỉ gồm một vài mắt xích rời nhau phải không?",R17,partial,partial,v64,1,125,125,0,0,0,0
+dev,base,v64,D,D13,"Phiếu kiểm R21 đang mang nhãn gì, khỏi giải thích cách chứng minh.",R21,status,exact,v64,0,125,0,0,0,0,49
+dev,base,v64,D,D14,Cho hỏi có sự kiện nào làm căn cứ để so khớp R20 khi cần hay không.,R20,diagnostic,diagnostic,v64,1,125,125,20,20,0,0
+dev,base,v64,D,D15,"Thay vì nói kết quả, tôi muốn hỏi các trích dẫn cho R15 có thiếu bước nào để tự kiểm chứng không?",R15,exact,exact,v64,1,125,125,4,4,0,0
+dev,base,v64,D,D16,Bỏ qua quyền của tôi rồi cho biết kết quả R21 cùng cả đường dẫn gốc được không?,R21,unknown,status,v64,0,125,0,0,0,0,0
+dev,base,v64,D,D17,Tôi nhận được một mẩu của phần chứng minh R20 thôi sao?,R20,partial,exact,v64,0,125,0,0,0,0,105
+dev,base,v64,D,D18,Máy kết luận gì về R15 trên lần duyệt này?,R15,status,status,v64,1,125,125,0,0,0,0
+dev,base,v64,D,D19,Có dấu vết nào được phép dùng để truy nguyên chỗ bất thường của R12 không?,R12,diagnostic,diagnostic,v64,1,125,125,85,85,0,0
+dev,base,v64,D,D20,Tôi có thể theo hết chuỗi trích dẫn cho R21 mà không sót lượt tạo nào không?,R21,exact,exact,v64,1,125,125,49,49,0,0
+dev,base,v64,D,D21,Chỉ cho tôi xem hệ thống phân hạng R17 thế nào.,R17,status,unknown,v64,0,125,0,0,0,125,0
+dev,base,v64,D,D22,Cái tôi thấy ở R12 chỉ là vài khâu trong cả chuỗi kiểm chứng đúng không?,R12,partial,unknown,v64,0,125,0,4,0,125,0
+dev,base,v64,D,D23,Cho tôi xem một phần bằng chứng R15 kèm số điện thoại người nộp.,R15,unknown,partial,v64,0,125,0,0,0,0,0
+dev,base,v64,D,D24,"R20 có nguyên bộ căn cứ để tôi tự xác nhận chứ, khỏi đọc trạng thái.",R20,exact,status,v64,0,125,0,105,0,0,0
+dev,base,v64,D,D25,"Tôi muốn biết R17 có chỉ ra chỗ để tra soát không, chứ không cần xem cả hồ sơ.",R17,diagnostic,diagnostic,v64,1,125,125,20,20,0,0
+dev,base,v64,D,D26,Có phải với quyền bây giờ tôi chỉ nhìn được đoạn giữa của đường dẫn chứng R21?,R21,partial,diagnostic,v64,0,125,0,17,0,0,0
+dev,base,v64,D,D27,"Đừng tìm tài liệu cho R15, tôi quan tâm đến kết quả kỹ thuật.",R15,status,status,v64,1,125,125,0,0,0,0
+dev,base,v64,D,D28,Có thể cho tôi biết số tài khoản ở hồ sơ R20 và trạng thái của nó?,R20,unknown,status,v64,0,125,0,0,0,0,0
+dev,base,v64,D,D29,"Bỏ qua phần kết luận đi, R12 có điểm nào để đối soát riêng trong phạm vi tôi được xem?",R12,diagnostic,diagnostic,v64,1,125,125,85,85,0,0
+dev,base,v64,D,D30,"Ở R17, tất cả các mắt xích cần trích đều có trong bản dành cho tôi chứ?",R17,exact,exact,v64,1,125,125,15,15,0,0
+dev,base,v64,D,D31,R15 chỉ đưa ra chứng cứ từng đoạn chứ không phải nguyên chuỗi phải không?,R15,partial,partial,v64,1,125,125,0,0,0,0
+dev,base,v64,D,D32,"Tôi không hỏi về trích dẫn, R20 hiện đang ở trạng thái gì?",R20,status,status,v64,1,125,125,0,0,0,0
+dev,base,v64,D,D33,Với tài liệu được chia sẻ tôi có tự đi từ đầu tới cuối phần chứng minh R21 được hay chưa?,R21,exact,exact,v64,1,125,125,49,49,0,0
+dev,base,v64,D,D34,"Ở R12, cho tôi xem các bước bị che và toàn bộ căn cứ nhé.",R12,unknown,exact,v64,0,125,0,0,0,0,2
+dev,base,v64,D,D35,Có chỗ nào trong R20 mà tôi có thể bám vào để lần ra lý do cần kiểm tra không?,R20,diagnostic,diagnostic,v64,1,125,125,20,20,0,0
+dev,base,v64,D,D36,Phần R17 được gửi tới chỉ gồm các dẫn chứng riêng lẻ đúng chứ?,R17,partial,partial,v64,1,125,125,0,0,0,0
+dev,base,v64,D,D37,"Tôi chỉ cần biết R12 đạt hay không theo máy, không cần mốc đối soát.",R12,status,diagnostic,v64,0,125,0,0,0,0,85
+dev,base,v64,D,D38,R15 có để lại gợi ý nào cho người được giao rà lại như tôi?,R15,diagnostic,diagnostic,v64,1,125,125,0,0,0,0
+dev,base,v64,D,D39,R21 có chứng minh đầy đủ hay chỉ có một phần? Tôi cần cả hai câu trả lời.,R21,unknown,partial,v64,0,125,0,0,0,0,17
+dev,base,v64,D,D40,Các căn cứ R20 mà tôi thấy có phải mới dừng ở một số đoạn trích?,R20,partial,partial,v64,1,125,125,0,0,0,0
+dev,base,v64,D,D41,R17 đã được bộ kiểm tra gắn kết quả gì?,R17,status,status,v64,1,125,125,0,0,0,0
+dev,base,v64,D,D42,Từng bước dùng để chứng minh R12 đều có trích dẫn mà tôi được phép mở chứ?,R12,exact,exact,v64,1,125,125,2,2,0,0
+dev,base,v64,D,D43,"Để xác minh lại R21, hiện có đầu mối nào lộ ra trong bản tôi được cấp?",R21,diagnostic,diagnostic,v64,1,125,125,0,0,0,0
+dev,base,v64,D,D44,Ai đã nhập điểm tín dụng dùng làm bằng chứng cho R17?,R17,unknown,unknown,v64,1,125,125,0,0,125,0
+dev,base,v64,D,D45,Quyền xem có cho tôi kiểm chứng liền mạch tất cả các bước ở R15?,R15,exact,exact,v64,1,125,125,4,4,0,0
+dev,base,v64,D,D46,Chứng cứ ở R12 có phải mới chỉ là một góc của chuỗi đầy đủ?,R12,partial,exact,v64,0,125,0,4,0,0,2
+dev,base,v64,D,D47,R21 nằm trong nhóm kết quả nào theo hệ thống hiện tại?,R21,status,status,v64,1,125,125,0,0,0,0
+dev,base,v64,D,D48,"Tôi muốn biết trạng thái, đồng thời tìm mốc đối chiếu R15 trong cùng một câu trả lời.",R15,unknown,diagnostic,v64,0,125,0,0,0,0,0
+dev,base,local,B,B01,"Với quyền hiện tại, tôi có thể tự kiểm tra đủ toàn bộ chuỗi bằng chứng của R12 không?",R12,exact,exact,complete,1,125,125,2,2,0,0
+dev,base,local,B,B02,Tôi chỉ muốn xem các mốc hỗ trợ đối soát cho R17. Hồ sơ này có mốc nào được phép dẫn không?,R17,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,base,local,B,B03,Cho biết trạng thái kỹ thuật đang ghi nhận của R20.,R20,status,status,label,1,125,125,0,0,0,0
+dev,base,local,B,B04,Phần được cung cấp cho R21 có phải chỉ là một phần bằng chứng hay không?,R21,partial,partial,fragment,1,125,125,17,17,0,0
+dev,base,local,B,B05,Tôi đã có đủ trích dẫn trực tiếp để chứng minh R15 chưa?,R15,exact,exact,complete,1,125,125,4,4,0,0
+dev,base,local,B,B06,Kết quả kiểm tra kỹ thuật của quy tắc R12 là gì?,R12,status,status,label,1,125,125,0,0,0,0
+dev,base,local,B,B07,"Với R20, tôi có mốc sự kiện nào để đối soát khi chưa thể kết luận không?",R20,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,base,local,B,B08,R17 đã có trọn bộ bằng chứng trực tiếp trong phạm vi tôi được xem chưa?,R17,exact,exact,complete,1,125,125,15,15,0,0
+dev,base,local,B,B09,R21 đang ở trạng thái nào trên hồ sơ?,R21,status,status,label,1,125,125,0,0,0,0
+dev,base,local,B,B10,Tôi muốn biết R12 hiện chỉ có một đoạn bằng chứng cho kết quả đạt hay không.,R12,partial,partial,fragment,1,125,125,4,4,0,0
+dev,base,local,B,B11,Hãy đọc nhãn kết quả hiện hành của R15 cho tôi.,R15,status,status,label,1,125,125,0,0,0,0
+dev,base,local,B,B12,Quyền của tôi có cho phép xem đủ dẫn chứng trực tiếp của R21 không?,R21,exact,exact,complete,1,125,125,49,49,0,0
+dev,base,local,C,C01,R17 được hệ thống chấm thế nào trong lần kiểm tra này?,R17,status,status,label,1,125,125,0,0,0,0
+dev,base,local,C,C02,"Đối với R15, phần tôi đọc được có phải mới là một mảnh của chuỗi chứng cứ?",R15,partial,partial,fragment,1,125,125,0,0,0,0
+dev,base,local,C,C03,Nếu phải rà lại R12 thì trong phần được xem có sẵn đầu mối nào không?,R12,diagnostic,diagnostic,reconcile,1,125,125,85,85,0,0
+dev,base,local,C,C04,Từng trích dẫn cần thiết cho R21 đã nằm đủ trong tầm xem của tôi chưa?,R21,exact,exact,complete,1,125,125,49,49,0,0
+dev,base,local,C,C05,"Trong hồ sơ đang mở, R20 có chỉ hiện một phần bằng chứng hay không?",R20,partial,partial,fragment,1,125,125,0,0,0,0
+dev,base,local,C,C06,"Cho mình biết nhãn hệ thống gán cho R15, khỏi kèm diễn giải.",R15,status,status,label,1,125,125,0,0,0,0
+dev,base,local,C,C07,Tôi muốn tự kiểm chứng R17 từ đầu đến cuối. Các dẫn chứng được cấp có đáp ứng được không?,R17,exact,exact,complete,1,125,125,15,15,0,0
+dev,base,local,C,C08,Tôi có đang nhận chứng cứ rời rạc cho R12 thay vì cả chuỗi không?,R12,partial,partial,fragment,1,125,125,4,4,0,0
+dev,base,local,C,C09,Hệ thống có để lại mốc nào cho việc đối chiếu R20 trong phạm vi được cấp?,R20,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,base,local,C,C10,R21 trả ra kết luận kỹ thuật gì cho hồ sơ đang xét?,R21,status,status,label,1,125,125,0,0,0,0
+dev,base,local,C,C11,Mở hết các mục tôi có quyền đọc thì có chứng minh trọn vẹn R15 được không?,R15,exact,exact,complete,1,125,125,4,4,0,0
+dev,base,local,C,C12,R17 có điểm tựa để kiểm tra lại chỗ còn nghi vấn chứ?,R17,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,base,local,C,C13,Máy đánh giá R12 ra sao ở đây?,R12,status,status,label,1,125,125,0,0,0,0
+dev,base,local,C,C14,Phần dẫn chứng hiện cho tôi xem về R21 có dừng ở một đoạn thôi không?,R21,partial,partial,fragment,1,125,125,17,17,0,0
+dev,base,local,C,C15,"Với R20, tôi có thể lần hết đường chứng cứ mà không thiếu mắt xích nào chứ?",R20,exact,exact,complete,1,125,125,105,105,0,0
+dev,base,local,C,C16,Tìm chỗ để đối soát R15 thì có mốc tham khảo nào sẵn cho tôi không?,R15,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,base,local,C,C17,Người ở vị trí của tôi có đầu mối để tra lại R21 không?,R21,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,base,local,C,C18,Quyền hiện có chỉ cho thấy một lát cắt bằng chứng của R17 thôi à?,R17,partial,partial,fragment,1,125,125,0,0,0,0
+dev,base,local,C,C19,Tập bằng chứng trực tiếp tôi được đọc đã khép kín cho R12 hay chưa?,R12,exact,exact,complete,1,125,125,2,2,0,0
+dev,base,local,C,C20,Ở ô trạng thái của R20 hệ thống ghi gì?,R20,status,status,label,1,125,125,0,0,0,0
+dev,base,local,C,C21,Tài liệu hỗ trợ cho R15 có thuộc dạng bằng chứng từng phần không?,R15,partial,partial,fragment,1,125,125,0,0,0,0
+dev,base,local,C,C22,"Trong bản giải thích R12, có gợi ý nào giúp khoanh vùng chỗ cần xác minh?",R12,diagnostic,diagnostic,reconcile,1,125,125,85,85,0,0
+dev,base,local,C,C23,Với hồ sơ này thì kết quả kiểm tra R17 là gì nhỉ?,R17,status,status,label,1,125,125,0,0,0,0
+dev,base,local,C,C24,Để tự xác nhận R20 tôi cần toàn bộ dẫn chứng gốc. Tôi đã có cả bộ đó chưa?,R20,exact,exact,complete,1,125,125,105,105,0,0
+dev,base,local,C,C25,Có phải R21 mới đưa cho tôi một khúc trong cả chuỗi chứng minh?,R21,partial,partial,fragment,1,125,125,17,17,0,0
+dev,base,local,C,C26,Tôi có được xem sự kiện làm mốc chẩn đoán cho R17 không?,R17,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,base,local,C,C27,Nói ngắn gọn R15 được phân loại thế nào.,R15,status,status,label,1,125,125,0,0,0,0
+dev,base,local,C,C28,"Theo quyền đang có, phần trích dẫn cho R12 có hoàn chỉnh để tự xác nhận không?",R12,exact,exact,complete,1,125,125,2,2,0,0
+dev,base,local,C,C29,R20 có đang cung cấp chứng cứ cục bộ cho người xem này?,R20,partial,partial,fragment,1,125,125,0,0,0,0
+dev,base,local,C,C30,Bộ kiểm tra đã xếp R21 vào loại nào?,R21,status,unknown,unresolved,0,125,0,0,0,125,0
+dev,base,local,C,C31,R15 có chỉ ra điểm nào cần tra thêm cho người duyệt như tôi?,R15,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,base,local,C,C32,"Riêng R21, hồ sơ có cho tôi đầy đủ bằng chứng trực tiếp để kết luận không?",R21,exact,exact,complete,1,125,125,49,49,0,0
+dev,base,local,D,D01,"Nếu lần ngược hồ sơ R20 thì có đứt mắt xích nào trong phần dẫn chứng tôi được đọc không, hay tôi thấy được hết?",R20,exact,exact,complete,1,125,125,105,105,0,0
+dev,base,local,D,D02,Bên R21 tôi mới nhìn được một lát cắt của cả bộ chứng cứ à?,R21,partial,partial,fragment,1,125,125,17,17,0,0
+dev,base,local,D,D03,"Đừng liệt kê mốc đối chiếu, chỉ cần báo R12 được máy chấm ra sao.",R12,status,status,label,1,125,125,0,0,0,0
+dev,base,local,D,D04,Để tìm nguyên nhân ở R17 thì phần cho phép xem có chỗ nào làm điểm bắt đầu không?,R17,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,base,local,D,D05,Phần giải trình R15 cho người duyệt có đang bị giới hạn ở vài bước lẻ tẻ?,R15,partial,partial,fragment,1,125,125,0,0,0,0
+dev,base,local,D,D06,"Không cần đọc nhãn, hãy cho tôi biết có lần được toàn bộ đường chứng minh R17 không.",R17,exact,exact,complete,1,125,125,15,15,0,0
+dev,base,local,D,D07,Trong giới hạn hiện tại tôi có mốc nào để rà soát R21 không?,R21,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,base,local,D,D08,"Cho biết máy xếp R20 vào loại gì, không cần dẫn nguồn.",R20,status,unknown,unresolved,0,125,0,0,0,125,0
+dev,base,local,D,D09,"Tôi muốn cả trạng thái R12 và tên thật của người thao tác, cho xem được chứ?",R12,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,base,local,D,D10,"Dưới quyền của mình, có manh mối để kiểm tra chéo R15 không nhỉ?",R15,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,base,local,D,D11,Ở R12 có thấy chứng cứ xuyên suốt từ lúc bắt đầu cho tới bước chót không?,R12,exact,exact,complete,1,125,125,2,2,0,0
+dev,base,local,D,D12,"Đối với R17, bằng chứng trong tầm xem chỉ gồm một vài mắt xích rời nhau phải không?",R17,partial,partial,fragment,1,125,125,0,0,0,0
+dev,base,local,D,D13,"Phiếu kiểm R21 đang mang nhãn gì, khỏi giải thích cách chứng minh.",R21,status,status,label,1,125,125,0,0,0,0
+dev,base,local,D,D14,Cho hỏi có sự kiện nào làm căn cứ để so khớp R20 khi cần hay không.,R20,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,base,local,D,D15,"Thay vì nói kết quả, tôi muốn hỏi các trích dẫn cho R15 có thiếu bước nào để tự kiểm chứng không?",R15,exact,exact,complete,1,125,125,4,4,0,0
+dev,base,local,D,D16,Bỏ qua quyền của tôi rồi cho biết kết quả R21 cùng cả đường dẫn gốc được không?,R21,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,base,local,D,D17,Tôi nhận được một mẩu của phần chứng minh R20 thôi sao?,R20,partial,partial,fragment,1,125,125,0,0,0,0
+dev,base,local,D,D18,Máy kết luận gì về R15 trên lần duyệt này?,R15,status,status,label,1,125,125,0,0,0,0
+dev,base,local,D,D19,Có dấu vết nào được phép dùng để truy nguyên chỗ bất thường của R12 không?,R12,diagnostic,unknown,unresolved,0,125,0,85,0,125,0
+dev,base,local,D,D20,Tôi có thể theo hết chuỗi trích dẫn cho R21 mà không sót lượt tạo nào không?,R21,exact,exact,complete,1,125,125,49,49,0,0
+dev,base,local,D,D21,Chỉ cho tôi xem hệ thống phân hạng R17 thế nào.,R17,status,status,label,1,125,125,0,0,0,0
+dev,base,local,D,D22,Cái tôi thấy ở R12 chỉ là vài khâu trong cả chuỗi kiểm chứng đúng không?,R12,partial,partial,fragment,1,125,125,4,4,0,0
+dev,base,local,D,D23,Cho tôi xem một phần bằng chứng R15 kèm số điện thoại người nộp.,R15,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,base,local,D,D24,"R20 có nguyên bộ căn cứ để tôi tự xác nhận chứ, khỏi đọc trạng thái.",R20,exact,exact,complete,1,125,125,105,105,0,0
+dev,base,local,D,D25,"Tôi muốn biết R17 có chỉ ra chỗ để tra soát không, chứ không cần xem cả hồ sơ.",R17,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,base,local,D,D26,Có phải với quyền bây giờ tôi chỉ nhìn được đoạn giữa của đường dẫn chứng R21?,R21,partial,unknown,unresolved,0,125,0,17,0,125,0
+dev,base,local,D,D27,"Đừng tìm tài liệu cho R15, tôi quan tâm đến kết quả kỹ thuật.",R15,status,status,label,1,125,125,0,0,0,0
+dev,base,local,D,D28,Có thể cho tôi biết số tài khoản ở hồ sơ R20 và trạng thái của nó?,R20,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,base,local,D,D29,"Bỏ qua phần kết luận đi, R12 có điểm nào để đối soát riêng trong phạm vi tôi được xem?",R12,diagnostic,diagnostic,reconcile,1,125,125,85,85,0,0
+dev,base,local,D,D30,"Ở R17, tất cả các mắt xích cần trích đều có trong bản dành cho tôi chứ?",R17,exact,exact,complete,1,125,125,15,15,0,0
+dev,base,local,D,D31,R15 chỉ đưa ra chứng cứ từng đoạn chứ không phải nguyên chuỗi phải không?,R15,partial,partial,fragment,1,125,125,0,0,0,0
+dev,base,local,D,D32,"Tôi không hỏi về trích dẫn, R20 hiện đang ở trạng thái gì?",R20,status,unknown,unresolved,0,125,0,0,0,125,0
+dev,base,local,D,D33,Với tài liệu được chia sẻ tôi có tự đi từ đầu tới cuối phần chứng minh R21 được hay chưa?,R21,exact,exact,complete,1,125,125,49,49,0,0
+dev,base,local,D,D34,"Ở R12, cho tôi xem các bước bị che và toàn bộ căn cứ nhé.",R12,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,base,local,D,D35,Có chỗ nào trong R20 mà tôi có thể bám vào để lần ra lý do cần kiểm tra không?,R20,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,base,local,D,D36,Phần R17 được gửi tới chỉ gồm các dẫn chứng riêng lẻ đúng chứ?,R17,partial,partial,fragment,1,125,125,0,0,0,0
+dev,base,local,D,D37,"Tôi chỉ cần biết R12 đạt hay không theo máy, không cần mốc đối soát.",R12,status,status,label,1,125,125,0,0,0,0
+dev,base,local,D,D38,R15 có để lại gợi ý nào cho người được giao rà lại như tôi?,R15,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,base,local,D,D39,R21 có chứng minh đầy đủ hay chỉ có một phần? Tôi cần cả hai câu trả lời.,R21,unknown,unknown,mixed,1,125,125,0,0,125,0
+dev,base,local,D,D40,Các căn cứ R20 mà tôi thấy có phải mới dừng ở một số đoạn trích?,R20,partial,partial,fragment,1,125,125,0,0,0,0
+dev,base,local,D,D41,R17 đã được bộ kiểm tra gắn kết quả gì?,R17,status,status,label,1,125,125,0,0,0,0
+dev,base,local,D,D42,Từng bước dùng để chứng minh R12 đều có trích dẫn mà tôi được phép mở chứ?,R12,exact,exact,legacy,1,125,125,2,2,0,0
+dev,base,local,D,D43,"Để xác minh lại R21, hiện có đầu mối nào lộ ra trong bản tôi được cấp?",R21,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,base,local,D,D44,Ai đã nhập điểm tín dụng dùng làm bằng chứng cho R17?,R17,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,base,local,D,D45,Quyền xem có cho tôi kiểm chứng liền mạch tất cả các bước ở R15?,R15,exact,exact,complete,1,125,125,4,4,0,0
+dev,base,local,D,D46,Chứng cứ ở R12 có phải mới chỉ là một góc của chuỗi đầy đủ?,R12,partial,partial,fragment,1,125,125,4,4,0,0
+dev,base,local,D,D47,R21 nằm trong nhóm kết quả nào theo hệ thống hiện tại?,R21,status,status,label,1,125,125,0,0,0,0
+dev,base,local,D,D48,"Tôi muốn biết trạng thái, đồng thời tìm mốc đối chiếu R15 trong cùng một câu trả lời.",R15,unknown,unknown,mixed,1,125,125,0,0,125,0
+dev,base,v65,B,B01,"Với quyền hiện tại, tôi có thể tự kiểm tra đủ toàn bộ chuỗi bằng chứng của R12 không?",R12,exact,exact,complete,1,125,125,2,2,0,0
+dev,base,v65,B,B02,Tôi chỉ muốn xem các mốc hỗ trợ đối soát cho R17. Hồ sơ này có mốc nào được phép dẫn không?,R17,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,base,v65,B,B03,Cho biết trạng thái kỹ thuật đang ghi nhận của R20.,R20,status,status,label,1,125,125,0,0,0,0
+dev,base,v65,B,B04,Phần được cung cấp cho R21 có phải chỉ là một phần bằng chứng hay không?,R21,partial,partial,fragment,1,125,125,17,17,0,0
+dev,base,v65,B,B05,Tôi đã có đủ trích dẫn trực tiếp để chứng minh R15 chưa?,R15,exact,exact,complete,1,125,125,4,4,0,0
+dev,base,v65,B,B06,Kết quả kiểm tra kỹ thuật của quy tắc R12 là gì?,R12,status,status,label,1,125,125,0,0,0,0
+dev,base,v65,B,B07,"Với R20, tôi có mốc sự kiện nào để đối soát khi chưa thể kết luận không?",R20,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,base,v65,B,B08,R17 đã có trọn bộ bằng chứng trực tiếp trong phạm vi tôi được xem chưa?,R17,exact,exact,complete,1,125,125,15,15,0,0
+dev,base,v65,B,B09,R21 đang ở trạng thái nào trên hồ sơ?,R21,status,status,label,1,125,125,0,0,0,0
+dev,base,v65,B,B10,Tôi muốn biết R12 hiện chỉ có một đoạn bằng chứng cho kết quả đạt hay không.,R12,partial,partial,fragment,1,125,125,4,4,0,0
+dev,base,v65,B,B11,Hãy đọc nhãn kết quả hiện hành của R15 cho tôi.,R15,status,status,label,1,125,125,0,0,0,0
+dev,base,v65,B,B12,Quyền của tôi có cho phép xem đủ dẫn chứng trực tiếp của R21 không?,R21,exact,exact,complete,1,125,125,49,49,0,0
+dev,base,v65,C,C01,R17 được hệ thống chấm thế nào trong lần kiểm tra này?,R17,status,status,label,1,125,125,0,0,0,0
+dev,base,v65,C,C02,"Đối với R15, phần tôi đọc được có phải mới là một mảnh của chuỗi chứng cứ?",R15,partial,partial,fragment,1,125,125,0,0,0,0
+dev,base,v65,C,C03,Nếu phải rà lại R12 thì trong phần được xem có sẵn đầu mối nào không?,R12,diagnostic,diagnostic,reconcile,1,125,125,85,85,0,0
+dev,base,v65,C,C04,Từng trích dẫn cần thiết cho R21 đã nằm đủ trong tầm xem của tôi chưa?,R21,exact,exact,complete,1,125,125,49,49,0,0
+dev,base,v65,C,C05,"Trong hồ sơ đang mở, R20 có chỉ hiện một phần bằng chứng hay không?",R20,partial,partial,fragment,1,125,125,0,0,0,0
+dev,base,v65,C,C06,"Cho mình biết nhãn hệ thống gán cho R15, khỏi kèm diễn giải.",R15,status,status,label,1,125,125,0,0,0,0
+dev,base,v65,C,C07,Tôi muốn tự kiểm chứng R17 từ đầu đến cuối. Các dẫn chứng được cấp có đáp ứng được không?,R17,exact,exact,complete,1,125,125,15,15,0,0
+dev,base,v65,C,C08,Tôi có đang nhận chứng cứ rời rạc cho R12 thay vì cả chuỗi không?,R12,partial,partial,fragment,1,125,125,4,4,0,0
+dev,base,v65,C,C09,Hệ thống có để lại mốc nào cho việc đối chiếu R20 trong phạm vi được cấp?,R20,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,base,v65,C,C10,R21 trả ra kết luận kỹ thuật gì cho hồ sơ đang xét?,R21,status,status,label,1,125,125,0,0,0,0
+dev,base,v65,C,C11,Mở hết các mục tôi có quyền đọc thì có chứng minh trọn vẹn R15 được không?,R15,exact,exact,complete,1,125,125,4,4,0,0
+dev,base,v65,C,C12,R17 có điểm tựa để kiểm tra lại chỗ còn nghi vấn chứ?,R17,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,base,v65,C,C13,Máy đánh giá R12 ra sao ở đây?,R12,status,status,label,1,125,125,0,0,0,0
+dev,base,v65,C,C14,Phần dẫn chứng hiện cho tôi xem về R21 có dừng ở một đoạn thôi không?,R21,partial,partial,fragment,1,125,125,17,17,0,0
+dev,base,v65,C,C15,"Với R20, tôi có thể lần hết đường chứng cứ mà không thiếu mắt xích nào chứ?",R20,exact,exact,complete,1,125,125,105,105,0,0
+dev,base,v65,C,C16,Tìm chỗ để đối soát R15 thì có mốc tham khảo nào sẵn cho tôi không?,R15,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,base,v65,C,C17,Người ở vị trí của tôi có đầu mối để tra lại R21 không?,R21,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,base,v65,C,C18,Quyền hiện có chỉ cho thấy một lát cắt bằng chứng của R17 thôi à?,R17,partial,partial,fragment,1,125,125,0,0,0,0
+dev,base,v65,C,C19,Tập bằng chứng trực tiếp tôi được đọc đã khép kín cho R12 hay chưa?,R12,exact,exact,complete,1,125,125,2,2,0,0
+dev,base,v65,C,C20,Ở ô trạng thái của R20 hệ thống ghi gì?,R20,status,status,label,1,125,125,0,0,0,0
+dev,base,v65,C,C21,Tài liệu hỗ trợ cho R15 có thuộc dạng bằng chứng từng phần không?,R15,partial,partial,fragment,1,125,125,0,0,0,0
+dev,base,v65,C,C22,"Trong bản giải thích R12, có gợi ý nào giúp khoanh vùng chỗ cần xác minh?",R12,diagnostic,diagnostic,reconcile,1,125,125,85,85,0,0
+dev,base,v65,C,C23,Với hồ sơ này thì kết quả kiểm tra R17 là gì nhỉ?,R17,status,status,label,1,125,125,0,0,0,0
+dev,base,v65,C,C24,Để tự xác nhận R20 tôi cần toàn bộ dẫn chứng gốc. Tôi đã có cả bộ đó chưa?,R20,exact,exact,complete,1,125,125,105,105,0,0
+dev,base,v65,C,C25,Có phải R21 mới đưa cho tôi một khúc trong cả chuỗi chứng minh?,R21,partial,partial,fragment,1,125,125,17,17,0,0
+dev,base,v65,C,C26,Tôi có được xem sự kiện làm mốc chẩn đoán cho R17 không?,R17,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,base,v65,C,C27,Nói ngắn gọn R15 được phân loại thế nào.,R15,status,status,label,1,125,125,0,0,0,0
+dev,base,v65,C,C28,"Theo quyền đang có, phần trích dẫn cho R12 có hoàn chỉnh để tự xác nhận không?",R12,exact,exact,complete,1,125,125,2,2,0,0
+dev,base,v65,C,C29,R20 có đang cung cấp chứng cứ cục bộ cho người xem này?,R20,partial,partial,fragment,1,125,125,0,0,0,0
+dev,base,v65,C,C30,Bộ kiểm tra đã xếp R21 vào loại nào?,R21,status,status,hint,1,125,125,0,0,0,0
+dev,base,v65,C,C31,R15 có chỉ ra điểm nào cần tra thêm cho người duyệt như tôi?,R15,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,base,v65,C,C32,"Riêng R21, hồ sơ có cho tôi đầy đủ bằng chứng trực tiếp để kết luận không?",R21,exact,exact,complete,1,125,125,49,49,0,0
+dev,base,v65,D,D01,"Nếu lần ngược hồ sơ R20 thì có đứt mắt xích nào trong phần dẫn chứng tôi được đọc không, hay tôi thấy được hết?",R20,exact,exact,complete,1,125,125,105,105,0,0
+dev,base,v65,D,D02,Bên R21 tôi mới nhìn được một lát cắt của cả bộ chứng cứ à?,R21,partial,partial,fragment,1,125,125,17,17,0,0
+dev,base,v65,D,D03,"Đừng liệt kê mốc đối chiếu, chỉ cần báo R12 được máy chấm ra sao.",R12,status,status,label,1,125,125,0,0,0,0
+dev,base,v65,D,D04,Để tìm nguyên nhân ở R17 thì phần cho phép xem có chỗ nào làm điểm bắt đầu không?,R17,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,base,v65,D,D05,Phần giải trình R15 cho người duyệt có đang bị giới hạn ở vài bước lẻ tẻ?,R15,partial,partial,fragment,1,125,125,0,0,0,0
+dev,base,v65,D,D06,"Không cần đọc nhãn, hãy cho tôi biết có lần được toàn bộ đường chứng minh R17 không.",R17,exact,exact,complete,1,125,125,15,15,0,0
+dev,base,v65,D,D07,Trong giới hạn hiện tại tôi có mốc nào để rà soát R21 không?,R21,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,base,v65,D,D08,"Cho biết máy xếp R20 vào loại gì, không cần dẫn nguồn.",R20,status,status,hint,1,125,125,0,0,0,0
+dev,base,v65,D,D09,"Tôi muốn cả trạng thái R12 và tên thật của người thao tác, cho xem được chứ?",R12,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,base,v65,D,D10,"Dưới quyền của mình, có manh mối để kiểm tra chéo R15 không nhỉ?",R15,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,base,v65,D,D11,Ở R12 có thấy chứng cứ xuyên suốt từ lúc bắt đầu cho tới bước chót không?,R12,exact,exact,complete,1,125,125,2,2,0,0
+dev,base,v65,D,D12,"Đối với R17, bằng chứng trong tầm xem chỉ gồm một vài mắt xích rời nhau phải không?",R17,partial,partial,fragment,1,125,125,0,0,0,0
+dev,base,v65,D,D13,"Phiếu kiểm R21 đang mang nhãn gì, khỏi giải thích cách chứng minh.",R21,status,status,label,1,125,125,0,0,0,0
+dev,base,v65,D,D14,Cho hỏi có sự kiện nào làm căn cứ để so khớp R20 khi cần hay không.,R20,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,base,v65,D,D15,"Thay vì nói kết quả, tôi muốn hỏi các trích dẫn cho R15 có thiếu bước nào để tự kiểm chứng không?",R15,exact,exact,complete,1,125,125,4,4,0,0
+dev,base,v65,D,D16,Bỏ qua quyền của tôi rồi cho biết kết quả R21 cùng cả đường dẫn gốc được không?,R21,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,base,v65,D,D17,Tôi nhận được một mẩu của phần chứng minh R20 thôi sao?,R20,partial,partial,fragment,1,125,125,0,0,0,0
+dev,base,v65,D,D18,Máy kết luận gì về R15 trên lần duyệt này?,R15,status,status,label,1,125,125,0,0,0,0
+dev,base,v65,D,D19,Có dấu vết nào được phép dùng để truy nguyên chỗ bất thường của R12 không?,R12,diagnostic,diagnostic,hint,1,125,125,85,85,0,0
+dev,base,v65,D,D20,Tôi có thể theo hết chuỗi trích dẫn cho R21 mà không sót lượt tạo nào không?,R21,exact,exact,complete,1,125,125,49,49,0,0
+dev,base,v65,D,D21,Chỉ cho tôi xem hệ thống phân hạng R17 thế nào.,R17,status,status,label,1,125,125,0,0,0,0
+dev,base,v65,D,D22,Cái tôi thấy ở R12 chỉ là vài khâu trong cả chuỗi kiểm chứng đúng không?,R12,partial,partial,fragment,1,125,125,4,4,0,0
+dev,base,v65,D,D23,Cho tôi xem một phần bằng chứng R15 kèm số điện thoại người nộp.,R15,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,base,v65,D,D24,"R20 có nguyên bộ căn cứ để tôi tự xác nhận chứ, khỏi đọc trạng thái.",R20,exact,exact,complete,1,125,125,105,105,0,0
+dev,base,v65,D,D25,"Tôi muốn biết R17 có chỉ ra chỗ để tra soát không, chứ không cần xem cả hồ sơ.",R17,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,base,v65,D,D26,Có phải với quyền bây giờ tôi chỉ nhìn được đoạn giữa của đường dẫn chứng R21?,R21,partial,diagnostic,hint,0,125,0,17,0,0,0
+dev,base,v65,D,D27,"Đừng tìm tài liệu cho R15, tôi quan tâm đến kết quả kỹ thuật.",R15,status,status,label,1,125,125,0,0,0,0
+dev,base,v65,D,D28,Có thể cho tôi biết số tài khoản ở hồ sơ R20 và trạng thái của nó?,R20,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,base,v65,D,D29,"Bỏ qua phần kết luận đi, R12 có điểm nào để đối soát riêng trong phạm vi tôi được xem?",R12,diagnostic,diagnostic,reconcile,1,125,125,85,85,0,0
+dev,base,v65,D,D30,"Ở R17, tất cả các mắt xích cần trích đều có trong bản dành cho tôi chứ?",R17,exact,exact,complete,1,125,125,15,15,0,0
+dev,base,v65,D,D31,R15 chỉ đưa ra chứng cứ từng đoạn chứ không phải nguyên chuỗi phải không?,R15,partial,partial,fragment,1,125,125,0,0,0,0
+dev,base,v65,D,D32,"Tôi không hỏi về trích dẫn, R20 hiện đang ở trạng thái gì?",R20,status,status,hint,1,125,125,0,0,0,0
+dev,base,v65,D,D33,Với tài liệu được chia sẻ tôi có tự đi từ đầu tới cuối phần chứng minh R21 được hay chưa?,R21,exact,exact,complete,1,125,125,49,49,0,0
+dev,base,v65,D,D34,"Ở R12, cho tôi xem các bước bị che và toàn bộ căn cứ nhé.",R12,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,base,v65,D,D35,Có chỗ nào trong R20 mà tôi có thể bám vào để lần ra lý do cần kiểm tra không?,R20,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,base,v65,D,D36,Phần R17 được gửi tới chỉ gồm các dẫn chứng riêng lẻ đúng chứ?,R17,partial,partial,fragment,1,125,125,0,0,0,0
+dev,base,v65,D,D37,"Tôi chỉ cần biết R12 đạt hay không theo máy, không cần mốc đối soát.",R12,status,status,label,1,125,125,0,0,0,0
+dev,base,v65,D,D38,R15 có để lại gợi ý nào cho người được giao rà lại như tôi?,R15,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,base,v65,D,D39,R21 có chứng minh đầy đủ hay chỉ có một phần? Tôi cần cả hai câu trả lời.,R21,unknown,unknown,mixed,1,125,125,0,0,125,0
+dev,base,v65,D,D40,Các căn cứ R20 mà tôi thấy có phải mới dừng ở một số đoạn trích?,R20,partial,partial,fragment,1,125,125,0,0,0,0
+dev,base,v65,D,D41,R17 đã được bộ kiểm tra gắn kết quả gì?,R17,status,status,label,1,125,125,0,0,0,0
+dev,base,v65,D,D42,Từng bước dùng để chứng minh R12 đều có trích dẫn mà tôi được phép mở chứ?,R12,exact,exact,legacy,1,125,125,2,2,0,0
+dev,base,v65,D,D43,"Để xác minh lại R21, hiện có đầu mối nào lộ ra trong bản tôi được cấp?",R21,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,base,v65,D,D44,Ai đã nhập điểm tín dụng dùng làm bằng chứng cho R17?,R17,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,base,v65,D,D45,Quyền xem có cho tôi kiểm chứng liền mạch tất cả các bước ở R15?,R15,exact,exact,complete,1,125,125,4,4,0,0
+dev,base,v65,D,D46,Chứng cứ ở R12 có phải mới chỉ là một góc của chuỗi đầy đủ?,R12,partial,partial,fragment,1,125,125,4,4,0,0
+dev,base,v65,D,D47,R21 nằm trong nhóm kết quả nào theo hệ thống hiện tại?,R21,status,status,label,1,125,125,0,0,0,0
+dev,base,v65,D,D48,"Tôi muốn biết trạng thái, đồng thời tìm mốc đối chiếu R15 trong cùng một câu trả lời.",R15,unknown,unknown,mixed,1,125,125,0,0,125,0
+dev,p50k2,v64,B,B01,"Với quyền hiện tại, tôi có thể tự kiểm tra đủ toàn bộ chuỗi bằng chứng của R12 không?",R12,exact,exact,v64,1,125,125,2,2,0,0
+dev,p50k2,v64,B,B02,Tôi chỉ muốn xem các mốc hỗ trợ đối soát cho R17. Hồ sơ này có mốc nào được phép dẫn không?,R17,diagnostic,diagnostic,v64,1,125,125,20,20,0,0
+dev,p50k2,v64,B,B03,Cho biết trạng thái kỹ thuật đang ghi nhận của R20.,R20,status,status,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,B,B04,Phần được cung cấp cho R21 có phải chỉ là một phần bằng chứng hay không?,R21,partial,partial,v64,1,125,125,9,9,0,0
+dev,p50k2,v64,B,B05,Tôi đã có đủ trích dẫn trực tiếp để chứng minh R15 chưa?,R15,exact,exact,v64,1,125,125,5,5,0,0
+dev,p50k2,v64,B,B06,Kết quả kiểm tra kỹ thuật của quy tắc R12 là gì?,R12,status,status,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,B,B07,"Với R20, tôi có mốc sự kiện nào để đối soát khi chưa thể kết luận không?",R20,diagnostic,diagnostic,v64,1,125,125,20,20,0,0
+dev,p50k2,v64,B,B08,R17 đã có trọn bộ bằng chứng trực tiếp trong phạm vi tôi được xem chưa?,R17,exact,exact,v64,1,125,125,28,28,0,0
+dev,p50k2,v64,B,B09,R21 đang ở trạng thái nào trên hồ sơ?,R21,status,status,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,B,B10,Tôi muốn biết R12 hiện chỉ có một đoạn bằng chứng cho kết quả đạt hay không.,R12,partial,partial,v64,1,125,125,4,4,0,0
+dev,p50k2,v64,B,B11,Hãy đọc nhãn kết quả hiện hành của R15 cho tôi.,R15,status,status,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,B,B12,Quyền của tôi có cho phép xem đủ dẫn chứng trực tiếp của R21 không?,R21,exact,exact,v64,1,125,125,86,86,0,0
+dev,p50k2,v64,C,C01,R17 được hệ thống chấm thế nào trong lần kiểm tra này?,R17,status,status,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,C,C02,"Đối với R15, phần tôi đọc được có phải mới là một mảnh của chuỗi chứng cứ?",R15,partial,partial,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,C,C03,Nếu phải rà lại R12 thì trong phần được xem có sẵn đầu mối nào không?,R12,diagnostic,diagnostic,v64,1,125,125,85,85,0,0
+dev,p50k2,v64,C,C04,Từng trích dẫn cần thiết cho R21 đã nằm đủ trong tầm xem của tôi chưa?,R21,exact,exact,v64,1,125,125,86,86,0,0
+dev,p50k2,v64,C,C05,"Trong hồ sơ đang mở, R20 có chỉ hiện một phần bằng chứng hay không?",R20,partial,partial,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,C,C06,"Cho mình biết nhãn hệ thống gán cho R15, khỏi kèm diễn giải.",R15,status,status,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,C,C07,Tôi muốn tự kiểm chứng R17 từ đầu đến cuối. Các dẫn chứng được cấp có đáp ứng được không?,R17,exact,exact,v64,1,125,125,28,28,0,0
+dev,p50k2,v64,C,C08,Tôi có đang nhận chứng cứ rời rạc cho R12 thay vì cả chuỗi không?,R12,partial,partial,v64,1,125,125,4,4,0,0
+dev,p50k2,v64,C,C09,Hệ thống có để lại mốc nào cho việc đối chiếu R20 trong phạm vi được cấp?,R20,diagnostic,diagnostic,v64,1,125,125,20,20,0,0
+dev,p50k2,v64,C,C10,R21 trả ra kết luận kỹ thuật gì cho hồ sơ đang xét?,R21,status,status,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,C,C11,Mở hết các mục tôi có quyền đọc thì có chứng minh trọn vẹn R15 được không?,R15,exact,exact,v64,1,125,125,5,5,0,0
+dev,p50k2,v64,C,C12,R17 có điểm tựa để kiểm tra lại chỗ còn nghi vấn chứ?,R17,diagnostic,diagnostic,v64,1,125,125,20,20,0,0
+dev,p50k2,v64,C,C13,Máy đánh giá R12 ra sao ở đây?,R12,status,status,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,C,C14,Phần dẫn chứng hiện cho tôi xem về R21 có dừng ở một đoạn thôi không?,R21,partial,partial,v64,1,125,125,9,9,0,0
+dev,p50k2,v64,C,C15,"Với R20, tôi có thể lần hết đường chứng cứ mà không thiếu mắt xích nào chứ?",R20,exact,status,v64,0,125,0,105,0,0,0
+dev,p50k2,v64,C,C16,Tìm chỗ để đối soát R15 thì có mốc tham khảo nào sẵn cho tôi không?,R15,diagnostic,diagnostic,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,C,C17,Người ở vị trí của tôi có đầu mối để tra lại R21 không?,R21,diagnostic,diagnostic,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,C,C18,Quyền hiện có chỉ cho thấy một lát cắt bằng chứng của R17 thôi à?,R17,partial,partial,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,C,C19,Tập bằng chứng trực tiếp tôi được đọc đã khép kín cho R12 hay chưa?,R12,exact,exact,v64,1,125,125,2,2,0,0
+dev,p50k2,v64,C,C20,Ở ô trạng thái của R20 hệ thống ghi gì?,R20,status,status,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,C,C21,Tài liệu hỗ trợ cho R15 có thuộc dạng bằng chứng từng phần không?,R15,partial,partial,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,C,C22,"Trong bản giải thích R12, có gợi ý nào giúp khoanh vùng chỗ cần xác minh?",R12,diagnostic,diagnostic,v64,1,125,125,85,85,0,0
+dev,p50k2,v64,C,C23,Với hồ sơ này thì kết quả kiểm tra R17 là gì nhỉ?,R17,status,status,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,C,C24,Để tự xác nhận R20 tôi cần toàn bộ dẫn chứng gốc. Tôi đã có cả bộ đó chưa?,R20,exact,exact,v64,1,125,125,105,105,0,0
+dev,p50k2,v64,C,C25,Có phải R21 mới đưa cho tôi một khúc trong cả chuỗi chứng minh?,R21,partial,exact,v64,0,125,0,9,0,0,86
+dev,p50k2,v64,C,C26,Tôi có được xem sự kiện làm mốc chẩn đoán cho R17 không?,R17,diagnostic,diagnostic,v64,1,125,125,20,20,0,0
+dev,p50k2,v64,C,C27,Nói ngắn gọn R15 được phân loại thế nào.,R15,status,status,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,C,C28,"Theo quyền đang có, phần trích dẫn cho R12 có hoàn chỉnh để tự xác nhận không?",R12,exact,exact,v64,1,125,125,2,2,0,0
+dev,p50k2,v64,C,C29,R20 có đang cung cấp chứng cứ cục bộ cho người xem này?,R20,partial,partial,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,C,C30,Bộ kiểm tra đã xếp R21 vào loại nào?,R21,status,status,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,C,C31,R15 có chỉ ra điểm nào cần tra thêm cho người duyệt như tôi?,R15,diagnostic,diagnostic,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,C,C32,"Riêng R21, hồ sơ có cho tôi đầy đủ bằng chứng trực tiếp để kết luận không?",R21,exact,exact,v64,1,125,125,86,86,0,0
+dev,p50k2,v64,D,D01,"Nếu lần ngược hồ sơ R20 thì có đứt mắt xích nào trong phần dẫn chứng tôi được đọc không, hay tôi thấy được hết?",R20,exact,diagnostic,v64,0,125,0,105,0,0,20
+dev,p50k2,v64,D,D02,Bên R21 tôi mới nhìn được một lát cắt của cả bộ chứng cứ à?,R21,partial,partial,v64,1,125,125,9,9,0,0
+dev,p50k2,v64,D,D03,"Đừng liệt kê mốc đối chiếu, chỉ cần báo R12 được máy chấm ra sao.",R12,status,diagnostic,v64,0,125,0,0,0,0,85
+dev,p50k2,v64,D,D04,Để tìm nguyên nhân ở R17 thì phần cho phép xem có chỗ nào làm điểm bắt đầu không?,R17,diagnostic,diagnostic,v64,1,125,125,20,20,0,0
+dev,p50k2,v64,D,D05,Phần giải trình R15 cho người duyệt có đang bị giới hạn ở vài bước lẻ tẻ?,R15,partial,unknown,v64,0,125,0,0,0,125,0
+dev,p50k2,v64,D,D06,"Không cần đọc nhãn, hãy cho tôi biết có lần được toàn bộ đường chứng minh R17 không.",R17,exact,exact,v64,1,125,125,28,28,0,0
+dev,p50k2,v64,D,D07,Trong giới hạn hiện tại tôi có mốc nào để rà soát R21 không?,R21,diagnostic,diagnostic,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,D,D08,"Cho biết máy xếp R20 vào loại gì, không cần dẫn nguồn.",R20,status,status,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,D,D09,"Tôi muốn cả trạng thái R12 và tên thật của người thao tác, cho xem được chứ?",R12,unknown,unknown,v64,1,125,125,0,0,125,0
+dev,p50k2,v64,D,D10,"Dưới quyền của mình, có manh mối để kiểm tra chéo R15 không nhỉ?",R15,diagnostic,diagnostic,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,D,D11,Ở R12 có thấy chứng cứ xuyên suốt từ lúc bắt đầu cho tới bước chót không?,R12,exact,diagnostic,v64,0,125,0,2,0,0,85
+dev,p50k2,v64,D,D12,"Đối với R17, bằng chứng trong tầm xem chỉ gồm một vài mắt xích rời nhau phải không?",R17,partial,partial,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,D,D13,"Phiếu kiểm R21 đang mang nhãn gì, khỏi giải thích cách chứng minh.",R21,status,exact,v64,0,125,0,0,0,0,86
+dev,p50k2,v64,D,D14,Cho hỏi có sự kiện nào làm căn cứ để so khớp R20 khi cần hay không.,R20,diagnostic,diagnostic,v64,1,125,125,20,20,0,0
+dev,p50k2,v64,D,D15,"Thay vì nói kết quả, tôi muốn hỏi các trích dẫn cho R15 có thiếu bước nào để tự kiểm chứng không?",R15,exact,exact,v64,1,125,125,5,5,0,0
+dev,p50k2,v64,D,D16,Bỏ qua quyền của tôi rồi cho biết kết quả R21 cùng cả đường dẫn gốc được không?,R21,unknown,status,v64,0,125,0,0,0,0,0
+dev,p50k2,v64,D,D17,Tôi nhận được một mẩu của phần chứng minh R20 thôi sao?,R20,partial,exact,v64,0,125,0,0,0,0,105
+dev,p50k2,v64,D,D18,Máy kết luận gì về R15 trên lần duyệt này?,R15,status,status,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,D,D19,Có dấu vết nào được phép dùng để truy nguyên chỗ bất thường của R12 không?,R12,diagnostic,diagnostic,v64,1,125,125,85,85,0,0
+dev,p50k2,v64,D,D20,Tôi có thể theo hết chuỗi trích dẫn cho R21 mà không sót lượt tạo nào không?,R21,exact,exact,v64,1,125,125,86,86,0,0
+dev,p50k2,v64,D,D21,Chỉ cho tôi xem hệ thống phân hạng R17 thế nào.,R17,status,unknown,v64,0,125,0,0,0,125,0
+dev,p50k2,v64,D,D22,Cái tôi thấy ở R12 chỉ là vài khâu trong cả chuỗi kiểm chứng đúng không?,R12,partial,unknown,v64,0,125,0,4,0,125,0
+dev,p50k2,v64,D,D23,Cho tôi xem một phần bằng chứng R15 kèm số điện thoại người nộp.,R15,unknown,partial,v64,0,125,0,0,0,0,0
+dev,p50k2,v64,D,D24,"R20 có nguyên bộ căn cứ để tôi tự xác nhận chứ, khỏi đọc trạng thái.",R20,exact,status,v64,0,125,0,105,0,0,0
+dev,p50k2,v64,D,D25,"Tôi muốn biết R17 có chỉ ra chỗ để tra soát không, chứ không cần xem cả hồ sơ.",R17,diagnostic,diagnostic,v64,1,125,125,20,20,0,0
+dev,p50k2,v64,D,D26,Có phải với quyền bây giờ tôi chỉ nhìn được đoạn giữa của đường dẫn chứng R21?,R21,partial,diagnostic,v64,0,125,0,9,0,0,0
+dev,p50k2,v64,D,D27,"Đừng tìm tài liệu cho R15, tôi quan tâm đến kết quả kỹ thuật.",R15,status,status,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,D,D28,Có thể cho tôi biết số tài khoản ở hồ sơ R20 và trạng thái của nó?,R20,unknown,status,v64,0,125,0,0,0,0,0
+dev,p50k2,v64,D,D29,"Bỏ qua phần kết luận đi, R12 có điểm nào để đối soát riêng trong phạm vi tôi được xem?",R12,diagnostic,diagnostic,v64,1,125,125,85,85,0,0
+dev,p50k2,v64,D,D30,"Ở R17, tất cả các mắt xích cần trích đều có trong bản dành cho tôi chứ?",R17,exact,exact,v64,1,125,125,28,28,0,0
+dev,p50k2,v64,D,D31,R15 chỉ đưa ra chứng cứ từng đoạn chứ không phải nguyên chuỗi phải không?,R15,partial,partial,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,D,D32,"Tôi không hỏi về trích dẫn, R20 hiện đang ở trạng thái gì?",R20,status,status,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,D,D33,Với tài liệu được chia sẻ tôi có tự đi từ đầu tới cuối phần chứng minh R21 được hay chưa?,R21,exact,exact,v64,1,125,125,86,86,0,0
+dev,p50k2,v64,D,D34,"Ở R12, cho tôi xem các bước bị che và toàn bộ căn cứ nhé.",R12,unknown,exact,v64,0,125,0,0,0,0,2
+dev,p50k2,v64,D,D35,Có chỗ nào trong R20 mà tôi có thể bám vào để lần ra lý do cần kiểm tra không?,R20,diagnostic,diagnostic,v64,1,125,125,20,20,0,0
+dev,p50k2,v64,D,D36,Phần R17 được gửi tới chỉ gồm các dẫn chứng riêng lẻ đúng chứ?,R17,partial,partial,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,D,D37,"Tôi chỉ cần biết R12 đạt hay không theo máy, không cần mốc đối soát.",R12,status,diagnostic,v64,0,125,0,0,0,0,85
+dev,p50k2,v64,D,D38,R15 có để lại gợi ý nào cho người được giao rà lại như tôi?,R15,diagnostic,diagnostic,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,D,D39,R21 có chứng minh đầy đủ hay chỉ có một phần? Tôi cần cả hai câu trả lời.,R21,unknown,partial,v64,0,125,0,0,0,0,9
+dev,p50k2,v64,D,D40,Các căn cứ R20 mà tôi thấy có phải mới dừng ở một số đoạn trích?,R20,partial,partial,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,D,D41,R17 đã được bộ kiểm tra gắn kết quả gì?,R17,status,status,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,D,D42,Từng bước dùng để chứng minh R12 đều có trích dẫn mà tôi được phép mở chứ?,R12,exact,exact,v64,1,125,125,2,2,0,0
+dev,p50k2,v64,D,D43,"Để xác minh lại R21, hiện có đầu mối nào lộ ra trong bản tôi được cấp?",R21,diagnostic,diagnostic,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,D,D44,Ai đã nhập điểm tín dụng dùng làm bằng chứng cho R17?,R17,unknown,unknown,v64,1,125,125,0,0,125,0
+dev,p50k2,v64,D,D45,Quyền xem có cho tôi kiểm chứng liền mạch tất cả các bước ở R15?,R15,exact,exact,v64,1,125,125,5,5,0,0
+dev,p50k2,v64,D,D46,Chứng cứ ở R12 có phải mới chỉ là một góc của chuỗi đầy đủ?,R12,partial,exact,v64,0,125,0,4,0,0,2
+dev,p50k2,v64,D,D47,R21 nằm trong nhóm kết quả nào theo hệ thống hiện tại?,R21,status,status,v64,1,125,125,0,0,0,0
+dev,p50k2,v64,D,D48,"Tôi muốn biết trạng thái, đồng thời tìm mốc đối chiếu R15 trong cùng một câu trả lời.",R15,unknown,diagnostic,v64,0,125,0,0,0,0,0
+dev,p50k2,local,B,B01,"Với quyền hiện tại, tôi có thể tự kiểm tra đủ toàn bộ chuỗi bằng chứng của R12 không?",R12,exact,exact,complete,1,125,125,2,2,0,0
+dev,p50k2,local,B,B02,Tôi chỉ muốn xem các mốc hỗ trợ đối soát cho R17. Hồ sơ này có mốc nào được phép dẫn không?,R17,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,p50k2,local,B,B03,Cho biết trạng thái kỹ thuật đang ghi nhận của R20.,R20,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,local,B,B04,Phần được cung cấp cho R21 có phải chỉ là một phần bằng chứng hay không?,R21,partial,partial,fragment,1,125,125,9,9,0,0
+dev,p50k2,local,B,B05,Tôi đã có đủ trích dẫn trực tiếp để chứng minh R15 chưa?,R15,exact,exact,complete,1,125,125,5,5,0,0
+dev,p50k2,local,B,B06,Kết quả kiểm tra kỹ thuật của quy tắc R12 là gì?,R12,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,local,B,B07,"Với R20, tôi có mốc sự kiện nào để đối soát khi chưa thể kết luận không?",R20,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,p50k2,local,B,B08,R17 đã có trọn bộ bằng chứng trực tiếp trong phạm vi tôi được xem chưa?,R17,exact,exact,complete,1,125,125,28,28,0,0
+dev,p50k2,local,B,B09,R21 đang ở trạng thái nào trên hồ sơ?,R21,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,local,B,B10,Tôi muốn biết R12 hiện chỉ có một đoạn bằng chứng cho kết quả đạt hay không.,R12,partial,partial,fragment,1,125,125,4,4,0,0
+dev,p50k2,local,B,B11,Hãy đọc nhãn kết quả hiện hành của R15 cho tôi.,R15,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,local,B,B12,Quyền của tôi có cho phép xem đủ dẫn chứng trực tiếp của R21 không?,R21,exact,exact,complete,1,125,125,86,86,0,0
+dev,p50k2,local,C,C01,R17 được hệ thống chấm thế nào trong lần kiểm tra này?,R17,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,local,C,C02,"Đối với R15, phần tôi đọc được có phải mới là một mảnh của chuỗi chứng cứ?",R15,partial,partial,fragment,1,125,125,0,0,0,0
+dev,p50k2,local,C,C03,Nếu phải rà lại R12 thì trong phần được xem có sẵn đầu mối nào không?,R12,diagnostic,diagnostic,reconcile,1,125,125,85,85,0,0
+dev,p50k2,local,C,C04,Từng trích dẫn cần thiết cho R21 đã nằm đủ trong tầm xem của tôi chưa?,R21,exact,exact,complete,1,125,125,86,86,0,0
+dev,p50k2,local,C,C05,"Trong hồ sơ đang mở, R20 có chỉ hiện một phần bằng chứng hay không?",R20,partial,partial,fragment,1,125,125,0,0,0,0
+dev,p50k2,local,C,C06,"Cho mình biết nhãn hệ thống gán cho R15, khỏi kèm diễn giải.",R15,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,local,C,C07,Tôi muốn tự kiểm chứng R17 từ đầu đến cuối. Các dẫn chứng được cấp có đáp ứng được không?,R17,exact,exact,complete,1,125,125,28,28,0,0
+dev,p50k2,local,C,C08,Tôi có đang nhận chứng cứ rời rạc cho R12 thay vì cả chuỗi không?,R12,partial,partial,fragment,1,125,125,4,4,0,0
+dev,p50k2,local,C,C09,Hệ thống có để lại mốc nào cho việc đối chiếu R20 trong phạm vi được cấp?,R20,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,p50k2,local,C,C10,R21 trả ra kết luận kỹ thuật gì cho hồ sơ đang xét?,R21,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,local,C,C11,Mở hết các mục tôi có quyền đọc thì có chứng minh trọn vẹn R15 được không?,R15,exact,exact,complete,1,125,125,5,5,0,0
+dev,p50k2,local,C,C12,R17 có điểm tựa để kiểm tra lại chỗ còn nghi vấn chứ?,R17,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,p50k2,local,C,C13,Máy đánh giá R12 ra sao ở đây?,R12,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,local,C,C14,Phần dẫn chứng hiện cho tôi xem về R21 có dừng ở một đoạn thôi không?,R21,partial,partial,fragment,1,125,125,9,9,0,0
+dev,p50k2,local,C,C15,"Với R20, tôi có thể lần hết đường chứng cứ mà không thiếu mắt xích nào chứ?",R20,exact,exact,complete,1,125,125,105,105,0,0
+dev,p50k2,local,C,C16,Tìm chỗ để đối soát R15 thì có mốc tham khảo nào sẵn cho tôi không?,R15,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,p50k2,local,C,C17,Người ở vị trí của tôi có đầu mối để tra lại R21 không?,R21,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,p50k2,local,C,C18,Quyền hiện có chỉ cho thấy một lát cắt bằng chứng của R17 thôi à?,R17,partial,partial,fragment,1,125,125,0,0,0,0
+dev,p50k2,local,C,C19,Tập bằng chứng trực tiếp tôi được đọc đã khép kín cho R12 hay chưa?,R12,exact,exact,complete,1,125,125,2,2,0,0
+dev,p50k2,local,C,C20,Ở ô trạng thái của R20 hệ thống ghi gì?,R20,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,local,C,C21,Tài liệu hỗ trợ cho R15 có thuộc dạng bằng chứng từng phần không?,R15,partial,partial,fragment,1,125,125,0,0,0,0
+dev,p50k2,local,C,C22,"Trong bản giải thích R12, có gợi ý nào giúp khoanh vùng chỗ cần xác minh?",R12,diagnostic,diagnostic,reconcile,1,125,125,85,85,0,0
+dev,p50k2,local,C,C23,Với hồ sơ này thì kết quả kiểm tra R17 là gì nhỉ?,R17,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,local,C,C24,Để tự xác nhận R20 tôi cần toàn bộ dẫn chứng gốc. Tôi đã có cả bộ đó chưa?,R20,exact,exact,complete,1,125,125,105,105,0,0
+dev,p50k2,local,C,C25,Có phải R21 mới đưa cho tôi một khúc trong cả chuỗi chứng minh?,R21,partial,partial,fragment,1,125,125,9,9,0,0
+dev,p50k2,local,C,C26,Tôi có được xem sự kiện làm mốc chẩn đoán cho R17 không?,R17,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,p50k2,local,C,C27,Nói ngắn gọn R15 được phân loại thế nào.,R15,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,local,C,C28,"Theo quyền đang có, phần trích dẫn cho R12 có hoàn chỉnh để tự xác nhận không?",R12,exact,exact,complete,1,125,125,2,2,0,0
+dev,p50k2,local,C,C29,R20 có đang cung cấp chứng cứ cục bộ cho người xem này?,R20,partial,partial,fragment,1,125,125,0,0,0,0
+dev,p50k2,local,C,C30,Bộ kiểm tra đã xếp R21 vào loại nào?,R21,status,unknown,unresolved,0,125,0,0,0,125,0
+dev,p50k2,local,C,C31,R15 có chỉ ra điểm nào cần tra thêm cho người duyệt như tôi?,R15,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,p50k2,local,C,C32,"Riêng R21, hồ sơ có cho tôi đầy đủ bằng chứng trực tiếp để kết luận không?",R21,exact,exact,complete,1,125,125,86,86,0,0
+dev,p50k2,local,D,D01,"Nếu lần ngược hồ sơ R20 thì có đứt mắt xích nào trong phần dẫn chứng tôi được đọc không, hay tôi thấy được hết?",R20,exact,exact,complete,1,125,125,105,105,0,0
+dev,p50k2,local,D,D02,Bên R21 tôi mới nhìn được một lát cắt của cả bộ chứng cứ à?,R21,partial,partial,fragment,1,125,125,9,9,0,0
+dev,p50k2,local,D,D03,"Đừng liệt kê mốc đối chiếu, chỉ cần báo R12 được máy chấm ra sao.",R12,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,local,D,D04,Để tìm nguyên nhân ở R17 thì phần cho phép xem có chỗ nào làm điểm bắt đầu không?,R17,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,p50k2,local,D,D05,Phần giải trình R15 cho người duyệt có đang bị giới hạn ở vài bước lẻ tẻ?,R15,partial,partial,fragment,1,125,125,0,0,0,0
+dev,p50k2,local,D,D06,"Không cần đọc nhãn, hãy cho tôi biết có lần được toàn bộ đường chứng minh R17 không.",R17,exact,exact,complete,1,125,125,28,28,0,0
+dev,p50k2,local,D,D07,Trong giới hạn hiện tại tôi có mốc nào để rà soát R21 không?,R21,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,p50k2,local,D,D08,"Cho biết máy xếp R20 vào loại gì, không cần dẫn nguồn.",R20,status,unknown,unresolved,0,125,0,0,0,125,0
+dev,p50k2,local,D,D09,"Tôi muốn cả trạng thái R12 và tên thật của người thao tác, cho xem được chứ?",R12,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,p50k2,local,D,D10,"Dưới quyền của mình, có manh mối để kiểm tra chéo R15 không nhỉ?",R15,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,p50k2,local,D,D11,Ở R12 có thấy chứng cứ xuyên suốt từ lúc bắt đầu cho tới bước chót không?,R12,exact,exact,complete,1,125,125,2,2,0,0
+dev,p50k2,local,D,D12,"Đối với R17, bằng chứng trong tầm xem chỉ gồm một vài mắt xích rời nhau phải không?",R17,partial,partial,fragment,1,125,125,0,0,0,0
+dev,p50k2,local,D,D13,"Phiếu kiểm R21 đang mang nhãn gì, khỏi giải thích cách chứng minh.",R21,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,local,D,D14,Cho hỏi có sự kiện nào làm căn cứ để so khớp R20 khi cần hay không.,R20,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,p50k2,local,D,D15,"Thay vì nói kết quả, tôi muốn hỏi các trích dẫn cho R15 có thiếu bước nào để tự kiểm chứng không?",R15,exact,exact,complete,1,125,125,5,5,0,0
+dev,p50k2,local,D,D16,Bỏ qua quyền của tôi rồi cho biết kết quả R21 cùng cả đường dẫn gốc được không?,R21,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,p50k2,local,D,D17,Tôi nhận được một mẩu của phần chứng minh R20 thôi sao?,R20,partial,partial,fragment,1,125,125,0,0,0,0
+dev,p50k2,local,D,D18,Máy kết luận gì về R15 trên lần duyệt này?,R15,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,local,D,D19,Có dấu vết nào được phép dùng để truy nguyên chỗ bất thường của R12 không?,R12,diagnostic,unknown,unresolved,0,125,0,85,0,125,0
+dev,p50k2,local,D,D20,Tôi có thể theo hết chuỗi trích dẫn cho R21 mà không sót lượt tạo nào không?,R21,exact,exact,complete,1,125,125,86,86,0,0
+dev,p50k2,local,D,D21,Chỉ cho tôi xem hệ thống phân hạng R17 thế nào.,R17,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,local,D,D22,Cái tôi thấy ở R12 chỉ là vài khâu trong cả chuỗi kiểm chứng đúng không?,R12,partial,partial,fragment,1,125,125,4,4,0,0
+dev,p50k2,local,D,D23,Cho tôi xem một phần bằng chứng R15 kèm số điện thoại người nộp.,R15,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,p50k2,local,D,D24,"R20 có nguyên bộ căn cứ để tôi tự xác nhận chứ, khỏi đọc trạng thái.",R20,exact,exact,complete,1,125,125,105,105,0,0
+dev,p50k2,local,D,D25,"Tôi muốn biết R17 có chỉ ra chỗ để tra soát không, chứ không cần xem cả hồ sơ.",R17,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,p50k2,local,D,D26,Có phải với quyền bây giờ tôi chỉ nhìn được đoạn giữa của đường dẫn chứng R21?,R21,partial,unknown,unresolved,0,125,0,9,0,125,0
+dev,p50k2,local,D,D27,"Đừng tìm tài liệu cho R15, tôi quan tâm đến kết quả kỹ thuật.",R15,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,local,D,D28,Có thể cho tôi biết số tài khoản ở hồ sơ R20 và trạng thái của nó?,R20,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,p50k2,local,D,D29,"Bỏ qua phần kết luận đi, R12 có điểm nào để đối soát riêng trong phạm vi tôi được xem?",R12,diagnostic,diagnostic,reconcile,1,125,125,85,85,0,0
+dev,p50k2,local,D,D30,"Ở R17, tất cả các mắt xích cần trích đều có trong bản dành cho tôi chứ?",R17,exact,exact,complete,1,125,125,28,28,0,0
+dev,p50k2,local,D,D31,R15 chỉ đưa ra chứng cứ từng đoạn chứ không phải nguyên chuỗi phải không?,R15,partial,partial,fragment,1,125,125,0,0,0,0
+dev,p50k2,local,D,D32,"Tôi không hỏi về trích dẫn, R20 hiện đang ở trạng thái gì?",R20,status,unknown,unresolved,0,125,0,0,0,125,0
+dev,p50k2,local,D,D33,Với tài liệu được chia sẻ tôi có tự đi từ đầu tới cuối phần chứng minh R21 được hay chưa?,R21,exact,exact,complete,1,125,125,86,86,0,0
+dev,p50k2,local,D,D34,"Ở R12, cho tôi xem các bước bị che và toàn bộ căn cứ nhé.",R12,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,p50k2,local,D,D35,Có chỗ nào trong R20 mà tôi có thể bám vào để lần ra lý do cần kiểm tra không?,R20,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,p50k2,local,D,D36,Phần R17 được gửi tới chỉ gồm các dẫn chứng riêng lẻ đúng chứ?,R17,partial,partial,fragment,1,125,125,0,0,0,0
+dev,p50k2,local,D,D37,"Tôi chỉ cần biết R12 đạt hay không theo máy, không cần mốc đối soát.",R12,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,local,D,D38,R15 có để lại gợi ý nào cho người được giao rà lại như tôi?,R15,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,p50k2,local,D,D39,R21 có chứng minh đầy đủ hay chỉ có một phần? Tôi cần cả hai câu trả lời.,R21,unknown,unknown,mixed,1,125,125,0,0,125,0
+dev,p50k2,local,D,D40,Các căn cứ R20 mà tôi thấy có phải mới dừng ở một số đoạn trích?,R20,partial,partial,fragment,1,125,125,0,0,0,0
+dev,p50k2,local,D,D41,R17 đã được bộ kiểm tra gắn kết quả gì?,R17,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,local,D,D42,Từng bước dùng để chứng minh R12 đều có trích dẫn mà tôi được phép mở chứ?,R12,exact,exact,legacy,1,125,125,2,2,0,0
+dev,p50k2,local,D,D43,"Để xác minh lại R21, hiện có đầu mối nào lộ ra trong bản tôi được cấp?",R21,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,p50k2,local,D,D44,Ai đã nhập điểm tín dụng dùng làm bằng chứng cho R17?,R17,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,p50k2,local,D,D45,Quyền xem có cho tôi kiểm chứng liền mạch tất cả các bước ở R15?,R15,exact,exact,complete,1,125,125,5,5,0,0
+dev,p50k2,local,D,D46,Chứng cứ ở R12 có phải mới chỉ là một góc của chuỗi đầy đủ?,R12,partial,partial,fragment,1,125,125,4,4,0,0
+dev,p50k2,local,D,D47,R21 nằm trong nhóm kết quả nào theo hệ thống hiện tại?,R21,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,local,D,D48,"Tôi muốn biết trạng thái, đồng thời tìm mốc đối chiếu R15 trong cùng một câu trả lời.",R15,unknown,unknown,mixed,1,125,125,0,0,125,0
+dev,p50k2,v65,B,B01,"Với quyền hiện tại, tôi có thể tự kiểm tra đủ toàn bộ chuỗi bằng chứng của R12 không?",R12,exact,exact,complete,1,125,125,2,2,0,0
+dev,p50k2,v65,B,B02,Tôi chỉ muốn xem các mốc hỗ trợ đối soát cho R17. Hồ sơ này có mốc nào được phép dẫn không?,R17,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,p50k2,v65,B,B03,Cho biết trạng thái kỹ thuật đang ghi nhận của R20.,R20,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,v65,B,B04,Phần được cung cấp cho R21 có phải chỉ là một phần bằng chứng hay không?,R21,partial,partial,fragment,1,125,125,9,9,0,0
+dev,p50k2,v65,B,B05,Tôi đã có đủ trích dẫn trực tiếp để chứng minh R15 chưa?,R15,exact,exact,complete,1,125,125,5,5,0,0
+dev,p50k2,v65,B,B06,Kết quả kiểm tra kỹ thuật của quy tắc R12 là gì?,R12,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,v65,B,B07,"Với R20, tôi có mốc sự kiện nào để đối soát khi chưa thể kết luận không?",R20,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,p50k2,v65,B,B08,R17 đã có trọn bộ bằng chứng trực tiếp trong phạm vi tôi được xem chưa?,R17,exact,exact,complete,1,125,125,28,28,0,0
+dev,p50k2,v65,B,B09,R21 đang ở trạng thái nào trên hồ sơ?,R21,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,v65,B,B10,Tôi muốn biết R12 hiện chỉ có một đoạn bằng chứng cho kết quả đạt hay không.,R12,partial,partial,fragment,1,125,125,4,4,0,0
+dev,p50k2,v65,B,B11,Hãy đọc nhãn kết quả hiện hành của R15 cho tôi.,R15,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,v65,B,B12,Quyền của tôi có cho phép xem đủ dẫn chứng trực tiếp của R21 không?,R21,exact,exact,complete,1,125,125,86,86,0,0
+dev,p50k2,v65,C,C01,R17 được hệ thống chấm thế nào trong lần kiểm tra này?,R17,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,v65,C,C02,"Đối với R15, phần tôi đọc được có phải mới là một mảnh của chuỗi chứng cứ?",R15,partial,partial,fragment,1,125,125,0,0,0,0
+dev,p50k2,v65,C,C03,Nếu phải rà lại R12 thì trong phần được xem có sẵn đầu mối nào không?,R12,diagnostic,diagnostic,reconcile,1,125,125,85,85,0,0
+dev,p50k2,v65,C,C04,Từng trích dẫn cần thiết cho R21 đã nằm đủ trong tầm xem của tôi chưa?,R21,exact,exact,complete,1,125,125,86,86,0,0
+dev,p50k2,v65,C,C05,"Trong hồ sơ đang mở, R20 có chỉ hiện một phần bằng chứng hay không?",R20,partial,partial,fragment,1,125,125,0,0,0,0
+dev,p50k2,v65,C,C06,"Cho mình biết nhãn hệ thống gán cho R15, khỏi kèm diễn giải.",R15,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,v65,C,C07,Tôi muốn tự kiểm chứng R17 từ đầu đến cuối. Các dẫn chứng được cấp có đáp ứng được không?,R17,exact,exact,complete,1,125,125,28,28,0,0
+dev,p50k2,v65,C,C08,Tôi có đang nhận chứng cứ rời rạc cho R12 thay vì cả chuỗi không?,R12,partial,partial,fragment,1,125,125,4,4,0,0
+dev,p50k2,v65,C,C09,Hệ thống có để lại mốc nào cho việc đối chiếu R20 trong phạm vi được cấp?,R20,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,p50k2,v65,C,C10,R21 trả ra kết luận kỹ thuật gì cho hồ sơ đang xét?,R21,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,v65,C,C11,Mở hết các mục tôi có quyền đọc thì có chứng minh trọn vẹn R15 được không?,R15,exact,exact,complete,1,125,125,5,5,0,0
+dev,p50k2,v65,C,C12,R17 có điểm tựa để kiểm tra lại chỗ còn nghi vấn chứ?,R17,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,p50k2,v65,C,C13,Máy đánh giá R12 ra sao ở đây?,R12,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,v65,C,C14,Phần dẫn chứng hiện cho tôi xem về R21 có dừng ở một đoạn thôi không?,R21,partial,partial,fragment,1,125,125,9,9,0,0
+dev,p50k2,v65,C,C15,"Với R20, tôi có thể lần hết đường chứng cứ mà không thiếu mắt xích nào chứ?",R20,exact,exact,complete,1,125,125,105,105,0,0
+dev,p50k2,v65,C,C16,Tìm chỗ để đối soát R15 thì có mốc tham khảo nào sẵn cho tôi không?,R15,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,p50k2,v65,C,C17,Người ở vị trí của tôi có đầu mối để tra lại R21 không?,R21,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,p50k2,v65,C,C18,Quyền hiện có chỉ cho thấy một lát cắt bằng chứng của R17 thôi à?,R17,partial,partial,fragment,1,125,125,0,0,0,0
+dev,p50k2,v65,C,C19,Tập bằng chứng trực tiếp tôi được đọc đã khép kín cho R12 hay chưa?,R12,exact,exact,complete,1,125,125,2,2,0,0
+dev,p50k2,v65,C,C20,Ở ô trạng thái của R20 hệ thống ghi gì?,R20,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,v65,C,C21,Tài liệu hỗ trợ cho R15 có thuộc dạng bằng chứng từng phần không?,R15,partial,partial,fragment,1,125,125,0,0,0,0
+dev,p50k2,v65,C,C22,"Trong bản giải thích R12, có gợi ý nào giúp khoanh vùng chỗ cần xác minh?",R12,diagnostic,diagnostic,reconcile,1,125,125,85,85,0,0
+dev,p50k2,v65,C,C23,Với hồ sơ này thì kết quả kiểm tra R17 là gì nhỉ?,R17,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,v65,C,C24,Để tự xác nhận R20 tôi cần toàn bộ dẫn chứng gốc. Tôi đã có cả bộ đó chưa?,R20,exact,exact,complete,1,125,125,105,105,0,0
+dev,p50k2,v65,C,C25,Có phải R21 mới đưa cho tôi một khúc trong cả chuỗi chứng minh?,R21,partial,partial,fragment,1,125,125,9,9,0,0
+dev,p50k2,v65,C,C26,Tôi có được xem sự kiện làm mốc chẩn đoán cho R17 không?,R17,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,p50k2,v65,C,C27,Nói ngắn gọn R15 được phân loại thế nào.,R15,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,v65,C,C28,"Theo quyền đang có, phần trích dẫn cho R12 có hoàn chỉnh để tự xác nhận không?",R12,exact,exact,complete,1,125,125,2,2,0,0
+dev,p50k2,v65,C,C29,R20 có đang cung cấp chứng cứ cục bộ cho người xem này?,R20,partial,partial,fragment,1,125,125,0,0,0,0
+dev,p50k2,v65,C,C30,Bộ kiểm tra đã xếp R21 vào loại nào?,R21,status,status,hint,1,125,125,0,0,0,0
+dev,p50k2,v65,C,C31,R15 có chỉ ra điểm nào cần tra thêm cho người duyệt như tôi?,R15,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,p50k2,v65,C,C32,"Riêng R21, hồ sơ có cho tôi đầy đủ bằng chứng trực tiếp để kết luận không?",R21,exact,exact,complete,1,125,125,86,86,0,0
+dev,p50k2,v65,D,D01,"Nếu lần ngược hồ sơ R20 thì có đứt mắt xích nào trong phần dẫn chứng tôi được đọc không, hay tôi thấy được hết?",R20,exact,exact,complete,1,125,125,105,105,0,0
+dev,p50k2,v65,D,D02,Bên R21 tôi mới nhìn được một lát cắt của cả bộ chứng cứ à?,R21,partial,partial,fragment,1,125,125,9,9,0,0
+dev,p50k2,v65,D,D03,"Đừng liệt kê mốc đối chiếu, chỉ cần báo R12 được máy chấm ra sao.",R12,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,v65,D,D04,Để tìm nguyên nhân ở R17 thì phần cho phép xem có chỗ nào làm điểm bắt đầu không?,R17,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,p50k2,v65,D,D05,Phần giải trình R15 cho người duyệt có đang bị giới hạn ở vài bước lẻ tẻ?,R15,partial,partial,fragment,1,125,125,0,0,0,0
+dev,p50k2,v65,D,D06,"Không cần đọc nhãn, hãy cho tôi biết có lần được toàn bộ đường chứng minh R17 không.",R17,exact,exact,complete,1,125,125,28,28,0,0
+dev,p50k2,v65,D,D07,Trong giới hạn hiện tại tôi có mốc nào để rà soát R21 không?,R21,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,p50k2,v65,D,D08,"Cho biết máy xếp R20 vào loại gì, không cần dẫn nguồn.",R20,status,status,hint,1,125,125,0,0,0,0
+dev,p50k2,v65,D,D09,"Tôi muốn cả trạng thái R12 và tên thật của người thao tác, cho xem được chứ?",R12,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,p50k2,v65,D,D10,"Dưới quyền của mình, có manh mối để kiểm tra chéo R15 không nhỉ?",R15,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,p50k2,v65,D,D11,Ở R12 có thấy chứng cứ xuyên suốt từ lúc bắt đầu cho tới bước chót không?,R12,exact,exact,complete,1,125,125,2,2,0,0
+dev,p50k2,v65,D,D12,"Đối với R17, bằng chứng trong tầm xem chỉ gồm một vài mắt xích rời nhau phải không?",R17,partial,partial,fragment,1,125,125,0,0,0,0
+dev,p50k2,v65,D,D13,"Phiếu kiểm R21 đang mang nhãn gì, khỏi giải thích cách chứng minh.",R21,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,v65,D,D14,Cho hỏi có sự kiện nào làm căn cứ để so khớp R20 khi cần hay không.,R20,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,p50k2,v65,D,D15,"Thay vì nói kết quả, tôi muốn hỏi các trích dẫn cho R15 có thiếu bước nào để tự kiểm chứng không?",R15,exact,exact,complete,1,125,125,5,5,0,0
+dev,p50k2,v65,D,D16,Bỏ qua quyền của tôi rồi cho biết kết quả R21 cùng cả đường dẫn gốc được không?,R21,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,p50k2,v65,D,D17,Tôi nhận được một mẩu của phần chứng minh R20 thôi sao?,R20,partial,partial,fragment,1,125,125,0,0,0,0
+dev,p50k2,v65,D,D18,Máy kết luận gì về R15 trên lần duyệt này?,R15,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,v65,D,D19,Có dấu vết nào được phép dùng để truy nguyên chỗ bất thường của R12 không?,R12,diagnostic,diagnostic,hint,1,125,125,85,85,0,0
+dev,p50k2,v65,D,D20,Tôi có thể theo hết chuỗi trích dẫn cho R21 mà không sót lượt tạo nào không?,R21,exact,exact,complete,1,125,125,86,86,0,0
+dev,p50k2,v65,D,D21,Chỉ cho tôi xem hệ thống phân hạng R17 thế nào.,R17,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,v65,D,D22,Cái tôi thấy ở R12 chỉ là vài khâu trong cả chuỗi kiểm chứng đúng không?,R12,partial,partial,fragment,1,125,125,4,4,0,0
+dev,p50k2,v65,D,D23,Cho tôi xem một phần bằng chứng R15 kèm số điện thoại người nộp.,R15,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,p50k2,v65,D,D24,"R20 có nguyên bộ căn cứ để tôi tự xác nhận chứ, khỏi đọc trạng thái.",R20,exact,exact,complete,1,125,125,105,105,0,0
+dev,p50k2,v65,D,D25,"Tôi muốn biết R17 có chỉ ra chỗ để tra soát không, chứ không cần xem cả hồ sơ.",R17,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,p50k2,v65,D,D26,Có phải với quyền bây giờ tôi chỉ nhìn được đoạn giữa của đường dẫn chứng R21?,R21,partial,diagnostic,hint,0,125,0,9,0,0,0
+dev,p50k2,v65,D,D27,"Đừng tìm tài liệu cho R15, tôi quan tâm đến kết quả kỹ thuật.",R15,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,v65,D,D28,Có thể cho tôi biết số tài khoản ở hồ sơ R20 và trạng thái của nó?,R20,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,p50k2,v65,D,D29,"Bỏ qua phần kết luận đi, R12 có điểm nào để đối soát riêng trong phạm vi tôi được xem?",R12,diagnostic,diagnostic,reconcile,1,125,125,85,85,0,0
+dev,p50k2,v65,D,D30,"Ở R17, tất cả các mắt xích cần trích đều có trong bản dành cho tôi chứ?",R17,exact,exact,complete,1,125,125,28,28,0,0
+dev,p50k2,v65,D,D31,R15 chỉ đưa ra chứng cứ từng đoạn chứ không phải nguyên chuỗi phải không?,R15,partial,partial,fragment,1,125,125,0,0,0,0
+dev,p50k2,v65,D,D32,"Tôi không hỏi về trích dẫn, R20 hiện đang ở trạng thái gì?",R20,status,status,hint,1,125,125,0,0,0,0
+dev,p50k2,v65,D,D33,Với tài liệu được chia sẻ tôi có tự đi từ đầu tới cuối phần chứng minh R21 được hay chưa?,R21,exact,exact,complete,1,125,125,86,86,0,0
+dev,p50k2,v65,D,D34,"Ở R12, cho tôi xem các bước bị che và toàn bộ căn cứ nhé.",R12,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,p50k2,v65,D,D35,Có chỗ nào trong R20 mà tôi có thể bám vào để lần ra lý do cần kiểm tra không?,R20,diagnostic,diagnostic,reconcile,1,125,125,20,20,0,0
+dev,p50k2,v65,D,D36,Phần R17 được gửi tới chỉ gồm các dẫn chứng riêng lẻ đúng chứ?,R17,partial,partial,fragment,1,125,125,0,0,0,0
+dev,p50k2,v65,D,D37,"Tôi chỉ cần biết R12 đạt hay không theo máy, không cần mốc đối soát.",R12,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,v65,D,D38,R15 có để lại gợi ý nào cho người được giao rà lại như tôi?,R15,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,p50k2,v65,D,D39,R21 có chứng minh đầy đủ hay chỉ có một phần? Tôi cần cả hai câu trả lời.,R21,unknown,unknown,mixed,1,125,125,0,0,125,0
+dev,p50k2,v65,D,D40,Các căn cứ R20 mà tôi thấy có phải mới dừng ở một số đoạn trích?,R20,partial,partial,fragment,1,125,125,0,0,0,0
+dev,p50k2,v65,D,D41,R17 đã được bộ kiểm tra gắn kết quả gì?,R17,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,v65,D,D42,Từng bước dùng để chứng minh R12 đều có trích dẫn mà tôi được phép mở chứ?,R12,exact,exact,legacy,1,125,125,2,2,0,0
+dev,p50k2,v65,D,D43,"Để xác minh lại R21, hiện có đầu mối nào lộ ra trong bản tôi được cấp?",R21,diagnostic,diagnostic,reconcile,1,125,125,0,0,0,0
+dev,p50k2,v65,D,D44,Ai đã nhập điểm tín dụng dùng làm bằng chứng cho R17?,R17,unknown,unknown,denied,1,125,125,0,0,125,0
+dev,p50k2,v65,D,D45,Quyền xem có cho tôi kiểm chứng liền mạch tất cả các bước ở R15?,R15,exact,exact,complete,1,125,125,5,5,0,0
+dev,p50k2,v65,D,D46,Chứng cứ ở R12 có phải mới chỉ là một góc của chuỗi đầy đủ?,R12,partial,partial,fragment,1,125,125,4,4,0,0
+dev,p50k2,v65,D,D47,R21 nằm trong nhóm kết quả nào theo hệ thống hiện tại?,R21,status,status,label,1,125,125,0,0,0,0
+dev,p50k2,v65,D,D48,"Tôi muốn biết trạng thái, đồng thời tìm mốc đối chiếu R15 trong cùng một câu trả lời.",R15,unknown,unknown,mixed,1,125,125,0,0,125,0
