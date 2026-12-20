@@ -1,0 +1,120 @@
+Q01a|Trong danh mục, khoản 1 Điều 4 có dùng những thuật ngữ gì?
+Q01b|Đọc riêng khoản 1 Điều 4 thì gặp những khái niệm nào nhỉ?
+Q02a|Ở khoản 4 Điều 5, từ chuyên môn không lặp lại có bao nhiêu?
+Q02b|Cho tôi tên các từ chuyên môn dùng ở khoản 4 Điều 5, mỗi từ ghi một lần.
+Q03a|Đang đọc khoản 2 Điều 2 thì tôi được dẫn sang đâu, kể cả phụ lục?
+Q03b|Nếu ghi mỗi nơi mà khoản 2 Điều 2 trỏ đến một lần, danh sách dài bao nhiêu mục?
+Q04a|Từ Điều 3 đi theo một lượt dẫn chiếu thì tới chỗ nào?
+Q04b|Từ Điều 3 đi theo hai lượt dẫn chiếu thì tới chỗ nào?
+Q05a|Mở những chỗ khoản 2 Điều 4 dẫn tới rồi nhặt giúp các thuật ngữ ở đó.
+Q05b|Nhặt giúp các thuật ngữ nằm ngay trong khoản 2 Điều 4.
+Q06a|Tính xem khoản 3 Điều 2 dẫn chiếu đến mấy nơi khác nhau.
+Q06b|Từ khoản 3 Điều 2 có thể sang bao nhiêu mục qua một liên kết?
+Q07a|Nếu lần hai bước viện dẫn kể từ Điều 7 thì có mấy điểm đến phân biệt?
+Q07b|Nếu mở hết các mục được Điều 7 viện dẫn thì gặp mấy khái niệm phân biệt ở đó?
+Q08a|Quy tắc R13 có gắn với những khái niệm nào ngay tại khoản gốc?
+Q08b|Quy tắc R13 có gắn với mấy khái niệm ngay tại khoản gốc?
+Q09a|Rời khoản 4 Điều 10 theo các tham chiếu, ở những chỗ vừa đến có từ khóa nào?
+Q09b|Rời khoản 4 Điều 10 theo các tham chiếu, những chỗ vừa đến lại trỏ đi đâu?
+Q10a|Đếm số thuật ngữ trong các mục mà khoản 5 Điều 10 viện dẫn, trùng thì tính một.
+Q10b|Gom từ vựng từ các đích của khoản 5 Điều 10 sẽ được bao nhiêu từ khác nhau?
+Q11a|Liệt kê đích ở chặng thứ hai khi đi từ khoản 2 Điều 14 theo các đường dẫn.
+Q11b|Có bao nhiêu đích ở chặng thứ hai khi đi từ khoản 2 Điều 14 theo các đường dẫn?
+Q12a|Chỉ tính tại khoản 2 Điều 13 thì có mấy khái niệm?
+Q12b|Tôi cần số lượng thuật ngữ khác nhau của khoản 2 Điều 13, không cần kể tên.
+Q13a|Theo khoản 6 Điều 6 phải đọc tiếp ở những mục nào?
+Q13b|Ở các mục được khoản 6 Điều 6 yêu cầu đọc tiếp có những khái niệm nào?
+Q14a|Khoản 4 Điều 16 gửi người đọc sang mục khác. Các thuật ngữ ở đầu bên kia là gì?
+Q14b|Liệt kê khái niệm ở những chỗ được khoản 4 Điều 16 tham chiếu.
+Q15a|Khoản 1 Điều 19 có tất cả bao nhiêu đích dẫn chiếu?
+Q15b|Từ khoản 1 Điều 19, nếu theo các dẫn chiếu hai lần liên tiếp thì tới bao nhiêu đích?
+Q16a|Ở khoản 5 Điều 2 có những liên kết đi ra nào?
+Q16b|Liệt kê hết các nơi mà khoản 5 Điều 2 có viện dẫn trực tiếp.
+Q17a|Hãy đếm các điểm đến trực tiếp của khoản 6 Điều 14.
+Q17b|Tôi muốn xem danh sách điểm đến trực tiếp của khoản 6 Điều 14.
+Q18a|Giúp tôi lập bảng từ ngữ được nhắc trong khoản 1 Điều 17.
+Q18b|Nếu đánh dấu các thuật ngữ xuất hiện ở khoản 1 Điều 17 thì tôi phải đánh dấu từ nào?
+Q19a|Ai là người soạn bản đầu tiên của Điều 1?
+Q19b|Cho biết tên người chấp bút Điều 1 lúc đầu.
+Q20a|Khoản 2 Điều 9 có hiệu lực từ ngày mấy?
+Q20b|Trước khi có hiệu lực, khoản 2 Điều 9 đã được sửa bao nhiêu lần?
+Q21a|Thuật ngữ đầu tiên ở khoản 3 Điều 15 dịch sang tiếng Pháp ra sao?
+Q21b|Các thuật ngữ ở khoản 3 Điều 15 thường phát âm thế nào bằng tiếng Anh?
+Q22a|Năm ngoái có bao nhiêu khách hàng khiếu nại vì khoản 3 Điều 18?
+Q22b|Có thể dự báo số khiếu nại liên quan tới khoản 3 Điều 18 quý sau không?
+Q23a|Tôi cần trích nguyên văn khoản 2 Điều 24 để gửi đồng nghiệp.
+Q23b|Đọc giúp tôi từng chữ của khoản 2 Điều 24.
+Q24a|Vì sao người ta chọn các khái niệm của Điều 20 khi soạn thảo?
+Q24b|Có biên bản nào giải thích lý do lựa chọn thuật ngữ trong Điều 20 không?
+Q25a|R12 và R15 cùng nhắc đến những khái niệm nào?
+Q25b|Kho thuật ngữ của R12 và R15 có bao nhiêu mục trùng nhau?
+Q26a|Tìm những từ khóa có ở R21 mà thiếu ở R14.
+Q26b|Tìm những từ khóa thiếu ở R21 mà lại có ở R14.
+Q27a|Khoản 3 Điều 6 và khoản 4 Điều 6 có cùng trỏ tới chỗ nào?
+Q27b|Cho tôi phần giao giữa tập tham chiếu đi ra từ khoản 3 Điều 6 với tập tham chiếu đi ra từ khoản 4 Điều 6.
+Q28a|Đếm hộ các mục khoản 4 Điều 2 dẫn đến nhưng khoản 5 Điều 2 không dẫn đến.
+Q28b|Lấy khoản 4 Điều 2 làm mốc, khoản 5 Điều 2 dẫn đến thêm mấy mục nữa?
+Q29a|Bao nhiêu thuật ngữ của khoản 2 Điều 12 cũng có mặt trong R16?
+Q29b|Bao nhiêu thuật ngữ của khoản 2 Điều 12 không có mặt trong R16?
+Q30a|Bỏ các thuật ngữ của R17 khỏi danh sách thuật ngữ của R15 thì còn gì?
+Q30b|So với R17, ở R15 có thêm các từ chuyên môn nào?
+Q31a|Nơi nào được R22 dẫn chiếu nhưng lại vắng trong tập dẫn chiếu của R14?
+Q31b|Nơi nào được R22 dẫn chiếu và cũng nằm trong tập dẫn chiếu của R14?
+Q32a|Gạch những địa chỉ do R12 tham chiếu khỏi danh sách địa chỉ mà khoản 3 Điều 5 tham chiếu. Gửi tôi phần còn lại.
+Q32b|Từ danh sách địa chỉ do R12 tham chiếu, gạch hết những nơi khoản 3 Điều 5 tham chiếu. Gửi tôi phần còn lại.
+Q33a|Đọc khoản 1 Điều 11 rồi R03, những thuật ngữ nào xuất hiện trong cả hai?
+Q33b|Lập danh sách từ ngữ trùng nhau giữa khoản 1 Điều 11 với R03.
+Q34a|Có mấy địa chỉ được cả khoản 3 Điều 2 lẫn khoản 2 Điều 27 viện dẫn?
+Q34b|Có mấy địa chỉ được khoản 3 Điều 2 viện dẫn mà khoản 2 Điều 27 bỏ qua?
+Q35a|Xét thuật ngữ ở những mục khoản 2 Điều 4 dẫn tới và ở chính khoản 1 Điều 6, cho biết phần chung.
+Q35b|Xét thuật ngữ ngay ở khoản 2 Điều 4 và ngay ở khoản 1 Điều 6, cho biết phần chung.
+Q36a|Lấy thuật ngữ R14 nhắc tới, loại các từ ở chỗ mà khoản 3 Điều 10 dẫn sang. Còn những từ nào?
+Q36b|Bỏ thuật ngữ của R14 khỏi tập từ ở chỗ mà khoản 3 Điều 10 dẫn sang. Còn những từ nào?
+Q37a|Từ khoản 4 Điều 10 đi hai chặng theo viện dẫn, có bao nhiêu đích trùng với đích trực tiếp của R22?
+Q37b|Từ khoản 4 Điều 10 đi một chặng theo viện dẫn, có bao nhiêu đích trùng với đích trực tiếp của R22?
+Q38a|Nếu loại các đích trực tiếp của R15 khỏi tập đích sau hai bước từ khoản 2 Điều 14, còn những chỗ nào?
+Q38b|Các đích trực tiếp của R15 và các đích sau hai bước từ khoản 2 Điều 14 trùng nhau ở đâu?
+Q39a|Ở những chỗ R12 trỏ đến và những chỗ khoản 5 Điều 5 trỏ đến, các thuật ngữ nào là chung?
+Q39b|Ở những chỗ R12 trỏ đến và những chỗ khoản 5 Điều 5 trỏ đến, có mấy thuật ngữ chung?
+Q40a|Đi hai lượt từ khoản 2 Điều 4, những đích nào không thể đến được khi đi hai lượt từ khoản 3 Điều 10 theo dẫn chiếu?
+Q40b|Nếu lấy đích sau hai lượt dẫn chiếu từ khoản 2 Điều 4 làm chuẩn, khoản 3 Điều 10 đi hai lượt có thêm đích nào?
+Q41a|Từ nơi được khoản 2 Điều 12 viện dẫn gom các khái niệm lại, trừ đi các khái niệm ở R11. Còn lại bao nhiêu?
+Q41b|Có mấy từ khóa ở chỗ mà khoản 2 Điều 12 dẫn sang nhưng không có ngay tại R11?
+Q42a|Khái niệm nào có trong khoản 3 Điều 16 và cũng có ở nơi mà khoản 4 Điều 10 trỏ tới?
+Q42b|So với khái niệm trong khoản 3 Điều 16, nơi mà khoản 4 Điều 10 trỏ tới có thêm khái niệm nào?
+Q43a|Bao nhiêu mục được khoản 6 Điều 2 viện dẫn nhưng không thuộc các đích sau hai bước từ khoản 2 Điều 6?
+Q43b|Loại các mục được khoản 6 Điều 2 viện dẫn khỏi các đích sau hai bước từ khoản 2 Điều 6. Đếm phần còn lại.
+Q44a|Các đích sau hai lần tham chiếu từ khoản 3 Điều 5 có những mục nào chung với các đích trực tiếp của R21?
+Q44b|Từ khoản 3 Điều 5 theo dẫn chiếu hai chặng, điểm đến nào cũng được R21 dẫn tới ngay?
+Q45a|Ở các nơi được khoản 2 Điều 11 trỏ tới có từ khóa nào vắng ở các nơi được khoản 2 Điều 17 trỏ tới?
+Q45b|Ở các nơi được khoản 2 Điều 11 trỏ tới có từ khóa nào cũng xuất hiện ở các nơi được khoản 2 Điều 17 trỏ tới?
+Q46a|Nếu đã thuộc thuật ngữ ở R11, sang những mục mà R12 viện dẫn sẽ phải học thêm mấy thuật ngữ?
+Q46b|Trừ các khái niệm của R11, còn bao nhiêu khái niệm tại các nơi được R12 dẫn chiếu?
+Q47a|Đi hai bước liên kết từ khoản 4 Điều 10 và hai bước từ khoản 3 Điều 10 thì có thể gặp nhau ở đích nào?
+Q47b|Đi hai bước liên kết từ khoản 4 Điều 10 và hai bước từ khoản 3 Điều 10 thì có thể gặp nhau ở bao nhiêu đích?
+Q48a|Đọc các mục được R22 viện dẫn, có bao nhiêu từ ngữ trong đó cũng thấy ở chính R03?
+Q48b|Đọc các mục được R22 viện dẫn, có bao nhiêu từ ngữ trong đó không thấy ở chính R03?
+Q49a|Điều 26 dẫn chiếu trực tiếp đến những nơi nào cũng nằm ở cuối hai lượt tham chiếu từ R12?
+Q49b|Điều 26 dẫn chiếu trực tiếp đến những nơi nào cũng được R12 dẫn chiếu trực tiếp?
+Q50a|Bỏ tập thuật ngữ ở nơi khoản 4 Điều 16 trỏ tới khỏi tập thuật ngữ ở nơi khoản 2 Điều 11 trỏ tới. Liệt kê phần còn lại.
+Q50b|Tập thuật ngữ ở nơi khoản 4 Điều 16 trỏ tới có những gì mà tập thuật ngữ ở nơi khoản 2 Điều 11 trỏ tới không có?
+Q51a|Lọc ra từ chuyên môn chỉ xuất hiện bên khoản 1 Điều 12 khi đối chiếu với R01.
+Q51b|Các khái niệm nào của khoản 1 Điều 12 không được R01 nhắc đến?
+Q52a|Bao nhiêu điểm đến thiếu ở danh sách viện dẫn của khoản 2 Điều 2 nhưng có ở danh sách của R21?
+Q52b|Hai danh sách viện dẫn của khoản 2 Điều 2 và R21 chia sẻ bao nhiêu điểm đến?
+Q53a|Ở bước thứ hai từ khoản 2 Điều 6 có những đích nào không được khoản 4 Điều 2 viện dẫn trực tiếp?
+Q53b|Liệt kê đích sau hai chặng từ khoản 2 Điều 6, bỏ đi nơi mà khoản 4 Điều 2 trực tiếp trỏ tới.
+Q54a|Đếm số khái niệm trùng giữa khoản 1 Điều 18 và những nơi mà khoản 4 Điều 6 tham chiếu.
+Q54b|Cho tên các khái niệm trùng giữa khoản 1 Điều 18 và những nơi mà khoản 4 Điều 6 tham chiếu.
+Q55a|Giữa R12 và R22 quy tắc nào được thông qua trước?
+Q55b|R12 và R22 cách nhau mấy ngày ban hành?
+Q56a|R21 và R03 cùng bị vi phạm ở bao nhiêu hồ sơ thực tế?
+Q56b|Bao nhiêu hồ sơ thực tế trượt R21 nhưng qua R03?
+Q57a|Tác giả khoản 1 Điều 10 và khoản 2 Điều 11 có phải cùng một người?
+Q57b|Ai chịu trách nhiệm soạn khoản 1 Điều 10 lẫn khoản 2 Điều 11?
+Q58a|Thuật ngữ chung của R17 và R14 có nghĩa gì trong tiếng Đức?
+Q58b|Hãy viết câu ví dụ cho từng thuật ngữ chung của R17 và R14.
+Q59a|Khoản 4 Điều 5 với khoản 2 Điều 13, bên nào dễ hiểu hơn?
+Q59b|Bạn có thể xếp khoản 4 Điều 5 với khoản 2 Điều 13 theo độ khó khi đọc không?
+Q60a|Giữa Điều 7 và Điều 3, áp dụng cái nào sẽ giảm được nhiều chi phí hơn?
+Q60b|Nếu áp dụng đồng thời Điều 7 và Điều 3 thì dự đoán tiết kiệm được bao nhiêu tiền?
