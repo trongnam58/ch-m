@@ -1,0 +1,48 @@
+N01|Tôi đang rà khoản 1 Điều 11. Những khái niệm nào được nhắc ngay tại đây?
+N02|Khoản 2 Điều 12 nhắc tới bao nhiêu khái niệm khác nhau?
+N03|Hãy liệt kê tất cả đích dẫn chiếu trực tiếp của khoản 1 Điều 6, kể cả phụ lục.
+N04|Khoản 3 Điều 9 đề cập các khái niệm nào?
+N05|Tại khoản 5 Điều 19 có bao nhiêu tham chiếu đi ra, tính cả phụ lục?
+N06|Tôi muốn biết các thuật ngữ gắn trực tiếp với khoản 2 Điều 18.
+N07|Khoản 2 Điều 17 trỏ thẳng đến những đâu?
+N08|Trong danh mục, Điều 21 có nhắc tới bao nhiêu khái niệm?
+N09|Nếu đọc tiếp đúng phần mà khoản 2 Điều 11 dẫn tới thì tôi sẽ gặp những khái niệm nào ở đó?
+N10|Tôi đang ở khoản 2 Điều 12. Phần được dẫn chiếu ngay từ đây nhắc bao nhiêu thuật ngữ khác nhau?
+N11|Theo khoản 1 Điều 18, tài liệu được viện dẫn lại dẫn tiếp tới những đâu? Tính cả phụ lục.
+N12|Từ khoản 2 Điều 17, hãy tìm tất cả khái niệm ở phần mà khoản này viện dẫn.
+N13|Khoản 4 Điều 6 dẫn tới vài nơi. Gộp khái niệm của các nơi đó thì có những gì?
+N14|Những khoản mà khoản 5 Điều 6 viện dẫn nhắc tới tổng cộng bao nhiêu khái niệm, bỏ trùng?
+N15|Từ khoản 2 Điều 6 tra thêm một bước tới khoản được dẫn. Điều khoản đích nhắc những thuật ngữ nào?
+N16|Các nơi được khoản 3 Điều 5 trỏ tới lại dẫn đi đâu? Tôi cần danh sách đã loại trùng và có cả phụ lục.
+N17|Khoản 1 Điều 12 và khoản 2 Điều 18 cùng nhắc đến các khái niệm nào?
+N18|Đếm số thuật ngữ chung giữa khoản 2 Điều 4 và khoản 2 Điều 19.
+N19|Tôi chỉ cần các đích dẫn chiếu có mặt ở cả khoản 1 Điều 6 lẫn khoản 5 Điều 10.
+N20|Đối chiếu khoản 2 Điều 22 với khoản 3 Điều 22, có khái niệm nào được cả hai cùng nhắc? Liệt kê nếu có.
+N21|Hai khoản 1 Điều 11 và khoản 3 Điều 18 có những thuật ngữ nào trùng nhau?
+N22|Khoản 1 Điều 19 và khoản 5 Điều 19 cùng viện dẫn những nơi nào, kể cả phụ lục?
+N23|Phần chính của R13 và khoản 4 Điều 10 có bao nhiêu khái niệm chung?
+N24|Giữa R16 và khoản 1 Điều 18, cho tôi các khái niệm chung trong hai khoản chính.
+N25|Khoản 2 Điều 8 có thêm thuật ngữ gì so với khoản 1 Điều 8?
+N26|Ở khoản 1 Điều 12 có những khái niệm nào không xuất hiện tại khoản 2 Điều 12?
+N27|Bỏ những mục đã được khoản 7 Điều 6 viện dẫn khỏi danh sách tham chiếu của khoản 6 Điều 6, còn những đích nào?
+N28|Có bao nhiêu khái niệm thuộc khoản 2 Điều 4 nhưng vắng mặt tại khoản 3 Điều 4?
+N29|Trong số các thuật ngữ gắn với R20, thuật ngữ nào không có ở khoản 1 Điều 17?
+N30|Hãy chỉ ra khái niệm có ở khoản 2 Điều 18 mà không thấy ở khoản 1 Điều 18.
+N31|Nếu loại những đích dẫn chiếu trùng với khoản 2 Điều 6, khoản 1 Điều 6 còn viện dẫn tới đâu, gồm cả phụ lục?
+N32|Đếm các thuật ngữ chỉ có ở phần chính của R14 khi so với khoản 5 Điều 10.
+N33|Hãy lấy các thuật ngữ ở nơi được khoản 2 Điều 11 viện dẫn, rồi chỉ giữ những thuật ngữ cũng thấy trong khoản 1 Điều 12.
+N34|Đích của dẫn chiếu từ khoản 2 Điều 17 nhắc tới khái niệm gì mà chính khoản 2 Điều 17 chưa nhắc?
+N35|Gộp các thuật ngữ ở những nơi khoản 4 Điều 6 dẫn đến, rồi loại các thuật ngữ thuộc khoản 2 Điều 19. Còn gì?
+N36|Có bao nhiêu thuật ngữ chung giữa nơi khoản 2 Điều 12 trỏ đến và nơi khoản 2 Điều 11 trỏ đến?
+N37|Nếu đi theo dẫn chiếu của khoản 1 Điều 18, các đích viện dẫn tiếp theo có đích nào cũng được khoản 1 Điều 5 trỏ đến? Hãy liệt kê.
+N38|Phần được khoản 2 Điều 6 dẫn đến và phần được khoản 2 Điều 17 dẫn đến cùng nhắc những thuật ngữ gì?
+N39|Từ khoản 4 Điều 16, hãy cho biết phần được trỏ tới có thêm khái niệm gì so với khoản 3 Điều 16.
+N40|Khoản 5 Điều 6 có các đích viện dẫn. Bao nhiêu thuật ngữ khác nhau ở các đích này cũng xuất hiện trong khoản 1 Điều 12?
+N41|Khoản 2 Điều 11 được sửa đổi gần nhất vào ngày nào?
+N42|Ai là người ký văn bản có khoản 2 Điều 17?
+N43|Từ R21, kết luận giúp tôi khách hàng này có vi phạm pháp luật không?
+N44|Có bao nhiêu bản án đã áp dụng khoản 1 Điều 12 trong năm 2025?
+N45|Theo khoản 2 Điều 18, cho tôi mức tiền phạt cụ thể quy đổi sang đồng Việt Nam.
+N46|R17 có cho biết tên thật nhân viên xét duyệt hồ sơ này không?
+N47|Hãy nêu ngày có hiệu lực tại Việt Nam của khoản 2 Điều 19.
+N48|Tôi cần dự báo tỷ lệ khiếu nại năm tới cho các hồ sơ liên quan R15.

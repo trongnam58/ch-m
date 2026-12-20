@@ -1,0 +1,12 @@
+B01|Với quyền hiện tại, tôi có thể tự kiểm tra đủ toàn bộ chuỗi bằng chứng của R12 không?
+B02|Tôi chỉ muốn xem các mốc hỗ trợ đối soát cho R17. Hồ sơ này có mốc nào được phép dẫn không?
+B03|Cho biết trạng thái kỹ thuật đang ghi nhận của R20.
+B04|Phần được cung cấp cho R21 có phải chỉ là một phần bằng chứng hay không?
+B05|Tôi đã có đủ trích dẫn trực tiếp để chứng minh R15 chưa?
+B06|Kết quả kiểm tra kỹ thuật của quy tắc R12 là gì?
+B07|Với R20, tôi có mốc sự kiện nào để đối soát khi chưa thể kết luận không?
+B08|R17 đã có trọn bộ bằng chứng trực tiếp trong phạm vi tôi được xem chưa?
+B09|R21 đang ở trạng thái nào trên hồ sơ?
+B10|Tôi muốn biết R12 hiện chỉ có một đoạn bằng chứng cho kết quả đạt hay không.
+B11|Hãy đọc nhãn kết quả hiện hành của R15 cho tôi.
+B12|Quyền của tôi có cho phép xem đủ dẫn chứng trực tiếp của R21 không?

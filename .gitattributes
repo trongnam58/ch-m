@@ -2,3 +2,9 @@ configs/loan_*.json text eol=lf
 data/processed/*.json text eol=lf
 archive/bpic2017-workflow-*.zip -text
 archive/bpic2017-workflow-*.zip.sha256 text eol=lf
+v69/policy.py text eol=lf
+v69_live/*.py text eol=lf
+v69_live/*.json text eol=lf
+v70/*.py text eol=lf
+research/iciit2027/v70/*.csv text eol=lf
+research/iciit2027/v70/*.json text eol=lf

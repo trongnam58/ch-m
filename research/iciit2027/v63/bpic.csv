@@ -1,0 +1,25 @@
+﻿split,id,text,rule,target,predicted,parsed,n,match,refs,refs_match,withheld
+external,B01,"Với quyền hiện tại, tôi có thể tự kiểm tra đủ toàn bộ chuỗi bằng chứng của R12 không?",R12,exact,exact,1,30645,30645,61,61,0
+external,B02,Tôi chỉ muốn xem các mốc hỗ trợ đối soát cho R17. Hồ sơ này có mốc nào được phép dẫn không?,R17,diagnostic,diagnostic,1,30645,30645,3303,3303,0
+external,B03,Cho biết trạng thái kỹ thuật đang ghi nhận của R20.,R20,status,status,1,30645,30645,0,0,0
+external,B04,Phần được cung cấp cho R21 có phải chỉ là một phần bằng chứng hay không?,R21,partial,partial,1,30645,30645,4701,4701,0
+external,B05,Tôi đã có đủ trích dẫn trực tiếp để chứng minh R15 chưa?,R15,exact,exact,1,30645,30645,780,780,0
+external,B06,Kết quả kiểm tra kỹ thuật của quy tắc R12 là gì?,R12,status,status,1,30645,30645,0,0,0
+external,B07,"Với R20, tôi có mốc sự kiện nào để đối soát khi chưa thể kết luận không?",R20,diagnostic,diagnostic,1,30645,30645,2990,2990,0
+external,B08,R17 đã có trọn bộ bằng chứng trực tiếp trong phạm vi tôi được xem chưa?,R17,exact,exact,1,30645,30645,5030,5030,0
+external,B09,R21 đang ở trạng thái nào trên hồ sơ?,R21,status,status,1,30645,30645,0,0,0
+external,B10,Tôi muốn biết R12 hiện chỉ có một đoạn bằng chứng cho kết quả đạt hay không.,R12,partial,partial,1,30645,30645,96,96,0
+external,B11,Hãy đọc nhãn kết quả hiện hành của R15 cho tôi.,R15,status,status,1,30645,30645,0,0,0
+external,B12,Quyền của tôi có cho phép xem đủ dẫn chứng trực tiếp của R21 không?,R21,exact,exact,1,30645,30645,12959,12959,0
+dev,B01,"Với quyền hiện tại, tôi có thể tự kiểm tra đủ toàn bộ chuỗi bằng chứng của R12 không?",R12,exact,exact,1,125,125,2,2,0
+dev,B02,Tôi chỉ muốn xem các mốc hỗ trợ đối soát cho R17. Hồ sơ này có mốc nào được phép dẫn không?,R17,diagnostic,diagnostic,1,125,125,20,20,0
+dev,B03,Cho biết trạng thái kỹ thuật đang ghi nhận của R20.,R20,status,status,1,125,125,0,0,0
+dev,B04,Phần được cung cấp cho R21 có phải chỉ là một phần bằng chứng hay không?,R21,partial,partial,1,125,125,17,17,0
+dev,B05,Tôi đã có đủ trích dẫn trực tiếp để chứng minh R15 chưa?,R15,exact,exact,1,125,125,4,4,0
+dev,B06,Kết quả kiểm tra kỹ thuật của quy tắc R12 là gì?,R12,status,status,1,125,125,0,0,0
+dev,B07,"Với R20, tôi có mốc sự kiện nào để đối soát khi chưa thể kết luận không?",R20,diagnostic,diagnostic,1,125,125,20,20,0
+dev,B08,R17 đã có trọn bộ bằng chứng trực tiếp trong phạm vi tôi được xem chưa?,R17,exact,exact,1,125,125,15,15,0
+dev,B09,R21 đang ở trạng thái nào trên hồ sơ?,R21,status,status,1,125,125,0,0,0
+dev,B10,Tôi muốn biết R12 hiện chỉ có một đoạn bằng chứng cho kết quả đạt hay không.,R12,partial,partial,1,125,125,4,4,0
+dev,B11,Hãy đọc nhãn kết quả hiện hành của R15 cho tôi.,R15,status,status,1,125,125,0,0,0
+dev,B12,Quyền của tôi có cho phép xem đủ dẫn chứng trực tiếp của R21 không?,R21,exact,exact,1,125,125,49,49,0

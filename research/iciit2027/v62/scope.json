@@ -1,0 +1,15 @@
+{
+  "code": "ac2d0955885579c0b655c61fbb9c4f9f6bad9cc782f907fcf6bf7a91e97b5571",
+  "dev": {
+    "cases": 125,
+    "changed_cases": 10,
+    "new_events": 26,
+    "selection": "14bf639370c161ee6e35ed05e5f06a2f38aaf6e89e01f09894a7903e7cb6915f"
+  },
+  "external": {
+    "cases": 30645,
+    "changed_cases": 2658,
+    "new_events": 5621,
+    "selection": "1cc9e352f0132c060005a70e4eefeefb7da0644a90307a17fb9f87fbefb59c02"
+  }
+}

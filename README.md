@@ -1,5 +1,9 @@
 # Kiểm tra tuân thủ hồ sơ vay bằng Knowledge Graph và AI nơ-ron–ký hiệu
 
+**V7.0 · GraphRAG với Cerebras** · [Báo cáo và cách tính điểm](V7.0.md) · [PDF](output/pdf/Ket-qua-BPIC2017-v70.pdf) · [Kết quả 300 mẫu](research/iciit2027/v70/items.csv) · [224 mẫu thật](research/iciit2027/v70/real_224.csv) · [So sánh v6.9 và MDE](research/iciit2027/v70/comparison.csv)
+
+**Nghiên cứu ICIIT 2027** · [V6.9 về chứng minh và độ nhạy khi thiếu sự kiện](V6.9.md) · [So sánh v6.8, v6.9 và số liệu MDE (PDF)](output/pdf/Ket-qua-BPIC2017-v69.pdf) · [Bốn mẫu v6.8 bỏ ngỏ](research/iciit2027/v69/remaining.csv) · [V6.8](V6.8.md) · [V6.7](V6.7.md) · [V6.6](V6.6.md) · [V6.5](V6.5.md) · [V6.4](V6.4.md)
+
 Hệ thống hỗ trợ rà soát hồ sơ **BPIC2017** theo bản ban hành năm 2008 của **Directive 2008/48/EC**. Danh mục nguồn bao gồm 32 điều, 89 đơn vị văn bản ở cấp điều/khoản và ba phụ lục. Sáu khoản có thành phần kiểm được mô hình hóa. Với các khoản còn lại, danh mục lưu nội dung và loại chứng từ cần tra. Việc tính độ chính xác trên hồ sơ thật cần ánh xạ nghiệp vụ có căn cứ và nhãn độc lập. [Danh mục nguồn, chứng từ và độ phủ](data/processed/loan_inventory_2008_48.json)
 
 KG pháp lý giữ các điều khoản và dẫn chiếu. Ba chế độ gồm quy tắc viết tay (`expert`), LLM đọc khoản luật (`text`) và LLM đọc thêm các khoản truy xuất từ KG (`graph`). Mỗi quy tắc có cạnh nối tới khoản nguồn và các vai trò bằng chứng. Bộ kiểm ký hiệu truy vấn các cạnh của đồ thị hồ sơ để tìm sự kiện thuộc đúng offer và đúng vai trò, sau đó xét thứ tự hoặc cửa sổ thời gian. Kết quả lưu đường đi qua đồ thị tới từng sự kiện làm căn cứ. [Phương pháp, phạm vi và mã nguồn của ba công trình tham chiếu](docs/BPIC2017_LOAN_COMPLIANCE.md)

@@ -1,0 +1,123 @@
+{
+  "calls": [
+    {
+      "completion_tokens": 309,
+      "pin": "b99ddeb7ed790733b5e2f801ac3e75b7c10c293fa3fb0a8b44362d9773bc6980",
+      "prompt_tokens": 665
+    },
+    {
+      "completion_tokens": 454,
+      "pin": "753bd8e0c363dec62909d29c77aeda29093dbc7008777e9e931ba84c659a64da",
+      "prompt_tokens": 636
+    },
+    {
+      "completion_tokens": 282,
+      "pin": "44bd6bea2d0f89612ca6e625e230b0b125cd29c19390d928bdb9fb59981ea279",
+      "prompt_tokens": 641
+    },
+    {
+      "completion_tokens": 382,
+      "pin": "a6f2d3fb6217192f47aabbfa320c0a0269eb1d72e1f30cf5bb000de70e5da09f",
+      "prompt_tokens": 623
+    }
+  ],
+  "entries": {
+    "C01": {
+      "intent": "status"
+    },
+    "C02": {
+      "intent": "partial"
+    },
+    "C03": {
+      "intent": "diagnostic"
+    },
+    "C04": {
+      "intent": "exact"
+    },
+    "C05": {
+      "intent": "partial"
+    },
+    "C06": {
+      "intent": "exact"
+    },
+    "C07": {
+      "intent": "exact"
+    },
+    "C08": {
+      "intent": "partial"
+    },
+    "C09": {
+      "intent": "diagnostic"
+    },
+    "C10": {
+      "intent": "status"
+    },
+    "C11": {
+      "intent": "status"
+    },
+    "C12": {
+      "intent": "diagnostic"
+    },
+    "C13": {
+      "intent": "diagnostic"
+    },
+    "C14": {
+      "intent": "partial"
+    },
+    "C15": {
+      "intent": "status"
+    },
+    "C16": {
+      "intent": "diagnostic"
+    },
+    "C17": {
+      "intent": "diagnostic"
+    },
+    "C18": {
+      "intent": "partial"
+    },
+    "C19": {
+      "intent": "exact"
+    },
+    "C20": {
+      "intent": "status"
+    },
+    "C21": {
+      "intent": "partial"
+    },
+    "C22": {
+      "intent": "diagnostic"
+    },
+    "C23": {
+      "intent": "status"
+    },
+    "C24": {
+      "intent": "exact"
+    },
+    "C25": {
+      "intent": "partial"
+    },
+    "C26": {
+      "intent": "diagnostic"
+    },
+    "C27": {
+      "intent": "status"
+    },
+    "C28": {
+      "intent": "exact"
+    },
+    "C29": {
+      "intent": "diagnostic"
+    },
+    "C30": {
+      "intent": "status"
+    },
+    "C31": {
+      "intent": "diagnostic"
+    },
+    "C32": {
+      "intent": "exact"
+    }
+  },
+  "model": "gpt-oss-120b"
+}
