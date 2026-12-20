@@ -1,0 +1,42 @@
+{
+  "version": "6.4",
+  "parser_sha256": "63c89b7443b6e5cb62761b0e0b9373347be6af165f42faa5d6eb9ae12132997c",
+  "baseline": "f455b03ae8040753d32e557890d40a306439246d",
+  "development": [
+    "v63/vi.txt",
+    "v63/blind.txt",
+    "v63/case_vi.txt"
+  ],
+  "evaluation": {
+    "policy_pairs": 60,
+    "utterances_per_pair": 2,
+    "answerable_pairs": 48,
+    "unsupported_pairs": 12,
+    "case_questions": 32,
+    "exclude_unordered_roots_from": [
+      "v62/questions.txt",
+      "v63/vi.txt",
+      "v63/blind.txt"
+    ],
+    "primary": "exact structured plan among answerable questions before retrieval",
+    "secondary": [
+      "answer plus exact source set",
+      "correct explicit abstention",
+      "both members correct",
+      "number of corrected and regressed responses"
+    ],
+    "retrieval_budget": 4,
+    "bootstrap_unit": "pair",
+    "draws": 5000,
+    "seed": 6401,
+    "model": "gpt-oss-120b",
+    "temperature": 0,
+    "arms": [
+      "v63",
+      "local",
+      "v64"
+    ],
+    "proposal": "Reuse a single v63 batch prediction in both paired arms. Evaluate all scheduled items, including refusals and over-budget inputs.",
+    "bpic": "v6.3 frozen P2 cohort and checks. Reproduce the existing 12 and compare on 32 new questions. No event data in inference calls."
+  }
+}
