@@ -1,0 +1,67 @@
+{
+  "version": "5.5",
+  "baseline": "759dee274a1b3483ba57a9241dc4781ad046eaa9c8794ad88cb76e1cd4eb73d3",
+  "manifests": {
+    "dev": "2acf2c390b1d25ead387e8be0d3681b0592b1df957f85cdf05a78e180155aa35",
+    "smoke": "ed59a67aa1f61e9d61bf33c617c5e3ffa75cb4b1b7c41be24abbfa78c6f7ef5e"
+  },
+  "sampled": 512,
+  "cohort": "357917c6565c132480f5ba6a70225f01b28ba40115d64e326351c8432539df10",
+  "scenarios": 271,
+  "smoke": 19,
+  "seeds": [
+    401,
+    402,
+    403
+  ],
+  "rates": [
+    5,
+    10,
+    20,
+    30,
+    50
+  ],
+  "extended": "case level, ceiling, one eligible target per application",
+  "challenge": [
+    "F13",
+    "F16",
+    "F17"
+  ],
+  "faults": [
+    "F1 event loss",
+    "F2 wrong offer",
+    "F3 lifecycle",
+    "F4 missing time",
+    "F5 missing offer attributes",
+    "F6 duplicate ID",
+    "F7 compound loss",
+    "F8 redirected return and acceptance",
+    "F9 redirected acceptance and removed returns",
+    "F10 score substitution",
+    "F11 cost/amount/joint by seed 401/402/403, using available fields",
+    "F12 completed call moved before application",
+    "F13 foreign source record",
+    "F14 conflicting case amount",
+    "F15 whole offer removed",
+    "F16 two inconsistent assertions with same ID",
+    "F17 shared dispatch, separate proofs",
+    "F18 structurally feasible suffix reassignment"
+  ],
+  "primary": "technical selective risk and decision coverage, paired v55 minus v54 on affected cases pooled over F10/11/12/14/15/18",
+  "bootstrap": {
+    "draws": 2000,
+    "seed": 5507,
+    "unit": "application with all its affected repetitions"
+  },
+  "secondary": "violation recall, false compliance on clean technical V, changes in citation sets, feedback recovery",
+  "cost": {
+    "certify": 2,
+    "verify": 2,
+    "supplement": 3,
+    "reconcile": 5,
+    "review": 4
+  },
+  "study": "BPIC55 adjudicated dev pilot, 15 cases, five rules",
+  "neural": "dev only OOF link ranking, no automatic decisions",
+  "exploratory": "Designed after inspecting dev. F11 single and joint, R17 zero is uncertain, no claim of improvement on dev."
+}

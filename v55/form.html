@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>BPIC55 · Đọc nhật ký</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:1190px;padding:1rem;background:#eff4f6;color:#182f42;font:16px/1.5 system-ui,sans-serif}
+header,.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+main{background:white;border:1px solid #cadae1;border-radius:.6rem;padding:clamp(1rem,2vw,2rem);margin:1rem auto}
+section{max-width:46rem;margin:auto}
+h1{font-size:1.35rem;margin:0}
+button,select{font:inherit;color:inherit;background:white;border:1px solid #576f7b;padding:.6rem;border-radius:.4rem}
+button,label,summary{cursor:pointer}
+button{font-weight:600;background:#005f58;color:white}
+button:disabled{opacity:.55;cursor:default}
+button#stop{color:#733919;background:white}
+:focus-visible{outline:3px solid #a74900;outline-offset:3px}
+#clock{font-variant-numeric:tabular-nums}
+#clock.urgent{color:#953311;font-weight:bold}
+details{margin:.6rem 0}
+#log{max-height:44vh;overflow:auto;margin:1rem 0;border:1px solid #c3d1d8}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th{position:sticky;top:0;background:#173d56;color:white;text-align:left}
+td,th{padding:.45rem .6rem;border-bottom:1px solid #c7d8e0}
+td:first-child{white-space:nowrap}
+tr.trigger{background:#fff0c4}
+tr.related{background:#d7f5ed}
+tr:has(:checked){box-shadow:inset 4px 0 #005f58}
+input{vertical-align:middle;width:1.1rem;height:1.1rem}
+small{display:block;color:#374e62;font-weight:600}
+</style>
+<header><strong id="code"></strong><span id="clock" role="timer"></span><button id="stop">Dừng và xoá</button></header>
+<main>
+<section id="intro">
+  <h1>Đánh giá quy tắc kỹ thuật</h1>
+  <p id="duration"></p>
+  <p>Đọc độc lập. Với từng câu, chọn một kết luận kỹ thuật và một nguồn chính cần đối chiếu.
+  Đánh dấu tập dòng tối thiểu làm căn cứ cho lựa chọn. Khi thiếu chứng cứ, trích dòng cho thấy cần xác minh thêm.
+  Phiếu không dùng để quyết định cho vay hay đánh giá tuân thủ pháp luật.</p>
+  <p>Đây là hoạt động tự nguyện. Bạn có thể dừng bất kỳ lúc nào và nghỉ giữa các câu.
+  Trang hoạt động ngoại tuyến, ghi mã phiếu, lựa chọn, thời gian và việc ẩn thẻ.
+  Tải lại trang sẽ mất tiến độ. Khi hoàn tất, chỉ gửi tệp riêng cho điều phối viên nếu bạn đồng ý.
+  Có thể liên hệ điều phối viên bằng mã phiếu để rút dữ liệu.</p>
+  <label><input type="checkbox" id="consent"> Tôi đã hiểu và đồng ý tham gia.</label>
+</section>
+<details id="help" open>
+  <summary>Quy ước đọc nhật ký</summary>
+  <p>Mỗi dòng E là một sự kiện. Cột Offer trỏ tới dòng tạo đề nghị, dấu ? là liên kết không truy được.
+  Thời gian tính bằng giây từ dòng đầu. Xét mọi lần kích hoạt. Với quan hệ thời gian, cần trạng thái complete
+  và mốc tăng nghiêm ngặt. Hai mốc trùng nhau không chứng minh thứ tự. Gợi ý màu, nếu có, chỉ giúp định vị.</p>
+  <p>Chọn “Không kích hoạt” nếu thiếu sự kiện kích hoạt. Phân biệt dữ liệu mâu thuẫn với thiếu chứng cứ.
+  Khi có nhiều mốc, ưu tiên mâu thuẫn rõ ràng, rồi phản ví dụ đáng tin, rồi chưa đủ dữ kiện.
+  Chỉ kết luận đạt khi đủ bằng chứng. Không suy ra vi phạm chỉ từ việc thiếu sự kiện.</p>
+</details>
+<p id="notice" aria-live="polite"></p>
+<button id="start" disabled>Bắt đầu câu 1</button>
+<div id="trial" hidden>
+  <h1 id="rule" tabindex="-1"></h1>
+  <p id="question"></p>
+  <div id="log" tabindex="0" role="region" aria-label="Nhật ký">
+    <table>
+      <thead><tr><th>Trích</th><th>Giây</th><th>Hoạt động</th><th>Trạng thái</th><th>Offer</th><th>Thuộc tính</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <div class="bar">
+    <label>Kết luận
+      <select id="label">
+        <option value="">Chọn nhãn</option>
+        <option value="SATISFIED">Đạt</option>
+        <option value="VIOLATION">Vi phạm kỹ thuật</option>
+        <option value="UNKNOWN">Chưa đủ dữ kiện</option>
+        <option value="CONFLICT">Mâu thuẫn</option>
+        <option value="INACTIVE">Không kích hoạt</option>
+      </select>
+    </label>
+    <label>Nguồn chính
+      <select id="source">
+        <option value="">Chọn nguồn</option>
+        <option value="application">Hồ sơ đăng ký</option>
+        <option value="offers">Sổ liên kết đề nghị</option>
+        <option value="dispatch">Sổ gửi đề nghị</option>
+        <option value="call_log">Nhật ký cuộc gọi</option>
+        <option value="credit">Sổ điểm tín dụng</option>
+        <option value="costs">Chi phí đề nghị</option>
+      </select>
+    </label>
+    <span id="count" aria-live="polite"></span>
+    <button id="submit" disabled>Ghi và kết thúc câu</button>
+  </div>
+</div>
+<button id="save" hidden>Tải tệp trả lời</button>
+</main>
+<script id="packet" type="application/json">__PACKET__</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const {study, person, tasks, limit, token} = JSON.parse($("packet").textContent);
+const answers = [];
+let running = false, hidden, started, wall, timer;
+$("code").textContent = study + " · " + person;
+$("duration").textContent = tasks.length + " câu. " + (limit
+  ? "Mỗi câu có " + limit / 1000 + " giây kể cả khi đổi thẻ. Hết giờ sẽ bỏ lựa chọn dở dang."
+  : "Không giới hạn thời gian. Trang đo thời gian đọc và trả lời từng câu.");
+$("consent").onchange = () => { $("start").disabled = !$("consent").checked; };
+document.addEventListener("visibilitychange", () => {
+  if (running && document.hidden) hidden = true;
+});
+function render(t) {
+  $("rule").textContent = t.rule;
+  $("question").textContent = t.question;
+  $("rows").replaceChildren();
+  t.log.forEach((e, index) => {
+    const i = index + 1;
+    const row = $("rows").insertRow();
+    const label = document.createElement("label");
+    const cb = document.createElement("input");
+    cb.type = "checkbox";
+    cb.value = i;
+    cb.onchange = update;
+    label.append(cb, " E" + i);
+    row.insertCell().append(label);
+    row.insertCell().textContent = e.seconds;
+    const cell = row.insertCell();
+    cell.textContent = e.activity;
+    const trigger = t.triggers?.includes(i);
+    const related = t.related?.includes(i);
+    if (trigger || related) {
+      row.className = trigger ? "trigger" : "related";
+      const marker = document.createElement("small");
+      marker.textContent = [trigger && "Kích hoạt", related && "Liên quan"].filter(Boolean).join(" · ");
+      cell.append(marker);
+    }
+    row.insertCell().textContent = e.life;
+    row.insertCell().textContent = typeof e.offer === "number" ? "E" + e.offer : e.offer ?? "—";
+    row.insertCell().textContent = Object.entries(e.attributes).map(([k,v]) => k+"="+v).join(" · ");
+  });
+}
+function selected() {
+  return Array.from($("rows").querySelectorAll("input:checked"), cb => Number(cb.value));
+}
+function update() {
+  const n = selected().length;
+  $("count").textContent = n ? n + " dòng" : "Chọn ít nhất 1 dòng";
+  $("submit").disabled = !n || !$("label").value || !$("source").value;
+}
+function elapsed() {
+  return Math.max(1, Math.floor(performance.now() - started), Date.now() - wall);
+}
+function tick() {
+  const ms = elapsed();
+  if (limit && ms >= limit) return finish();
+  const shown = limit ? Math.ceil((limit-ms)/1000) : Math.floor(ms/1000);
+  $("clock").textContent = (answers.length+1) + "/" + tasks.length + " · " + shown + " giây";
+  $("clock").classList.toggle("urgent", Boolean(limit && shown <= 10));
+}
+function finish() {
+  if (!running) return;
+  const ms = elapsed();
+  const expired = limit !== null && ms >= limit;
+  if (!expired && $("submit").disabled) return;
+  running = false;
+  clearInterval(timer);
+  answers.push({
+    task: tasks[answers.length].task, ms: expired ? limit : ms, hidden,
+    label: expired ? "TIMEOUT" : $("label").value,
+    source: expired ? null : $("source").value, rows: expired ? [] : selected()
+  });
+  const done = answers.length === tasks.length;
+  $("trial").hidden = true;
+  $("clock").textContent = "";
+  $("notice").textContent = (expired ? "Hết giờ. " : "Đã ghi. ") +
+    (done ? "Bạn đã hoàn tất. Hãy tải tệp và gửi riêng cho điều phối viên." : "Bạn có thể nghỉ trước câu sau.");
+  $("start").textContent = "Bắt đầu câu " + (answers.length+1);
+  $("start").hidden = done;
+  $("save").hidden = !done;
+}
+$("label").onchange = $("source").onchange = update;
+$("submit").onclick = finish;
+$("start").onclick = () => {
+  if (running || !$("consent").checked || answers.length >= tasks.length) return;
+  $("intro").hidden = $("start").hidden = true;
+  $("help").open = false;
+  $("label").value = $("source").value = $("notice").textContent = "";
+  render(tasks[answers.length]);
+  update();
+  $("trial").hidden = false;
+  $("log").scrollTop = $("log").scrollLeft = 0;
+  $("rule").focus();
+  hidden = document.hidden;
+  started = performance.now();
+  wall = Date.now();
+  running = true;
+  timer = setInterval(tick, 100);
+  tick();
+};
+$("stop").onclick = () => {
+  if (!confirm("Dừng và xoá câu trả lời trong trang? Cần xoá riêng tệp đã tải.")) return;
+  running = false;
+  clearInterval(timer);
+  answers.length = 0;
+  document.body.textContent = "Đã dừng và xoá câu trả lời trong trang.";
+};
+$("save").onclick = () => {
+  if (answers.length !== tasks.length) return;
+  const link = document.createElement("a");
+  const data = JSON.stringify({study, person, token, answers});
+  link.href = URL.createObjectURL(new Blob([data], {type:"application/json"}));
+  link.download = study + "-" + person + ".json";
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 30000);
+};
+</script>
+</html>

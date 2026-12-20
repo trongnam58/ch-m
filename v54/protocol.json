@@ -1,0 +1,50 @@
+{
+  "version": "5.4",
+  "baseline": "ec344d4000ecd961b94d1c30d5b686e93c1de88317267e59d23ea5188fe0bac0",
+  "manifests": {
+    "dev": "8a9b868a3848c6fbc9b72b580caba030edfbbe1a0f5b04da11331fe8221bb4a6",
+    "smoke": "e47eec224dffa6d7337defcf7c168b4e57df31cfa7c02f08d18abe5ca6a53b81"
+  },
+  "cohort": "357917c6565c132480f5ba6a70225f01b28ba40115d64e326351c8432539df10",
+  "stress": {
+    "faults": 9,
+    "rates": [
+      5,
+      10,
+      20,
+      30,
+      50
+    ],
+    "seeds": [
+      401,
+      402,
+      403
+    ],
+    "scenarios": 136
+  },
+  "budgets": [
+    10,
+    20,
+    30,
+    50,
+    100
+  ],
+  "methods": [
+    "shuffle",
+    "trace_first",
+    "missing_first",
+    "context_first",
+    "context_then_trace"
+  ],
+  "primary": "context_then_trace minus trace_first at 10% of pending pairs in each affected scenario, expected technical V hits",
+  "bootstrap": {
+    "unit": "original case with all repetitions",
+    "draws": 2000,
+    "seed": 5401
+  },
+  "tie_break": "uniform within tier, per scenario, ceiling quota",
+  "mlp": "grouped dev OOF only, no verdict effect",
+  "exploratory_after_dev_preview": ["logistic", "mlp_no_rule", "rule_only"],
+  "study": "BPIC54, 18 tasks, 90 seconds per item, independent source and citation reference",
+  "feedback": "Dev only, independent external register pin, branch per pair, no group closure"
+}

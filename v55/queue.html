@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';connect-src 'none';base-uri 'none';form-action 'none'">
+<title>BPIC 2017 · Kế hoạch đối soát</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;color:#142f39;background:#f3f6f7}
+header{background:#122f39;color:#e1f3ef;padding:20px max(5%,(100vw - 1320px)/2);display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(20px,3vw,28px);font-weight:650;letter-spacing:-.6px}
+header small, .over{font-size:12px;letter-spacing:1.4px;text-transform:uppercase;font-weight:650}header small{color:#98d7c6}
+main{width:min(90%,1320px);margin:20px auto 40px}.filters,.stats,.pager{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.stats{margin:12px 0}
+.stat{background:white;flex:1;min-width:130px;border:1px solid #dae5e7;border-radius:10px;padding:10px 15px;color:#42616a;font-size:13px}
+.stat b{display:block;color:#0c544f;font-size:24px;font-weight:630}
+button,input,select{font:inherit;padding:9px 12px;border:1px solid #bdcfd3;border-radius:7px;color:inherit;background:white}
+label{display:grid;font-size:13px;color:#38555e;gap:4px}label:first-child{flex:1}
+button{cursor:pointer}button:hover{border-color:#00786b}button:disabled{opacity:.4;cursor:auto}
+:focus-visible{outline:3px solid #dc9833;outline-offset:2px}
+.filters{align-items:end;margin:20px 0}input{min-width:0;width:100%}.primary{background:#006c60;color:white;border-color:#006c60;font-size:14px}
+.cols{display:grid;grid-template-columns:minmax(300px,4fr) minmax(0,7fr);gap:18px;align-items:start}
+aside,article{background:white;border:1px solid #dae5e7;border-radius:12px;overflow:hidden}
+.pager{padding:12px;justify-content:space-between;font-size:13px;color:#46626c}.pager button{padding:3px 10px}
+.row{width:100%;display:grid;gap:5px;border-radius:0;border:0;border-top:1px solid #e2eaec;text-align:left;padding:12px 16px;font-size:14px}
+.row:hover,.row[aria-pressed=true]{background:#e6f6f2}.row[aria-pressed=true]{box-shadow:inset 4px 0 #00786b}
+.row span,code,.muted{color:#47626a;font-size:13px;overflow-wrap:anywhere}
+.badge{border-radius:5px;background:#e9f1f5;color:#2b5360;font-size:12px;padding:4px 8px;display:inline-block;font-weight:650}
+.t0{background:#fff1d9;color:#87520b}.t1{background:#e2f2fb;color:#245577}.conflict{background:#fbe7e6;color:#9c322b}
+article{padding:24px}h2{font-size:21px;margin:9px 0}h3{font-size:15px;margin:16px 0 4px}
+.notice{background:#eef6f8;border-radius:8px;padding:12px;margin:16px 0;color:#244d5b}
+.task{padding:14px 0;border-top:1px solid #dfe9ec;overflow-wrap:anywhere}.task p+ p{margin-top:6px}
+.task button{margin-top:9px;font-size:13px}article .primary{margin-top:12px}article .over{color:#51707b}
+@media(max-width:820px){.cols{grid-template-columns:1fr}#list{max-height:275px;overflow:auto}article{padding:17px}label{min-width:130px;flex:1}}
+</style>
+<header><div><small>BPIC 2017 · v5.5</small><h1>Kế hoạch đối soát</h1></div><div id="split"></div></header>
+<main>
+<div class="stats" id="stats"></div>
+<p class="muted">Đơn vị chi phí là trọng số giả định. Mỗi mục hiển thị chỉ báo kỹ thuật, chưa xác nhận tình trạng tuân thủ pháp luật. Mỗi nghĩa vụ vẫn cần được xác minh riêng.</p>
+<section class="filters">
+<label>Tìm hồ sơ, quy tắc hoặc mã tra cứu<input id="q" type="search" placeholder="Ví dụ R12"></label>
+<label>Hướng xử lý<select id="route"><option value="">Tất cả</option><option value="alert">Mọi cảnh báo theo vết</option><option value="reconcile">Đối soát nguồn</option><option value="verify">Xác minh liên kết</option><option value="certify">Xác nhận phạm vi log</option><option value="supplement">Bổ sung sự kiện</option><option value="review">Người duyệt xử lý</option></select></label>
+<label>Trạng thái<select id="state"><option value="">Tất cả</option><option value="UNKNOWN">Chưa đủ căn cứ</option><option value="CONFLICT">Mâu thuẫn</option></select></label>
+<button id="reset">Xóa bộ lọc</button>
+</section>
+<div class="cols">
+<aside><div class="pager"><button aria-label="Trang trước" id="prev">←</button><span id="count" aria-live="polite"></span><button aria-label="Trang sau" id="next">→</button></div><div id="list"></div></aside>
+<article id="detail" aria-live="polite"></article>
+</div>
+</main>
+<script type="application/json" id="payload">__DATA__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const {rows,meta,split,names,mapping}=JSON.parse($("payload").textContent);
+const routes={reconcile:"Đối soát nguồn",verify:"Xác minh liên kết",certify:"Xác nhận phạm vi log",supplement:"Bổ sung sự kiện",review:"Người duyệt xử lý"};
+const statusName=r=>r.state==="CONFLICT"?"Mâu thuẫn":"Chưa đủ căn cứ";
+const cue={earlier_abort:"Có tác vụ gọi bị hủy trước mốc này. Cần xác minh đúng phiên gọi",online_only:"Có dấu vết gửi chỉ qua kênh trực tuyến",outside_window:"Thời điểm gửi quan sát được nằm ngoài khoảng yêu cầu",nonpositive_request:"Số tiền yêu cầu không dương. Kiểm tra giá trị mặc định"};
+const src={credit_register:"Sổ điểm tín dụng",link_register:"Liên kết chấp nhận offer",coverage:"Phạm vi ghi nhận sự kiện",dispatch:"Sổ gửi và giao nhận",application:"Hồ sơ yêu cầu gốc",call_log:"Nhật ký tổng đài"};
+const need={chronology:"Thứ tự và thời gian",log_coverage:"Tính đầy đủ của log",event_audit:"Lịch sử sự kiện",refusal_coverage:"Lịch sử từ chối",link_register:"Liên kết với offer",offer_file:"Hồ sơ offer",conflict:"Nguồn mâu thuẫn",contact:"Bản ghi liên lạc",lifecycle:"Vòng đời hoạt động"};
+function node(tag,parent,value,cls=""){const e=document.createElement(tag);e.textContent=value;e.className=cls;parent.appendChild(e);return e}
+const groups=new Map();
+for(const r of rows)for(const t of r.tasks){if(!groups.has(t.lookup))groups.set(t.lookup,[]);groups.get(t.lookup).push([r,t])}
+$("split").textContent=split+"  /  22 quy tắc";
+for(const [label,val] of [["Hồ sơ cần duyệt",meta.cases],["Cặp chờ đối soát",meta.pairs],["Chi phí giả định sau gộp",meta.shared_cost+" / "+meta.independent_cost],["Nhóm tra cứu",meta.lookups]]){
+const box=node("div",$("stats"),label,"stat");node("b",box,val)}
+let start=0,filtered=[],selected;const size=8;
+function select(r){selected=r;drawList();const d=$("detail");d.replaceChildren();
+if(!r){node("p",d,"Không có mục phù hợp.");return}
+node("span",d,routes[r.route],"badge t"+r.tier);node("span",d,statusName(r),"badge "+(r.state==="CONFLICT"?"conflict":""));
+if(r.trace_flag)node("span",d,"Cảnh báo theo vết","badge t0");
+node("h2",d,r.rule+" · "+names[r.rule]);
+node("code",d,"Hồ sơ "+r.case_key.slice(0,16));
+const rule=mapping[r.rule];
+node("p",d,"Mục "+r.rank+" · Thêm "+r.new_cost+" đơn vị giả định theo thứ tự toàn hàng đợi","muted");
+node("div",d,rule.clause+" · "+rule.observed,"notice");
+node("p",d,"Giới hạn khi so với luật. "+rule.missing,"muted");
+node("h3",d,"Yêu cầu bằng chứng");
+for (const t of r.tasks){
+ const block=node("section",d,"","task");
+ node("strong",block,(src[t.source]||"Đối chiếu hồ sơ")+" · "+routes[t.action]);
+ node("p",block,t.anchor?"Dòng "+t.anchor+" · "+t.activity:"Thiếu mốc kích hoạt trong dấu vết");
+ if(t.window_days)node("p",block,"Khoảng kiểm tra "+t.window_days+" ngày");
+ if(t.requirements)node("p",block,t.requirements.map(x=>need[x]||x).join(" · "));
+ for(const [why,line] of t.context)node("p",block,"Dòng "+line+" · "+(cue[why]||why));
+ const related=groups.get(t.lookup);
+ node("p",block,"Mã tra cứu "+t.lookup.slice(0,14)+" · "+related.length+" lần kích hoạt","muted");
+ if(related.length>1)node("button",block,"Xem nhóm tra cứu").onclick=()=>{reset();$("q").value=t.lookup;refresh()};
+}
+node("p",d,"Dòng được đánh số từ 1 trong log đã chuẩn hóa. Xuất phiếu để yêu cầu chứng từ. Kết quả gốc được giữ nguyên.","muted");
+const save=node("button",d,"Xuất yêu cầu đối soát","primary");save.onclick=()=>{
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(r,null,2)],{type:"application/json"}));
+ a.download="BPIC55-"+r.case_key.slice(0,12)+"-"+r.rule+".json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+}
+function drawList(){
+ $("list").replaceChildren();$("prev").disabled=!start;$("next").disabled=start+size>=filtered.length;
+ $("count").textContent=filtered.length?(start+1)+"–"+Math.min(filtered.length,start+size)+" / "+filtered.length:"0 mục";
+ for(const r of filtered.slice(start,start+size)){
+ const b=node("button",$("list"),"","row");b.setAttribute("aria-pressed",String(selected===r));
+ node("strong",b,"#"+r.rank+" · "+r.rule+" · "+r.case_key.slice(0,12));node("span",b,routes[r.route]+" · "+statusName(r));b.onclick=()=>select(r)}
+}
+function refresh(){const q=$("q").value.trim().toLowerCase();
+filtered=rows.filter(r=>(!$("route").value||r.route===$("route").value||($("route").value==="alert"&&r.trace_flag))&&(!$("state").value||r.state===$("state").value)&&
+(!q||[r.case_key,r.rule,names[r.rule],...r.tasks.map(t=>t.lookup)].some(v=>v.toLowerCase().includes(q))));
+start=0;select(filtered[0])}
+function reset(){for(const id of ["q","route","state"])$(id).value=""}
+$("reset").onclick=()=>{reset();refresh()};$("prev").onclick=()=>{start-=size;select(filtered[start])};
+$("next").onclick=()=>{start+=size;select(filtered[start])};for(const k of ["q","route","state"])$(k).oninput=refresh;
+refresh();
+</script></html>

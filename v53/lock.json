@@ -1,0 +1,16 @@
+{
+  "sources_lf": {
+    "Run-V53.ps1": "8b8d9e0b9159e7647b96881faccf4c75a88463f56c1ca89614819809f25e7070",
+    "V5.3.md": "bdee3aeceeef5804d9fb14de635a6ad231c006cb64d74cc0d94312f104d5a4e1",
+    "v53/__init__.py": "7ecfe20c67e36fe76be3c90746fa69bb391540e275e8bf48c1459c4160998572",
+    "v53/__main__.py": "7d1b18757c257e4b4608ef32de45a9643532ac2ae2df5aebe3e7b6b5a3fd7d05",
+    "v53/benchmark.py": "9836e4e432cb08f36fb356b87246e2f8f5bedc3de8509caed3225d779cc23b8b",
+    "v53/policy.py": "e2faf37fa7ed2a5a05f7fbc91b3920eeb0880c5d828706d6a58bdf02143f192c",
+    "v53/protocol.json": "83c92298a98338219637e8138970b6de6e5d67db5faa3bf2ceaa139aedff3d1e",
+    "v53/report.py": "4829f1758e0650bbe42c4fb6662edac5ea9cb4228666bb303ea36c8adaf70c3e",
+    "v53/tests/__init__.py": "25a0e31a5d6214f8f7ff9c0b08e884cbe61cc2b3542c31f088a4152c21c6db5e",
+    "v53/tests/test_experiment.py": "39be17a2cf6568fb25cccc84e07c06435e75f962f723ae1640dcfd64324cd20b",
+    "v53/tests/test_policy.py": "e72aacddd2f5e9c3443616548ec445afc2196249321f61a831bb2578f7abc0f5"
+  },
+  "version": "5.3"
+}
