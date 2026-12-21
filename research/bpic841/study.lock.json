@@ -1,0 +1,20 @@
+{
+  "dev": "84829b42d5a0bed2ed69da6c11bb5a9a9d662ba80925b53a384882141688e980",
+  "sources": {
+    "dev83": "745ff9411a8d7064c15f994942da8f31e80b84e6b2e28b2aaadf0e2bd4cfe3a8",
+    "engine": "5b869367b1e2d2648dedd6ad6164b8d0d3418002a22c2543bc47657c78c7ec88",
+    "files": {
+      "BPIC841.md": "463db05d5ba5536e1142d24a38dc12ecac39169cc3979485aa054a2d59eee37e",
+      "Run-Study841.ps1": "578c238987d2c4ba15a78144495a93e8dc7150323be500e91333cebbb82cf645",
+      "research/bpic841/__init__.py": "f09e8b1b18b4daa984a1472eba985a6f64d549932eee09db973dad6f5ecd7df9",
+      "research/bpic841/__main__.py": "c4d6517f0696d65cb02a2249a3df927ff572a8a41bad2fa4ffc86b6320b85e85",
+      "research/bpic841/bridge.py": "bd1d4091226a5f2072a59792efff775a72909cc68a0a9ffcfcb68e0a45074836",
+      "research/bpic841/report.py": "84e4364b0bd9a00c2e817a0243cd3ab007b322e4ee98f7b71a8287728945694f",
+      "research/bpic841/study.py": "7ff8f4e65f91b4389c5b87651d4e9dc6bbeb3052faecc1e38d8ece472f3cb093",
+      "research/bpic841/test_study.py": "6fa4857b236ba7dfa64f647d1f2063ef5bd5e742088254629401847d66f0dd35",
+      "research/bpic841/utility.py": "ce976b55a75b7a8daa2e521d32ff299f827e79f8ca8e5960bc0cfc7c62ba917f"
+    },
+    "source83": "dff508ce5026ba263970d38e812fc83e45c9d980ffb9a352fc017494c328f160",
+    "version": "8.4.1"
+  }
+}
