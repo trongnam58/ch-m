@@ -1,5 +1,11 @@
 # Kiểm tra tuân thủ hồ sơ vay bằng Knowledge Graph và AI nơ-ron–ký hiệu
 
+**[V8.7 · Xác nhận phạm vi và đối soát tài chính](BPIC87.md)** tách việc người duyệt khỏi việc tìm nguồn, kiểm tra tác động của bằng chứng thiếu trên 125 hồ sơ dev. Chạy `.\Run-Study87.ps1 -Mode Verify` để kiểm tra báo cáo. V8.7 giữ v8.6 làm đối chứng và không mở D4.
+
+**[V8.6 · Chọn bằng chứng, lập lịch kiểm duyệt và kiểm soát quyền](BPIC86.md)** chạy offline trên 125 hồ sơ dev. Dùng `.\Run-Study86.ps1 -Mode Check` để kiểm tra đầu vào hoặc `.\Run-Study86.ps1 -Mode Verify` để kiểm tra báo cáo đã tạo. Giữ [v8.5](BPIC85.md) làm đối chứng. V8.6 không mở D4.
+
+**[V8.4 · Giải thích theo quyền người nhận](V8.4.md)** bổ sung kiểm tra toàn bộ phản hồi và lịch sử truy vấn sau bộ kiểm v8.3. Chạy `.\Run-V84.ps1 -Mode Demo` để xem hai chính sách cho cùng hồ sơ hoặc `.\Run-V84.ps1 -Mode Preflight` để kiểm thử, đối chứng giả lập và đánh giá dev. [Hướng nghiên cứu](research/recipient_xref_v83/DIRECTION.md) và [đánh giá khả năng viết bài](research/recipient_xref_v83/CONFERENCE_REVIEW.md) được tách khỏi thực nghiệm D4 của v8.3.
+
 **[Việc chủ dự án cần làm trước và sau D4](BPIC83.md)** · [Kế hoạch phân tích](research/bpic83/ANALYSIS.md) · [Bản thảo và số liệu dev](research/bpic83/PAPER.md). Chạy `.\Run-Study83.ps1 -Mode Ready` để kiểm tra trước khi mở D4.
 
 **[V8.3 · Điều phối bằng chứng và thực nghiệm BPIC 2017](V8.3.md)** giữ 22 quyết định v5.5, bổ sung kiểm tra mâu thuẫn, đối soát tài chính và gợi ý liên kết cần xác minh. Chạy `.\Run-V83.ps1 -Mode Smoke` cho dữ liệu giả. Xem [giao thức](v83/protocol.json) và [pilot người duyệt](v83/STUDY.md). Dùng duy nhất runner v8.3 cho đợt chính thức sau khi kiểm tra hai dấu bàn giao.
@@ -18,9 +24,9 @@ Hệ thống hỗ trợ rà soát hồ sơ **BPIC2017** theo bản ban hành nă
 
 KG pháp lý giữ các điều khoản và dẫn chiếu. Ba chế độ gồm quy tắc viết tay (`expert`), LLM đọc khoản luật (`text`) và LLM đọc thêm các khoản truy xuất từ KG (`graph`). Mỗi quy tắc có cạnh nối tới khoản nguồn và các vai trò bằng chứng. Bộ kiểm ký hiệu truy vấn các cạnh của đồ thị hồ sơ để tìm sự kiện thuộc đúng offer và đúng vai trò, sau đó xét thứ tự hoặc cửa sổ thời gian. Kết quả lưu đường đi qua đồ thị tới từng sự kiện làm căn cứ. [Phương pháp, phạm vi và mã nguồn của ba công trình tham chiếu](docs/BPIC2017_LOAN_COMPLIANCE.md)
 
-## Chạy hệ thống
+## Tái hiện phiên bản cũ v3.6
 
-**[BPIC2017 v3.6](docs/BPIC2017_WORKFLOW_V36.md)** là phiên bản hiện tại. Lệnh `workflow` chạy bộ kiểm ký hiệu cho sáu nghĩa vụ trên KG và kiểm tra 22 quy tắc quy trình. Với R12, hệ thống phân biệt lịch gọi, hoạt động đã bắt đầu và hoàn tất. Mở `technical/review/index.html` để rà soát hồ sơ, xem `screen/r12_review.jsonl` để biết cần bổ sung bằng chứng gì cho từng hồ sơ. Luồng này không gọi LLM.
+**[BPIC2017 v3.6](docs/BPIC2017_WORKFLOW_V36.md)** dùng lệnh `workflow` để chạy bộ kiểm ký hiệu cho sáu nghĩa vụ trên KG và kiểm tra 22 quy tắc quy trình. Với R12, hệ thống phân biệt lịch gọi, hoạt động đã bắt đầu và hoàn tất. Mở `technical/review/index.html` để rà soát hồ sơ, xem `screen/r12_review.jsonl` để biết cần bổ sung bằng chứng gì cho từng hồ sơ. Luồng này không gọi LLM.
 
 Trên môi trường có dữ liệu dev và encoder cục bộ, kiểm tra nguồn và tái lập dev bằng lệnh sau.
 
