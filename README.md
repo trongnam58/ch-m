@@ -1,5 +1,7 @@
 # Kiểm tra tuân thủ hồ sơ vay bằng Knowledge Graph và AI nơ-ron–ký hiệu
 
+**[Việc chủ dự án cần làm trước và sau D4](BPIC83.md)** · [Kế hoạch phân tích](research/bpic83/ANALYSIS.md) · [Bản thảo và số liệu dev](research/bpic83/PAPER.md). Chạy `.\Run-Study83.ps1 -Mode Ready` để kiểm tra trước khi mở D4.
+
 **[V8.3 · Điều phối bằng chứng và thực nghiệm BPIC 2017](V8.3.md)** giữ 22 quyết định v5.5, bổ sung kiểm tra mâu thuẫn, đối soát tài chính và gợi ý liên kết cần xác minh. Chạy `.\Run-V83.ps1 -Mode Smoke` cho dữ liệu giả. Xem [giao thức](v83/protocol.json) và [pilot người duyệt](v83/STUDY.md). Dùng duy nhất runner v8.3 cho đợt chính thức sau khi kiểm tra hai dấu bàn giao.
 
 **[V8.2 · Sàng lọc và kiểm chứng bằng chứng](V8.2.md)** giữ bộ quyết định v5.5, thêm đối chứng SQL, kiểm tra nguồn và [pilot BPIC82](v82/STUDY.md). Chạy `.\Run-V82.ps1 -Mode Smoke` để thử dữ liệu tổng hợp. [Giao thức](v82/protocol.json) · [Đối chứng](v82/BENCHMARK.md). Lệnh nghiên cứu chính của v8.2 điều phối việc tái sử dụng v8.0. Không mở cùng tập bằng nhiều phiên bản.

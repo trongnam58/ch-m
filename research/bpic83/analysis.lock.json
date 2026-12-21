@@ -1,0 +1,16 @@
+{
+  "BPIC83.md": "0e422183edb129d6d6acba07a263b310294284cc157c33fc870827084bc8f4fa",
+  "Run-Study83.ps1": "68f88ff25c77230f8d2b89fcac5f623af3bb31ac9d57d72afb644806fdcac29f",
+  "research/bpic83/ANALYSIS.md": "00b1b0377d82fe833af41bc7c4e9a3af5345f48ef4f71f65a660d9d46ca031c2",
+  "research/bpic83/PAPER.md": "77587c92452b0c903e4c8594a3b2b4a1aafeea81b634cceffc5b77d092a1a33c",
+  "research/bpic83/__init__.py": "b7d02efe23e0ff44aa9210e03145e4f6cb3951b60b159a7daa1e8114cf9abbb6",
+  "research/bpic83/audit.py": "f5ef864d36c3fb22207dc5352e03e9ec5de76dc03e2202a8dc9a7d653cbc5ceb",
+  "research/bpic83/check.py": "53966f207b7d88caa4d983e1370c9470d62a52804ad946189b4706a3fb76daad",
+  "research/bpic83/figures.py": "074c746c545a1c26467f46fcb06fbd3ab76ab887b6d20c9fce6e9640a52a1996",
+  "research/bpic83/inputs.py": "c1fc624fd156d8bc252abd2424269f5c1dcdc28f25bf31c76aebd0c374b1f7cb",
+  "research/bpic83/pilot.py": "56a7c62ba4757f3d603ce823997ec379347ca8485ab8b5a3646351a994e71f7a",
+  "research/bpic83/report.py": "306f77d41a2af2b826abc50b2096c32dad9f138b32cc2c664d5bb760020916c2",
+  "research/bpic83/requirements.txt": "de950d3b75e4ad1a760c121533e06390c84574f7dd0b53c0eaa742ab6d5c2f38",
+  "research/bpic83/tables.py": "79471ed627d80fa6382ac301881ff1e281d44162cb035cf62c750e0dded741e9",
+  "research/bpic83/test_reporting.py": "caba62d7dc35380cc21803ce8d716638b17a96f0b387458bc4eee0e8bb5ca803"
+}
