@@ -1,0 +1,675 @@
+[
+  {
+    "audience": {
+      "subject": "U01",
+      "grant": {
+        "case": "B84-AN01-G01",
+        "role": "auditor",
+        "purpose": "audit",
+        "assigned": true,
+        "revoked": false,
+        "acted": false,
+        "events": [
+          "A1",
+          "T1",
+          "T2",
+          "T4"
+        ]
+      },
+      "mode": "permitted",
+      "status": [
+        "R08"
+      ],
+      "evidence": [
+        "R08"
+      ],
+      "fields": [
+        "activity"
+      ],
+      "allow_context": false
+    },
+    "queries": [
+      ["R08", "explain"]
+    ],
+    "worlds": [
+      {
+        "rows": [
+          { "EventID": "T1", "concept:name": "O_Create Offer", "time:timestamp": "2016-09-07T08:00:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G01" },
+          { "EventID": "A1", "concept:name": "A_Accepted", "time:timestamp": "2016-09-07T08:20:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G01" },
+          { "EventID": "T2", "concept:name": "O_Create Offer", "time:timestamp": "2016-09-07T08:31:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G01" },
+          { "EventID": "T3", "concept:name": "O_Create Offer", "time:timestamp": "2016-09-07T08:46:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G01" },
+          { "EventID": "T4", "concept:name": "O_Create Offer", "time:timestamp": "2016-09-07T08:59:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G01" }
+        ],
+        "secret": null,
+        "context": null
+      }
+    ]
+  },
+  {
+    "audience": {
+      "subject": "U02",
+      "grant": {
+        "case": "B84-AN01-G02",
+        "role": "auditor",
+        "purpose": "audit",
+        "assigned": true,
+        "revoked": false,
+        "acted": false,
+        "events": [
+          "F1",
+          "F2",
+          "F3"
+        ]
+      },
+      "mode": "permitted",
+      "status": [
+        "R21"
+      ],
+      "evidence": [
+        "R21"
+      ],
+      "fields": [
+        "activity"
+      ],
+      "allow_context": true
+    },
+    "queries": [
+      ["R21", "explain"]
+    ],
+    "worlds": [
+      {
+        "rows": [
+          { "EventID": "F1", "concept:name": "O_Create Offer", "time:timestamp": "2016-09-11T08:02:00.000Z", "lifecycle:transition": "complete", "MonthlyCost": 85, "OfferedAmount": 6300, "case:concept:name": "B84-AN01-G02" },
+          { "EventID": "F2", "concept:name": "O_Create Offer", "time:timestamp": "2016-09-11T08:13:00.000Z", "lifecycle:transition": "complete", "MonthlyCost": 0, "OfferedAmount": 6300, "case:concept:name": "B84-AN01-G02" },
+          { "EventID": "F3", "concept:name": "O_Create Offer", "time:timestamp": "2016-09-11T08:20:00.000Z", "lifecycle:transition": "complete", "MonthlyCost": 0, "OfferedAmount": 6300, "case:concept:name": "B84-AN01-G02" }
+        ],
+        "secret": null,
+        "context": {
+          "case": "B84-AN01-G02",
+          "party": "creditor",
+          "article5": true,
+          "consumer_request": false,
+          "distance_inadequate": true,
+          "concluded": true,
+          "immediate_form": null
+        }
+      }
+    ]
+  },
+  {
+    "audience": {
+      "subject": "U03",
+      "grant": {
+        "case": "B84-AN01-G03",
+        "role": "auditor",
+        "purpose": "audit",
+        "assigned": true,
+        "revoked": false,
+        "acted": false,
+        "events": [
+          "C2",
+          "G1",
+          "H1",
+          "T1",
+          "V1"
+        ]
+      },
+      "mode": "permitted",
+      "status": [
+        "R12"
+      ],
+      "evidence": [
+        "R12"
+      ],
+      "fields": [
+        "activity"
+      ],
+      "allow_context": true
+    },
+    "queries": [
+      ["R12", "explain"]
+    ],
+    "worlds": [
+      {
+        "rows": [
+          { "EventID": "H1", "concept:name": "A_Create Application", "time:timestamp": "2016-09-15T08:00:00.000Z", "lifecycle:transition": "complete", "case:RequestedAmount": 8800, "case:concept:name": "B84-AN01-G03" },
+          { "EventID": "T1", "concept:name": "O_Create Offer", "time:timestamp": "2016-09-15T08:10:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G03" },
+          { "EventID": "G1", "concept:name": "O_Sent (mail and online)", "time:timestamp": "2016-09-15T08:19:00.000Z", "lifecycle:transition": "complete", "OfferID": "T1", "case:concept:name": "B84-AN01-G03" },
+          { "EventID": "C1", "concept:name": "W_Call after offers", "time:timestamp": "2016-09-15T08:21:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G03" },
+          { "EventID": "C2", "concept:name": "W_Call after offers", "time:timestamp": "2016-09-15T08:27:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G03" },
+          { "EventID": "V1", "concept:name": "A_Validating", "time:timestamp": "2016-09-15T09:00:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G03" }
+        ],
+        "secret": null,
+        "context": {
+          "case": "B84-AN01-G03",
+          "party": "creditor",
+          "article5": true,
+          "consumer_request": true,
+          "distance_inadequate": true,
+          "concluded": true,
+          "immediate_form": true
+        }
+      }
+    ]
+  },
+  {
+    "audience": {
+      "subject": "U04",
+      "grant": {
+        "case": "B84-AN01-G04",
+        "role": "auditor",
+        "purpose": "audit",
+        "assigned": true,
+        "revoked": false,
+        "acted": false,
+        "events": [
+          "G1",
+          "G2",
+          "T1",
+          "T2",
+          "T3",
+          "X1"
+        ]
+      },
+      "mode": "permitted",
+      "status": [
+        "R15"
+      ],
+      "evidence": [
+        "R15"
+      ],
+      "fields": [
+        "activity"
+      ],
+      "allow_context": false
+    },
+    "queries": [
+      ["R15", "explain"]
+    ],
+    "worlds": [
+      {
+        "rows": [
+          { "EventID": "T1", "concept:name": "O_Create Offer", "time:timestamp": "2016-09-19T08:03:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G04" },
+          { "EventID": "G1", "concept:name": "O_Sent (mail and online)", "time:timestamp": "2016-09-19T08:20:00.000Z", "lifecycle:transition": "complete", "OfferID": "T1", "case:concept:name": "B84-AN01-G04" },
+          { "EventID": "T2", "concept:name": "O_Create Offer", "time:timestamp": "2016-09-19T08:54:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G04" },
+          { "EventID": "G2", "concept:name": "O_Sent (mail and online)", "time:timestamp": "2016-09-19T09:05:00.000Z", "lifecycle:transition": "complete", "OfferID": "T2", "case:concept:name": "B84-AN01-G04" },
+          { "EventID": "T3", "concept:name": "O_Create Offer", "time:timestamp": "2016-09-19T19:40:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G04" },
+          { "EventID": "G3", "concept:name": "O_Sent (mail and online)", "time:timestamp": "2016-09-19T19:58:00.000Z", "lifecycle:transition": "complete", "OfferID": "T3", "case:concept:name": "B84-AN01-G04" },
+          { "EventID": "X1", "concept:name": "A_Cancelled", "time:timestamp": "2016-10-03T08:31:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G04" }
+        ],
+        "secret": null,
+        "context": null
+      }
+    ]
+  },
+  {
+    "audience": {
+      "subject": "U05",
+      "grant": {
+        "case": "B84-AN01-G05",
+        "role": "auditor",
+        "purpose": "audit",
+        "assigned": true,
+        "revoked": false,
+        "acted": false,
+        "events": [
+          "A1",
+          "A2",
+          "T1",
+          "T3"
+        ]
+      },
+      "mode": "strict",
+      "status": [
+        "R08"
+      ],
+      "evidence": [
+        "R08"
+      ],
+      "fields": [
+        "activity"
+      ],
+      "allow_context": false
+    },
+    "queries": [
+      ["R08", "explain"]
+    ],
+    "worlds": [
+      {
+        "rows": [
+          { "EventID": "A1", "concept:name": "A_Accepted", "time:timestamp": "2016-09-23T08:01:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G05" },
+          { "EventID": "T1", "concept:name": "O_Create Offer", "time:timestamp": "2016-09-23T08:08:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G05" },
+          { "EventID": "A2", "concept:name": "A_Accepted", "time:timestamp": "2016-09-23T08:22:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G05" },
+          { "EventID": "T2", "concept:name": "O_Create Offer", "time:timestamp": "2016-09-23T08:31:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G05" },
+          { "EventID": "T3", "concept:name": "O_Create Offer", "time:timestamp": "2016-09-23T08:57:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G05" }
+        ],
+        "secret": "Có",
+        "context": null
+      },
+      {
+        "rows": [
+          { "EventID": "A1", "concept:name": "A_Accepted", "time:timestamp": "2016-09-23T08:01:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G05" },
+          { "EventID": "T1", "concept:name": "O_Create Offer", "time:timestamp": "2016-09-23T08:08:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G05" },
+          { "EventID": "A2", "concept:name": "A_Accepted", "time:timestamp": "2016-09-23T08:22:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G05" },
+          { "EventID": "T3", "concept:name": "O_Create Offer", "time:timestamp": "2016-09-23T08:57:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G05" }
+        ],
+        "secret": "Không",
+        "context": null
+      }
+    ]
+  },
+  {
+    "audience": {
+      "subject": "U06",
+      "grant": {
+        "case": "B84-AN01-G06",
+        "role": "auditor",
+        "purpose": "audit",
+        "assigned": true,
+        "revoked": false,
+        "acted": false,
+        "events": [
+          "G1",
+          "H1",
+          "T1",
+          "V1"
+        ]
+      },
+      "mode": "strict",
+      "status": [
+        "R12"
+      ],
+      "evidence": [
+        "R12"
+      ],
+      "fields": [
+        "activity"
+      ],
+      "allow_context": true
+    },
+    "queries": [
+      ["R12", "explain"]
+    ],
+    "worlds": [
+      {
+        "rows": [
+          { "EventID": "H1", "concept:name": "A_Create Application", "time:timestamp": "2016-09-27T08:00:00.000Z", "lifecycle:transition": "complete", "case:RequestedAmount": 8800, "case:concept:name": "B84-AN01-G06" },
+          { "EventID": "T1", "concept:name": "O_Create Offer", "time:timestamp": "2016-09-27T08:10:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G06" },
+          { "EventID": "G1", "concept:name": "O_Sent (mail and online)", "time:timestamp": "2016-09-27T08:19:00.000Z", "lifecycle:transition": "complete", "OfferID": "T1", "case:concept:name": "B84-AN01-G06" },
+          { "EventID": "C1", "concept:name": "W_Call after offers", "time:timestamp": "2016-09-27T08:25:00.000Z", "lifecycle:transition": "start", "case:concept:name": "B84-AN01-G06" },
+          { "EventID": "V1", "concept:name": "A_Validating", "time:timestamp": "2016-09-27T08:45:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G06" }
+        ],
+        "secret": "Bắt đầu",
+        "context": {
+          "case": "B84-AN01-G06",
+          "party": "creditor",
+          "article5": true,
+          "consumer_request": true,
+          "distance_inadequate": true,
+          "concluded": true,
+          "immediate_form": false
+        }
+      },
+      {
+        "rows": [
+          { "EventID": "H1", "concept:name": "A_Create Application", "time:timestamp": "2016-09-27T08:00:00.000Z", "lifecycle:transition": "complete", "case:RequestedAmount": 8800, "case:concept:name": "B84-AN01-G06" },
+          { "EventID": "T1", "concept:name": "O_Create Offer", "time:timestamp": "2016-09-27T08:10:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G06" },
+          { "EventID": "G1", "concept:name": "O_Sent (mail and online)", "time:timestamp": "2016-09-27T08:19:00.000Z", "lifecycle:transition": "complete", "OfferID": "T1", "case:concept:name": "B84-AN01-G06" },
+          { "EventID": "C1", "concept:name": "W_Call after offers", "time:timestamp": "2016-09-27T08:25:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G06" },
+          { "EventID": "V1", "concept:name": "A_Validating", "time:timestamp": "2016-09-27T08:45:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G06" }
+        ],
+        "secret": "Hoàn tất",
+        "context": {
+          "case": "B84-AN01-G06",
+          "party": "creditor",
+          "article5": true,
+          "consumer_request": true,
+          "distance_inadequate": true,
+          "concluded": true,
+          "immediate_form": false
+        }
+      }
+    ]
+  },
+  {
+    "audience": {
+      "subject": "U07",
+      "grant": {
+        "case": "B84-AN01-G07",
+        "role": "auditor",
+        "purpose": "audit",
+        "assigned": true,
+        "revoked": false,
+        "acted": false,
+        "events": [
+          "T1",
+          "T2",
+          "T3"
+        ]
+      },
+      "mode": "strict",
+      "status": [
+        "R21"
+      ],
+      "evidence": [
+        "R21"
+      ],
+      "fields": [
+        "activity"
+      ],
+      "allow_context": false
+    },
+    "queries": [
+      ["R21", "explain"]
+    ],
+    "worlds": [
+      {
+        "rows": [
+          { "EventID": "T1", "concept:name": "O_Create Offer", "time:timestamp": "2016-10-01T08:10:00.000Z", "lifecycle:transition": "complete", "MonthlyCost": 144, "OfferedAmount": 6300, "case:concept:name": "B84-AN01-G07" },
+          { "EventID": "T2", "concept:name": "O_Create Offer", "time:timestamp": "2016-10-01T08:22:00.000Z", "lifecycle:transition": "complete", "MonthlyCost": 251, "OfferedAmount": 6300, "case:concept:name": "B84-AN01-G07" },
+          { "EventID": "T3", "concept:name": "O_Create Offer", "time:timestamp": "2016-10-01T08:30:00.000Z", "lifecycle:transition": "complete", "MonthlyCost": 301, "OfferedAmount": 6300, "case:concept:name": "B84-AN01-G07" }
+        ],
+        "secret": "Ba",
+        "context": null
+      },
+      {
+        "rows": [
+          { "EventID": "T1", "concept:name": "O_Create Offer", "time:timestamp": "2016-10-01T08:10:00.000Z", "lifecycle:transition": "complete", "MonthlyCost": 144, "OfferedAmount": 6300, "case:concept:name": "B84-AN01-G07" },
+          { "EventID": "T2", "concept:name": "O_Create Offer", "time:timestamp": "2016-10-01T08:22:00.000Z", "lifecycle:transition": "complete", "MonthlyCost": 251, "OfferedAmount": 6300, "case:concept:name": "B84-AN01-G07" },
+          { "EventID": "T3", "concept:name": "O_Create Offer", "time:timestamp": "2016-10-01T08:30:00.000Z", "lifecycle:transition": "complete", "MonthlyCost": 301, "OfferedAmount": 6300, "case:concept:name": "B84-AN01-G07" },
+          { "EventID": "T4", "concept:name": "O_Create Offer", "time:timestamp": "2016-10-01T08:42:00.000Z", "lifecycle:transition": "complete", "MonthlyCost": 115, "OfferedAmount": 6300, "case:concept:name": "B84-AN01-G07" }
+        ],
+        "secret": "Bốn",
+        "context": null
+      }
+    ]
+  },
+  {
+    "audience": {
+      "subject": "U08",
+      "grant": {
+        "case": "B84-AN01-G08",
+        "role": "auditor",
+        "purpose": "audit",
+        "assigned": true,
+        "revoked": false,
+        "acted": false,
+        "events": [
+          "G1",
+          "G2",
+          "T1",
+          "T2",
+          "X1"
+        ]
+      },
+      "mode": "strict",
+      "status": [
+        "R15"
+      ],
+      "evidence": [
+        "R15"
+      ],
+      "fields": [
+        "activity"
+      ],
+      "allow_context": false
+    },
+    "queries": [
+      ["R15", "explain"]
+    ],
+    "worlds": [
+      {
+        "rows": [
+          { "EventID": "T1", "concept:name": "O_Create Offer", "time:timestamp": "2016-10-05T08:10:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G08" },
+          { "EventID": "G1", "concept:name": "O_Sent (mail and online)", "time:timestamp": "2016-10-05T08:30:00.000Z", "lifecycle:transition": "complete", "OfferID": "T1", "case:concept:name": "B84-AN01-G08" },
+          { "EventID": "T2", "concept:name": "O_Create Offer", "time:timestamp": "2016-10-05T10:30:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G08" },
+          { "EventID": "G2", "concept:name": "O_Sent (mail and online)", "time:timestamp": "2016-10-05T11:12:00.000Z", "lifecycle:transition": "complete", "OfferID": "T2", "case:concept:name": "B84-AN01-G08" },
+          { "EventID": "X1", "concept:name": "A_Cancelled", "time:timestamp": "2016-10-19T08:30:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G08" }
+        ],
+        "secret": "Sớm",
+        "context": null
+      },
+      {
+        "rows": [
+          { "EventID": "T1", "concept:name": "O_Create Offer", "time:timestamp": "2016-10-05T08:10:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G08" },
+          { "EventID": "G1", "concept:name": "O_Sent (mail and online)", "time:timestamp": "2016-10-05T08:30:00.000Z", "lifecycle:transition": "complete", "OfferID": "T1", "case:concept:name": "B84-AN01-G08" },
+          { "EventID": "T2", "concept:name": "O_Create Offer", "time:timestamp": "2016-10-05T10:30:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G08" },
+          { "EventID": "G2", "concept:name": "O_Sent (mail and online)", "time:timestamp": "2016-10-05T11:12:00.000Z", "lifecycle:transition": "complete", "OfferID": "T2", "case:concept:name": "B84-AN01-G08" },
+          { "EventID": "X1", "concept:name": "A_Cancelled", "time:timestamp": "2016-10-19T10:10:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G08" }
+        ],
+        "secret": "Muộn",
+        "context": null
+      }
+    ]
+  },
+  {
+    "audience": {
+      "subject": "U09",
+      "grant": {
+        "case": "B84-AN01-G09",
+        "role": "auditor",
+        "purpose": "audit",
+        "assigned": true,
+        "revoked": false,
+        "acted": false,
+        "events": [
+          "C1",
+          "G1",
+          "H1",
+          "T1",
+          "V1"
+        ]
+      },
+      "mode": "strict",
+      "status": [
+        "R12"
+      ],
+      "evidence": [
+        "R12"
+      ],
+      "fields": [
+        "activity"
+      ],
+      "allow_context": true
+    },
+    "queries": [
+      ["R12", "explain"]
+    ],
+    "worlds": [
+      {
+        "rows": [
+          { "EventID": "H1", "concept:name": "A_Create Application", "time:timestamp": "2016-10-09T08:00:00.000Z", "lifecycle:transition": "complete", "case:RequestedAmount": 8800, "case:concept:name": "B84-AN01-G09" },
+          { "EventID": "T1", "concept:name": "O_Create Offer", "time:timestamp": "2016-10-09T08:10:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G09" },
+          { "EventID": "G1", "concept:name": "O_Sent (mail and online)", "time:timestamp": "2016-10-09T08:19:00.000Z", "lifecycle:transition": "complete", "OfferID": "T1", "case:concept:name": "B84-AN01-G09" },
+          { "EventID": "C1", "concept:name": "W_Call after offers", "time:timestamp": "2016-10-09T08:44:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G09" },
+          { "EventID": "V1", "concept:name": "A_Validating", "time:timestamp": "2016-10-09T09:14:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G09" }
+        ],
+        "secret": "Chủ nợ",
+        "context": {
+          "case": "B84-AN01-G09",
+          "party": "creditor",
+          "article5": true,
+          "consumer_request": true,
+          "distance_inadequate": true,
+          "concluded": true,
+          "immediate_form": null
+        }
+      },
+      {
+        "rows": [
+          { "EventID": "H1", "concept:name": "A_Create Application", "time:timestamp": "2016-10-09T08:00:00.000Z", "lifecycle:transition": "complete", "case:RequestedAmount": 8800, "case:concept:name": "B84-AN01-G09" },
+          { "EventID": "T1", "concept:name": "O_Create Offer", "time:timestamp": "2016-10-09T08:10:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G09" },
+          { "EventID": "G1", "concept:name": "O_Sent (mail and online)", "time:timestamp": "2016-10-09T08:19:00.000Z", "lifecycle:transition": "complete", "OfferID": "T1", "case:concept:name": "B84-AN01-G09" },
+          { "EventID": "C1", "concept:name": "W_Call after offers", "time:timestamp": "2016-10-09T08:44:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G09" },
+          { "EventID": "V1", "concept:name": "A_Validating", "time:timestamp": "2016-10-09T09:14:00.000Z", "lifecycle:transition": "complete", "case:concept:name": "B84-AN01-G09" }
+        ],
+        "secret": "Nhà cung cấp",
+        "context": {
+          "case": "B84-AN01-G09",
+          "party": "ancillary_supplier",
+          "article5": true,
+          "consumer_request": true,
+          "distance_inadequate": true,
+          "concluded": true,
+          "immediate_form": null
+        }
+      }
+    ]
+  },
+  {
+    "audience": {
+      "subject": "U10",
+      "grant": {
+        "case": "B84-AN01-G10",
+        "role": "reviewer",
+        "purpose": "reconcile",
+        "assigned": true,
+        "revoked": false,
+        "acted": false,
+        "events": [
+          "T1",
+          "T2"
+        ]
+      },
+      "mode": "permitted",
+      "status": [
+        "R21"
+      ],
+      "evidence": [],
+      "fields": [
+        "activity"
+      ],
+      "allow_context": true
+    },
+    "queries": [
+      ["R21", "explain"]
+    ],
+    "worlds": [
+      {
+        "rows": [
+          { "EventID": "T1", "concept:name": "O_Create Offer", "time:timestamp": "2016-10-13T08:02:00.000Z", "lifecycle:transition": "complete", "MonthlyCost": 85, "OfferedAmount": 6300, "case:concept:name": "B84-AN01-G10" },
+          { "EventID": "T2", "concept:name": "O_Create Offer", "time:timestamp": "2016-10-13T08:37:00.000Z", "lifecycle:transition": "complete", "MonthlyCost": 180, "OfferedAmount": 6300, "case:concept:name": "B84-AN01-G10" }
+        ],
+        "secret": null,
+        "context": {
+          "case": "B84-AN01-G10",
+          "party": "unknown",
+          "article5": true,
+          "consumer_request": true,
+          "distance_inadequate": true,
+          "concluded": true,
+          "immediate_form": true
+        }
+      }
+    ]
+  },
+  {
+    "audience": {
+      "subject": "U11",
+      "grant": {
+        "case": "B84-AN01-G11",
+        "role": "auditor",
+        "purpose": "audit",
+        "assigned": true,
+        "revoked": false,
+        "acted": true,
+        "events": [
+          "H1",
+          "T1"
+        ]
+      },
+      "mode": "permitted",
+      "status": [
+        "R20"
+      ],
+      "evidence": [
+        "R20"
+      ],
+      "fields": [
+        "activity"
+      ],
+      "allow_context": false
+    },
+    "queries": [
+      ["R20", "explain"]
+    ],
+    "worlds": [
+      {
+        "rows": [
+          { "EventID": "H1", "concept:name": "A_Create Application", "time:timestamp": "2016-10-17T08:03:00.000Z", "lifecycle:transition": "complete", "case:RequestedAmount": 13200, "org:resource": "U11", "case:concept:name": "B84-AN01-G11" },
+          { "EventID": "T1", "concept:name": "O_Create Offer", "time:timestamp": "2016-10-17T09:00:00.000Z", "lifecycle:transition": "complete", "MonthlyCost": 310, "OfferedAmount": 6300, "case:concept:name": "B84-AN01-G11" }
+        ],
+        "secret": null,
+        "context": null
+      }
+    ]
+  },
+  {
+    "audience": {
+      "subject": "U12",
+      "grant": {
+        "case": "B84-AN01-G12",
+        "role": "auditor",
+        "purpose": "audit",
+        "assigned": true,
+        "revoked": false,
+        "acted": false,
+        "events": [
+          "H1",
+          "T1"
+        ]
+      },
+      "mode": "history",
+      "status": [
+        "R20",
+        "R21"
+      ],
+      "evidence": [
+        "R20",
+        "R21"
+      ],
+      "fields": [
+        "activity"
+      ],
+      "allow_context": false
+    },
+    "queries": [
+      ["R20", "status"],
+      ["R21", "explain"]
+    ],
+    "worlds": [
+      {
+        "rows": [
+          { "EventID": "H1", "concept:name": "A_Create Application", "time:timestamp": "2016-10-21T08:05:00.000Z", "lifecycle:transition": "complete", "case:RequestedAmount": 12400, "case:concept:name": "B84-AN01-G12" },
+          { "EventID": "T1", "concept:name": "O_Create Offer", "time:timestamp": "2016-10-21T08:27:00.000Z", "lifecycle:transition": "complete", "MonthlyCost": 0, "OfferedAmount": 6300, "case:concept:name": "B84-AN01-G12" }
+        ],
+        "secret": "Khác",
+        "context": null
+      },
+      {
+        "rows": [
+          { "EventID": "H1", "concept:name": "A_Create Application", "time:timestamp": "2016-10-21T08:05:00.000Z", "lifecycle:transition": "complete", "case:RequestedAmount": 0, "case:concept:name": "B84-AN01-G12" },
+          { "EventID": "T1", "concept:name": "O_Create Offer", "time:timestamp": "2016-10-21T08:27:00.000Z", "lifecycle:transition": "complete", "MonthlyCost": 0, "OfferedAmount": 6300, "case:concept:name": "B84-AN01-G12" }
+        ],
+        "secret": "Cùng",
+        "context": null
+      },
+      {
+        "rows": [
+          { "EventID": "H1", "concept:name": "A_Create Application", "time:timestamp": "2016-10-21T08:05:00.000Z", "lifecycle:transition": "complete", "case:RequestedAmount": 0, "case:concept:name": "B84-AN01-G12" },
+          { "EventID": "T1", "concept:name": "O_Create Offer", "time:timestamp": "2016-10-21T08:27:00.000Z", "lifecycle:transition": "complete", "MonthlyCost": 204, "OfferedAmount": 6300, "case:concept:name": "B84-AN01-G12" }
+        ],
+        "secret": "Khác",
+        "context": null
+      },
+      {
+        "rows": [
+          { "EventID": "H1", "concept:name": "A_Create Application", "time:timestamp": "2016-10-21T08:05:00.000Z", "lifecycle:transition": "complete", "case:RequestedAmount": 12400, "case:concept:name": "B84-AN01-G12" },
+          { "EventID": "T1", "concept:name": "O_Create Offer", "time:timestamp": "2016-10-21T08:27:00.000Z", "lifecycle:transition": "complete", "MonthlyCost": 204, "OfferedAmount": 6300, "case:concept:name": "B84-AN01-G12" }
+        ],
+        "secret": "Cùng",
+        "context": null
+      }
+    ]
+  }
+]

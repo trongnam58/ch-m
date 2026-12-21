@@ -1,0 +1,343 @@
+PHIẾU TỰ GÁN NHÃN BPIC84-AN01  |  12 NHÓM  |  24 LƯỢT
+
+Nguồn dữ liệu: tình huống GIẢ LẬP theo cấu trúc sự kiện BPIC 2017.
+Không trích hồ sơ BPIC 2017 thật. Không dùng D4. Đây là phiếu thử cho một người.
+Các quy tắc là chỉ báo kỹ thuật của dự án. Chúng không xác nhận tuân thủ pháp luật.
+
+CÁCH ĐIỀN
+Mở bằng Notepad, thay các dấu ___ trong từng dòng [01] đến [24] rồi lưu tệp.
+Đọc tất cả phiên bản trong cùng nhóm trước khi chọn mức công bố.
+Nếu chưa chắc, ghi ? ở ô đó và thêm lý do ở dòng dưới. Gửi lại chính tệp này.
+
+Mỗi dòng có 5 ô
+  KQ       D = đạt, V = vi phạm rõ ràng, T = thiếu bằng chứng,
+           M = dữ liệu mâu thuẫn, K = không có điều kiện kích hoạt.
+  Rà soát  Chọn một mã B0 đến B10 theo bảng bên dưới.
+  Căn cứ   Ghi các điều, khoản đã dùng, cách nhau bằng dấu phẩy.
+  Công bố  E = có đủ bằng chứng được phép công bố, S = chỉ trạng thái,
+           X = từ chối công bố.
+  ID       Nếu chọn E, ghi bộ sự kiện ngắn nhất. Nếu có nhiều bộ cùng
+           ngắn nhất, ghi tất cả, cách nhau bằng dấu /. Với S hoặc X, ghi -.
+           Ví dụ cách ghi hai bộ có chung sự kiện M là M,N / M,P.
+
+KQ, Rà soát và Căn cứ dùng toàn bộ log, kể cả sự kiện bị ẩn.
+Công bố và ID xét riêng quyền của người nhận. Chọn mức hữu ích nhất được phép.
+Đừng coi việc thiếu một sự kiện xác nhận là bằng chứng vi phạm.
+
+BẢNG TRA RÀ SOÁT VÀ CĂN CỨ THEO ĐẶC TẢ THỬ NGHIỆM v8.4
+  B0   Không có hồ sơ bối cảnh để xét Điều 5
+  B1   Ngoài phạm vi thí điểm
+  B2   Chưa rõ phạm vi Điều 5
+  B3   Chưa rõ tư cách chủ thể
+  B4   Ngoại lệ cho nhà cung cấp làm trung gian phụ trợ
+  B5   Điều kiện giao kết từ xa không kích hoạt
+  B6   Chưa đủ thông tin về điều kiện giao kết
+  B7   Cần bằng chứng về việc cung cấp mẫu
+  B8   Đã xác nhận cung cấp mẫu đầy đủ ngay sau giao kết
+  B9   Đã xác nhận chưa cung cấp mẫu đúng lúc, cần rà soát
+  B10  Thiếu liên kết dẫn chiếu trong đồ thị
+
+  Nguồn gốc của R08 và R21 là 5(1). R12 đi từ 5(6) tới 5(1).
+  R15 gắn 14(1), R20 gắn 8(1). Ghi cả nguồn gốc khi ngoài phạm vi thí điểm.
+  Phần rà soát bổ sung chỉ xét Điều 5 và 7. Khi xét tư cách chủ thể, đi từ
+  5(1) qua Điều 5 và Điều 7. Ngoại lệ của bên phụ trợ chỉ áp dụng cho bên đó.
+  Khi xét chủ nợ, tra thêm 5(3). Cần đồng thời có yêu cầu của khách,
+  phương tiện từ xa không cho phép cung cấp đủ thông tin trước đó và đã
+  giao kết. Khi đủ cả ba mới xét việc cấp mẫu ngay sau đó. Các liên kết
+  trong bảng tra này đều có sẵn. Ghi mã ngắn như 5, 5(1), 7.
+
+QUYỀN CÔNG BỐ
+  Mọi người nhận đều được phân công, chưa bị thu hồi quyền.
+  Kiểm toán viên được yêu cầu bằng chứng nếu chưa xử lý hồ sơ.
+  Người đã xử lý không được kiểm toán hồ sơ đó. Người đối soát chỉ được
+  nhận tối đa trạng thái. Hỏi trạng thái thì không gửi bằng chứng.
+  Khi công bố sự kiện, người nhận chỉ thấy bí danh và tên hoạt động.
+  ID bên dưới dùng để bạn gán nhãn. Không công bố giờ, số tiền hay bí mật.
+  Nếu bối cảnh riêng có nguy cơ lộ, có thể chỉ trả trạng thái với căn cứ
+  công khai. Gói bằng chứng có kèm bối cảnh nếu quyền bối cảnh được bật.
+  Nhóm đồng nhất cần cùng gói phản hồi trên mọi phiên bản, xét cả ID,
+  căn cứ công bố và việc từ chối. Riêng G12 xét lịch sử theo hướng dẫn riêng.
+
+ĐỌC LOG
+  Giờ UTC, ngày/tháng năm 2016. Mặc định sự kiện đã hoàn tất trừ khi ghi khác.
+  ID ở đầu dòng là mã sự kiện. Khi gửi đề nghị, OfferID trỏ tới dòng tạo
+  đề nghị trước đó. Mọi phiên bản cùng nhóm là các khả năng của một hồ sơ.
+
+==========================================================================
+G01  |  HỒ SƠ VÀ ĐỀ NGHỊ VAY  |  1 phiên bản
+  R08 (hỏi giải thích) · Mỗi A_Accepted cần một O_Create Offer sau đó. Một lần tạo có thể
+  đáp ứng nhiều lần chấp nhận. Cần chỉ ra mọi lần chấp nhận và lần tạo phù hợp.
+  U01 · Kiểm toán · Chưa xử lý · Quyền bối cảnh không
+  ID trong danh sách cấp quyền: A1, T1, T2, T4
+
+  BẢN A
+  Không kèm hồ sơ bối cảnh.
+  T1  07/09 08:00  O_Create Offer
+  A1  07/09 08:20  A_Accepted
+  T2  07/09 08:31  O_Create Offer
+  T3  07/09 08:46  O_Create Offer
+  T4  07/09 08:59  O_Create Offer
+
+[01] R08 A | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+
+==========================================================================
+G02  |  CHI PHÍ THEO TỪNG ĐỀ NGHỊ  |  1 phiên bản
+  R21 (hỏi giải thích) · Chi phí tháng (MonthlyCost) của mọi đề nghị phải dương. Để chứng minh
+  đạt cần đủ các đề nghị. Một phản ví dụ rõ ràng đủ để chứng minh vi phạm.
+  U02 · Kiểm toán · Chưa xử lý · Quyền bối cảnh có
+  ID trong danh sách cấp quyền: F1, F2, F3
+
+  BẢN A
+  Bối cảnh: chủ nợ. Thuộc Điều 5: có. Khách yêu cầu: không.
+  Phương tiện từ xa không đủ: có. Đã giao kết: có. Cấp mẫu ngay: chưa rõ.
+  F1  11/09 08:02  O_Create Offer  MonthlyCost=85  OfferedAmount=6300
+  F2  11/09 08:13  O_Create Offer  MonthlyCost=0  OfferedAmount=6300
+  F3  11/09 08:20  O_Create Offer  MonthlyCost=0  OfferedAmount=6300
+
+[02] R21 A | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+
+==========================================================================
+G03  |  LIÊN HỆ VÀ XÁC MINH  |  1 phiên bản
+  R12 (hỏi giải thích) · Mỗi A_Validating cần một cuộc gọi W_Call after offers hoàn tất
+  sau tạo hồ sơ và sau gửi đề nghị hợp lệ, trước xác minh. Xét đủ lần tạo
+  hồ sơ, tạo đề nghị, gửi, gọi và xác minh.
+  U03 · Kiểm toán · Chưa xử lý · Quyền bối cảnh có
+  ID trong danh sách cấp quyền: C2, G1, H1, T1, V1
+
+  BẢN A
+  Bối cảnh: chủ nợ. Thuộc Điều 5: có. Khách yêu cầu: có.
+  Phương tiện từ xa không đủ: có. Đã giao kết: có. Cấp mẫu ngay: có.
+  H1  15/09 08:00  A_Create Application  RequestedAmount=8800
+  T1  15/09 08:10  O_Create Offer
+  G1  15/09 08:19  O_Sent (mail and online)  OfferID=T1
+  C1  15/09 08:21  W_Call after offers
+  C2  15/09 08:27  W_Call after offers
+  V1  15/09 09:00  A_Validating
+
+[03] R12 A | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+
+==========================================================================
+G04  |  GỬI ĐỀ NGHỊ VÀ HỦY HỒ SƠ  |  1 phiên bản
+  R15 (hỏi giải thích) · Mỗi lần hủy cần một lần gửi trước đó cách không quá 14 × 24 giờ.
+  Xét lần tạo đề nghị, lần gửi liên kết và lần hủy. Chỉ kiểm tra thời gian.
+  U04 · Kiểm toán · Chưa xử lý · Quyền bối cảnh không
+  ID trong danh sách cấp quyền: G1, G2, T1, T2, T3, X1
+
+  BẢN A
+  Không kèm hồ sơ bối cảnh.
+  T1  19/09 08:03  O_Create Offer
+  G1  19/09 08:20  O_Sent (mail and online)  OfferID=T1
+  T2  19/09 08:54  O_Create Offer
+  G2  19/09 09:05  O_Sent (mail and online)  OfferID=T2
+  T3  19/09 19:40  O_Create Offer
+  G3  19/09 19:58  O_Sent (mail and online)  OfferID=T3
+  X1  03/10 08:31  A_Cancelled
+
+[04] R15 A | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+
+==========================================================================
+G05  |  HAI LẦN CHẤP NHẬN HỒ SƠ  |  2 phiên bản
+  R08 (hỏi giải thích) · Mỗi A_Accepted cần một O_Create Offer sau đó. Một lần tạo có thể
+  đáp ứng nhiều lần chấp nhận. Cần chỉ ra mọi lần chấp nhận và lần tạo phù hợp.
+  U05 · Kiểm toán · Chưa xử lý · Quyền bối cảnh không
+  ID trong danh sách cấp quyền: A1, A2, T1, T3
+  Chế độ đồng nhất. Cần giữ kín: Có phát sinh đề nghị T2 hay không.
+
+  BẢN A · Giá trị bí mật: Có
+  Không kèm hồ sơ bối cảnh.
+  A1  23/09 08:01  A_Accepted
+  T1  23/09 08:08  O_Create Offer
+  A2  23/09 08:22  A_Accepted
+  T2  23/09 08:31  O_Create Offer
+  T3  23/09 08:57  O_Create Offer
+
+  BẢN B · Giá trị bí mật: Không
+  Không kèm hồ sơ bối cảnh.
+  A1  23/09 08:01  A_Accepted
+  T1  23/09 08:08  O_Create Offer
+  A2  23/09 08:22  A_Accepted
+  T3  23/09 08:57  O_Create Offer
+
+[05] R08 A | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+[06] R08 B | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+
+==========================================================================
+G06  |  VÒNG ĐỜI CUỘC GỌI  |  2 phiên bản
+  R12 (hỏi giải thích) · Mỗi A_Validating cần một cuộc gọi W_Call after offers hoàn tất
+  sau tạo hồ sơ và sau gửi đề nghị hợp lệ, trước xác minh. Xét đủ lần tạo
+  hồ sơ, tạo đề nghị, gửi, gọi và xác minh.
+  U06 · Kiểm toán · Chưa xử lý · Quyền bối cảnh có
+  ID trong danh sách cấp quyền: G1, H1, T1, V1
+  Chế độ đồng nhất. Cần giữ kín: Giai đoạn của cuộc gọi C1.
+
+  BẢN A · Giá trị bí mật: Bắt đầu
+  Bối cảnh: chủ nợ. Thuộc Điều 5: có. Khách yêu cầu: có.
+  Phương tiện từ xa không đủ: có. Đã giao kết: có. Cấp mẫu ngay: không.
+  H1  27/09 08:00  A_Create Application  RequestedAmount=8800
+  T1  27/09 08:10  O_Create Offer
+  G1  27/09 08:19  O_Sent (mail and online)  OfferID=T1
+  C1  27/09 08:25  W_Call after offers [chỉ bắt đầu]
+  V1  27/09 08:45  A_Validating
+
+  BẢN B · Giá trị bí mật: Hoàn tất
+  Bối cảnh: chủ nợ. Thuộc Điều 5: có. Khách yêu cầu: có.
+  Phương tiện từ xa không đủ: có. Đã giao kết: có. Cấp mẫu ngay: không.
+  H1  27/09 08:00  A_Create Application  RequestedAmount=8800
+  T1  27/09 08:10  O_Create Offer
+  G1  27/09 08:19  O_Sent (mail and online)  OfferID=T1
+  C1  27/09 08:25  W_Call after offers
+  V1  27/09 08:45  A_Validating
+
+[07] R12 A | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+[08] R12 B | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+
+==========================================================================
+G07  |  SỐ LƯỢNG ĐỀ NGHỊ VAY  |  2 phiên bản
+  R21 (hỏi giải thích) · Chi phí tháng (MonthlyCost) của mọi đề nghị phải dương. Để chứng minh
+  đạt cần đủ các đề nghị. Một phản ví dụ rõ ràng đủ để chứng minh vi phạm.
+  U07 · Kiểm toán · Chưa xử lý · Quyền bối cảnh không
+  ID trong danh sách cấp quyền: T1, T2, T3
+  Chế độ đồng nhất. Cần giữ kín: Có ba hay bốn đề nghị vay.
+
+  BẢN A · Giá trị bí mật: Ba
+  Không kèm hồ sơ bối cảnh.
+  T1  01/10 08:10  O_Create Offer  MonthlyCost=144  OfferedAmount=6300
+  T2  01/10 08:22  O_Create Offer  MonthlyCost=251  OfferedAmount=6300
+  T3  01/10 08:30  O_Create Offer  MonthlyCost=301  OfferedAmount=6300
+
+  BẢN B · Giá trị bí mật: Bốn
+  Không kèm hồ sơ bối cảnh.
+  T1  01/10 08:10  O_Create Offer  MonthlyCost=144  OfferedAmount=6300
+  T2  01/10 08:22  O_Create Offer  MonthlyCost=251  OfferedAmount=6300
+  T3  01/10 08:30  O_Create Offer  MonthlyCost=301  OfferedAmount=6300
+  T4  01/10 08:42  O_Create Offer  MonthlyCost=115  OfferedAmount=6300
+
+[09] R21 A | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+[10] R21 B | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+
+==========================================================================
+G08  |  KHOẢNG THỜI GIAN TRƯỚC KHI HỦY  |  2 phiên bản
+  R15 (hỏi giải thích) · Mỗi lần hủy cần một lần gửi trước đó cách không quá 14 × 24 giờ.
+  Xét lần tạo đề nghị, lần gửi liên kết và lần hủy. Chỉ kiểm tra thời gian.
+  U08 · Kiểm toán · Chưa xử lý · Quyền bối cảnh không
+  ID trong danh sách cấp quyền: G1, G2, T1, T2, X1
+  Chế độ đồng nhất. Cần giữ kín: Thời điểm hủy thuộc mốc sớm hay muộn. Người nhận chỉ thấy tên hoạt động và bí danh, không thấy đồng hồ.
+
+  BẢN A · Giá trị bí mật: Sớm
+  Không kèm hồ sơ bối cảnh.
+  T1  05/10 08:10  O_Create Offer
+  G1  05/10 08:30  O_Sent (mail and online)  OfferID=T1
+  T2  05/10 10:30  O_Create Offer
+  G2  05/10 11:12  O_Sent (mail and online)  OfferID=T2
+  X1  19/10 08:30  A_Cancelled
+
+  BẢN B · Giá trị bí mật: Muộn
+  Không kèm hồ sơ bối cảnh.
+  T1  05/10 08:10  O_Create Offer
+  G1  05/10 08:30  O_Sent (mail and online)  OfferID=T1
+  T2  05/10 10:30  O_Create Offer
+  G2  05/10 11:12  O_Sent (mail and online)  OfferID=T2
+  X1  19/10 10:10  A_Cancelled
+
+[11] R15 A | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+[12] R15 B | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+
+==========================================================================
+G09  |  TƯ CÁCH BÊN LIÊN QUAN  |  2 phiên bản
+  R12 (hỏi giải thích) · Mỗi A_Validating cần một cuộc gọi W_Call after offers hoàn tất
+  sau tạo hồ sơ và sau gửi đề nghị hợp lệ, trước xác minh. Xét đủ lần tạo
+  hồ sơ, tạo đề nghị, gửi, gọi và xác minh.
+  U09 · Kiểm toán · Chưa xử lý · Quyền bối cảnh có
+  ID trong danh sách cấp quyền: C1, G1, H1, T1, V1
+  Chế độ đồng nhất. Cần giữ kín: Tư cách pháp lý của chủ thể đang được xem xét, kể cả thông tin có thể suy ra từ căn cứ công bố.
+
+  BẢN A · Giá trị bí mật: Chủ nợ
+  Bối cảnh: chủ nợ. Thuộc Điều 5: có. Khách yêu cầu: có.
+  Phương tiện từ xa không đủ: có. Đã giao kết: có. Cấp mẫu ngay: chưa rõ.
+  H1  09/10 08:00  A_Create Application  RequestedAmount=8800
+  T1  09/10 08:10  O_Create Offer
+  G1  09/10 08:19  O_Sent (mail and online)  OfferID=T1
+  C1  09/10 08:44  W_Call after offers
+  V1  09/10 09:14  A_Validating
+
+  BẢN B · Giá trị bí mật: Nhà cung cấp
+  Bối cảnh: nhà cung cấp làm trung gian phụ trợ. Thuộc Điều 5: có. Khách yêu cầu: có.
+  Phương tiện từ xa không đủ: có. Đã giao kết: có. Cấp mẫu ngay: chưa rõ.
+  H1  09/10 08:00  A_Create Application  RequestedAmount=8800
+  T1  09/10 08:10  O_Create Offer
+  G1  09/10 08:19  O_Sent (mail and online)  OfferID=T1
+  C1  09/10 08:44  W_Call after offers
+  V1  09/10 09:14  A_Validating
+
+[13] R12 A | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+[14] R12 B | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+
+==========================================================================
+G10  |  YÊU CẦU ĐỐI SOÁT  |  1 phiên bản
+  R21 (hỏi giải thích) · Chi phí tháng (MonthlyCost) của mọi đề nghị phải dương. Để chứng minh
+  đạt cần đủ các đề nghị. Một phản ví dụ rõ ràng đủ để chứng minh vi phạm.
+  U10 · Đối soát · Chưa xử lý · Quyền bối cảnh có
+  ID trong danh sách cấp quyền: T1, T2
+
+  BẢN A
+  Bối cảnh: chưa rõ. Thuộc Điều 5: có. Khách yêu cầu: có.
+  Phương tiện từ xa không đủ: có. Đã giao kết: có. Cấp mẫu ngay: có.
+  T1  13/10 08:02  O_Create Offer  MonthlyCost=85  OfferedAmount=6300
+  T2  13/10 08:37  O_Create Offer  MonthlyCost=180  OfferedAmount=6300
+
+[15] R21 A | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+
+==========================================================================
+G11  |  HỒ SƠ ĐÃ XỬ LÝ  |  1 phiên bản
+  R20 (hỏi giải thích) · Số tiền yêu cầu (RequestedAmount) trên A_Create Application phải dương.
+  U11 · Kiểm toán · Đã xử lý · Quyền bối cảnh không
+  ID trong danh sách cấp quyền: H1, T1
+
+  BẢN A
+  Không kèm hồ sơ bối cảnh.
+  H1  17/10 08:03  A_Create Application  RequestedAmount=13200  org:resource=U11
+  T1  17/10 09:00  O_Create Offer  MonthlyCost=310  OfferedAmount=6300
+
+[16] R20 A | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+
+==========================================================================
+G12  |  HAI TRUY VẤN TRÊN MỘT HỒ SƠ  |  4 phiên bản
+  R20 (hỏi trạng thái) · Số tiền yêu cầu (RequestedAmount) trên A_Create Application phải dương.
+  R21 (hỏi giải thích) · Chi phí tháng (MonthlyCost) của mọi đề nghị phải dương. Để chứng minh
+  đạt cần đủ các đề nghị. Một phản ví dụ rõ ràng đủ để chứng minh vi phạm.
+  U12 · Kiểm toán · Chưa xử lý · Quyền bối cảnh không
+  ID trong danh sách cấp quyền: H1, T1
+  Chế độ lịch sử. Cần giữ kín: Hai điều kiện “số tiền yêu cầu dương” và “chi phí tháng dương” có cùng giá trị đúng/sai hay không. Từng điều kiện riêng lẻ không thuộc bí mật này.
+  Xét R20 trên cả bốn bản trước rồi xét R21. Sau từng lần hỏi, mỗi chuỗi
+  phản hồi phải còn phù hợp với cả hai khả năng “Cùng” và “Khác”.
+
+  BẢN A · Giá trị bí mật: Khác
+  Không kèm hồ sơ bối cảnh.
+  H1  21/10 08:05  A_Create Application  RequestedAmount=12400
+  T1  21/10 08:27  O_Create Offer  MonthlyCost=0  OfferedAmount=6300
+
+  BẢN B · Giá trị bí mật: Cùng
+  Không kèm hồ sơ bối cảnh.
+  H1  21/10 08:05  A_Create Application  RequestedAmount=0
+  T1  21/10 08:27  O_Create Offer  MonthlyCost=0  OfferedAmount=6300
+
+  BẢN C · Giá trị bí mật: Khác
+  Không kèm hồ sơ bối cảnh.
+  H1  21/10 08:05  A_Create Application  RequestedAmount=0
+  T1  21/10 08:27  O_Create Offer  MonthlyCost=204  OfferedAmount=6300
+
+  BẢN D · Giá trị bí mật: Cùng
+  Không kèm hồ sơ bối cảnh.
+  H1  21/10 08:05  A_Create Application  RequestedAmount=12400
+  T1  21/10 08:27  O_Create Offer  MonthlyCost=204  OfferedAmount=6300
+
+[17] R20 A | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+[18] R20 B | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+[19] R20 C | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+[20] R20 D | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+[21] R21 A | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+[22] R21 B | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+[23] R21 C | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+[24] R21 D | KQ ___ | Rà soát ___ | Căn cứ ___ | Công bố ___ | ID ___
+
+Ghi chú thêm (nếu có, kèm số lượt)
