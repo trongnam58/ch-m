@@ -1,0 +1,12 @@
+{
+  "R05_reversed": 18,
+  "R07_reversed": 10,
+  "R09_reversed": 18,
+  "R16_reversed": 28,
+  "call_checked": 85,
+  "call_reversed": 85,
+  "dispatch_checked": 79,
+  "dispatch_reversed": 74,
+  "resend_cases": 43,
+  "resend_events": 50
+}

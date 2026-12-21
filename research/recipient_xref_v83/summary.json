@@ -1,0 +1,109 @@
+{
+  "dev": {
+    "access": {
+      "binary": 1029,
+      "comparable": 2750,
+      "different_after_recheck": 1097,
+      "empty_subsets": 0,
+      "exact": 265,
+      "lost_satisfied_after_recheck": 738,
+      "new_satisfied_after_recheck": 0,
+      "one_more": 441,
+      "pairs": 2750,
+      "retained_satisfied": 291
+    },
+    "cases": 125,
+    "policy_contexts_changed": 12,
+    "reference_edges": 189,
+    "retained_satisfied_without_full_authorized_path": {
+      "R05": 1,
+      "R08": 4,
+      "R09": 2,
+      "R18": 3,
+      "R21": 18
+    },
+    "rules_with_direct_refs": 12,
+    "technical_changes_without_refs": {
+      "decision": 0,
+      "proof": 0,
+      "screen": 0,
+      "technical_certificate": 0
+    }
+  },
+  "fixture": {
+    "fixed_grant_same_after_actor_change": true,
+    "minimum_more_events": 1,
+    "same_visible_rows_status": [
+      "SATISFIED",
+      "UNKNOWN"
+    ],
+    "views_v80_and_v81_exact_request": {
+      "auditor": [
+        "exact",
+        "exact"
+      ],
+      "auditor_acted": [
+        "withheld",
+        "withheld"
+      ],
+      "missing_call_permission": [
+        "status",
+        "withheld"
+      ],
+      "operator": [
+        "status",
+        "withheld"
+      ],
+      "other_case": [
+        "withheld",
+        "withheld"
+      ],
+      "other_purpose": [
+        "withheld",
+        "withheld"
+      ],
+      "reviewer": [
+        "status",
+        "withheld"
+      ],
+      "revoked": [
+        "withheld",
+        "withheld"
+      ],
+      "unassigned": [
+        "withheld",
+        "withheld"
+      ]
+    }
+  },
+  "v64": {
+    "RM": {
+      "different_proofs": 0,
+      "graph": 25,
+      "lookup": 2,
+      "n": 27,
+      "sql": 25
+    },
+    "RR": {
+      "different_proofs": 0,
+      "graph": 16,
+      "lookup": 0,
+      "n": 20,
+      "sql": 16
+    },
+    "all": {
+      "different_proofs": 0,
+      "graph": 87,
+      "lookup": 48,
+      "n": 96,
+      "sql": 87
+    },
+    "single_step": {
+      "different_proofs": 0,
+      "graph": 46,
+      "lookup": 46,
+      "n": 49,
+      "sql": 46
+    }
+  }
+}
