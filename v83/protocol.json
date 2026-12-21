@@ -1,0 +1,43 @@
+{
+  "version": "8.3",
+  "scope": "technical_proxy",
+  "legal_verdict": null,
+  "base82": "39a063bc80825c907a6deef58c033a78470844371888d167f3abc96c235dddaf",
+  "base80": "84e2f06cf2f886b4cd899c4072c5320e44d737a9e562b3c3eb3fa9875759f5cf",
+  "dev_v82_scores": "67f38bf95ecc7db44cc42af9cbd266ceccbd275ad3912dee10a467cce59dcae0",
+  "dev_counts": {
+    "pairs": 2750,
+    "decisive": 1029,
+    "priced": 743,
+    "financial": 314,
+    "overlap": 34,
+    "review": 1023,
+    "certified": 0
+  },
+  "runtime": {
+    "python": "3.11.9",
+    "sqlite": "3.45.1",
+    "numpy": "2.4.6",
+    "pandas": "3.1.0",
+    "pyarrow": "26.0.1"
+  },
+  "rates": [
+    5,
+    10,
+    20,
+    30,
+    50
+  ],
+  "seeds": [
+    401,
+    402,
+    403
+  ],
+  "primary": "F1(screen) - F1(flag), F1-F9, affected determinate case-rule occurrences. Joint application resampling, 3000 draws, seed 601. Internal technical proxy only.",
+  "decision": "Frozen v5.5, 22 technical indicators. Scope discrepancies and financial corroboration control certification alone.",
+  "ranking": "Single hidden link, strict prefix. Ambiguous feasible sets: gated MLP vs gated recency, application bootstrap 2000 draws, seed 8001. Evaluate min degree and last activity. Chain is diagnostic.",
+  "guards": "Exploratory first suggestion only. Compare v82 vs possible_orphan vs any_orphan on missing origins, owner masking, mixed and joint loss. No graph updates.",
+  "cost": "Use identical priced lookup universe for all arms. Unresolved financial requests are separate. Never treat attempts as resolutions.",
+  "pilot": "Separate BPIC83 usability pilot, excluded from technical claims.",
+  "owner": "One confirmed technical run using the v5.2 selection and exclusions. No tuning or repeat after opening."
+}

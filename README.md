@@ -1,5 +1,13 @@
 # Kiểm tra tuân thủ hồ sơ vay bằng Knowledge Graph và AI nơ-ron–ký hiệu
 
+**[V8.3 · Điều phối bằng chứng và thực nghiệm BPIC 2017](V8.3.md)** giữ 22 quyết định v5.5, bổ sung kiểm tra mâu thuẫn, đối soát tài chính và gợi ý liên kết cần xác minh. Chạy `.\Run-V83.ps1 -Mode Smoke` cho dữ liệu giả. Xem [giao thức](v83/protocol.json) và [pilot người duyệt](v83/STUDY.md). Dùng duy nhất runner v8.3 cho đợt chính thức sau khi kiểm tra hai dấu bàn giao.
+
+**[V8.2 · Sàng lọc và kiểm chứng bằng chứng](V8.2.md)** giữ bộ quyết định v5.5, thêm đối chứng SQL, kiểm tra nguồn và [pilot BPIC82](v82/STUDY.md). Chạy `.\Run-V82.ps1 -Mode Smoke` để thử dữ liệu tổng hợp. [Giao thức](v82/protocol.json) · [Đối chứng](v82/BENCHMARK.md). Lệnh nghiên cứu chính của v8.2 điều phối việc tái sử dụng v8.0. Không mở cùng tập bằng nhiều phiên bản.
+
+**[V8.1 · Trợ lý LLM cục bộ](V8.1.md)** hỗ trợ đề xuất quy tắc để người duyệt xem xét, hỏi đáp trên KG và diễn đạt kết quả của v8.0. Chạy `.\Run-V81.ps1 -Mode Demo` để xem giải thích với mô hình Sailor2 trên hồ sơ minh họa. Trợ lý v8.1 dùng kết quả kỹ thuật của v8.0.
+
+**[V8.0 · Kiểm tra hồ sơ và đối soát bằng chứng](V8.0.md)** kế thừa bộ quyết định v5.5. Chạy `.\Run-V80.ps1 -Mode Check` để xác minh nguồn mà không mở tập dự trữ. [Giao thức thực nghiệm](v80/protocol.json) · [Bộ suy luận](v80/core.py) · [Phân quyền và giải thích](v80/explain.py). Hướng dẫn v8.0 tách riêng các lệnh chạy dev, dữ liệu mở rộng và 512 hồ sơ dành cho chủ dự án.
+
 **V7.0 · GraphRAG với Cerebras** · [Báo cáo và cách tính điểm](V7.0.md) · [PDF](output/pdf/Ket-qua-BPIC2017-v70.pdf) · [Kết quả 300 mẫu](research/iciit2027/v70/items.csv) · [224 mẫu thật](research/iciit2027/v70/real_224.csv) · [So sánh v6.9 và MDE](research/iciit2027/v70/comparison.csv)
 
 **Nghiên cứu ICIIT 2027** · [V6.9 về chứng minh và độ nhạy khi thiếu sự kiện](V6.9.md) · [So sánh v6.8, v6.9 và số liệu MDE (PDF)](output/pdf/Ket-qua-BPIC2017-v69.pdf) · [Bốn mẫu v6.8 bỏ ngỏ](research/iciit2027/v69/remaining.csv) · [V6.8](V6.8.md) · [V6.7](V6.7.md) · [V6.6](V6.6.md) · [V6.5](V6.5.md) · [V6.4](V6.4.md)

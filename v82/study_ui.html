@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>BPIC82 · Đọc hồ sơ</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;background:#edf2f5;color:#163248;margin:auto;max-width:1100px;padding:1rem}
+main{background:white;padding:clamp(1rem,3vw,2rem);border:1px solid #c1ccd7;border-radius:.6rem}
+header,.controls{display:flex;gap:1rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header{margin-bottom:1rem}h1{font-size:1.25rem}h2{font-size:1.1rem;margin:.7rem 0 .3rem}
+button,select{font:inherit;padding:.47rem .72rem;color:inherit;background:#fff;border:1px solid #667a85;border-radius:.4rem}
+button,summary,label{cursor:pointer}button:disabled{opacity:.5;cursor:default}button.primary{background:#006957;color:white}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #cc6304;outline-offset:2px}
+input{width:1rem;height:1rem;vertical-align:middle}#log{overflow:auto;max-height:40vh;margin:.8rem 0}
+table{width:100%;border-collapse:collapse}th{position:sticky;top:0;background:#163248;color:#fff;text-align:left}
+td,th{padding:.35rem .52rem;border-bottom:1px solid #d5dfe5}tr.help,#aid{background:#d7f4ec}
+tr:has(:checked){box-shadow:inset .3rem 0 #006957}#offers label{display:inline-block;margin-right:1rem}
+#aid{border-radius:.4rem;padding:.5rem .85rem}p{max-width:80ch}#clock{font-weight:700;font-variant-numeric:tabular-nums}
+</style>
+<header><b id="code"></b><span id="clock"></span><button id="stop">Dừng và xóa lựa chọn</button></header>
+<main>
+<section id="intro">
+  <h1>Đánh giá dữ kiện trên nhật ký</h1>
+  <p id="duration"></p>
+  <p>Đọc độc lập. Phiếu chỉ xét quy tắc kỹ thuật trong dữ liệu hiển thị. Có thể dừng bất kỳ lúc nào.
+  Trang chạy ngoại tuyến, ghi bí danh, lựa chọn, thời gian và việc ẩn thẻ. Tải lại trang sẽ mất tiến độ.
+  Chỉ gửi tệp trả lời riêng cho điều phối viên nếu đồng ý. Liên hệ bằng mã phiếu để rút dữ liệu.</p>
+  <label><input id="consent" type="checkbox"> Tôi đã được thông tin và tự nguyện tham gia.</label>
+</section>
+<details open>
+  <summary>Quy ước đọc hồ sơ</summary>
+  <p>Đánh dấu tập dòng cần thiết để giải thích trạng thái, các offer liên quan và một bước xử lý chính.
+  Nếu không xác định được offer, để trống phần offer. Khi thiếu căn cứ, trích các dòng cho thấy cần đối chiếu.
+  Dòng được tô nếu có chỉ là gợi ý, có thể sai.</p>
+  <p>Thời gian tính bằng giây kể từ dòng đầu. Một ngày bằng 86.400 giây. Dùng sự kiện complete và thứ tự tăng
+  nghiêm ngặt. Trùng thời gian, thiếu trường hoặc liên kết mơ hồ có thể khiến kết quả chưa xác định.
+  Nếu có nhiều lần kích hoạt, ưu tiên mâu thuẫn, rồi phản ví dụ trên log, rồi chưa đủ dữ liệu.
+  Khi không quan sát thấy lần gửi hoặc cuộc gọi hoàn tất trong cửa sổ có đủ mốc rõ ràng, có thể ghi
+  phản ví dụ trên log. Không suy ra vi phạm pháp luật hoặc kết luận về giao tiếp thực.</p>
+</details>
+<p id="notice" aria-live="polite"></p>
+<button class="primary" id="start" disabled>Bắt đầu</button>
+<section id="task" hidden>
+  <h1 id="question" tabindex="-1"></h1>
+  <section id="aid" hidden></section>
+  <div id="log" tabindex="0">
+    <table><thead><tr><th>Trích</th><th>Giây</th><th>Hoạt động</th><th>Vòng đời</th>
+      <th>Offer</th><th>Thuộc tính</th></tr></thead><tbody id="rows"></tbody></table>
+  </div>
+  <p id="offers"></p>
+  <div class="controls">
+    <label>Trạng thái
+      <select id="state">
+        <option value="">Chọn</option>
+        <option value="SATISFIED">Đạt theo log</option>
+        <option value="VIOLATION">Phản ví dụ trên log</option>
+        <option value="UNKNOWN">Chưa đủ dữ liệu</option>
+        <option value="CONFLICT">Mâu thuẫn</option>
+        <option value="INACTIVE">Không kích hoạt</option>
+      </select>
+    </label>
+    <label>Bước tiếp theo
+      <select id="action">
+        <option value="">Chọn</option>
+        <option value="close">Ghi kết quả, kết thúc kiểm tra</option>
+        <option value="offers">Đối chiếu sổ offer</option>
+        <option value="dispatch">Kiểm tra sổ gửi</option>
+        <option value="contacts">Kiểm tra nhật ký cuộc gọi</option>
+        <option value="credit">Đối chiếu hồ sơ điểm tín dụng</option>
+        <option value="costs">Đối chiếu bảng phí</option>
+        <option value="reconcile">Xử lý dữ kiện mâu thuẫn</option>
+        <option value="unverifiable">Chưa có nguồn để xác minh</option>
+      </select>
+    </label>
+  </div>
+  <section id="more" hidden>
+    <h2>Các cách dẫn chứng cùng đúng cho một kết luận</h2>
+    <p>Khi có nhiều cách, lưu từng phương án phụ rồi chọn phương án cuối trước khi hoàn tất.</p>
+    <ul id="alternatives"></ul>
+    <button id="add">Lưu thêm phương án hợp lệ</button>
+    <button id="reset">Bỏ các phương án phụ</button>
+  </section>
+  <p id="warn" role="alert"></p>
+  <button class="primary" id="submit">Ghi câu trả lời</button>
+</section>
+<button class="primary" id="save" hidden>Tải tệp trả lời</button>
+</main>
+<script type="application/json" id="packet">__PACKET__</script>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const {study,person,limit,tasks,token} = JSON.parse(el("packet").textContent);
+const answers = [];
+let active = false, since, wall, timer, hidden, extra;
+el("code").textContent = study + " · " + person;
+el("duration").textContent = tasks.length + " câu. " + (limit
+  ? "Mỗi câu tối đa " + limit/1000 + " giây kể cả khi chuyển thẻ. Hết giờ sẽ bỏ lựa chọn dở."
+  : "Không giới hạn thời gian. Đánh dấu các đường dẫn chứng hợp lệ thay thế nhau nếu có.");
+el("consent").onchange = () => {el("start").disabled = !el("consent").checked;};
+document.addEventListener("visibilitychange",()=>{if(active && document.hidden) hidden = true;});
+
+function checkbox(name,value,label) {
+  const box = document.createElement("input"), wrap = document.createElement("label");
+  box.type = "checkbox"; box.name = name; box.value = value;
+  wrap.append(box,label);
+  return wrap;
+}
+
+function render(view) {
+  const grouped = new Map(), ids = new Set();
+  el("rows").replaceChildren();
+  el("offers").textContent = "Offer liên quan ";
+  el("question").textContent = view.rule + " · " + view.question;
+  view.events.forEach((event,j)=>{
+    const row = el("rows").insertRow(), i = j+1;
+    if (view.highlights?.includes(i)) row.className = "help";
+    row.insertCell().append(checkbox("line",i,"E"+i));
+    const fields = Object.entries(event.values).map(([k,v])=>k+" = "+(v ?? "?")).join(", ");
+    for (const text of [event.seconds,event.activity,event.life,event.offer || "—",fields]) {
+      row.insertCell().textContent = text;
+    }
+    if(event.offer) ids.add(event.offer);
+    const key = event.offer || "Hồ sơ";
+    if(!grouped.has(key)) grouped.set(key,[]);
+    grouped.get(key).push("E"+i+" ("+event.seconds+" s)");
+  });
+  ids.forEach(id=>el("offers").append(checkbox("offer",id,id)));
+  el("aid").hidden = !view.source_hint;
+  el("aid").replaceChildren();
+  if(view.source_hint) {
+    grouped.forEach((events,key)=>{
+      const line = document.createElement("div");
+      line.textContent = key + " · " + events.join(" → ");
+      el("aid").append(line);
+    });
+    el("aid").append("Nguồn có thể đối chiếu · "+view.source_hint+". Chưa xác minh khả năng truy cập.");
+  }
+  el("state").value = el("action").value = el("warn").textContent = "";
+  el("more").hidden = !!limit;
+  el("log").scrollTop = 0;
+  clearExtra();
+}
+
+function clearExtra() {
+  extra = [];
+  el("alternatives").replaceChildren();
+  el("state").disabled = false;
+}
+
+function selection() {
+  const selected = name => [...document.querySelectorAll('input[name="'+name+'"]:checked')].map(x=>x.value);
+  const solution = {offers:selected("offer"),rows:selected("line").map(Number),action:el("action").value};
+  if(!el("state").value || !solution.action || !solution.rows.length) {
+    el("warn").textContent = "Cần chọn trạng thái, bước tiếp theo và ít nhất một dòng dẫn chứng.";
+    return null;
+  }
+  return solution;
+}
+
+el("add").onclick = ()=>{
+  const p = selection();
+  if(!p || extra.some(q=>JSON.stringify(q)===JSON.stringify(p))) return;
+  extra.push(p);
+  el("state").disabled = true;
+  const item = document.createElement("li");
+  item.textContent = p.offers.join(", ")+" · "+p.rows.map(n=>"E"+n).join(", ")+" · "+el("action").selectedOptions[0].text;
+  el("alternatives").append(item);
+  el("warn").textContent = "";
+};
+el("reset").onclick = clearExtra;
+const elapsed = ()=>Math.max(1,Math.floor(performance.now()-since),Date.now()-wall);
+function finish() {
+  if(!active) return;
+  const ms = elapsed(), out = !!limit && ms>=limit;
+  const solutions = [];
+  if(!out) {
+    const path = selection();
+    if(!path) return;
+    solutions.push(...extra);
+    if(!extra.some(q=>JSON.stringify(q)===JSON.stringify(path))) solutions.push(path);
+  }
+  answers.push({task:tasks[answers.length].task,state:out?"TIMEOUT":el("state").value,
+                solutions,ms:out?limit:ms,hidden});
+  active = false;
+  clearInterval(timer);
+  el("task").hidden = true;
+  el("clock").textContent = "";
+  el("notice").textContent = (out?"Hết giờ. ":"")+"Đã ghi "+answers.length+"/"+tasks.length+" câu.";
+  if(answers.length===tasks.length) el("save").hidden = false;
+  else {
+    el("start").hidden = false;
+    el("start").textContent = "Bắt đầu câu " + (answers.length+1);
+  }
+}
+el("start").onclick = ()=>{
+  if(active || !el("consent").checked || answers.length>=tasks.length) return;
+  render(tasks[answers.length]);
+  el("intro").hidden = el("start").hidden = true;
+  el("task").hidden = false;
+  el("question").focus();
+  hidden = document.hidden;
+  since = performance.now(); wall = Date.now(); active = true;
+  function tick() {
+    const used = elapsed();
+    if(limit && used>=limit) return finish();
+    el("clock").textContent = (limit?"Còn ":"Đã dùng ")+Math.ceil((limit?limit-used:used)/1000)+" s";
+  }
+  timer = setInterval(tick,200);
+  tick();
+};
+el("submit").onclick = finish;
+el("stop").onclick = ()=>{
+  if(!confirm("Dừng và xóa lựa chọn trong trang này?")) return;
+  active = false; clearInterval(timer); answers.length = 0; clearExtra();
+  document.body.textContent = "Đã dừng. Nếu đã tải tệp trước đó, hãy liên hệ điều phối viên để rút dữ liệu.";
+};
+el("save").onclick = ()=>{
+  if(answers.length!==tasks.length) return;
+  const data = JSON.stringify({study,person,token,consent:true,answers});
+  const url = URL.createObjectURL(new Blob([data],{type:"application/json"}));
+  const a = document.createElement("a");
+  a.href = url; a.download = person+".json"; a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+</script>
+</html>
