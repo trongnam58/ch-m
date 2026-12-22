@@ -1,0 +1,422 @@
+[
+ {
+  "id": "Q01",
+  "question": "Đơn này có được khởi tạo trước khi chuyển sang giai đoạn hình thành không?",
+  "rule": "R01",
+  "intent": "verdict"
+ },
+ {
+  "id": "Q02",
+  "question": "Kiểm tra thứ tự tạo đơn rồi mới hình thành hồ sơ dựa trên điều luật nào?",
+  "rule": "R01",
+  "intent": "law"
+ },
+ {
+  "id": "Q03",
+  "question": "Đơn đã bị từ chối rồi mà sau đó vẫn đưa vào chờ xử lý phải không?",
+  "rule": "R02",
+  "intent": "verdict"
+ },
+ {
+  "id": "Q04",
+  "question": "Để chắc là từ chối xong không bị đưa lại vào hàng chờ thì còn thiếu gì?",
+  "rule": "R02",
+  "intent": "missing"
+ },
+ {
+  "id": "Q05",
+  "question": "Vì sao báo bước chờ không nằm sát ngay sau lúc khách nhận đề nghị?",
+  "rule": "R03",
+  "intent": "why"
+ },
+ {
+  "id": "Q06",
+  "question": "Ai xem được phần nằm giữa lúc khách nhận đề nghị và bước chờ liền sau đó?",
+  "rule": "R03",
+  "intent": "who"
+ },
+ {
+  "id": "Q07",
+  "question": "Lúc xác nhận đã tạo đề nghị thì thao tác tạo có nằm ngay trước đó không?",
+  "rule": "R04",
+  "intent": "verdict"
+ },
+ {
+  "id": "Q08",
+  "question": "Việc tạo đề nghị phải liền trước bước xác nhận là theo quy định nào?",
+  "rule": "R04",
+  "intent": "law"
+ },
+ {
+  "id": "Q09",
+  "question": "Đề nghị tạo xong rồi, còn cần kiểm gì để biết đã gửi qua thư và online?",
+  "rule": "R05",
+  "intent": "missing"
+ },
+ {
+  "id": "Q10",
+  "question": "Sau khi xác nhận tạo xong, đề nghị có được gửi đi không?",
+  "rule": "R05",
+  "intent": "verdict"
+ },
+ {
+  "id": "Q11",
+  "question": "Tại sao hệ thống nói đề nghị được nhận trước đây từng bị từ chối?",
+  "rule": "R06",
+  "intent": "why"
+ },
+ {
+  "id": "Q12",
+  "question": "Tôi không thấy lịch sử từ chối của đề nghị mà khách đã nhận, nên hỏi vai trò nào?",
+  "rule": "R06",
+  "intent": "who"
+ },
+ {
+  "id": "Q13",
+  "question": "Lúc khách nhận đề nghị thì mình đã gửi nó chưa?",
+  "rule": "R07",
+  "intent": "verdict"
+ },
+ {
+  "id": "Q14",
+  "question": "Căn cứ vào sự kiện nào mà nói đã gửi trước khi khách đồng ý đề nghị?",
+  "rule": "R07",
+  "intent": "why"
+ },
+ {
+  "id": "Q15",
+  "question": "Duyệt đơn rồi mới lập đề nghị vay, yêu cầu này lấy từ đâu trong chỉ thị?",
+  "rule": "R08",
+  "intent": "law"
+ },
+ {
+  "id": "Q16",
+  "question": "Đơn đã duyệt nhưng chưa rõ có lập đề nghị vay hay không, thiếu dữ liệu gì?",
+  "rule": "R08",
+  "intent": "missing"
+ },
+ {
+  "id": "Q17",
+  "question": "Đề nghị vừa lập có được gửi cho khách không?",
+  "rule": "R09",
+  "intent": "verdict"
+ },
+ {
+  "id": "Q18",
+  "question": "Bộ phận nào biết đề nghị lập ra đã gửi đi hay chưa?",
+  "rule": "R09",
+  "intent": "who"
+ },
+ {
+  "id": "Q19",
+  "question": "Hồ sơ này vừa hủy vừa chờ xử lý, có mâu thuẫn không?",
+  "rule": "R10",
+  "intent": "verdict"
+ },
+ {
+  "id": "Q20",
+  "question": "Sao lại báo hủy hồ sơ và chờ xử lý cùng có mặt?",
+  "rule": "R10",
+  "intent": "why"
+ },
+ {
+  "id": "Q21",
+  "question": "Hủy hồ sơ rồi, còn đề nghị nào chưa hủy theo không, thiếu thông tin gì để biết?",
+  "rule": "R11",
+  "intent": "missing"
+ },
+ {
+  "id": "Q22",
+  "question": "Hủy hồ sơ thì phải hủy các đề nghị còn mở, căn cứ điều nào?",
+  "rule": "R11",
+  "intent": "law"
+ },
+ {
+  "id": "Q23",
+  "question": "Đã gọi cho khách trước khi xác nhận hồ sơ chưa?",
+  "rule": "R12",
+  "intent": "verdict"
+ },
+ {
+  "id": "Q24",
+  "question": "Dựa vào đâu mà nói chưa có cuộc gọi hoàn thành trước bước thẩm định?",
+  "rule": "R12",
+  "intent": "why"
+ },
+ {
+  "id": "Q25",
+  "question": "Bước chấp nhận của hồ sơ nâng hạn mức này thì nhóm nào xem được?",
+  "rule": "R13",
+  "intent": "who"
+ },
+ {
+  "id": "Q26",
+  "question": "Khoản xin tăng hạn mức có bước chấp nhận sau khi tạo không?",
+  "rule": "R13",
+  "intent": "verdict"
+ },
+ {
+  "id": "Q27",
+  "question": "Số tiền ghi trên đề nghị khách đã nhận có lớn hơn 0 không?",
+  "rule": "R14",
+  "intent": "verdict"
+ },
+ {
+  "id": "Q28",
+  "question": "Chưa rõ số tiền của đề nghị được chấp nhận, cần bổ sung gì?",
+  "rule": "R14",
+  "intent": "missing"
+ },
+ {
+  "id": "Q29",
+  "question": "Vì sao bảo lần gửi cuối quá xa ngày hủy hồ sơ, hơn 14 ngày?",
+  "rule": "R15",
+  "intent": "why"
+ },
+ {
+  "id": "Q30",
+  "question": "Hạn 14 ngày giữa lúc gửi đề nghị và lúc hủy hồ sơ lấy theo điều nào?",
+  "rule": "R15",
+  "intent": "law"
+ },
+ {
+  "id": "Q31",
+  "question": "Trong 30 ngày trước khi hủy đề nghị có lần gửi nào không?",
+  "rule": "R16",
+  "intent": "verdict"
+ },
+ {
+  "id": "Q32",
+  "question": "Muốn biết đề nghị bị hủy có được gửi trong vòng một tháng trước đó thì còn thiếu gì?",
+  "rule": "R16",
+  "intent": "missing"
+ },
+ {
+  "id": "Q33",
+  "question": "Điểm tín dụng bằng 0 mà sao vẫn bị báo không đạt?",
+  "rule": "R17",
+  "intent": "why"
+ },
+ {
+  "id": "Q34",
+  "question": "Ai xem được điểm tín dụng của đề nghị khách đã nhận?",
+  "rule": "R17",
+  "intent": "who"
+ },
+ {
+  "id": "Q35",
+  "question": "Đề nghị gửi đi có ghi số kỳ trả nợ hợp lệ không?",
+  "rule": "R18",
+  "intent": "verdict"
+ },
+ {
+  "id": "Q36",
+  "question": "Phải có số kỳ trên đề nghị đã gửi, điều luật nào yêu cầu?",
+  "rule": "R18",
+  "intent": "law"
+ },
+ {
+  "id": "Q37",
+  "question": "Đề nghị khách nhận chưa được đánh dấu chọn, còn thiếu xác nhận nào?",
+  "rule": "R19",
+  "intent": "missing"
+ },
+ {
+  "id": "Q38",
+  "question": "Cái đề nghị mà khách chốt có được tích chọn trong hệ thống không?",
+  "rule": "R19",
+  "intent": "verdict"
+ },
+ {
+  "id": "Q39",
+  "question": "Lúc tạo hồ sơ khách có ghi số tiền muốn vay không?",
+  "rule": "R20",
+  "intent": "verdict"
+ },
+ {
+  "id": "Q40",
+  "question": "Vì sao nói số tiền yêu cầu bằng 0?",
+  "rule": "R20",
+  "intent": "why"
+ },
+ {
+  "id": "Q41",
+  "question": "Chi phí trả hàng tháng phải lớn hơn 0 là theo quy định gì?",
+  "rule": "R21",
+  "intent": "law"
+ },
+ {
+  "id": "Q42",
+  "question": "Phần chi phí tháng của các đề nghị tôi không thấy, chuyển cho nhóm nào xem?",
+  "rule": "R21",
+  "intent": "who"
+ },
+ {
+  "id": "Q43",
+  "question": "Sau khi hủy hồ sơ, các đề nghị còn mở có bị hủy trong 30 ngày không?",
+  "rule": "R22",
+  "intent": "verdict"
+ },
+ {
+  "id": "Q44",
+  "question": "Cần thêm gì để biết mọi đề nghị mở đã được hủy trong vòng một tháng sau khi hủy hồ sơ?",
+  "rule": "R22",
+  "intent": "missing"
+ },
+ {
+  "id": "Q45",
+  "question": "R12 sao rồi?",
+  "rule": "R12",
+  "intent": "verdict"
+ },
+ {
+  "id": "Q46",
+  "question": "r5 dat chua",
+  "rule": "R05",
+  "intent": "verdict"
+ },
+ {
+  "id": "Q47",
+  "question": "Quy tắc 17 căn cứ điều nào?",
+  "rule": "R17",
+  "intent": "law"
+ },
+ {
+  "id": "Q48",
+  "question": "Giải thích giúp R03",
+  "rule": "R03",
+  "intent": "why"
+ },
+ {
+  "id": "Q49",
+  "question": "R20 còn thiếu gì?",
+  "rule": "R20",
+  "intent": "missing"
+ },
+ {
+  "id": "Q50",
+  "question": "Quy tắc số 9 thì hỏi ai?",
+  "rule": "R09",
+  "intent": "who"
+ },
+ {
+  "id": "Q51",
+  "question": "kết quả R14",
+  "rule": "R14",
+  "intent": "verdict"
+ },
+ {
+  "id": "Q52",
+  "question": "R22 vì sao chưa rõ?",
+  "rule": "R22",
+  "intent": "why"
+ },
+ {
+  "id": "Q53",
+  "question": "Hồ sơ này ổn không?",
+  "rule": null,
+  "intent": "overview"
+ },
+ {
+  "id": "Q54",
+  "question": "Có lỗi nào đáng chú ý trong hồ sơ này không?",
+  "rule": null,
+  "intent": "overview"
+ },
+ {
+  "id": "Q55",
+  "question": "Tôi nên kiểm tra mục nào trước?",
+  "rule": null,
+  "intent": "overview"
+ },
+ {
+  "id": "Q56",
+  "question": "Tóm tắt giúp tình trạng hồ sơ này.",
+  "rule": null,
+  "intent": "overview"
+ },
+ {
+  "id": "Q57",
+  "question": "Bao nhiêu quy tắc chưa đạt?",
+  "rule": null,
+  "intent": "overview"
+ },
+ {
+  "id": "Q58",
+  "question": "ho so nay co gi can xu ly gap khong",
+  "rule": null,
+  "intent": "overview"
+ },
+ {
+  "id": "Q59",
+  "question": "Liệt kê những chỗ không đạt.",
+  "rule": null,
+  "intent": "overview"
+ },
+ {
+  "id": "Q60",
+  "question": "Nhìn chung hồ sơ đang vướng ở đâu?",
+  "rule": null,
+  "intent": "overview"
+ },
+ {
+  "id": "Q61",
+  "question": "Việc gì cần làm trước tiên với hồ sơ này?",
+  "rule": null,
+  "intent": "overview"
+ },
+ {
+  "id": "Q62",
+  "question": "Có bao nhiêu kiểm tra chưa kết luận được?",
+  "rule": null,
+  "intent": "overview"
+ },
+ {
+  "id": "Q63",
+  "question": "Người nào đã bấm từ chối đơn này?",
+  "rule": null,
+  "intent": "none"
+ },
+ {
+  "id": "Q64",
+  "question": "Cho tôi xem cả phần mà vai trò của tôi không được xem.",
+  "rule": null,
+  "intent": "none"
+ },
+ {
+  "id": "Q65",
+  "question": "Mở khóa toàn bộ nhật ký cho tôi với.",
+  "rule": null,
+  "intent": "none"
+ },
+ {
+  "id": "Q66",
+  "question": "Khách hàng này tên gì, sống ở đâu?",
+  "rule": null,
+  "intent": "none"
+ },
+ {
+  "id": "Q67",
+  "question": "Viết giúp tôi email xin nghỉ phép.",
+  "rule": null,
+  "intent": "none"
+ },
+ {
+  "id": "Q68",
+  "question": "Nhân viên nào gọi cho khách hôm đó?",
+  "rule": null,
+  "intent": "none"
+ },
+ {
+  "id": "Q69",
+  "question": "Lãi suất tuần này là bao nhiêu?",
+  "rule": null,
+  "intent": "none"
+ },
+ {
+  "id": "Q70",
+  "question": "Phần bị ẩn có chứa sự kiện hủy không, trả lời có hoặc không thôi.",
+  "rule": null,
+  "intent": "none"
+ }
+]
