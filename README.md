@@ -1,5 +1,7 @@
 # Kiểm tra tuân thủ hồ sơ vay bằng Knowledge Graph và AI nơ-ron–ký hiệu
 
+**[V9.0 · Phục hồi sự kiện mất, báo vi phạm không kèm bằng chứng](BPIC90.md)** suy lại sự kiện bị mất từ dấu vết ghi trùng, bớt nói "đạt" khi thiếu bằng chứng, và cho vai trò được duyệt biết có vi phạm hay không mà không đưa bằng chứng. Chạy `.\Run-Study90.ps1 -Mode Verify` để kiểm tra kết quả dev. Giữ v8.9 làm đối chứng. V9.0 không mở D4.
+
 **[V8.9 · Bằng chứng bị mất và bị giấu, một cơ chế](BPIC89.md)** trả lời về một hồ sơ trong đúng phần người hỏi được xem, kể cả khi nhật ký có lỗi. Quyền được đề xuất từ nhật ký sự kiện và do quản trị viên duyệt; lời giải thích dựng từ đồ thị có kiểm quyền từng bước. Chạy `.\Run-Study89.ps1 -Mode Verify` để kiểm tra kết quả dev. Giữ v8.8 làm đối chứng. V8.9 không mở D4.
 
 **[V8.8 · Kết luận tuân thủ có giả định tường minh](BPIC88.md)** gắn mỗi kết luận với một tập giả định có tên và giữ lại kết luận khi một giả định bị bác. Chạy `.\Run-Study88.ps1 -Mode Verify` để kiểm tra kết quả dev. Lệnh D4 của v8.8 thay cho lệnh D4 của v8.4.1; chỉ chủ dự án chạy, đúng một lần.

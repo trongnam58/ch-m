@@ -1,0 +1,111 @@
+# BPIC 2017 · v9.0 · Phục hồi sự kiện mất, báo vi phạm không kèm bằng chứng, bớt trấn an sai
+
+V9.0 thêm ba phần vào [v8.9](BPIC89.md), không sửa v8.9:
+
+1. **Phục hồi.** Suy lại sự kiện bị mất từ dấu vết ghi cùng thời khắc, rồi mới kiểm.
+2. **Báo vi phạm.** Vai trò được quản trị viên duyệt có thể biết một quy tắc có bị vi phạm hay không, mà không được xem bằng chứng.
+3. **Bớt trấn an sai.** Không nói "nghiêng về đạt" khi bằng chứng bị giấu hoặc khi nhật ký kiểm ra không đạt.
+
+Mọi lệnh đều offline, trừ `Live`. Không lệnh nào đọc D4. Đáp án để chấm là kết luận SQL trên log sạch, thấy hết: một chuẩn kỹ thuật, không phải kết luận pháp lý. Lý do thiết kế nằm trong [tài liệu thiết kế](docs/superpowers/specs/2026-12-23-phuc-hoi-va-bao-vi-pham-design.md). Việc còn lại của chủ dự án nằm trong [VIEC-CAN-LAM.md](VIEC-CAN-LAM.md).
+
+## Chạy
+
+```powershell
+.\Run-Study90.ps1 -Mode Test        # kiểm thử, khoảng 2 phút
+.\Run-Study90.ps1 -Mode Dev         # 125 hồ sơ dev, khoảng 9 phút; ghi mô hình phát hành
+.\Run-Study90.ps1 -Mode Verify      # đối chiếu tệp, in dấu mã
+```
+
+Kết quả nằm ở `results/loan/workflow_v90/<dev|external|live|desk>/`; Git không theo dõi thư mục này. `Dev` dừng nếu không tái lập được số v8.9 đã công bố. Dữ liệu cần chép sang máy khác giống v8.9; `External` cần thêm kết quả `Dev` của cả v8.9 và v9.0.
+
+Hai lượt của chủ dự án:
+
+```powershell
+.\Run-Study90.ps1 -Mode External                  # một lần duy nhất, offline, ước 20–40 phút
+.\Run-Study90.ps1 -Mode Live -ConfirmExternal     # tối đa 140 lượt gọi Cerebras bằng khóa của bạn
+```
+
+`External` chấm cả v8.9 và v9.0 trên cùng hồ sơ, nên không cần chạy External của v8.9. Lượt này dùng 125 hồ sơ để đề xuất vai trò (bằng dev, vì càng nhiều hồ sơ thì vai trò đề xuất càng rộng), 1.000 hồ sơ để đo log sạch, 300 trong số đó để đo lỗi. Các hồ sơ này không phải chưa từng thấy: v6.0–v6.5 và v8.0 đã xử lý chúng ở dạng số gộp.
+
+### Hỏi thử và cấp quyền nghe kết quả
+
+```powershell
+$py = "$env:USERPROFILE/.venvs/nsai-compliance/Scripts/python.exe"
+& $py -X utf8 -B -m v90 policy          # đề xuất vai trò; đọc và sửa desk/policy.json
+& $py -X utf8 -B -m v90 approve
+& $py -X utf8 -B -m v90 grants          # phiếu trống: vai trò nào được nghe về quy tắc nào
+#   ghi mã quy tắc vào results/loan/workflow_v90/desk/grants.json, ví dụ "VT4": ["R07"]
+& $py -X utf8 -B -m v90 approve_grants
+& $py -X utf8 -B -m v90 ask --person User_118 --case Application_1000158214 --question "R07 đạt không?"
+& $py -X utf8 -B -m v90 audit
+```
+
+```text
+R07 chưa rõ.
+Đây là kiểm tra kỹ thuật trên nhật ký, chưa phải kết luận pháp lý.
+Bộ kiểm đọc toàn bộ nhật ký, chốt một lần: R07 đạt hoặc không áp dụng.
+```
+
+Không có phiếu được duyệt thì dòng cuối không xuất hiện. Sửa chính sách là phiếu mất hiệu lực. Tệp `desk/fixed.json` chứa các câu đã trả lời, hãy bảo vệ nó như dữ liệu hồ sơ. Lệnh `ask` tin tên người ở dòng lệnh; muốn dùng thật phải đặt đăng nhập phía trước.
+
+## Kết quả dev
+
+Mỗi ô là **độ phủ / tỉ lệ sai**. Số dev là mô tả: thiết kế và ngưỡng được chọn trên dev.
+
+Bảng chính, tám quy tắc có vi phạm thật trong dev (R05, R07, R09, R12, R15, R16, R17, R20):
+
+| Phương pháp | log sạch | thiếu quyền | lỗi F1–F9 | lỗi F10–F18 | thiếu quyền + F1–F9 | thiếu quyền + F10–F18 |
+|---|---|---|---|---|---|---|
+| SQL trên phần được xem | 100,0% / 0,00% | 69,2% / 23,68% | 71,0% / 11,12% | 87,7% / 3,18% | 53,6% / 27,94% | 62,9% / 18,43% |
+| v8.9 | 98,4% / 0,00% | 44,0% / 0,00% | 57,7% / 1,19% | 81,8% / 1,49% | 27,9% / 1,20% | 39,1% / 1,13% |
+| **v9.0** | 97,1% / 0,00% | 49,5% / 0,00% | 77,4% / 0,93% | 81,9% / 1,43% | 41,0% / 0,95% | 45,9% / 1,02% |
+| v9.0 và câu trả lời của bộ kiểm | 97,1% / 0,00% | 98,8% / 0,00% | 77,4% / 0,93% | 81,9% / 1,43% | 77,7% / 1,09% | 82,1% / 1,59% |
+
+Cả 21 quy tắc:
+
+| Phương pháp | log sạch | thiếu quyền | lỗi F1–F9 | lỗi F10–F18 | thiếu quyền + F1–F9 | thiếu quyền + F10–F18 |
+|---|---|---|---|---|---|---|
+| v8.9 | 99,4% / 0,00% | 54,2% / 0,00% | 59,5% / 0,48% | 82,3% / 0,60% | 34,6% / 0,39% | 47,1% / 0,38% |
+| **v9.0** | 98,8% / 0,00% | 45,5% / 0,00% | 78,2% / 0,38% | 82,3% / 0,58% | 37,4% / 0,43% | 40,4% / 0,47% |
+| v9.0 và câu trả lời của bộ kiểm | 98,8% / 0,00% | 99,5% / 0,00% | 78,2% / 0,38% | 82,3% / 0,58% | 78,4% / 0,44% | 82,4% / 0,64% |
+
+Tốt lên:
+
+- **Phủ tăng, sai không tăng.** Ở F1–F9 thêm 19,7 điểm trên tám quy tắc. Tỉ lệ sai trên mọi câu kết luận của 21 quy tắc từ 0,34% đến 0,46% ở các tình huống có lỗi.
+- **Chịu được sự kiện mất cùng lúc.** Mất ba thời khắc: sai 0,17% so với 1,44% của v8.9. Mất phần cuối nhật ký, kiểu không học: 0,30% so với 3,02%.
+- **Không bỏ qua vi phạm mà nhật ký có ghi.** Với 463 vi phạm cài thêm trên log đủ, v9.0 nêu ra 90% (v8.9: 10%) và không trấn an trường hợp nào (v8.9: 57%).
+
+Xấu đi, cần nêu khi viết bài:
+
+- **Thiếu quyền, cả 21 quy tắc: phủ giảm từ 54,2% xuống 45,5%.** Phần mất là các câu "đạt" ở quy tắc chưa ai từng vi phạm, nói ra khi không thấy bằng chứng. Đó là chủ ý.
+- **Dự đoán "nghiêng về" ở F10–F18 kém đi:** đúng 78,7% so với 95,7%, và 20% đầu hàng đợi chứa 72,6% vi phạm so với 89,6%. Bộ lỗi này đổi giá trị thành 0, nên nhật ký trông như có vi phạm thật.
+- **Vi phạm chỉ làm thiếu một sự kiện vẫn khó thấy:** khi thiếu quyền, v9.0 nêu ra 11% so với 23% của v8.9. Nó trông giống hệt một bản ghi bị mất.
+- **Mất trọn nguồn O hoặc trọn một offer:** không hơn v8.9.
+- **Ngân sách 0,25% không dùng được:** phủ thấp hơn v8.9 (mức 0,5%) ở mọi tình huống, chỉ trừ F1–F9 khi tính cả 21 quy tắc.
+
+### Câu trả lời của bộ kiểm làm lộ bao nhiêu
+
+Đây là **tiết lộ có kiểm soát**, không phải không lộ. Đo với một kẻ đoán biết chính sách và đã học từ hồ sơ khác, được nghe cả tám quy tắc:
+
+| Nhật ký | Ba câu | Hai câu, `quiet: true` |
+|---|---|---|
+| log sạch | 2,26 bit mỗi góc nhìn | 0,99 bit |
+| log hỏng | 3,53 bit | 1,46 bit |
+
+Lợi nhất cho kẻ đoán: đoán đúng `O_Cancelled` có xảy ra hay không tăng từ 83,1% lên 91,1%. Kẻ đoán giỏi hơn có thể biết thêm nhiều hơn. Nên duyệt càng ít cặp vai trò và quy tắc càng tốt.
+
+Phần trả lời riêng của người hỏi thì không đổi khi phần bị giấu bị sửa: 0/3.092 lần.
+
+## Giả thuyết cho lượt ngoài dev
+
+Chốt ngày 23-12-2026 trong [protocol.py](v90/protocol.py), sau dev và trước External. Trên dev đạt 10/11. H10 (nghiêng về đúng từ 80%) không đạt ở F10–F18; ngưỡng giữ nguyên từ v8.9.
+
+## Giới hạn
+
+- Phụ thuộc giữa các sự kiện học từ log dev. Quy trình khác phải học lại.
+- Độ phủ của dòng "bộ kiểm" giả định mọi vai trò được nghe mọi quy tắc và ba câu không gộp. Câu "không vi phạm" gồm cả đạt và không áp dụng, nên dễ đúng hơn việc nêu đích danh "đạt". Đừng so ngang dòng này với các dòng khác.
+- Mô hình có học từ các kiểu vi phạm cài thêm ở hồ sơ khác. Bảng vi phạm cài thêm cho biết cơ chế hoạt động, không cho biết tần suất phát hiện ngoài đời.
+- Mức đặt 0,5% là quy tắc thiết kế, không phải bảo đảm. Chỉ đổi thứ tự rút mẫu bootstrap, tỉ lệ sai của v8.9 ở F1–F9 đã đổi từ 0,48% thành 0,53%.
+- Một câu "không đạt" có thể dựa trên cách hiểu chưa được chuyên gia xác nhận. Khi bộ kiểm báo vi phạm, hệ thống nêu cách hiểu đó.
+- Câu trả lời của bộ kiểm được chốt một lần; vi phạm xảy ra sau ngày chốt không được báo.
+- Các giới hạn khác của [v8.9](BPIC89.md) vẫn đúng: vai trò suy từ hành vi, một bộ dữ liệu, lỗi mô phỏng, quy tắc do người viết.
