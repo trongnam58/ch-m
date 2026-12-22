@@ -1,5 +1,7 @@
 # Kiểm tra tuân thủ hồ sơ vay bằng Knowledge Graph và AI nơ-ron–ký hiệu
 
+**[V8.8 · Kết luận tuân thủ có giả định tường minh](BPIC88.md)** gắn mỗi kết luận với một tập giả định có tên và giữ lại kết luận khi một giả định bị bác. Chạy `.\Run-Study88.ps1 -Mode Verify` để kiểm tra kết quả dev. Lệnh D4 của v8.8 thay cho lệnh D4 của v8.4.1; chỉ chủ dự án chạy, đúng một lần.
+
 **[V8.7 · Xác nhận phạm vi và đối soát tài chính](BPIC87.md)** tách việc người duyệt khỏi việc tìm nguồn, kiểm tra tác động của bằng chứng thiếu trên 125 hồ sơ dev. Chạy `.\Run-Study87.ps1 -Mode Verify` để kiểm tra báo cáo. V8.7 giữ v8.6 làm đối chứng và không mở D4.
 
 **[V8.6 · Chọn bằng chứng, lập lịch kiểm duyệt và kiểm soát quyền](BPIC86.md)** chạy offline trên 125 hồ sơ dev. Dùng `.\Run-Study86.ps1 -Mode Check` để kiểm tra đầu vào hoặc `.\Run-Study86.ps1 -Mode Verify` để kiểm tra báo cáo đã tạo. Giữ [v8.5](BPIC85.md) làm đối chứng. V8.6 không mở D4.
