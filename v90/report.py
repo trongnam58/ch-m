@@ -3,8 +3,7 @@
 from collections.abc import Mapping, Sequence
 from pathlib import Path
 
-from v89.report import FAMILY, num, share, table
-
+from .base.report import FAMILY, num, share, table
 from .protocol import BIT, LOST, NAMES, OLD, OURS, PLANTED, RIGHTS, pct, span
 
 ORDER = tuple(NAMES)

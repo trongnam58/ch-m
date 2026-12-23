@@ -1,7 +1,7 @@
 """python -m v90 dev|external|live|policy|approve|grants|approve_grants|ask|audit|report|verify
 
 dev       cross-fitted evaluation on the 125 dev cases, beside v8.9. Writes the release model.
-external  owner run, once, on other real cases with the frozen dev models. Offline, no D4.
+external  owner run, once, on other real cases with the frozen dev model. Offline, no D4.
 live      owner run of the language model on the v9.0 packets. Sends requests.
 policy    propose roles from the dev log, as a file for an administrator to read and edit.
 approve   record the administrator's approval of exactly that file.
@@ -18,9 +18,8 @@ import json
 import sys
 from pathlib import Path
 
-from v5.graph import key
-
 from . import output
+from .core.graph import key
 
 DESK = output.RESULTS / "desk"
 # Working files, a copy of everything approved, the access log and the fixed breach answers.
@@ -55,15 +54,6 @@ def _release():
     return gate.load((folder / output.MODEL).read_text(encoding="utf-8"))
 
 
-def _release89():
-    from v89 import gate, output
-
-    folder = output.RESULTS / "dev"
-    if issues := output.problems(folder):
-        raise SystemExit("Kết quả dev của v8.9 không còn nguyên:\n" + "\n".join(issues))
-    return gate.load((folder / output.MODEL).read_text(encoding="utf-8"))
-
-
 def dev(args: argparse.Namespace) -> int:
     from . import evaluate, facts
 
@@ -79,11 +69,12 @@ def dev(args: argparse.Namespace) -> int:
 def external(args: argparse.Namespace) -> int:
     from . import evaluate
     from . import external as cohort
+    from .base import gate as gate89
 
     out = output.RESULTS / "external"
     if (out / "metrics.json").exists():
         raise SystemExit(f"{out} đã có kết quả. Lượt này chỉ chạy một lần; giữ kết quả đó.")
-    code, release, old = output.code_digest(), _release(), _release89()
+    code, release, old = output.code_digest(), _release(), gate89.released()
     world, audit = cohort.load(args.events, args.public)
     metrics, _ = evaluate.run(world, args.workers, release, old)
     metrics["audit"]["cohort"] = audit
@@ -94,7 +85,7 @@ def external(args: argparse.Namespace) -> int:
 
 def _client(args):
     """None unless this command line confirms the outside service."""
-    from v89 import llm
+    from .base import llm
 
     if not args.confirm_external:
         return None
@@ -111,7 +102,7 @@ def _desk(policy):
 
 
 def live(args: argparse.Namespace) -> int:
-    from v89 import live as measure
+    from .base import live as measure
 
     client = _client(args)
     if client is None:
@@ -122,14 +113,14 @@ def live(args: argparse.Namespace) -> int:
     result = {"reading": reading, "wording": counts, "requests": client.used, "samples": samples}
     folder = args.out or output.RESULTS / "live"
     output.write_json(folder / "live.json", result)
-    text = measure.report(result).replace("# v8.9", "# v9.0", 1)
+    text = measure.report(result)
     (folder / "LIVE.md").write_text(text, encoding="utf-8", newline="\n")
     print(text)
     return 0
 
 
 def _policy(path: Path):
-    from v89 import rights
+    from .base import rights
 
     if not path.exists():
         raise SystemExit("Chưa có chính sách. Chạy `python -m v90 policy`, đọc file, rồi `approve`.")
@@ -137,7 +128,7 @@ def _policy(path: Path):
 
 
 def policy(args: argparse.Namespace) -> int:
-    from v89 import facts, rights
+    from .base import facts, rights
 
     if POLICY.exists():
         raise SystemExit(f"{POLICY} đã có. Sửa file đó hoặc tự xóa nếu muốn đề xuất lại.")
@@ -148,7 +139,7 @@ def policy(args: argparse.Namespace) -> int:
 
 
 def approve(args: argparse.Namespace) -> int:
-    from v89 import rights
+    from .base import rights
 
     approved = rights.approve(_policy(POLICY))
     for role, types in sorted(approved.roles.items()):
@@ -184,9 +175,8 @@ def grants(args: argparse.Namespace) -> int:
 
 
 def approve_grants(args: argparse.Namespace) -> int:
-    from v89 import rights
-
     from . import breach
+    from .base import rights
 
     form, version = _grants(GRANTS), rights.version(_policy(POLICY))
     if form.policy != version:
@@ -203,7 +193,7 @@ def approve_grants(args: argparse.Namespace) -> int:
 
 
 def _ledger():
-    from v89 import service
+    from .base import service
 
     try:
         return service.Ledger(LEDGER)
@@ -226,9 +216,8 @@ def ask(args: argparse.Namespace) -> int:
 
 
 def audit(args: argparse.Namespace) -> int:
-    from v89 import facts, rights
-
     from . import breach, service
+    from .base import facts, rights
 
     policies = {rights.version(p): p for p in map(_policy, APPROVED.glob("*.json"))}
     given = {breach.version(g): g for g in map(_grants, GRANTED.glob("*.json"))}
@@ -257,8 +246,8 @@ MODES = (dev, external, live, policy, approve, grants, approve_grants, ask, audi
 
 
 def main(argv: list | None = None) -> int:
-    from v89 import external as cohort
-    from v89.live import WORDINGS
+    from .base import external as cohort
+    from .base.live import WORDINGS
 
     ap = argparse.ArgumentParser(
         prog="python -m v90",

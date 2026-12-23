@@ -21,11 +21,10 @@ from collections.abc import Callable, Mapping, Sequence
 from dataclasses import dataclass
 from pathlib import Path
 
-from v5.graph import DAY, key
-from v88.assumptions import NO, UNK
-from v89 import rights
-from v89.gate import SCORED
-
+from .base import rights
+from .base.gate import SCORED
+from .core.graph import DAY, key
+from .logic.assumptions import NO, UNK
 from .repair import when
 
 WAIT = 120  # days; every dev case had ended by then

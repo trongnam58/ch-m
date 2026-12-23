@@ -2,7 +2,7 @@
 
 import numpy as np
 
-from v88.evaluate import fold
+from v90.core.cohort import fold
 
 from .. import breach, leak
 

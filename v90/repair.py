@@ -19,9 +19,9 @@ from typing import NamedTuple
 
 import pandas as pd
 
-from v5.graph import ACT, CREATE, LIFE, TIME, catalog, identifier
-from v52 import controls
-from v88.assumptions import OFF, UNK, roles
+from .core import sql as controls
+from .core.graph import ACT, CREATE, LIFE, TIME, catalog, identifier
+from .logic.assumptions import OFF, UNK, roles
 
 SECOND = 10**9
 NEAR, TICK, MANY = 5 * SECOND, 10**6, 8

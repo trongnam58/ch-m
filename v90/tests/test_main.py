@@ -4,10 +4,10 @@ import json
 
 import pytest
 
-from v5.graph import DAY
-from v89 import external as external89
-from v89 import facts as facts89
-from v89 import service as service89
+from v90.base import external as external89
+from v90.base import facts as facts89
+from v90.base import service as service89
+from v90.core.graph import DAY
 
 from .. import __main__ as cli
 from .. import breach, external, facts, output, protocol
@@ -56,6 +56,67 @@ def test_two_approvals_stand_between_a_person_and_the_checker(desk_files, capsys
     assert cli.main(["audit"]) == 0
 
 
+def test_the_policy_is_kept_and_unknown_cases_are_refused(desk_files, capsys):
+    cli.main(["policy"])
+    with pytest.raises(SystemExit):
+        cli.main(["policy"])  # never overwrites the administrator's file
+    capsys.readouterr()
+    assert cli.main(["approve"]) == 0 and "User_" not in capsys.readouterr().out
+    cli.main(question(case="Application_999"))
+    assert capsys.readouterr().out.strip().endswith(service89.REFUSED)
+
+
+def test_an_edit_after_approval_cancels_it(desk_files, capsys):
+    cli.main(["policy"])
+    cli.main(["approve"])
+    data = json.loads(cli.POLICY.read_text(encoding="utf-8"))
+    data["roles"]["VT1"].append("O_Accepted")
+    cli.POLICY.write_text(json.dumps(data), encoding="utf-8")
+    capsys.readouterr()
+    cli.main(question("User_2"))
+    assert capsys.readouterr().out.strip().endswith(service89.REFUSED)
+
+
+def test_a_tampered_access_log_fails_the_audit(desk_files, capsys):
+    cli.main(["policy"])
+    cli.main(["approve"])
+    cli.main(question())
+    lines = cli.LEDGER.read_text(encoding="utf-8").splitlines()
+    cli.LEDGER.write_text("\n".join(lines[:1] + lines[2:]) + "\n", encoding="utf-8")
+    assert cli.main(["audit"]) == 1
+
+
+def test_a_damaged_access_log_stops_answers_and_the_audit(desk_files):
+    cli.main(["policy"])
+    cli.main(["approve"])
+    cli.main(question())
+    text = cli.LEDGER.read_text(encoding="utf-8")
+    cli.LEDGER.write_text(text.replace('"case"', '"case" ', 1), encoding="utf-8")
+    for command in (["audit"], question()):
+        with pytest.raises(SystemExit, match="line 1"):
+            cli.main(command)
+
+
+def test_the_audit_names_the_newest_hash_to_keep_elsewhere(desk_files, capsys):
+    cli.main(["policy"])
+    cli.main(["approve"])
+    cli.main(question())
+    capsys.readouterr()
+    cli.main(["audit"])
+    assert json.loads(capsys.readouterr().out)["newest_hash"] == service89.Ledger(cli.LEDGER).last["hash"]
+
+
+def test_a_later_policy_does_not_disturb_the_audit_of_earlier_answers(desk_files):
+    cli.main(["policy"])
+    cli.main(["approve"])
+    cli.main(question())
+    data = json.loads(cli.POLICY.read_text(encoding="utf-8"))
+    cli.POLICY.write_text(json.dumps({**data, "revoked": ["User_3"]}), encoding="utf-8")
+    cli.main(["approve"])
+    cli.main(question())
+    assert cli.main(["audit"]) == 0
+
+
 def test_grants_of_another_policy_are_refused(desk_files):
     cli.main(["policy"])
     cli.main(["approve"])
@@ -70,7 +131,8 @@ def test_grants_of_another_policy_are_refused(desk_files):
 
 
 def test_runs_that_need_an_owner_stop_early(desk_files, monkeypatch):
-    for mode in (["live"], ["external"], ["external", "--events", "x", "--out", "y"]):
+    fixed = (["--out", "y"], ["--cases", "50"], ["--error-cases", "9"])  # sizes and folder were fixed before the run
+    for mode in (["live"], ["external"], *(["external", "--events", "x", *f] for f in fixed)):
         with pytest.raises(SystemExit):
             cli.main(mode)
     (desk_files / "external").mkdir()

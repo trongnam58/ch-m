@@ -1,0 +1,11 @@
+{
+  "exclusion_digest": "b120ad16a0b9dacd7890305f0c421e95c4e7e170546ab96a6cfe18c46a5621a1",
+  "ids_digest": "69c416fcaa70498b7de2959eae4c7780f0d069c3af8dcf30b78d0591d583df00",
+  "input_sha256": "da4d608c212dba2d3a23b6d52adb5fc7c36f7b4fd37b7f690b6fe17aeec834c9",
+  "protocols": [
+    "2fbf85b613cd5d3512789cec4aea357441988386508e6d192aa669a82efb9760",
+    "47bd06e61c0c883c3437e21292d2085dd7740ffdf7bc68a73d68bf09e60f542e"
+  ],
+  "seed": "bp17-v38-heldout",
+  "size": 512
+}

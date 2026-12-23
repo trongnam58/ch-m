@@ -18,19 +18,18 @@ from typing import NamedTuple
 
 import numpy as np
 
-from v5.graph import CREATE, key
-from v88.assumptions import NO, OFF
-from v88.evaluate import FOLDS, fold
-from v89 import facts as facts89
-from v89 import gate as gate89
-from v89 import judge as judge89
-from v89 import noise, rights
-from v89.facts import LIMITED, RANDOM, ROLE, WHOLE
-from v89.gate import LABELS, SCORED
-from v89.kg import READ
-
 from . import breach, loss, plant, repair
+from .base import facts as facts89
+from .base import gate as gate89
+from .base import judge as judge89
+from .base import noise, rights
+from .base.facts import LIMITED, RANDOM, ROLE, WHOLE
+from .base.gate import LABELS, SCORED
+from .base.kg import READ
+from .core.cohort import FOLDS, fold
+from .core.graph import CREATE, key
 from .judge import judge, mend, signature
+from .logic.assumptions import NO, OFF
 
 COPIES = 12  # random damages per case
 LOST_COPIES = 2

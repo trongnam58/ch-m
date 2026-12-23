@@ -10,17 +10,16 @@ from collections.abc import Callable, Mapping, Sequence
 from dataclasses import replace
 from typing import NamedTuple
 
-from v5.graph import key
-from v88 import invariants, tiers
-from v88.assumptions import ALL, COMPLETE, NO, UNK, activities, atom
-from v89 import explain, llm, rights
-from v89 import judge as judge89
-from v89 import service as service89
-from v89.gate import CONCLUDED, OPEN
-
 from . import breach
+from .base import explain, llm, rights
+from .base import judge as judge89
+from .base import service as service89
+from .base.gate import CONCLUDED, OPEN
+from .core.graph import key
 from .gate import Gate
 from .judge import CHAINS, Finding, judge, mend
+from .logic import invariants, tiers
+from .logic.assumptions import ALL, COMPLETE, NO, UNK, activities, atom
 from .repair import Dependencies
 
 PROBLEMS = (*service89.PROBLEMS, "breaches")
