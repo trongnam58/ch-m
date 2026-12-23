@@ -45,6 +45,18 @@ def test_one_activity_is_never_both_events():
     assert r.build("N", NORMS["Art8(1)"], links("N", [option(YES)], [option(YES)])) == []
 
 
+def test_a_vague_time_word_leaves_the_order_checkable():
+    norm = NORMS["Art8(1)"] | {"limit": "In good time"}
+    assert r.unsupported(norm) is None
+    built = r.build("N", norm, links("N", [option(SENT)], [option(YES)]))
+    assert [(x.kind, x.days) for x in built] == [(r.ORDER, None)]
+
+
+@pytest.mark.parametrize("limit", ["30 calendar days", "In good time, 30 days", "a fortnight"])
+def test_an_order_with_a_real_deadline_is_still_refused(limit):
+    assert r.unsupported(NORMS["Art8(1)"] | {"limit": limit})
+
+
 def test_order_is_judged_inside_one_offer():
     rule = order(((SENT, ONLINE),), (YES,))
     assert r.verdict(rule, log((SENT, 0, "a"), (YES, 1, "a"))) == r.MET

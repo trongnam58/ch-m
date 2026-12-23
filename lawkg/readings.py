@@ -58,7 +58,8 @@ def unsupported(norm: dict) -> str | None:
         return "Bản thử chưa hỗ trợ điều cấm."
     if (norm["kind"] == WINDOW) != (norm["modality"] == "right"):
         return "Bản thử chỉ hỗ trợ nghĩa vụ về thứ tự và quyền có thời hạn."
-    if norm["kind"] == ORDER and norm["limit"]:
+    # "In good time" sets no date: the order is still checkable, and the review lists the open words.
+    if norm["kind"] == ORDER and verify.OPEN.sub("", norm["limit"]).strip(" ,"):
         return "Bản thử chưa hỗ trợ nghĩa vụ vừa có thứ tự vừa có thời hạn."
     if norm["kind"] == WINDOW and [u for _, u in verify.durations(norm["limit"])] != ["day"]:
         return "Bản thử chỉ tính thời hạn theo ngày."
@@ -69,7 +70,7 @@ def build(name: str, norm: dict, links: Mapping[str, dict]) -> list[Reading]:
     """Every combination of options. Empty when some event has no trace in the log."""
     if unsupported(norm):
         return []
-    days = verify.durations(norm["limit"])[0][0] if norm["limit"] else None
+    days = verify.durations(norm["limit"])[0][0] if norm["kind"] == WINDOW else None
     out: dict[tuple, Reading] = {}
     for combo in product(*(links[e]["options"] for e in event_ids(name, norm))):
         groups = [tuple(sorted(o["activities"])) for o in combo]
