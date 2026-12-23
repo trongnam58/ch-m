@@ -72,7 +72,7 @@ def test_the_same_instant_is_not_before():
 def test_an_unfinished_activity_does_not_count():
     rows = log(("W_Validate application", 0, None), (YES, 1, "a"))
     rows[0] = rows[0] | {LIFE: "ate_abort"}
-    assert r.verdict(order((("W_Validate application",),), (YES,)), rows) == r.BROKEN
+    assert r.verdict(order((("W_Validate application",),), (YES,)), rows) == r.BEGUN
 
 
 @pytest.mark.parametrize("day, want", [(14, r.INSIDE), (15, r.OUTSIDE)])

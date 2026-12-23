@@ -35,8 +35,22 @@ LIMIT = (
 OPENS = re.compile(LIMIT, re.IGNORECASE)  # the condition of a whole sentence
 LIMITS = re.compile(rf"\b{LIMIT}", re.IGNORECASE)  # a condition anywhere, perhaps of one part only
 AGREEMENTS = re.compile(r"\bagreements? as referred to in Article\b")
+# A party named right after one of these is mentioned, it is not the subject.
+INSIDE = re.compile(
+    r"\b(?:by|to|of|for|with|from|in|on|upon|under|than|if|where|when|whether|before|after|that|which|as|at)"
+    r"\s+(?:(?:the|an?|any|each|every|such)\s+)*$",
+    re.IGNORECASE,
+)
 SENTENCE = re.compile(r"(?<=[.;—])\s+(?:(?:\d+(?:\.\d+)*\.?|\(\w{1,4}\))\s+)*(?=[A-Z(])")
-TOLD = r"\s+(?:shall|must)\s+(?:\w+\s+)?be\s+(?:informed|notified|advised|told|given|offered|sent|provided with)\b"
+TOLD = (
+    r"\s+(?:shall|must)(?:,[^,]*,)?\s+(?:\w+\s+)?be\s+(?:\w+\s+){0,2}"
+    r"(?:informed|notified|advised|told|given|offered|sent|supplied|provided with)\b"
+)
+
+
+def speaks_of_order(quote: str) -> bool:
+    """Words of order or of the start of a period, next to a duty."""
+    return bool(START.search(quote) or (BEFORE.search(quote) and DUTY.search(quote)))
 
 
 def durations(text: str) -> list[tuple[int, str]]:
@@ -141,7 +155,19 @@ def limits(quote: str, conditions: Sequence[str]) -> list[str]:
 
 
 def names(who: str, quote: str) -> bool:
-    return bool(re.search(rf"\b{re.escape(who)}(?:s\b|\b)", quote, re.IGNORECASE))
+    return bool(re.search(rf"(?<!\w){re.escape(who)}s?(?!\w)", quote, re.IGNORECASE))
+
+
+def _acts(who: str, others: Sequence[str], head: str, tail: str) -> bool:
+    """`head` and `tail` stand before and after the verb. True also when nobody is its subject."""
+
+    def subject(party: str) -> bool:
+        found = re.finditer(rf"(?<!\w){re.escape(party)}s?(?!\w)", head, re.IGNORECASE)
+        return any(not INSIDE.search(head[: m.start()]) for m in found)
+
+    passive = r"(?:,[^,]*,)?\s+(?:\w+\s+)?be\b.*\bby\s+(?:\w+\s+)?|.{0,30}\bunlawful (?:for )?"
+    agent = re.match(rf"(?:{passive}){re.escape(who)}(?!\w)", tail, re.IGNORECASE)
+    return bool(agent) or subject(who) or not any(map(subject, others))
 
 
 def wrong_bearer(who: str, quote: str, others: Sequence[str] = ()) -> str | None:
@@ -156,10 +182,8 @@ def wrong_bearer(who: str, quote: str, others: Sequence[str] = ()) -> str | None
     body = quote[ensure.end() :] if ensure else quote
     verb = DUTY.search(body) or POWER.search(body)
     if verb:
-        before = names(who, body[: verb.start()])
-        by = re.search(rf"\b(?:by|for|on)\s+(?:\w+\s+)?{re.escape(who)}\b", body[verb.end() :], re.IGNORECASE)
-        other = any(names(o, body[: verb.start()]) for o in others if o != who)
-        return f"bearer: {who} is not the one the duty is put on" if other and not before and not by else None
+        acts = _acts(who, others, body[: verb.start()], body[verb.end() :])
+        return None if acts else f"bearer: {who} is not the one the duty is put on"
     # "ensure that the creditor assesses the consumer's ..." has no verb of duty: the first one named acts.
     main = re.sub(r"^(?:(?:before|after|" + LIMIT + r")[^,]*,\s*)+", "", body, flags=re.IGNORECASE)
     at = main.lower().find
@@ -210,7 +234,7 @@ def problems(norm: dict, text: str) -> list[str]:
     if norm["kind"] == "content":
         return out
     if not norm["earlier"] or not norm["later"]:
-        return [*out, "events: an order or a window needs earlier and later events"]
+        out.append("events: an order or a window needs earlier and later events")
     if norm["kind"] == "window" and not norm["limit"]:
         out.append("limit: a window needs its period")
-    return out or (_window(norm, text) if norm["kind"] == "window" else _order(norm))
+    return out + (_window(norm, text) if norm["kind"] == "window" else _order(norm))

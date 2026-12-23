@@ -20,6 +20,7 @@ Sáu khoản của Chỉ thị 2008/48/EC: 5(1), 6(1), 8(1), 8(2), 11(1), 14(1).
 | đúng thứ tự | Thấy bước trước rồi mới tới bước sau, cùng offer nếu là bước của offer |
 | không thấy bước trước | Log không có bước trước. Có thể chưa làm, cũng có thể không được ghi |
 | không thấy mốc sau | Chưa có gì để xét |
+| đã bắt đầu, chưa ghi hoàn tất | Việc của nhân viên (`W_`) có mở ra nhưng log không ghi là xong. Không tính là đã làm, cũng không tính là không thấy |
 | chưa xác định offer | Thiếu mã offer. Hai mã trống không được coi là cùng một offer |
 | tùy cách hiểu | Các cách nối luật với log cho kết quả khác nhau |
 | trong hạn, ngoài hạn, thiếu mốc tính hạn | Dùng cho quyền có thời hạn. Dùng quyền ngoài hạn không phải là vi phạm |
@@ -36,6 +37,7 @@ Kết quả này chỉ cho thấy đường ống chạy được từ đầu t�
 - Năm câu hỏi viết tay còn lại cũng không sinh ra từ đây.
 - Quy tắc đích và cách đọc đang giả định vẫn lấy từ danh mục viết tay của v9.0.
 - Hoạt động mà openlaw chưa đọc được thì câu hỏi chỉ được in ra, không đem dùng.
+- Câu hỏi lấy từ mọi cách nối của bản nháp, nên bản nháp gộp hay tách các cách nối thì câu hỏi vẫn vậy.
 
 ## Chạy
 
@@ -48,19 +50,20 @@ $py = "$env:USERPROFILE/.venvs/nsai-compliance/Scripts/python.exe"
 & $py -X utf8 -B -m lawkg check
 ```
 
-`draft` chỉ gửi văn bản luật công khai và tên hoạt động, không gửi hồ sơ nào. Câu trả lời được lưu, nên dừng giữa chừng thì chạy lại là tiếp. `show` dựng lại bản đọc mà không gọi mạng. Sửa phiếu, bản nháp hay mã sau khi duyệt thì phải duyệt lại.
+`draft` chỉ gửi văn bản luật công khai và tên hoạt động, không gửi hồ sơ nào. Câu trả lời được lưu, nên dừng giữa chừng thì chạy lại là tiếp. `show` dựng lại bản đọc mà không gọi mạng. Sửa phiếu, bản nháp hay mã sau khi duyệt thì phải duyệt lại. Bản nháp của phiên bản cũ mà thiếu mối nối thì được báo "draft again": chạy lại `draft`.
 
 Kiểm thử: `& $py -X utf8 -B -m pytest -q -p no:cacheprovider lawkg/tests`. Câu trả lời trong kiểm thử do người viết tay, không phải của mô hình.
 
 ## Giới hạn
 
-- Trên nghĩa vụ do chuyên gia đánh dấu, các phép kiểm từ chối nhầm 10,3% và còn bỏ lọt nhiều điều kiện bị mất, xem [research/oblex](../research/oblex/README.md).
+- Trên nghĩa vụ do chuyên gia đánh dấu, các phép kiểm từ chối nhầm 10,3% và còn bỏ lọt nhiều điều kiện bị mất, xem [research/oblex](../research/oblex/README.md). Số đó đo ở bản khóa trước 0.2.
 - Bước kiểm bằng mã chỉ chứng minh bản nháp **chép đúng luật**. Nó không chứng minh bản nháp hiểu đúng luật, và không biết việc nối với log có hợp lý không. Hai việc đó là của người duyệt.
 - Chỉ dịch được hai dạng: nghĩa vụ về thứ tự có chữ "before" và quyền có thời hạn tính bằng ngày. Dạng khác được ghi vào KG nhưng không kiểm.
 - Chỉ đếm hoạt động đã hoàn tất và coi log là đủ, đúng. Phần sự kiện mất hay bị giấu là việc của v8.9 và v9.0, chỉ nối với bản thử này qua `join`.
 - Danh sách khoản dẫn tới lấy theo số hiệu, nên có khi thừa. Hai chỗ đã biết là sai, từ Điều 25(2) tới Điều 5 và Điều 8, bị bỏ khi đọc (`source.law_view`) và được liệt kê trong `REVIEW.md`: đoạn đó nói về Quyết định 1999/468/EC. File luật gốc giữ nguyên vì v9.0 cũng dùng. Đây là sửa hai chỗ, chưa phải cách phân giải tham chiếu tổng quát.
 - Hai sự kiện cùng một thời điểm không được coi là trước sau, nên báo "không thấy bước trước". SQL của v9.0 báo chưa rõ ở chỗ này.
-- Việc đã bắt đầu mà chưa ghi hoàn tất vẫn bị coi như không thấy. Ở Điều 8(1), 40 hồ sơ dev ra "không thấy bước trước" ở mọi cách hiểu, một phần vì bản nháp nối sai hoạt động. Đừng đọc số này là vi phạm.
+- Bản nháp nối Điều 8(1) với bốn nhóm hoạt động, có nhóm nối sai. Trên dev, cả 125 hồ sơ ra "tùy cách hiểu". Ở 40 hồ sơ, một trong bốn cách hiểu thấy việc đã bắt đầu mà chưa ghi hoàn tất, ba cách còn lại không thấy bước trước. Đừng đọc số nào ở đây là vi phạm.
+- Câu có chữ về thứ tự mà bản nháp ghi là "nội dung" thì không bị từ chối, chỉ được nhắc trong `REVIEW.md` để người duyệt xem lại.
 - Sáu khoản không đủ để báo cáo độ chính xác. Bảng so với bản viết tay cũ chỉ cho biết hai bản nháp giống nhau tới đâu.
 - Chỉ thị 2008/48/EC đã được Chỉ thị (EU) 2023/2225 thay thế cho hợp đồng mới từ 20-11-2026.
 - Ý tưởng cho LLM sửa theo phản hồi của bộ kiểm và thử phản ví dụ có trong [kienquang/neuron_symbolic_MDE](https://github.com/kienquang/neuron_symbolic_MDE). Mã ở đây viết mới.

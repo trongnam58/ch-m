@@ -111,6 +111,15 @@ def _conforms(value, schema: dict) -> bool:
     )
 
 
+def _in_order(value: object, schema: dict) -> object:
+    """Fields in the order of the form. The cache sorts them, and the repair request must not change."""
+    if schema["type"] == "array":
+        return [_in_order(v, schema["items"]) for v in value]
+    if schema["type"] == "object":
+        return {k: _in_order(value[k], s) for k, s in schema["properties"].items()}
+    return value
+
+
 def _repeat(talk: list[dict], reply: object, faults: list[str]) -> list[dict]:
     told = "These checks failed. Return the whole corrected JSON.\n" + "\n".join(faults)
     said = {"role": "assistant", "content": json.dumps(reply, ensure_ascii=False)}
@@ -135,7 +144,7 @@ def norms(client: Client, clause: source.Clause) -> dict:
             first_try = not faults
         if not faults:
             break
-        talk = _repeat(talk, reply, faults)
+        talk = _repeat(talk, _in_order(reply, schema) if found else reply, faults)
     return {"norms": found, "first_try": first_try, "tries": tries}
 
 
@@ -164,7 +173,7 @@ def link(client: Client, clause: source.Clause, events: Mapping[str, str]) -> di
         faults = _link_faults(reply, schema, events)
         if not faults:
             return {e["event"]: {"options": e["options"], "missing": e["missing"]} for e in reply["events"]}
-        talk = _repeat(talk, reply, faults)
+        talk = _repeat(talk, _in_order(reply, schema) if _conforms(reply, schema) else reply, faults)
     return None
 
 
@@ -179,15 +188,21 @@ def draft(client: Client, name: str) -> dict:
     return out | {"norms": named, "links": links}
 
 
+def _recheck(name: str, key: str, norm: Mapping, links: Mapping | None) -> dict:
+    norm = {"condition": "", **norm}  # drafts of version 0.0 had no such field
+    found = verify.problems(norm, source.clause(name).text)
+    linked = (
+        links is None or readings.unsupported(norm) or readings.event_ids(key, norm).keys() <= links.keys()
+    )
+    if not found and not linked:
+        found = ["links: this norm was refused when it was drafted; draft again"]
+    return norm | {"problems": found}
+
+
 def rechecked(clauses: Mapping[str, Mapping]) -> dict[str, dict]:
     """A saved draft under the checks of today: one made before a check existed must not slip through."""
     return {
         name: drafted
-        | {
-            "norms": {
-                k: n | {"problems": verify.problems(n, source.clause(name).text)}
-                for k, n in drafted["norms"].items()
-            }
-        }
+        | {"norms": {k: _recheck(name, k, n, drafted["links"]) for k, n in drafted["norms"].items()}}
         for name, drafted in clauses.items()
     }

@@ -19,6 +19,8 @@ ORDER, WINDOW, CONTENT = "order", "window", "content"
 # Technical observations only. An absent trace never proves a legal breach.
 MET, BROKEN, UNUSED = "đúng thứ tự", "không thấy bước trước", "không thấy mốc sau"
 UNKNOWN_OFFER = "chưa xác định offer"
+BEGUN = "đã bắt đầu, chưa ghi hoàn tất"
+STARTED = frozenset(("start", "suspend", "resume", "ate_abort"))  # states only work of the staff has
 INSIDE, OUTSIDE, UNCLEAR = "trong hạn", "ngoài hạn", "thiếu mốc tính hạn"
 DEPENDS = "tùy cách hiểu"
 IF_APPLIES = ", nếu khoản này áp dụng"
@@ -112,12 +114,18 @@ def _day(row: Mapping):
     return pd.Timestamp(row[TIME]).tz_convert(ZONE).date()
 
 
+def _state(row: Mapping) -> str:
+    return str(row.get(LIFE)).lower()
+
+
 def _judge(reading: Reading, rows: Sequence[Mapping]) -> set[str]:
     out = set()
     for i, row in enumerate(rows):
-        if row[ACT] not in reading.later:
+        if row[ACT] not in reading.later or _state(row) != "complete":
             continue
-        before = [r for r in rows[:i] if r[TIME] < row[TIME]]
+        earlier = [r for r in rows[:i] if r[TIME] < row[TIME]]
+        before = [r for r in earlier if _state(r) == "complete"]
+        begun = {r[ACT] for r in earlier if r[ACT].startswith("W_") and _state(r) in STARTED}
         unclear: set[str] = set()  # activities that may be there, on an offer nobody can name
         if reading.by_offer and _is_offer(row[ACT]):
             mine = _offer(row)
@@ -131,7 +139,8 @@ def _judge(reading: Reading, rows: Sequence[Mapping]) -> set[str]:
         if absent and all(unclear.intersection(g) for g in absent):
             out.add(UNKNOWN_OFFER)
         elif reading.kind == ORDER:
-            out.add(BROKEN if absent else MET)
+            excused = all((unclear | begun).intersection(g) for g in absent)
+            out.add(MET if not absent else BEGUN if excused else BROKEN)
         elif absent:
             out.add(UNCLEAR)
         else:
@@ -141,9 +150,9 @@ def _judge(reading: Reading, rows: Sequence[Mapping]) -> set[str]:
 
 
 def verdict(reading: Reading, rows: Sequence[Mapping]) -> str:
-    """The rows of one case, sorted by time. Only completed activities count."""
-    found = _judge(reading, [r for r in rows if str(r.get(LIFE)).lower() == "complete"])
-    order = (BROKEN, OUTSIDE, UNKNOWN_OFFER, UNCLEAR, MET, INSIDE)
+    """The rows of one case, sorted by time. Only completed activities count as done."""
+    found = _judge(reading, rows)
+    order = (BROKEN, OUTSIDE, UNKNOWN_OFFER, BEGUN, UNCLEAR, MET, INSIDE)
     return next((v for v in order if v in found), UNUSED)
 
 
@@ -171,8 +180,9 @@ def observe(reading: Reading, rows: Sequence[Mapping]) -> Observation:
 
 def combine(items: Sequence[Observation]) -> Observation:
     """Readings disagree about what was observed, never about the wording of a warning."""
-    settled = [i.result for i in items if i.result != UNKNOWN_OFFER]
-    unsettled = len(settled) < len(items) and len(set(settled)) < 2
+    results = [i.result for i in items]
+    settled = [x for x in results if x != UNKNOWN_OFFER]
+    unsettled = len(settled) < len(results) and len(set(settled)) < 2
     result = UNKNOWN_OFFER if unsettled else together(settled)
     gaps = tuple(dict.fromkeys(g for i in items for g in i.gaps))
     conditions = tuple(dict.fromkeys(c for i in items for c in i.conditions))
@@ -188,14 +198,20 @@ def together(verdicts: Sequence[str]) -> str:
     return verdicts[0] if len(set(verdicts)) == 1 else DEPENDS
 
 
-Step = tuple[str, int, str]  # activity, day, offer
+Step = tuple  # activity, day, offer, and the state when it is not "complete"
 
 
 def _trace(steps: Sequence[Step]) -> list[dict]:
     start = pd.Timestamp("2016-03-01 09:00", tz="UTC")
     return [
-        {ACT: a, LIFE: "complete", TIME: start + pd.Timedelta(days=d), "OfferID": o, "EventID": o}
-        for a, d, o in steps
+        {
+            ACT: a,
+            LIFE: s[0] if s else "complete",
+            TIME: start + pd.Timedelta(days=d),
+            "OfferID": o,
+            "EventID": o,
+        }
+        for a, d, o, *s in steps
     ]
 
 
@@ -227,6 +243,10 @@ def examples(reading: Reading) -> list[tuple[str, list[Step]]]:
         without = [next((a for a in g if a not in group), None) for j, g in enumerate(groups) if j != i]
         if None not in without:
             out.append((bad, then([(a, 0, "a") for a in without])))
+            if reading.kind == ORDER and (work := next((a for a in group if a.startswith("W_")), None)):
+                others = [(a, 0, "a") for a in without]
+                out.append((BEGUN, then([*others, (work, 0, "a", "start")])))
+                out.append((bad, then([*others, (work, 0, "a", "schedule")])))
         if reading.kind == WINDOW and len(set().union(*groups)) == sum(map(len, groups)):
             late = [*rest, (group[0], 3, "a")]  # the period runs from the last start
             out += [(INSIDE, then(late, 3 + limit)), (OUTSIDE, then(late, 4 + limit))]

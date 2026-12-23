@@ -38,25 +38,27 @@ def questions_for(clauses: Mapping[str, Mapping]) -> list[Joined]:
             if r.clause == clause and r.template == "Precedence" and not r.days and not r.guard
         }
         for name, norm in drafted["norms"].items():
-            for reading in readings.of(drafted, name):
-                if reading.kind != readings.ORDER or len(reading.earlier) != 1:
+            if norm["kind"] != readings.ORDER or len(norm["earlier"]) != 1:
+                continue
+            # Whether the draft says "either counts" or "auditors disagree", the same is left open.
+            group = readings.of(drafted, name)
+            first = dict.fromkeys(a for r in group for a in r.earlier[0])
+            last = {a for r in group for a in r.later}
+            for code, rule in rules.items():
+                if rule.a not in first or rule.b not in last:
                     continue
-                (first,) = reading.earlier
-                for code, rule in rules.items():
-                    if rule.a not in first or reading.later != (rule.b,):
+                for other in first:
+                    if other == rule.a or other in last or (code, other) in out:
                         continue
-                    for other in first:
-                        if other == rule.a or (code, other) in out:
-                            continue
-                        data = {
-                            "rules": [code],
-                            "ask": _ask(norm, clause, other),
-                            "now": "không",
-                            "evidence": drafted["links"][f"{name}.E1"]["missing"] or "chứng từ của bước này",
-                            "reads": [other],
-                            "change": {"kind": "treat_as", "activity": other, "as": rule.a},
-                        }
-                        out[code, other] = Joined(f"L{len(out) + 1}", name, code, other, data)
+                    data = {
+                        "rules": [code],
+                        "ask": _ask(norm, clause, other),
+                        "now": "không",
+                        "evidence": drafted["links"][f"{name}.E1"]["missing"] or "chứng từ của bước này",
+                        "reads": [other],
+                        "change": {"kind": "treat_as", "activity": other, "as": rule.a},
+                    }
+                    out[code, other] = Joined(f"L{len(out) + 1}", name, code, other, data)
     return list(out.values())
 
 

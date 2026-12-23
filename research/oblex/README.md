@@ -31,6 +31,7 @@ Trước khi chia nửa, dự án đã xem số đếm chung của cả tập (v
 
 Một lỗi cài vào chỉ tính là bắt được khi phép kiểm **chưa** báo trên bản đúng. Lần tính đầu tiên quên điều này và cho số cao hơn (10/153, 8/112, 286/317); cách đếm được sửa sau khi soát mã, còn phép kiểm đã khóa giữ nguyên.
 
+- **Các số trong bảng thuộc về bản mã trước `lawkg` 0.3.** Cột in đậm là bản đã khóa (commit `685117a`), cột cuối là bản ở commit `9369b77`. Bản 0.3 sửa phép kiểm người phải làm; trên nửa thiết kế nó thấy 24/28 lỗi, trước đó 13/28, và từ chối nhầm không đổi (6/74). Nửa khóa không được chấm lại bằng bản 0.3.
 - Tiêu chí 20% đạt, nên các phép kiểm giữ quyền từ chối.
 - **Phép kiểm điều kiện gần như không bắt được lỗi trên nửa khóa.** Nó không nhận ra đầu câu khi có số đoạn như "3.10" đứng trước, và thiếu cụm "in the event". Lỗi được sửa sau khi đã xem nửa khóa, nên cột cuối **không phải phép thử mù**. Khi trích dẫn, dùng cột in đậm.
 - Ngay cả sau khi sửa, khoảng bốn trên mười điều kiện bị mất không sinh ra lời báo hay lời nhắc nào mới. Người duyệt phải đọc cả khoản luật, không chỉ đọc bản nháp.

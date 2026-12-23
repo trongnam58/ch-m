@@ -113,6 +113,8 @@ def _norm_lines(key: str, norm: Mapping, links: Mapping | None, group: list, log
         lines.append("- Chữ giới hạn khác, xem có phải điều kiện không: " + ", ".join(f'"{w}"' for w in rest))
     if words := verify.open_words(norm["quote"]):
         lines.append("- Log không quyết được: " + ", ".join(f'"{w}"' for w in words))
+    if norm["kind"] == readings.CONTENT and verify.speaks_of_order(norm["quote"]):
+        lines.append("- Câu này có chữ về thứ tự hoặc thời hạn nhưng được ghi là nội dung. Xem lại loại.")
     if reason := readings.unsupported(norm):
         return [*lines, f"- **Không kiểm từ log.** {reason}", ""]
     if links is None:
@@ -124,12 +126,11 @@ def _norm_lines(key: str, norm: Mapping, links: Mapping | None, group: list, log
         lines.append(f'- "{words}" → {found}.{need}')
     if not group:
         return [*lines, "- **Không kiểm được từ log**: có sự kiện không để lại dấu vết.", ""]
-    each, shared = tally(group, logs)
+    each, _ = tally(group, logs)
     lines += ["", "| Cách hiểu | Quy tắc | Chưa chứng minh được | Thử trên dev |", "|---|---|---|---|"]
     for r in group:
         lines.append(f"| {r.id} | {say(r)} | {' '.join(r.gaps) or '–'} | {_count(each[r.id])} |")
-    lines += ["", f"Tổng hợp quan sát trên log — {_count(shared)}.", ""]
-    return lines
+    return [*lines, ""]
 
 
 def markdown(state: Mapping, logs: list) -> str:
