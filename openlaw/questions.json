@@ -1,0 +1,50 @@
+{
+ "Q1": {
+  "rules": ["R05", "R07", "R09", "R15", "R16"],
+  "ask": "Offer chỉ gửi bằng kênh online có tính là đã gửi không?",
+  "now": "không",
+  "evidence": "bản tin đã gửi hoặc trang khách hàng đã mở",
+  "reads": ["O_Sent (online only)"],
+  "change": {"kind": "treat_as", "activity": "O_Sent (online only)", "as": "O_Sent (mail and online)"}
+ },
+ "Q2": {
+  "rules": ["R12"],
+  "ask": "Cuộc gọi bị bỏ dở có tính là đã gọi không?",
+  "now": "không",
+  "evidence": "nhật ký tổng đài hoặc ghi chú cuộc gọi",
+  "reads": ["W_Call after offers"],
+  "change": {"kind": "count_state", "activity": "W_Call after offers", "state": "ate_abort"}
+ },
+ "Q3": {
+  "rules": ["R15"],
+  "ask": "Hạn 14 ngày có áp dụng cho hồ sơ hủy trước khi ký không?",
+  "now": "có",
+  "evidence": "hợp đồng đã ký và ngày ký",
+  "reads": ["O_Accepted"],
+  "change": {"kind": "only_after", "activity": "A_Cancelled", "needs": "O_Accepted", "same_offer": false}
+ },
+ "Q4": {
+  "rules": ["R16"],
+  "ask": "Hạn 30 ngày có áp dụng cho offer chưa ai ký không?",
+  "now": "có",
+  "evidence": "hợp đồng đã ký của đúng offer đó",
+  "reads": ["O_Accepted"],
+  "change": {"kind": "only_after", "activity": "O_Cancelled", "needs": "O_Accepted", "same_offer": true}
+ },
+ "Q5": {
+  "rules": ["R17"],
+  "ask": "Điểm tín dụng 0 của khoản nâng hạn mức có nghĩa là chưa ghi không?",
+  "now": "không",
+  "evidence": "hồ sơ đánh giá khả năng trả nợ",
+  "reads": [],
+  "change": {"kind": "zero_unrecorded", "activity": "O_Create Offer", "field": "CreditScore", "when": {"case:ApplicationType": "Limit raise"}}
+ },
+ "Q6": {
+  "rules": ["R20"],
+  "ask": "Số tiền yêu cầu 0 của hồ sơ do nhân viên tạo có nghĩa là chưa ghi không?",
+  "now": "không",
+  "evidence": "đơn vay gốc",
+  "reads": ["A_Submitted"],
+  "change": {"kind": "zero_unrecorded", "activity": "A_Create Application", "field": "case:RequestedAmount", "without": "A_Submitted"}
+ }
+}
