@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Phiếu hỏi chuyên gia tín dụng</title>
+<style>
+:root { --ink: #1c2430; --soft: #56616f; --line: #d5dae1; --paper: #fff; --back: #f3f5f8; --mark: #1f5fa8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--back); color: var(--ink); font: 17px/1.55 system-ui, "Segoe UI", sans-serif; }
+main { max-width: 860px; margin: 0 auto; padding: 24px 16px 140px; }
+h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 12px; }
+h2 { font-size: 1.3rem; margin: 48px 0 8px; }
+h3 { font-size: 1.08rem; margin: 0 0 6px; }
+p { margin: 0 0 10px; }
+.card { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 18px; margin: 14px 0; }
+.soft { color: var(--soft); }
+fieldset { border: 0; margin: 12px 0 0; padding: 0; }
+legend { font-weight: 600; padding: 0; margin-bottom: 4px; }
+label.pick { display: flex; gap: 10px; align-items: baseline; padding: 7px 0; cursor: pointer; }
+textarea, input[type=text] { width: 100%; font: inherit; padding: 8px; border: 1px solid #8b96a5; border-radius: 6px; background: var(--paper); color: inherit; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+th, td { text-align: left; padding: 5px 10px 5px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+td:nth-child(-n+2) { white-space: nowrap; font-variant-numeric: tabular-nums; }
+details { margin: 8px 0; }
+summary { cursor: pointer; color: var(--mark); }
+.bar { position: fixed; inset: auto 0 0; background: var(--paper); border-top: 1px solid var(--line); padding: 12px 16px; }
+.bar div { max-width: 860px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+button { font: inherit; font-weight: 600; color: #fff; background: var(--mark); border: 0; border-radius: 6px; padding: 10px 18px; cursor: pointer; }
+:focus-visible { outline: 3px solid #e39b2d; outline-offset: 2px; }
+</style>
+</head>
+<body>
+<main id="main">
+<h1>Phiếu hỏi chuyên gia tín dụng</h1>
+<p>Phiếu có hai phần. Phần A hỏi cách anh/chị hiểu sáu điểm chưa rõ. Phần B đưa ra các hồ sơ vay thật đã ẩn danh, mỗi hồ sơ một câu hỏi.</p>
+<ul>
+<li>Trả lời theo chuyên môn của anh/chị. Không có đáp án mẫu, và phiếu này không chấm điểm người trả lời.</li>
+<li>Nếu dữ liệu chưa đủ để trả lời, hãy chọn đúng mục đó. Đừng đoán.</li>
+<li>Xin đừng trao đổi với người trả lời khác trước khi gửi phiếu.</li>
+<li>Câu trả lời được lưu trên máy này trong lúc làm. Phiếu không gửi gì qua mạng.</li>
+<li>Xong thì bấm <strong>Tải câu trả lời</strong> ở cuối màn hình và gửi lại tệp vừa tải. Đừng ghi tên thật hay thông tin cá nhân.</li>
+</ul>
+<p class="soft">Hồ sơ lấy từ BPI Challenge 2017, bộ dữ liệu công khai của một ngân hàng Hà Lan. Căn cứ là Chỉ thị 2008/48/EC về tín dụng tiêu dùng.</p>
+</main>
+<div class="bar"><div><span id="left" role="status"></span><button id="save" type="button">Tải câu trả lời</button></div></div>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+"use strict";
+const data = JSON.parse(document.getElementById("data").textContent);
+const main = document.getElementById("main"), slot = "phieu-" + data.form;
+let state = {};
+try { state = JSON.parse(localStorage.getItem(slot)) || {}; } catch { state = {}; }
+const names = [];
+
+function el(tag, text, parent, more) {
+  const e = document.createElement(tag);
+  if (text) e.textContent = text;
+  Object.assign(e, more || {});
+  parent.append(e);
+  return e;
+}
+function keep() {
+  try { localStorage.setItem(slot, JSON.stringify(state)); } catch { /* the download still works */ }
+  const open = names.filter(n => !(state[n] && state[n].answer)).length;
+  document.getElementById("left").textContent = open ? `Còn ${open} trên ${names.length} câu` : "Đã trả lời hết";
+}
+function ask(name, title, options, card) {
+  names.push(name);
+  const set = el("fieldset", "", card);
+  el("legend", title, set);
+  for (const [value, text] of Object.entries(options)) {
+    const label = el("label", "", set, { className: "pick" });
+    const box = el("input", "", label, { type: "radio", name, value });
+    box.checked = Boolean(state[name] && state[name].answer === value);
+    box.addEventListener("change", () => { state[name] = { ...state[name], answer: value }; keep(); });
+    el("span", text, label);
+  }
+  const label = el("label", "Ghi chú, nếu cần", set, { className: "soft" });
+  const note = el("textarea", "", label, { rows: 2, maxLength: 2000, value: (state[name] && state[name].note) || "" });
+  note.addEventListener("input", () => { state[name] = { ...state[name], note: note.value }; keep(); });
+}
+function law(text, parent) {
+  const box = el("details", "", parent);
+  el("summary", "Xem nguyên văn điều khoản (tiếng Anh)", box);
+  el("p", text, box, { lang: "en" });
+}
+
+el("h2", "Phần A. Sáu điểm về cách hiểu", main);
+data.readings.forEach((q, i) => {
+  const card = el("section", "", main, { className: "card" });
+  el("h3", `Câu A${i + 1}`, card);
+  el("p", q.context, card, { className: "soft" });
+  law(q.law, card);
+  ask(q.id, q.question, q.options, card);
+});
+el("h2", "Phần B. Hồ sơ thật", main);
+el("p", "Ngày 0 là ngày tạo hồ sơ, giờ theo UTC. Phiếu đã lược các việc nội bộ khác của ngân hàng.", main, { className: "soft" });
+data.groups.forEach((g, i) => {
+  el("h2", `Nhóm ${i + 1}`, main);
+  el("p", `Điều ${g.clause}, tóm tắt: ${g.gist}`, main);
+  law(g.law, main);
+  g.cases.forEach(c => {
+    const card = el("section", "", main, { className: "card" });
+    el("h3", `Hồ sơ ${c.id}`, card);
+    el("p", c.heading, card);
+    const table = el("table", "", el("div", "", card, { className: "scroll", tabIndex: 0 }));
+    const head = el("tr", "", el("thead", "", table)), body = el("tbody", "", table);
+    ["Ngày", "Giờ", "Sự kiện"].forEach(t => el("th", t, head, { scope: "col" }));
+    c.events.forEach(r => { const row = el("tr", "", body); r.forEach(t => el("td", t, row)); });
+    ask(c.id, g.question, data.answers, card);
+  });
+});
+document.getElementById("save").addEventListener("click", () => {
+  const text = JSON.stringify({ form: data.form, answers: state }, null, 1);
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([text], { type: "application/json" }));
+  link.download = `tra-loi-${data.form}.json`;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+});
+keep();
+</script>
+</body>
+</html>

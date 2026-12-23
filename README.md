@@ -10,7 +10,7 @@ Cần Python 3.11 và PowerShell 7.
 
 ```powershell
 python -m pip install -r requirements-dev.txt
-.\Run-Study90.ps1 -Mode Test      # kiểm thử, khoảng 2 phút
+.\Run-Study90.ps1 -Mode Test      # kiểm thử, khoảng 3 phút
 .\Run-Study90.ps1 -Mode Dev       # 125 hồ sơ dev, khoảng 9 phút
 .\Run-Study90.ps1 -Mode Verify    # đối chiếu kết quả với mã
 ```
@@ -35,6 +35,8 @@ Git không chứa dữ liệu. Chép từ máy đã có, giữ nguyên đường
 | [v90/core/](v90/core) | Phần dùng chung: đồ thị hồ sơ, 22 quy tắc, SQL chuẩn, bộ sinh lỗi F1–F18, cách chọn hồ sơ |
 | [lawkg/](lawkg/README.md) | Bản thử: từ sáu khoản luật gốc đến quy tắc trong đồ thị |
 | [research/compare_github/](research/compare_github/README.md) | So với bộ kiểm của kienquang/neuron_symbolic_MDE |
+| [research/expert/](research/expert/README.md) | Phiếu cho chuyên gia tín dụng chấm độc lập, và chương trình chấm phiếu |
+| [research/access_policies/](research/access_policies/README.md) | Kết quả có đổi không khi chính sách quyền chặt hay lỏng hơn |
 | [docs/](docs) | Nền tảng [v8.8](docs/nen-tang/V8.8.md) và [v8.9](docs/nen-tang/V8.9.md), [giới hạn dữ liệu](docs/GIOI-HAN-DU-LIEU.md), tài liệu thiết kế |
 | [research/iciit2027/](research/iciit2027/README.md), [paper.txt](paper.txt), [paprerRCM/](paprerRCM) | Đề xuất bài báo và tài liệu liên quan |
 
