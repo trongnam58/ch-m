@@ -34,6 +34,7 @@ Git không chứa dữ liệu. Chép từ máy đã có, giữ nguyên đường
 | [v90/logic/](v90/logic) | Lớp v8.8: giả định của từng kết luận và các bất biến bác giả định |
 | [v90/core/](v90/core) | Phần dùng chung: đồ thị hồ sơ, 22 quy tắc, SQL chuẩn, bộ sinh lỗi F1–F18, cách chọn hồ sơ |
 | [lawkg/](lawkg/README.md) | Bản thử: từ sáu khoản luật gốc đến quy tắc trong đồ thị |
+| [openlaw/](openlaw/README.md) | Kết luận của v9.0 có đổi không nếu luật được hiểu khác đi, và cần hỏi câu nào. Không gọi thì v9.0 chạy như cũ |
 | [research/compare_github/](research/compare_github/README.md) | So với bộ kiểm của kienquang/neuron_symbolic_MDE |
 | [research/expert/](research/expert/README.md) | Phiếu cho chuyên gia tín dụng chấm độc lập, và chương trình chấm phiếu |
 | [research/access_policies/](research/access_policies/README.md) | Kết quả có đổi không khi chính sách quyền chặt hay lỏng hơn |

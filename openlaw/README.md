@@ -1,0 +1,68 @@
+# openlaw: chỗ luật còn để ngỏ, đặt cạnh kết luận của v9.0
+
+v9.0 kiểm mỗi quy tắc theo một cách hiểu luật. Có sáu chỗ cách hiểu đó chưa chắc. Gói này cho biết từng kết luận **có đổi không nếu luật được hiểu khác đi**, và nếu có thì cần hỏi câu nào.
+
+Nó không sửa kết luận nào. Không gọi gói này thì v9.0 chạy y như cũ: `v90/` không biết tới nó và dấu mã không đổi.
+
+| Nhãn | Nghĩa |
+|---|---|
+| `HOLDS` | Không cách hiểu nào làm kết luận thành vi phạm |
+| `DEPENDS` | Tùy cách hiểu; kèm câu cần hỏi người am hiểu luật |
+| `UNSEEN` | Cách hiểu khác cần loại sự kiện mà người hỏi không được xem |
+| `LOG_ONLY` | Vi phạm ở mọi cách hiểu **trên nhật ký này**; kèm chứng từ cần đối chiếu |
+
+`LOG_ONLY` không phải lời khẳng định vi phạm. Vi phạm ở mọi cách hiểu nghĩa là không thấy bản ghi nào, và một bản ghi bị mất trông giống hệt như vậy.
+
+## Cách làm
+
+1. [questions.json](questions.json) ghi sáu câu hỏi: quy tắc bị ảnh hưởng, câu hỏi, chứng từ cần có, câu trả lời mà v9.0 đang giả định (`now`), và câu trả lời ngược lại làm đổi nhật ký thế nào (`change`). Chỉ có bốn kiểu đổi được phép; sai mẫu là bị từ chối.
+2. Với mỗi nhật ký có thể có (do phần phục hồi của v9.0 đưa ra) và mỗi cách hiểu, chạy **đúng bộ kiểm SQL của v9.0**. Không có bộ luật thứ hai.
+3. So các kết quả rồi gắn nhãn. Phần tính chỉ dùng những gì người hỏi được xem.
+4. [graph.py](graph.py) đưa câu hỏi vào đồ thị luật: khoản luật → quy tắc → câu hỏi → chứng từ.
+
+Sáu câu hỏi do nhóm viết tay, chưa có chuyên gia xác nhận. Cách hiểu do LLM soạn trong [lawkg](../lawkg/README.md) chưa nối vào đây.
+
+## Chạy
+
+```powershell
+$py = "$env:USERPROFILE/.venvs/nsai-compliance/Scripts/python.exe"
+& $py -X utf8 -B -m openlaw graph --rule R15     # đồ thị, và những gì còn để ngỏ quanh R15
+& $py -X utf8 -B -m openlaw dev                  # 125 hồ sơ dev, offline
+& $py -X utf8 -B -m openlaw external --events "$env:USERPROFILE/nsai_archive_bpic2017/data/interim/bpic2017_events.parquet"
+& $py -X utf8 -B -m openlaw ask --person User_118 --case Application_1000158214 --question "R07 đạt không?"
+```
+
+`external` chỉ chạy một lần, sau khi `dev` đã chạy xong với đúng mã này, và cần kết quả External của v9.0 còn nguyên trong `results/loan/workflow_v90/external/`. Chạy trong thư mục có các kết quả đó: Git không chép `results/` sang nhánh hay thư mục khác. Cả `dev` và `external` dừng, không ghi gì, nếu kết luận của v9.0 lệch khỏi số đã công bố.
+
+Khi `v9.0` không thử hết các nhật ký có thể có (tối đa 8), lớp này không gắn `HOLDS` hay `LOG_ONLY`.
+
+## Kết quả dev
+
+Số mô tả: lớp này được thiết kế trên dev. Kết luận của v9.0 tính lại trùng tuyệt đối với số đã công bố ở cả sáu tình huống.
+
+- Log sạch, thấy hết: 65,6% kết luận không bị cách hiểu nào biến thành vi phạm; 34,4% tùy cách hiểu. Cả hai nhãn sai 0 lần.
+- Thiếu quyền: 77,1% kết luận nhận nhãn "không đủ quyền để biết".
+- `HOLDS` và `DEPENDS` chỉ sai khi kết luận của v9.0 đã sai: 0 lần do lớp này gây ra. `LOG_ONLY` sai 294/318 lần ở lỗi F1–F9, nên không được dùng như một kết luận.
+- Ba câu hỏi Q2, Q1, Q4 làm rõ 169/237 cặp còn tùy cách hiểu.
+- **Hai giả thuyết không đạt trên dev và được giữ nguyên:** L1 và L2, đều vì nhóm F10–F18, nơi chính v9.0 sai 1,43%. L5 được thêm sau khi thấy điều đó, trước lượt External.
+- Ở lỗi F1–F9, 12% kết luận không có nhãn, vì v9.0 chưa thử hết các nhật ký có thể có.
+
+## Kết quả External
+
+Chủ dự án chạy một lần ngày 23-12-2026, bằng đúng mã đã đẩy lên GitHub trước đó (`7305de8`). 1.000 hồ sơ log sạch, 300 hồ sơ có lỗi cài thêm. Kết luận của v9.0 trùng số đã công bố ở cả sáu tình huống. Đạt 4/5 giả thuyết.
+
+| Tình huống | Số kết luận | `HOLDS` | `DEPENDS` | `UNSEEN` | `HOLDS` sai | `DEPENDS` sai |
+|---|---:|---:|---:|---:|---:|---:|
+| Log sạch | 5.483 | 72,1% | 27,9% | 0,0% | 0,00% | 0,00% |
+| Lỗi F1–F9 | 71.560 | 67,7% | 31,4% | 0,0% | 0,21% | 0,38% |
+| Lỗi F10–F18 | 21.044 | 68,6% | 31,4% | 0,0% | 1,02% | 0,79% |
+| Thiếu quyền | 15.433 | 0,1% | 16,7% | 83,3% | 0/11 | 0,00% |
+| Thiếu quyền + F1–F9 | 39.595 | 0,1% | 10,6% | 89,1% | 16/53 | 0,00% |
+| Thiếu quyền + F10–F18 | 10.402 | 0,1% | 13,1% | 86,8% | 0/7 | 0,00% |
+
+- **L1 không đạt.** Cận trên của `HOLDS` sai là 1,57% ở F10–F18, và 16 trên 53 nhãn sai ở thiếu quyền + F1–F9. L2 đến L5 đạt. L5 được thêm sau khi thấy dev, trước lượt này.
+- **Lớp này không thêm lỗi nào** ở hai nhãn đó: nhãn chỉ sai khi v9.0 đã sai.
+- `LOG_ONLY` sai 633/643 lần ở F1–F9, nên không phải là một kết luận.
+- Ba câu Q2, Q1, Q4 làm rõ 1.138/1.563 cặp còn tùy cách hiểu (72,8%).
+- 73/1.636 vi phạm đúng với mọi cách hiểu.
+- Khi thiếu quyền, lớp này giúp được ít: phần lớn là "không đủ quyền để biết", và `HOLDS` gần như không xuất hiện.

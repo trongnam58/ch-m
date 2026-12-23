@@ -30,7 +30,7 @@ if ($ConfirmExternal.IsPresent -ne ($Mode -eq 'Live')) {
 $out = Join-Path $PSScriptRoot "results/loan/workflow_v90/$Result"
 $base = @('-B','-X','utf8','-u','-m')
 switch ($Mode) {
-    'Test' { $arguments = $base + @('pytest','-q','--tb=short','-p','no:cacheprovider','v90','lawkg','research') }
+    'Test' { $arguments = $base + @('pytest','-q','--tb=short','-p','no:cacheprovider','v90','lawkg','openlaw','research') }
     'Dev' { $arguments = $base + @('v90','dev','--workers',"$Workers") }
     'External' { $arguments = $base + @('v90','external','--events',$Events,'--workers',"$Workers") }
     'Live' { $arguments = $base + @('v90','live','--confirm-external','--limit',"$Limit") }
