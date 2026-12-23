@@ -66,3 +66,22 @@ Chủ dự án chạy một lần ngày 23-12-2026, bằng đúng mã đã đẩ
 - Ba câu Q2, Q1, Q4 làm rõ 1.138/1.563 cặp còn tùy cách hiểu (72,8%).
 - 73/1.636 vi phạm đúng với mọi cách hiểu.
 - Khi thiếu quyền, lớp này giúp được ít: phần lớn là "không đủ quyền để biết", và `HOLDS` gần như không xuất hiện.
+
+## Kết quả D4
+
+Chủ dự án mở D4 đúng một lần ngày 23-12-2026, bằng đúng mã đã khóa (`7b1d433c…`), trong cùng lượt với v9.0. 512 hồ sơ log sạch, 300 hồ sơ có lỗi cài thêm, vai trò lấy từ dev. Kết luận của v9.0 trùng với kết quả v9.0 của lượt đó ở cả sáu tình huống. Đạt 4/5 giả thuyết.
+
+| Tình huống | Số kết luận | `HOLDS` | `DEPENDS` | `UNSEEN` | `HOLDS` sai | `DEPENDS` sai |
+|---|---:|---:|---:|---:|---:|---:|
+| Log sạch | 2.814 | 71,9% | 28,1% | 0,0% | 0,00% | 0,00% |
+| Lỗi F1–F9 | 73.393 | 68,4% | 30,8% | 0,0% | 0,23% | 0,37% |
+| Lỗi F10–F18 | 21.363 | 69,6% | 30,4% | 0,0% | 1,41% | 0,86% |
+| Thiếu quyền | 8.311 | 5,2% | 13,3% | 81,5% | 0/430 | 0,00% |
+| Thiếu quyền + F1–F9 | 45.309 | 3,4% | 10,8% | 85,5% | 27/1.563 | 0,00% |
+| Thiếu quyền + F10–F18 | 12.061 | 2,9% | 12,7% | 84,4% | 24/352 | 0,13% |
+
+- **L1 không đạt, như trên dev và External.** Cận trên của `HOLDS` sai là 2,08% ở F10–F18, 3,20% ở thiếu quyền + F1–F9 và 13,77% ở thiếu quyền + F10–F18; ngưỡng là 1%. Khi log có thể hỏng, đừng viết `HOLDS` là chắc chắn. L2 đến L5 đạt.
+- **Lớp này hầu như không thêm lỗi:** `HOLDS` không sai lần nào khi v9.0 đúng; `DEPENDS` sai thêm 1/22.584 lần ở F1–F9 và 4/6.494 lần ở F10–F18.
+- `LOG_ONLY` sai 569/579 lần ở F1–F9, nên không phải là một kết luận.
+- Ba câu Q2, Q1, Q4 làm rõ 599/814 cặp còn tùy cách hiểu (73,6%).
+- 44/858 vi phạm đúng với mọi cách hiểu.

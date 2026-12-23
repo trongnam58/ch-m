@@ -49,4 +49,4 @@ Bản v1 đến v8.9 không còn trong nhánh này. Chúng nằm nguyên trong l
 git worktree add ../ban-cu development/v9.0
 ```
 
-Lượt mở **D4** chỉ có ở mã cũ đó, không có trong nhánh này. Đọc [VIEC-CAN-LAM.md](VIEC-CAN-LAM.md) trước khi quyết định.
+**D4** đã được mở đúng một lần ngày 23-12-2026; số nằm trong [BPIC90.md](BPIC90.md#kết-quả-d4). Mã của lượt đó ở thư mục `sealed/`, nhánh `development/v9.0`, commit `469bef7`. Không chạy lại.

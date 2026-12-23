@@ -6,7 +6,7 @@ V9.0 thêm ba phần vào [v8.9](docs/nen-tang/V8.9.md), giữ nguyên cách là
 2. **Báo vi phạm.** Vai trò được quản trị viên duyệt có thể biết một quy tắc có bị vi phạm hay không, mà không được xem bằng chứng.
 3. **Bớt trấn an sai.** Không nói "nghiêng về đạt" khi bằng chứng bị giấu hoặc khi nhật ký kiểm ra không đạt.
 
-Mọi lệnh đều offline, trừ `Live`. Không lệnh nào đọc D4. Đáp án để chấm là kết luận SQL trên log sạch, thấy hết: một chuẩn kỹ thuật, không phải kết luận pháp lý. Lý do thiết kế nằm trong [tài liệu thiết kế](docs/superpowers/specs/2026-12-23-phuc-hoi-va-bao-vi-pham-design.md). Việc còn lại của chủ dự án nằm trong [VIEC-CAN-LAM.md](VIEC-CAN-LAM.md).
+Mọi lệnh đều offline, trừ `Live`. Không lệnh nào trong nhánh này đọc D4; D4 đã được mở một lần, xem [kết quả](#kết-quả-d4). Đáp án để chấm là kết luận SQL trên log sạch, thấy hết: một chuẩn kỹ thuật, không phải kết luận pháp lý. Lý do thiết kế nằm trong [tài liệu thiết kế](docs/superpowers/specs/2026-12-23-phuc-hoi-va-bao-vi-pham-design.md). Việc còn lại của chủ dự án nằm trong [VIEC-CAN-LAM.md](VIEC-CAN-LAM.md).
 
 ## Chạy
 
@@ -124,6 +124,38 @@ Cả 21 quy tắc:
 - **H10 đạt** (83,2% ở F10–F18), dù không đạt trên dev.
 - **Mức 1% chỉ đúng khi tính cả 21 quy tắc.** Riêng tám quy tắc có vi phạm, tỉ lệ sai là 1,17% ở F1–F9 và 1,30% khi thêm thiếu quyền.
 - **Phủ khi thiếu quyền thấp hơn dev ở mọi phương pháp**, vì các vai trò đề xuất từ mẫu External được xem ít loại sự kiện hơn.
+
+## Kết quả D4
+
+D4 là 512 hồ sơ để niêm phong đến cuối. Chủ dự án mở đúng một lần ngày 23-12-2026, bằng đúng mã, giả thuyết và mô hình đã khóa trước đó (mã v9.0 `d7ac7623…`). Không hồ sơ nào bị loại. Log sạch đo trên 512 hồ sơ, lỗi cài thêm trên 300 hồ sơ. Vai trò, bất biến, phụ thuộc và mô hình lấy nguyên từ 125 hồ sơ dev. **Đạt 10/11 giả thuyết.**
+
+Tám quy tắc có vi phạm thật:
+
+| Phương pháp | log sạch | thiếu quyền | lỗi F1–F9 | lỗi F10–F18 | thiếu quyền + F1–F9 | thiếu quyền + F10–F18 |
+|---|---|---|---|---|---|---|
+| SQL trên phần được xem | 100,0% / 0,00% | 66,1% / 22,27% | 71,7% / 12,08% | 89,4% / 3,71% | 51,7% / 30,60% | 61,3% / 21,35% |
+| v8.9 | 99,7% / 0,00% | 44,7% / 0,01% | 59,2% / 1,42% | 84,8% / 1,11% | 29,3% / 1,45% | 41,2% / 1,02% |
+| v9.0, mức đặt 0,5% (chính) | 97,7% / 0,00% | 50,4% / 0,00% | 79,0% / 1,17% | 84,7% / 1,24% | 42,4% / 1,05% | 48,1% / 0,87% |
+| v9.0 và câu trả lời của bộ kiểm | 97,7% / 0,00% | 97,6% / 0,00% | 79,0% / 1,17% | 84,7% / 1,24% | 79,3% / 1,34% | 84,6% / 1,25% |
+
+Cả 21 quy tắc:
+
+| Phương pháp | log sạch | thiếu quyền | lỗi F1–F9 | lỗi F10–F18 | thiếu quyền + F1–F9 | thiếu quyền + F10–F18 |
+|---|---|---|---|---|---|---|
+| SQL trên phần được xem | 100,0% / 0,00% | 63,9% / 12,30% | 67,8% / 8,37% | 89,3% / 4,85% | 45,8% / 18,74% | 58,7% / 14,87% |
+| v8.9 | 99,9% / 0,00% | 53,3% / 0,00% | 60,6% / 0,56% | 84,5% / 0,45% | 34,5% / 0,50% | 47,2% / 0,36% |
+| v9.0, mức đặt 0,5% (chính) | 99,1% / 0,00% | 45,3% / 0,00% | 79,1% / 0,48% | 84,4% / 0,51% | 37,6% / 0,48% | 40,9% / 0,41% |
+| v9.0 và câu trả lời của bộ kiểm | 99,1% / 0,00% | 99,0% / 0,00% | 79,1% / 0,48% | 84,4% / 0,51% | 79,4% / 0,55% | 84,4% / 0,51% |
+
+- **H3 không đạt, lần thứ hai, ở đúng chỗ cũ.** Ở thiếu quyền + F10–F18, Δ tỉ lệ sai so với v8.9 là [0,03; 0,30] điểm, ngưỡng là 0,25. Cả khoảng nằm trên 0: ở đây v9.0 sai nhiều hơn v8.9 thật, dù ít.
+- **Mức 1% chỉ đúng khi tính cả 21 quy tắc** (cận trên cao nhất 0,73%). Riêng tám quy tắc có vi phạm, tỉ lệ sai là 1,17% ở F1–F9, 1,24% ở F10–F18 và 1,05% ở thiếu quyền + F1–F9.
+- **Phủ tăng rõ ở F1–F9** (thêm 18,6 đến 20,9 điểm trên tám quy tắc), nhưng ở F10–F18 chỉ ngang v8.9, và trên tám quy tắc đó còn sai nhiều hơn một chút (Δ [0,05; 0,24] điểm).
+- **Thiếu quyền, cả 21 quy tắc: phủ thấp hơn v8.9** (45,3% so với 53,3%), như trên dev và External.
+- **Khi log không hỏng, không vi phạm cài thêm nào bị trấn an** (0/3.728). Phần bị giấu không làm đổi câu trả lời riêng của người hỏi (0/6.556).
+- Đừng so ngang cột "thiếu quyền" của D4 với External: D4 dùng vai trò của dev, External đề xuất vai trò từ 125 hồ sơ khác.
+- D4 cùng một nhật ký, cùng một ngân hàng với dev. Nó kiểm hệ thống trên hồ sơ mới, không kiểm trên quy trình mới.
+
+Cùng lượt mở này, v8.8 đạt 9/9 giả thuyết đã đăng ký ([V8.8](docs/nen-tang/V8.8.md)), và lớp cách hiểu luật đạt 4/5 ([openlaw](openlaw/README.md)). Mã mở D4 nằm ở thư mục `sealed/`, nhánh `development/v9.0`, commit `469bef7`. **Không chạy lại, và không chỉnh hệ thống theo các số này.**
 
 ## Kết quả Live
 

@@ -4,16 +4,7 @@ Ghi ngày 23-12-2026, cho v9.0. Xong việc nào thì xóa mục đó.
 
 ## Theo thứ tự
 
-### 1. Quyết định về D4, trước khi mở
-
-D4 là 512 hồ sơ duy nhất chưa ai đụng tới, và **chỉ mở được một lần**. V8.9 và v9.0 chưa được nối vào lượt chạy đó. Mã mở D4 chỉ có ở nhánh `development/v9.0`; nhánh đã làm sạch này không có lệnh nào mở D4 và luôn loại 512 hồ sơ đó ra.
-
-- **Nối v9.0 trước (khuyên chọn).** Một lần mở cho số của v8.8, v8.9 và v9.0. Làm trên nhánh `development/v9.0`. Dự kiến bọc bên ngoài lượt chạy v8.8, không sửa `v88/`, nên dấu mã và kết quả diễn tập của v8.8 giữ nguyên; chưa làm. Cần chốt trước: vai trò lấy từ 125 hồ sơ dev, hay từ một phần của 512 hồ sơ.
-- **Không nối.** Chỉ v8.8 có số trên D4, và về sau không thêm được nữa.
-
-**Đừng chạy `Run-Study88.ps1 -Mode Heldout` hay `Run-Study841.ps1 -Mode Heldout` trước khi quyết định.** Lệnh đầy đủ và cách chuẩn bị máy nằm ở phần D4 của `BPIC88.md` trên nhánh đó. Lượt này cần các kết quả dev cũ trong `results/loan/`, nên đừng xóa chúng trước khi quyết định.
-
-### 2. Tìm người
+### 1. Tìm người
 
 | Cần ai | Làm gì | Vì sao |
 |---|---|---|
@@ -30,11 +21,12 @@ D4 là 512 hồ sơ duy nhất chưa ai đụng tới, và **chỉ mở được
 | R17 | Điểm tín dụng 0 của khoản nâng hạn mức có nghĩa là chưa ghi không? |
 | R20 | Số tiền yêu cầu 0 của hồ sơ do nhân viên tạo có nghĩa là chưa ghi không? |
 
-### 3. Khi viết bài
+### 2. Khi viết bài
 
 - Gọi là "quy tắc vận hành lấy cảm hứng từ Chỉ thị 2008/48/EC". Không viết "phát hiện vi phạm luật" hay "được chuyên gia xác nhận".
 - Khi so với kienquang, dùng hàng "cùng quy ước R12" trong [bản so sánh](research/compare_github/README.md), và luôn nêu độ phủ cùng tỉ lệ sai. V9.0 sai ít hơn nhiều; bộ kiểm của họ kết luận nhiều hơn và tìm được nhiều vi phạm hơn.
-- Phần Giới hạn đã có [bản nháp tiếng Anh](research/iciit2027/limitations.md), đã dùng số External.
+- Phần Giới hạn đã có [bản nháp tiếng Anh](research/iciit2027/limitations.md), đã dùng số External và D4.
+- D4 đã mở một lần ngày 23-12-2026 ([kết quả](BPIC90.md#kết-quả-d4)). Không chạy lại, không chỉnh hệ thống theo số đó. Nêu cả hai giả thuyết không đạt: H3 của v9.0 và L1 của lớp cách hiểu luật.
 - Báo riêng tám quy tắc có vi phạm thật. Ở 13 quy tắc còn lại, luôn nói "đạt" cũng đúng 100% trên dev.
 - Gọi phần "có vi phạm hay không" là **tiết lộ có kiểm soát**, không gọi là không lộ gì. Nêu số bit và nêu rằng kẻ đoán được đo là một mô hình đơn giản.
 
