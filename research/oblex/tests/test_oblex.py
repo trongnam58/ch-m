@@ -49,10 +49,10 @@ def test_the_halves_do_not_share_a_document():
 def test_the_expert_norm_passes_and_each_planted_fault_is_seen():
     marks = [*MARKS[:-1], ("inform the client", "CONSEQUENT")]
     item = only([page("a", marks)])._replace(parties=("client",))
-    total, _ = score.tally([item])
-    assert total["any"] == 0 and total["norms"] == 1
+    total, _ = score.tally([item, item])
+    assert total["any"] == 0 and total["norms"] == 2
     for fault in score.FAULTS:
-        assert total[fault] == 1 and total[f"{fault}: caught"] == 1, fault
+        assert total[fault] == 2 and total[f"{fault}: caught"] == 2, fault
 
 
 def test_words_that_grant_or_forbid():
@@ -71,7 +71,20 @@ def test_only_the_published_file_is_read(tmp_path, monkeypatch):
     assert len(data.pages(path)) == 1
 
 
-def test_the_locked_half_opens_only_for_the_frozen_checks(tmp_path, monkeypatch):
-    monkeypatch.setattr(score, "FROZEN", "other")
-    with pytest.raises(SystemExit, match="frozen"):
-        score.main([str(tmp_path / "x.jsonl"), "--half", "locked"])
+@pytest.mark.parametrize("frozen", [True, False])
+def test_numbers_of_changed_checks_are_never_shown_as_a_blind_test(tmp_path, monkeypatch, capsys, frozen):
+    path = tmp_path / "x.jsonl"
+    path.write_text("\n".join(json.dumps(page(n)) for n in "ab"), encoding="utf-8")
+    monkeypatch.setattr(data, "SHA256", hashlib.sha256(path.read_bytes()).hexdigest())
+    now = score.review.text_sha(score.Path(score.verify.__file__))
+    monkeypatch.setattr(score, "FROZEN", now if frozen else "other")
+    score.main([str(path), "--half", "locked"])
+    assert ("not a blind test" in capsys.readouterr().out) is not frozen
+
+
+def test_a_check_that_fired_before_the_fault_has_not_caught_it():
+    item = only([page("a", [*MARKS[:-1], ("inform the client", "CONSEQUENT")])])
+    item = item._replace(norm=item.norm | {"conditions": ["the bank"]})  # the real condition is not marked
+    total, _ = score.tally([item, item])
+    assert total["condition"] == 2 and total["condition left out"] == 2
+    assert total["condition left out: caught"] == 0

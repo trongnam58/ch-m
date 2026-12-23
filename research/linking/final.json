@@ -1,0 +1,369 @@
+{
+ "form": "9b7ef785884b",
+ "settled": "2026-12-23, Claude Opus 5.6; not a person, not independent",
+ "answers": {
+  "E01": [
+   "A_Complete",
+   "O_Sent (mail and online)",
+   "O_Sent (online only)"
+  ],
+  "E02": [
+   "A_Pending",
+   "O_Accepted"
+  ],
+  "E03": [
+   "none"
+  ],
+  "E04": [
+   "none"
+  ],
+  "E05": [
+   "A_Complete",
+   "O_Sent (mail and online)",
+   "O_Sent (online only)"
+  ],
+  "E06": [
+   "A_Denied"
+  ],
+  "E07": [
+   "none"
+  ],
+  "E08": [
+   "A_Accepted",
+   "A_Pending"
+  ],
+  "E09": [
+   "A_Pending",
+   "O_Accepted"
+  ],
+  "E10": [
+   "none"
+  ],
+  "E11": [
+   "none"
+  ],
+  "E12": [
+   "none"
+  ],
+  "E13": [
+   "none"
+  ],
+  "E14": [
+   "none"
+  ],
+  "E15": [
+   "none"
+  ],
+  "E16": [
+   "none"
+  ],
+  "E17": [
+   "none"
+  ],
+  "E18": [
+   "none"
+  ],
+  "E19": [
+   "none"
+  ],
+  "E20": [
+   "none"
+  ],
+  "E21": [
+   "none"
+  ],
+  "E22": [
+   "none"
+  ],
+  "E23": [
+   "none"
+  ],
+  "E24": [
+   "none"
+  ],
+  "E25": [
+   "none"
+  ],
+  "E26": [
+   "A_Validating"
+  ],
+  "E27": [
+   "none"
+  ],
+  "E28": [
+   "none"
+  ],
+  "E29": [
+   "A_Pending"
+  ],
+  "E30": [
+   "none"
+  ],
+  "E31": [
+   "none"
+  ],
+  "E32": [
+   "none"
+  ],
+  "E33": [
+   "none"
+  ],
+  "E34": [
+   "none"
+  ],
+  "E35": [
+   "none"
+  ],
+  "E36": [
+   "none"
+  ]
+ },
+ "why": {
+  "E01": {
+   "level": "partial",
+   "reason": "Ban tổ chức giải thích A_Complete là đề nghị đã gửi cho khách. Nhật ký thấy việc gửi, không thấy nội dung có đủ để so sánh hay không. Tính cả hai kênh, vì câu luật này không phân biệt kênh."
+  },
+  "E02": {
+   "level": "stated",
+   "reason": "A_Pending được giải thích là khoản vay chính thức. O_Accepted chỉ có tên, nhưng trên dev luôn đi cùng A_Pending, cách nhau không quá 0,11 giây."
+  },
+  "E03": {
+   "level": "none",
+   "reason": "O_Accepted cho thấy đã ký, không cho thấy ký theo yêu cầu của khách qua phương tiện từ xa."
+  },
+  "E05": {
+   "level": "partial",
+   "reason": "Đề nghị gửi đi là bản khách phải ký và gửi lại, nên có thể coi là bản dự thảo. Nhật ký không ghi khách có yêu cầu bản này hay không."
+  },
+  "E06": {
+   "level": "stated",
+   "reason": "A_Denied được giải thích là không thể cho khách vay. Hủy hồ sơ là do khách; đề nghị bị từ chối hoặc bị hủy thì chưa rõ do ai."
+  },
+  "E07": {
+   "level": "none",
+   "reason": "W_Call after offers là việc gọi khách. Nhật ký không ghi có giải thích hay không, và luật không buộc giải thích qua điện thoại."
+  },
+  "E08": {
+   "level": "partial",
+   "reason": "A_Accepted được giải thích là đơn đã hoàn thiện và được đánh giá lại; A_Pending là đánh giá đạt. Bỏ A_Concept: lần đánh giá đó diễn ra khi đơn chưa đủ thông tin, trong khi luật đòi thông tin đầy đủ. Bỏ W_Shortened completion: hoạt động này chỉ nói khách có rủi ro thấp. Bỏ W_Validate application và W_Assess potential fraud: kiểm giấy tờ và gian lận không phải đánh giá khả năng trả nợ. Điểm tín dụng ở O_Create Offer là dữ liệu đi kèm, không phải hoạt động."
+  },
+  "E09": {
+   "level": "stated",
+   "reason": "Như E02. Bỏ A_Accepted: trạng thái này có trước khi tạo đề nghị."
+  },
+  "E12": {
+   "level": "none",
+   "reason": "W_Validate application và W_Assess potential fraud thuộc hồ sơ trước khi ký, không phải lần cập nhật thông tin sau khi ký."
+  },
+  "E13": {
+   "level": "none",
+   "reason": "Loại hồ sơ Limit raise nằm ở thuộc tính của hồ sơ, không phải ở một hoạt động. Muốn kiểm Điều 8(2) phải đọc thuộc tính đó."
+  },
+  "E14": {
+   "level": "none",
+   "reason": "A_Denied không ghi lý do, nên không biết có phải do tra cứu cơ sở dữ liệu hay không."
+  },
+  "E21": {
+   "level": "none",
+   "reason": "O_Cancelled là hủy đề nghị, không phải chấm dứt hợp đồng không kỳ hạn đã ký."
+  },
+  "E25": {
+   "level": "none",
+   "reason": "A_Cancelled và O_Cancelled xảy ra trước khi ký. Quyền rút áp dụng cho hợp đồng đã ký."
+  },
+  "E26": {
+   "level": "partial",
+   "reason": "Luật nói khách nhận được, nên gửi đi là chưa đủ. A_Validating được giải thích là đã nhận lại đề nghị khách ký, vậy khách đã cầm văn bản. Không biết ngày nhận."
+  },
+  "E28": {
+   "level": "none",
+   "reason": "O_Cancelled không cho thấy khách trả lại vốn và lãi."
+  },
+  "E29": {
+   "level": "stated",
+   "reason": "A_Pending được giải thích là khách được trả tiền."
+  },
+  "E30": {
+   "level": "none",
+   "reason": "A_Cancelled là hủy hồ sơ vay, không phải rút khỏi hợp đồng mua hàng."
+  }
+ },
+ "sources": {
+  "claude": {
+   "title": "File 1: Claude Opus 5.6",
+   "links": {
+    "E01": [
+     "A_Complete",
+     "O_Sent (mail and online)",
+     "O_Sent (online only)"
+    ],
+    "E02": [
+     "A_Pending",
+     "O_Accepted"
+    ],
+    "E05": [
+     "A_Complete",
+     "O_Sent (mail and online)",
+     "O_Sent (online only)"
+    ],
+    "E06": [
+     "A_Denied"
+    ],
+    "E08": [
+     "A_Concept",
+     "A_Accepted",
+     "A_Pending"
+    ],
+    "E09": [
+     "A_Pending",
+     "O_Accepted"
+    ],
+    "E26": [
+     "A_Complete",
+     "O_Sent (mail and online)",
+     "O_Sent (online only)",
+     "A_Validating"
+    ],
+    "E29": [
+     "A_Pending"
+    ]
+   }
+  },
+  "second": {
+   "title": "File 2: AI thứ hai, chưa ghi tên mô hình",
+   "links": {
+    "E02": [
+     "A_Pending"
+    ],
+    "E06": [
+     "A_Denied"
+    ],
+    "E08": [
+     "W_Shortened completion "
+    ],
+    "E09": [
+     "A_Pending"
+    ],
+    "E29": [
+     "A_Pending"
+    ]
+   }
+  },
+  "handwritten": {
+   "title": "KG viết tay (v9.0)",
+   "links": {
+    "E01": [
+     "O_Sent (mail and online)"
+    ],
+    "E02": [
+     "O_Accepted"
+    ],
+    "E07": [
+     "W_Call after offers"
+    ],
+    "E08": [
+     "O_Create Offer"
+    ],
+    "E09": [
+     "A_Pending"
+    ],
+    "E13": [
+     "A_Create Application"
+    ],
+    "E21": [
+     "O_Cancelled"
+    ],
+    "E25": [
+     "A_Cancelled"
+    ],
+    "E26": [
+     "O_Sent (mail and online)"
+    ],
+    "E28": [
+     "O_Cancelled"
+    ],
+    "E30": [
+     "A_Cancelled"
+    ]
+   },
+   "rules": {
+    "E01": "R07",
+    "E02": "R07",
+    "E07": "R12",
+    "E08": "R17",
+    "E09": "R17",
+    "E13": "R13",
+    "E21": "R16",
+    "E25": "R15",
+    "E26": "R15",
+    "E28": "R22",
+    "E30": "R11"
+   }
+  },
+  "draft": {
+   "title": "KG do module lawkg soạn",
+   "links": {
+    "E01": [
+     "O_Sent (mail and online)",
+     "O_Sent (online only)"
+    ],
+    "E02": [
+     "O_Accepted"
+    ],
+    "E08": [
+     "W_Validate application",
+     "W_Assess potential fraud"
+    ],
+    "E09": [
+     "O_Accepted",
+     "A_Accepted"
+    ],
+    "E12": [
+     "W_Validate application",
+     "W_Assess potential fraud"
+    ]
+   }
+  },
+  "names": {
+   "title": "LLM của dự án, chỉ thấy tên hoạt động",
+   "links": {
+    "E01": [
+     "O_Sent (mail and online)",
+     "O_Sent (online only)"
+    ],
+    "E02": [
+     "O_Accepted"
+    ],
+    "E03": [
+     "O_Accepted"
+    ],
+    "E05": [
+     "O_Sent (mail and online)",
+     "O_Sent (online only)"
+    ],
+    "E06": [
+     "A_Denied",
+     "A_Cancelled",
+     "O_Refused",
+     "O_Cancelled"
+    ],
+    "E08": [
+     "W_Validate application"
+    ],
+    "E09": [
+     "O_Accepted"
+    ],
+    "E14": [
+     "A_Denied"
+    ],
+    "E25": [
+     "O_Cancelled"
+    ],
+    "E26": [
+     "O_Sent (mail and online)",
+     "O_Sent (online only)"
+    ]
+   }
+  }
+ }
+}

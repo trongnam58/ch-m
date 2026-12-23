@@ -195,3 +195,27 @@ def test_only_the_first_verb_decides_whether_the_sentence_deems():
 def test_a_deadline_is_not_a_prohibition():
     assert verify.wrong_modality("obligation", "No later than 5 days the creditor shall repay") == []
     assert verify.wrong_modality("obligation", "No creditor shall charge a fee")
+
+
+@pytest.mark.parametrize("number", ["", "3.10 ", "3.10. ", "(a) ", "2. (b) "])
+def test_a_paragraph_number_does_not_hide_the_opening_condition(number):
+    text = f"The file is kept. {number}In the event of suspicion, the creditor shall report."
+    assert verify.lost_condition("the creditor shall report", [""], text) == ["In the event of suspicion"]
+    assert verify.lost_condition("In the event of suspicion, the creditor shall report", [""], text)
+
+
+@pytest.mark.parametrize(
+    "words", ["This provision shall not apply", "The creditor shall not be obliged to lend"]
+)
+def test_an_exemption_is_not_a_prohibition(words):
+    assert verify.wrong_modality("prohibition", words)
+    assert verify.wrong_modality("obligation", words) == []
+
+
+@pytest.mark.parametrize(
+    "others", [["creditor or lender"], ["creditor or"], ["creditor or l", "creditor or lender"]]
+)
+def test_a_longer_name_at_the_same_place_does_not_win_over_the_bearer(others):
+    quote = "Member States shall ensure that the creditor or lender assesses the consumer"
+    for many in (others, [*others, *(f"creditor or lender {i}" for i in range(9)), "creditor or lender"]):
+        assert verify.wrong_bearer("creditor", quote, many) is None

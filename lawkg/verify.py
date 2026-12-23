@@ -25,17 +25,17 @@ DEEMED = re.compile(
     r"\bshall (?:not )?be (?:deemed|considered|regarded|treated as|understood)\b", re.IGNORECASE
 )
 BANNED = re.compile(
-    r"\b(?:shall|must|may) not\b|\bunlawful\b|\bprohibited\b|\bno (?!later|less|more|fewer|longer)(?:[\w-]+ ){1,6}(?:shall|may|must)\b",
+    r"\b(?:shall|must|may) not\b(?! (?:apply|affect|prejudice|be (?:obliged|required))\b)|\bunlawful\b|\bprohibited\b|\bno (?!later|less|more|fewer|longer)(?:[\w-]+ ){1,6}(?:shall|may|must)\b",
     re.IGNORECASE,
 )
 LIMIT = (
     r"(?:where|when|if|unless|except|while|upon|subject to|provided that|notwithstanding|"
-    r"in the case of|in accordance with|as a condition of)\b"
+    r"in the case of|in the event|in accordance with|as a condition of)\b"
 )
 OPENS = re.compile(LIMIT, re.IGNORECASE)  # the condition of a whole sentence
 LIMITS = re.compile(rf"\b{LIMIT}", re.IGNORECASE)  # a condition anywhere, perhaps of one part only
 AGREEMENTS = re.compile(r"\bagreements? as referred to in Article\b")
-SENTENCE = re.compile(r"(?<=[.;—])\s+(?=[A-Z(])")
+SENTENCE = re.compile(r"(?<=[.;—])\s+(?:(?:\d+(?:\.\d+)*\.?|\(\w{1,4}\))\s+)*(?=[A-Z(])")
 TOLD = r"\s+(?:shall|must)\s+(?:\w+\s+)?be\s+(?:informed|notified|advised|told|given|offered|sent|provided with)\b"
 
 
@@ -162,8 +162,9 @@ def wrong_bearer(who: str, quote: str, others: Sequence[str] = ()) -> str | None
         return f"bearer: {who} is not the one the duty is put on" if other and not before and not by else None
     # "ensure that the creditor assesses the consumer's ..." has no verb of duty: the first one named acts.
     main = re.sub(r"^(?:(?:before|after|" + LIMIT + r")[^,]*,\s*)+", "", body, flags=re.IGNORECASE)
-    first = min((o for o in {who, *others} if names(o, main)), key=main.lower().find, default=who)
-    return None if first == who else f"bearer: {who} is not the one the duty is put on"
+    at = main.lower().find
+    earlier = [o for o in others if names(o, main) and at(o.lower()) < at(who.lower())]
+    return f"bearer: {who} is not the one the duty is put on" if names(who, main) and earlier else None
 
 
 def wrong_modality(modality: str, quote: str) -> list[str]:

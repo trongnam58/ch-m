@@ -1,0 +1,327 @@
+{
+ "source": "https://web.archive.org/web/2018/http://www.win.tue.nl/promforum/discussion/764/activity-explanation",
+ "events": [
+  {
+   "id": "E01",
+   "clause": "Art5(1)",
+   "words": "provide the consumer with the information needed to compare different offers",
+   "vi": "cung cấp cho khách thông tin cần để so sánh các đề nghị vay"
+  },
+  {
+   "id": "E02",
+   "clause": "Art5(1)",
+   "words": "the consumer is bound by any credit agreement or offer",
+   "vi": "khách bị ràng buộc bởi hợp đồng tín dụng hoặc đề nghị vay"
+  },
+  {
+   "id": "E03",
+   "clause": "Art5(3)",
+   "words": "the agreement has been concluded at the consumer's request",
+   "vi": "hợp đồng đã được ký theo yêu cầu của khách (qua phương tiện từ xa)"
+  },
+  {
+   "id": "E04",
+   "clause": "Art5(3)",
+   "words": "provide the consumer with the full pre-contractual information",
+   "vi": "cung cấp cho khách toàn bộ thông tin trước hợp đồng"
+  },
+  {
+   "id": "E05",
+   "clause": "Art5(4)",
+   "words": "be supplied free of charge with a copy of the draft credit agreement",
+   "vi": "khách được đưa miễn phí một bản dự thảo hợp đồng tín dụng"
+  },
+  {
+   "id": "E06",
+   "clause": "Art5(4)",
+   "words": "unwilling to proceed to the conclusion of the credit agreement with the consumer",
+   "vi": "bên cho vay không muốn đi tới ký hợp đồng với khách"
+  },
+  {
+   "id": "E07",
+   "clause": "Art5(6)",
+   "words": "provide adequate explanations to the consumer",
+   "vi": "giải thích đầy đủ cho khách"
+  },
+  {
+   "id": "E08",
+   "clause": "Art8(1)",
+   "words": "the creditor assesses the consumer's creditworthiness",
+   "vi": "bên cho vay đánh giá khả năng trả nợ của khách"
+  },
+  {
+   "id": "E09",
+   "clause": "Art8(1)",
+   "words": "the conclusion of the credit agreement",
+   "vi": "việc ký kết hợp đồng tín dụng"
+  },
+  {
+   "id": "E10",
+   "clause": "Art8(1)",
+   "words": "a consultation of the relevant database",
+   "vi": "tra cứu cơ sở dữ liệu tín dụng liên quan"
+  },
+  {
+   "id": "E11",
+   "clause": "Art8(2)",
+   "words": "the parties agree to change the total amount of credit",
+   "vi": "hai bên đồng ý thay đổi tổng số tiền vay (sau khi đã ký)"
+  },
+  {
+   "id": "E12",
+   "clause": "Art8(2)",
+   "words": "the creditor updates the financial information at his disposal concerning the consumer",
+   "vi": "bên cho vay cập nhật thông tin tài chính về khách"
+  },
+  {
+   "id": "E13",
+   "clause": "Art8(2)",
+   "words": "any significant increase in the total amount of credit",
+   "vi": "tăng đáng kể tổng số tiền vay"
+  },
+  {
+   "id": "E14",
+   "clause": "Art9(2)",
+   "words": "the credit application is rejected on the basis of consultation of a database",
+   "vi": "đơn vay bị từ chối dựa trên việc tra cứu cơ sở dữ liệu"
+  },
+  {
+   "id": "E15",
+   "clause": "Art9(2)",
+   "words": "inform the consumer immediately and without charge of the result of such consultation",
+   "vi": "báo ngay và miễn phí cho khách kết quả tra cứu đó"
+  },
+  {
+   "id": "E16",
+   "clause": "Art10(1)",
+   "words": "Credit agreements shall be drawn up on paper or on another durable medium",
+   "vi": "hợp đồng tín dụng được lập trên giấy hoặc vật lưu trữ bền khác"
+  },
+  {
+   "id": "E17",
+   "clause": "Art10(1)",
+   "words": "All the contracting parties shall receive a copy of the credit agreement",
+   "vi": "mọi bên ký hợp đồng nhận một bản hợp đồng"
+  },
+  {
+   "id": "E18",
+   "clause": "Art11(1)",
+   "words": "the consumer shall be informed of any change in the borrowing rate",
+   "vi": "khách được báo về thay đổi lãi suất vay"
+  },
+  {
+   "id": "E19",
+   "clause": "Art11(1)",
+   "words": "the change enters into force",
+   "vi": "thay đổi (lãi suất) có hiệu lực"
+  },
+  {
+   "id": "E20",
+   "clause": "Art12(1)",
+   "words": "the consumer shall be kept regularly informed by means of a statement of account",
+   "vi": "khách được báo đều đặn bằng sao kê tài khoản"
+  },
+  {
+   "id": "E21",
+   "clause": "Art13(1)",
+   "words": "The consumer may effect standard termination of an open-end credit agreement",
+   "vi": "khách chấm dứt một hợp đồng tín dụng không kỳ hạn"
+  },
+  {
+   "id": "E22",
+   "clause": "Art13(1)",
+   "words": "giving the consumer at least two months' notice",
+   "vi": "báo trước cho khách ít nhất hai tháng"
+  },
+  {
+   "id": "E23",
+   "clause": "Art13(2)",
+   "words": "terminate the consumer's right to draw down on an open-end credit agreement",
+   "vi": "chấm dứt quyền rút vốn của khách theo hợp đồng không kỳ hạn"
+  },
+  {
+   "id": "E24",
+   "clause": "Art13(2)",
+   "words": "inform the consumer of the termination and the reasons for it",
+   "vi": "báo cho khách việc chấm dứt và lý do"
+  },
+  {
+   "id": "E25",
+   "clause": "Art14(1)",
+   "words": "withdraw from the credit agreement",
+   "vi": "khách rút khỏi hợp đồng tín dụng (sau khi đã ký)"
+  },
+  {
+   "id": "E26",
+   "clause": "Art14(1)",
+   "words": "the consumer receives the contractual terms and conditions",
+   "vi": "khách nhận được các điều khoản của hợp đồng"
+  },
+  {
+   "id": "E27",
+   "clause": "Art14(3)",
+   "words": "notify this to the creditor",
+   "vi": "khách báo cho bên cho vay rằng mình rút khỏi hợp đồng"
+  },
+  {
+   "id": "E28",
+   "clause": "Art14(3)",
+   "words": "pay to the creditor the capital and the interest accrued thereon",
+   "vi": "khách trả lại vốn và lãi phát sinh"
+  },
+  {
+   "id": "E29",
+   "clause": "Art14(3)",
+   "words": "the credit was drawn down",
+   "vi": "khoản vay đã được giải ngân"
+  },
+  {
+   "id": "E30",
+   "clause": "Art15(1)",
+   "words": "exercised a right of withdrawal, based on Community law, concerning a contract for the supply of goods or services",
+   "vi": "khách đã rút khỏi hợp đồng mua hàng hoặc dịch vụ"
+  },
+  {
+   "id": "E31",
+   "clause": "Art15(2)",
+   "words": "the goods or services covered by a linked credit agreement are not supplied",
+   "vi": "hàng hoặc dịch vụ gắn với khoản vay không được giao"
+  },
+  {
+   "id": "E32",
+   "clause": "Art16(1)",
+   "words": "discharge fully or partially his obligations under a credit agreement",
+   "vi": "khách trả trước một phần hoặc toàn bộ nợ"
+  },
+  {
+   "id": "E33",
+   "clause": "Art17(1)",
+   "words": "assignment to a third party of the creditor's rights under a credit agreement",
+   "vi": "bên cho vay chuyển quyền của mình cho bên thứ ba"
+  },
+  {
+   "id": "E34",
+   "clause": "Art17(2)",
+   "words": "The consumer shall be informed of the assignment",
+   "vi": "khách được báo về việc chuyển quyền đó"
+  },
+  {
+   "id": "E35",
+   "clause": "Art18(2)",
+   "words": "a significant overrunning exceeding a period of one month",
+   "vi": "khách chi vượt hạn mức đáng kể quá một tháng"
+  },
+  {
+   "id": "E36",
+   "clause": "Art18(2)",
+   "words": "the creditor shall inform the consumer without delay",
+   "vi": "bên cho vay báo ngay cho khách (về việc chi vượt hạn mức)"
+  }
+ ],
+ "activities": {
+  "A_Create Application": {
+   "organiser": "",
+   "vi": "Tạo hồ sơ vay"
+  },
+  "A_Submitted": {
+   "organiser": "a customer has submitted a new application from the website. A new application can also be started by the bank, in that case this state is skipped.",
+   "vi": "Khách nộp đơn mới qua trang web. Nếu ngân hàng tạo đơn thì không có trạng thái này."
+  },
+  "A_Concept": {
+   "organiser": "the application is in the concept state, that means that the customer just submitted it (or the bank started it), and a first assessment has been done automatically. An employee calls the customer to complete the application.",
+   "vi": "Đơn vừa được nộp hoặc tạo, đã qua một lần đánh giá tự động. Nhân viên gọi khách để hoàn thiện đơn."
+  },
+  "A_Accepted": {
+   "organiser": "after the call with the customer, the application is completed and assessed again. If there is a possibility to make an offer, the status is accepted. The employee now creates 1 or more offers.",
+   "vi": "Sau cuộc gọi, đơn được hoàn thiện và đánh giá lại. Nếu có thể đưa ra đề nghị vay thì có trạng thái này. Nhân viên tạo một hoặc nhiều đề nghị."
+  },
+  "A_Complete": {
+   "organiser": "the offers have been sent to the customer and the bank waits for the customer to return a signed offer along with the rest of the documents (payslip, ID etc)",
+   "vi": "Đề nghị đã gửi cho khách. Ngân hàng chờ khách gửi lại bản đã ký cùng giấy tờ (bảng lương, giấy tờ tùy thân...)."
+  },
+  "A_Validating": {
+   "organiser": "the offer and documents are received and are checked. During this fase the status is validating.",
+   "vi": "Đã nhận đề nghị và giấy tờ, đang kiểm tra."
+  },
+  "A_Incomplete": {
+   "organiser": "if documents are not correct or some documents are still missing, the status is set to incomplete, which means the customers needs to send in documents.",
+   "vi": "Giấy tờ sai hoặc còn thiếu, khách phải gửi thêm."
+  },
+  "A_Pending": {
+   "organiser": "if all documents are received and the assessment is positive, the loan is final and the customer is payed.",
+   "vi": "Đã nhận đủ giấy tờ và đánh giá đạt. Khoản vay chính thức và khách được trả tiền."
+  },
+  "A_Denied": {
+   "organiser": "if somewhere in the process the loan cannot be offered to the customer, because the application doesn't fit the acceptance criteria, the application is declined, which results in the status 'denied'.",
+   "vi": "Đơn không đạt tiêu chí chấp nhận nên bị từ chối."
+  },
+  "A_Cancelled": {
+   "organiser": "if the customer never sends in his documents or calls to tell he doesn't need the loan, the application is cancelled.",
+   "vi": "Khách không gửi giấy tờ, hoặc gọi báo không cần vay nữa, nên đơn bị hủy."
+  },
+  "O_Create Offer": {
+   "organiser": "The customer asks for 1 or more offers and the employee created them and sends them to the customer.",
+   "vi": "Nhân viên tạo đề nghị vay theo yêu cầu của khách."
+  },
+  "O_Created": {
+   "organiser": "",
+   "vi": "Đề nghị vay đã được tạo"
+  },
+  "O_Sent (mail and online)": {
+   "organiser": "",
+   "vi": "Đề nghị vay đã gửi qua thư và trực tuyến"
+  },
+  "O_Sent (online only)": {
+   "organiser": "",
+   "vi": "Đề nghị vay đã gửi, chỉ trực tuyến"
+  },
+  "O_Returned": {
+   "organiser": "",
+   "vi": "Đề nghị vay đã được gửi trả lại"
+  },
+  "O_Accepted": {
+   "organiser": "",
+   "vi": "Đề nghị vay được chấp nhận"
+  },
+  "O_Refused": {
+   "organiser": "",
+   "vi": "Đề nghị vay bị từ chối"
+  },
+  "O_Cancelled": {
+   "organiser": "",
+   "vi": "Đề nghị vay bị hủy"
+  },
+  "W_Handle leads": {
+   "organiser": "Some of the statuses have a corresponding workitem for call agents to process. These are the so called 'standard workitems'",
+   "vi": "Việc của nhân viên: xử lý khách hàng tiềm năng"
+  },
+  "W_Complete application": {
+   "organiser": "Some of the statuses have a corresponding workitem for call agents to process. These are the so called 'standard workitems'",
+   "vi": "Việc của nhân viên: hoàn thiện đơn"
+  },
+  "W_Call after offers": {
+   "organiser": "call after offers is indeed another standard work item.",
+   "vi": "Việc của nhân viên: gọi khách sau khi có đề nghị vay"
+  },
+  "W_Validate application": {
+   "organiser": "Some of the statuses have a corresponding workitem for call agents to process. These are the so called 'standard workitems'",
+   "vi": "Việc của nhân viên: kiểm tra hồ sơ"
+  },
+  "W_Call incomplete files": {
+   "organiser": "Some of the statuses have a corresponding workitem for call agents to process. These are the so called 'standard workitems'",
+   "vi": "Việc của nhân viên: gọi khách vì hồ sơ thiếu"
+  },
+  "W_Assess potential fraud": {
+   "organiser": "Some of the statuses have a corresponding workitem for call agents to process. These are the so called 'standard workitems'",
+   "vi": "Việc của nhân viên: xem xét khả năng gian lận"
+  },
+  "W_Shortened completion ": {
+   "organiser": "Shortened completion means the customer has a certain profile that defines as a lower creditrisk. These application are investigated less thorough then higher risk applications.",
+   "vi": "Việc của nhân viên: khách có rủi ro tín dụng thấp, đơn được xem xét ít kỹ hơn."
+  },
+  "W_Personal Loan collection": {
+   "organiser": "'Personal loan collection' are applications for a Personal Loan. That product has a specific ruling for when the Sepa Direct Debit (collection) will take place.",
+   "vi": "Việc của nhân viên: khoản vay cá nhân, sản phẩm có quy định riêng về ngày thu nợ tự động."
+  }
+ }
+}
