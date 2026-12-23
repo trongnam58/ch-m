@@ -1,0 +1,23 @@
+{
+ "R01": "A_Create Application",
+ "R02": "A_Denied",
+ "R03": "O_Accepted",
+ "R04": "O_Created",
+ "R05": "O_Sent (mail and online)",
+ "R07": "O_Sent (mail and online)",
+ "R08": "O_Create Offer",
+ "R09": "O_Sent (mail and online)",
+ "R10": "A_Pending",
+ "R11": "O_Create Offer",
+ "R12": "A_Validating",
+ "R13": "A_Accepted",
+ "R14": "O_Create Offer",
+ "R15": "A_Cancelled",
+ "R16": "O_Cancelled",
+ "R17": "O_Create Offer",
+ "R18": "O_Sent (mail and online)",
+ "R19": "O_Create Offer",
+ "R20": "A_Create Application",
+ "R21": "O_Create Offer",
+ "R22": "O_Create Offer"
+}

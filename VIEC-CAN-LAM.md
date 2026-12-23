@@ -41,13 +41,19 @@ Ghi ngày 23-12-2026, cho v9.0. Xong việc nào thì xóa mục đó.
 
 Khi thành viên kia gửi kết quả, đọc theo [cách tách đã ghi trước](research/wide_split/README.md). Hỏi họ chạy xong lúc nào.
 
+### 5. v10.0: phần cần khóa API và phần cần người
+
+- Chạy bốn lệnh gọi API trong [v10/README.md](v10/README.md#lệnh). Trước đó mọi phần có LLM của v10.0 đều chưa có số đo.
+- Mở `results/loan/v10/review.json`, ghi tên người duyệt, rồi "có" hoặc "không" cho từng mục. Hiện chưa mục nào được duyệt.
+- Nhờ vài người làm thử với việc tiếp theo do hệ thống đề nghị, bấm giờ. Số đo hiện có chỉ đếm yêu cầu.
+
 ## Chưa làm được ngay
 
 | Vấn đề | Cần gì |
 |---|---|
 | Phần còn bỏ ngỏ sau v9.0: mất trọn một offer, mất cả nguồn O, mất phần cuối nhật ký | Thêm nguồn bằng chứng ngoài nhật ký |
 | Không phân biệt được vi phạm làm thiếu sự kiện với lỗi làm mất sự kiện đó | Như trên |
-| Không tự đọc luật để sinh quy tắc dùng được ngay; [lawkg](lawkg/README.md) mới là bản thử sáu khoản | Một hướng nghiên cứu riêng; kienquang đã làm phần này |
+| Không tự đọc luật để sinh quy tắc dùng được ngay; [lawkg](lawkg/README.md) và [v10](v10/README.md) chỉ soạn ứng viên cho người duyệt | Người am hiểu luật duyệt ứng viên |
 | Chỉ có BPIC2017 | Chọn thêm một nhật ký và viết quy tắc cho nó |
 | Quyền truy cập là suy đoán từ hành vi | Dữ liệu quyền thật của một tổ chức |
 | Lỗi nhật ký là mô phỏng | Một nhật ký có lỗi thật đã được xác nhận |

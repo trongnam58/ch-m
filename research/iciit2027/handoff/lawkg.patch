@@ -1,0 +1,197 @@
+--- a/lawkg/source.py
++++ b/lawkg/source.py
+@@ -26,8 +26,25 @@
+     return tuple(policy()["activities"])
+ 
+ 
++def law_view() -> tuple[dict, list[dict]]:
++    """Keep external references for audit, outside the active internal graph."""
++    raw = policy()["policy"]
++    text = next((n["props"].get("text", "") for n in raw["nodes"] if n["id"] == "Art25(2)"), "")
++    external = all(s in text for s in ("Article 5a(1) to (4)", "Decision 1999/468/EC", "Article 8 thereof"))
++    if not external:
++        return raw, []
++    kept, excluded = [], []
++    for edge in raw["edges"]:
++        if (edge["type"] == "REFERS_TO" and edge["source"] == "Art25(2)"
++                and edge["target"] in {"Art5", "Art8"}):
++            excluded.append({"edge": edge, "reason": "external_reference", "document": "1999/468/EC"})
++        else:
++            kept.append(edge)
++    return {**raw, "edges": kept}, excluded
++
++
+ def clause(name: str) -> Clause:
+-    graph = policy()["policy"]
++    graph, _ = law_view()
+     props = {n["id"]: n["props"] for n in graph["nodes"]}
+     article = name.split("(")[0]
+     terms = [e["target"] for e in graph["edges"] if e["type"] == "MENTIONS" and e["source"] == name]
+--- a/lawkg/graph.py
++++ b/lawkg/graph.py
+@@ -44,7 +44,8 @@
+ 
+ def build(clauses: Mapping[str, Mapping]) -> KnowledgeGraph:
+     """Refused norms stay out. Every norm and reading enters as a draft."""
+-    base = KnowledgeGraph.from_dict(source.policy()["policy"])
++    active, _ = source.law_view()
++    base = KnowledgeGraph.from_dict(active)
+     known = set(base.node_index())
+     nodes = [KGNode(f"Activity:{a}", NodeLabel.ACTIVITY, {"name": a}) for a in source.activities()]
+     edges = []
+--- a/lawkg/readings.py
++++ b/lawkg/readings.py
+@@ -11,12 +11,14 @@
+ 
+ import pandas as pd
+ 
+-from v90.core.graph import ACT, CREATE, LIFE, TIME
++from v90.core.graph import ACT, CREATE, LIFE, TIME, identifier
+ 
+ from . import verify
+ 
+ ORDER, WINDOW, CONTENT = "order", "window", "content"
+-MET, BROKEN, UNUSED = "đạt", "vi phạm", "không xảy ra"
++# Technical observations only. An absent trace never proves a legal breach.
++MET, BROKEN, UNUSED = "đúng thứ tự", "không thấy bước trước", "không thấy mốc sau"
++UNKNOWN_OFFER = "chưa xác định offer"
+ INSIDE, OUTSIDE, UNCLEAR = "trong hạn", "ngoài hạn", "thiếu mốc tính hạn"
+ DEPENDS = "tùy cách hiểu"
+ IF_APPLIES = ", nếu khoản này áp dụng"
+@@ -83,7 +85,10 @@
+             continue  # one activity cannot be both events
+         gaps = tuple(dict.fromkeys(o["gap"] for o in combo if o["gap"]))
+         shape = (earlier, later)
+-        if shape not in out:
++        if shape in out:
++            previous = out[shape]
++            out[shape] = previous._replace(gaps=tuple(dict.fromkeys((*previous.gaps, *gaps))))
++        else:
+             out[shape] = Reading(
+                 f"{name}.C{len(out) + 1}", norm["kind"], earlier, later, days, gaps, norm["condition"]
+             )
+@@ -100,7 +105,7 @@
+ 
+ def _offer(row: Mapping) -> str | None:
+     offer = row.get("EventID") if row[ACT] == CREATE else row.get("OfferID")
+-    return offer if isinstance(offer, str) else None
++    return identifier(offer) if isinstance(offer, str) else None
+ 
+ 
+ def _day(row: Mapping):
+@@ -130,15 +135,52 @@
+     groups = [done]
+     if reading.by_offer:
+         offers = dict.fromkeys(_offer(r) for r in done if r[ACT] in reading.later)
++        if None in offers:
++            return UNKNOWN_OFFER
++        # A missing ID can explain a missing predecessor, never a successful match.
+         groups = [[r for r in done if not _is_offer(r[ACT]) or _offer(r) == o] for o in offers]
++        for group in groups:
++            for last in group:
++                if last[ACT] not in reading.later:
++                    continue
++                for options in reading.earlier:
++                    if any(r[ACT] in options and r[TIME] < last[TIME] for r in group):
++                        continue
++                    if any(r[ACT] in options and _is_offer(r[ACT]) and _offer(r) is None
++                           and r[TIME] < last[TIME] for r in done):
++                        return UNKNOWN_OFFER
+     found = set().union(*(_judge(reading, g) for g in groups)) if groups else set()
+     return next((v for v in (BROKEN, OUTSIDE, UNCLEAR, MET, INSIDE) if v in found), UNUSED)
+ 
+ 
++class Observation(NamedTuple):
++    result: str
++    gaps: tuple[str, ...]
++    conditions: tuple[str, ...]
++
++    def label(self) -> str:
++        if self.result == UNUSED:
++            return UNUSED
++        condition = IF_APPLIES if self.conditions else ""
++        warning = ", thiếu bằng chứng" if self.gaps else ""
++        return self.result + condition + warning
++
++
++def observe(reading: Reading, rows: Sequence[Mapping]) -> Observation:
++    return Observation(verdict(reading, rows), reading.gaps, (reading.condition,) if reading.condition else ())
++
++
++def combine(items: Sequence[Observation]) -> Observation:
++    # Disagreement is about what was observed, never a difference in wording.
++    results = [i.result for i in items]
++    result = UNKNOWN_OFFER if UNKNOWN_OFFER in results else together(results)
++    gaps = tuple(dict.fromkeys(g for i in items for g in i.gaps))
++    conditions = tuple(dict.fromkeys(c for i in items for c in i.conditions))
++    return Observation(result, gaps, conditions)
++
++
+ def stated(reading: Reading, rows: Sequence[Mapping]) -> str:
+-    """The verdict as a person may hear it: a conditional norm is never judged without its condition."""
+-    found = verdict(reading, rows)
+-    return found + IF_APPLIES if reading.condition and found != UNUSED else found
++    return observe(reading, rows).label()
+ 
+ 
+ def together(verdicts: Sequence[str]) -> str:
+--- a/lawkg/review.py
++++ b/lawkg/review.py
+@@ -50,10 +50,10 @@
+     """(verdicts per reading, verdicts all readings share) over the cases."""
+     each, shared = {r.id: Counter() for r in group}, Counter()
+     for rows in logs:
+-        verdicts = [readings.stated(r, rows) for r in group]
+-        for r, v in zip(group, verdicts, strict=True):
+-            each[r.id][v] += 1
+-        shared[readings.together(verdicts)] += 1
++        observations = [readings.observe(r, rows) for r in group]
++        for r, obs in zip(group, observations, strict=True):
++            each[r.id][obs.label()] += 1
++        shared[readings.combine(observations).label()] += 1
+     return each, shared
+ 
+ 
+@@ -126,7 +126,7 @@
+     lines += ["", "| Cách hiểu | Quy tắc | Chưa chứng minh được | Thử trên dev |", "|---|---|---|---|"]
+     for r in group:
+         lines.append(f"| {r.id} | {say(r)} | {' '.join(r.gaps) or '–'} | {_count(each[r.id])} |")
+-    lines += ["", f"Mọi cách hiểu cùng kết luận: {_count(shared)}.", ""]
++    lines += ["", f"Tổng hợp quan sát trên log — {_count(shared)}.", ""]
+     return lines
+ 
+ 
+@@ -144,10 +144,16 @@
+         "",
+         (
+             "**Chưa quy tắc nào có hiệu lực.** Số ở cột thử chỉ để người duyệt hình dung, trên "
+-            f"{len(logs)} hồ sơ dev, coi log là đủ. Chúng không nói hồ sơ có phạm luật hay không."
++            f"{len(logs)} hồ sơ dev. Đúng thứ tự chỉ mô tả dấu vết. Vẫn cần kiểm tra chứng từ và phạm vi áp dụng."
+         ),
+         "",
+     ]
++    _, excluded = source.law_view()
++    for entry in excluded:
++        edge = entry["edge"]
++        lines.append(f'- Đã tách {edge["source"]} → {edge["target"]} vì dẫn văn bản {entry["document"]}.')
++    if excluded:
++        lines.append("")
+     for name, drafted in clauses.items():
+         lines += [f"## {name}", ""]
+         if cited := source.clause(name).cited_by:
+--- a/lawkg/__main__.py
++++ b/lawkg/__main__.py
+@@ -125,7 +125,12 @@
+         chosen = [r for r in group if r.id in signed["readings"]]
+         if chosen:
+             _, shared = review.tally(chosen, logs)
+-            print(f"{key}, {len(chosen)} cách hiểu được duyệt, nếu khoản này áp dụng: {dict(shared)}")
++            print(f"{key}, {len(chosen)} cách hiểu được duyệt. Quan sát trên log {dict(shared)}")
++            for reading in chosen:
++                if reading.condition:
++                    print(f"  {reading.id} chỉ xét nếu {reading.condition}")
++                for gap in reading.gaps:
++                    print(f"  {reading.id} chưa chứng minh được {gap}")
+     if not signed["readings"]:
+         print("Người duyệt không cho chạy cách hiểu nào.")
+     return 0
