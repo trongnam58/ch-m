@@ -6,7 +6,7 @@ from v90.core.graph import ACT, LIFE, TIME
 
 from .replies import NORMS
 
-SENT, ONLINE, BACK, YES = "O_Sent (mail and online)", "O_Sent (online only)", "O_Returned", "O_Accepted"
+SENT, ONLINE, BACK, YES = ("O_Sent (mail and online)", "O_Sent (online only)", "O_Returned", "O_Accepted")
 
 
 def option(*acts, gap=""):
@@ -142,3 +142,19 @@ def test_each_way_to_compile_a_rule_wrongly_is_caught(monkeypatch, old, new, cau
     monkeypatch.setattr(r, "verdict", space["verdict"])
     for i in caught_by:
         assert r.failures(SHAPES[i])
+
+
+def test_a_conditional_norm_never_gives_a_plain_verdict():
+    norm = NORMS["Art8(1)"] | {"condition": "if the parties agree"}
+    (rule,) = r.build("N", norm, links("N", [option(SENT)], [option(YES)]))
+    bad = log((YES, 1, "a"))
+    assert r.verdict(rule, bad) == r.BROKEN
+    assert r.stated(rule, bad) == r.BROKEN + r.IF_APPLIES
+    assert r.stated(rule, log((SENT, 0, "a"))) == r.UNUSED  # nothing to judge, so no condition to add
+    assert r.failures(rule) == []
+    (plain,) = r.build("N", NORMS["Art8(1)"], links("N", [option(SENT)], [option(YES)]))
+    assert r.stated(plain, bad) == r.BROKEN
+
+
+def test_a_sentence_that_only_says_what_counts_as_done_gives_no_check():
+    assert r.unsupported(NORMS["Art8(1)"] | {"modality": "deeming"})

@@ -191,3 +191,40 @@ def test_the_draft_command_stops_on_a_service_error_and_continues_from_saved_rep
     cli.main(["draft", "--confirm-external"])  # Art8(1) comes from the cache
     assert replies == []
     assert {p.name for p in tmp_path.iterdir()} == {"cache", cli.DRAFT, cli.FORM, "REVIEW.md", "graph.json"}
+
+
+def test_the_reviewer_sees_the_condition_beside_every_count():
+    asked = "if the parties agree to change the total amount of credit after the conclusion of the credit agreement"
+    norm = NORMS["Art8(1)"] | {
+        "quote": source.clause("Art8(2)").text[3:-1],
+        "earlier": ["assesses the consumer's creditworthiness"],
+        "later": "any significant increase in the total amount of credit",
+        "condition": asked,
+    }
+    acts = [event("Art8(2).N1.E1", option("W_Validate application")), event("Art8(2).N1.E2", option(YES))]
+    state = {
+        "model": "tay",
+        "clauses": {"Art8(2)": extract.draft(Model({"norms": [norm]}, {"events": acts}), "Art8(2)")},
+    }
+    rows = [
+        {"concept:name": YES, "lifecycle:transition": "complete", "time:timestamp": "2016-01-01T00:00:00Z"}
+    ]
+    text = review.markdown(state, [rows])
+    assert readings.BROKEN + readings.IF_APPLIES in text
+    assert f'Nếu "{asked}"' in text
+
+
+def test_the_reviewer_is_told_when_the_law_does_not_name_the_bearer():
+    text = review.markdown({"model": "tay", "clauses": drafted()}, [])
+    assert "Câu trích không nêu ai phải làm" in text.split("### Art11(1).N1")[1]
+    assert "Câu trích không nêu ai phải làm" not in text.split("### Art11(1).N1")[0]
+
+
+def test_a_draft_saved_before_a_check_existed_is_checked_again():
+    old = drafted()
+    norm = old["Art11(1)"]["norms"]["Art11(1).N1"] | {"condition": ""}
+    old["Art11(1)"]["norms"]["Art11(1).N1"] = norm
+    assert norm["problems"] == []
+    new = extract.rechecked(old)
+    assert new["Art11(1)"]["norms"]["Art11(1).N1"]["problems"]
+    assert new["Art8(1)"] == old["Art8(1)"]

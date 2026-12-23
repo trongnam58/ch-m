@@ -22,11 +22,12 @@ NORMS = {
         later="the conclusion of the credit agreement",
     ),
     "Art11(1)": _norm(
-        quote="the consumer shall be informed of any change in the borrowing rate, on paper or another "
-        "durable medium, before the change enters into force",
+        quote="Where applicable, the consumer shall be informed of any change in the borrowing rate, on paper "
+        "or another durable medium, before the change enters into force",
         earlier=["the consumer shall be informed of any change in the borrowing rate"],
         later="the change enters into force",
-        condition="",
+        bearer="unstated",
+        condition="Where applicable",
     ),
     "Art14(1)": _norm(
         quote=WINDOW14,

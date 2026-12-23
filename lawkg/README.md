@@ -4,12 +4,25 @@ Sáu khoản của Chỉ thị 2008/48/EC: 5(1), 6(1), 8(1), 8(2), 11(1), 14(1).
 
 ## Cách làm
 
-1. **LLM rút quy phạm** từ nguyên văn khoản luật: ai, phải hay được, sự kiện trước, sự kiện sau, thời hạn, điều kiện. Các sự kiện, thời hạn và điều kiện phải chép nguyên chữ. "Ai" là do LLM chọn, người duyệt phải tự xem.
-2. **Mã kiểm lại, không dùng LLM:** trích dẫn có thật không, thời hạn có khớp không, thứ tự có đúng chữ "before" không, có đủ các mốc "from the day" không, quyền có bị biến thành nghĩa vụ không. Sai thì trả lại, tối đa ba lượt. Vẫn sai thì loại.
+1. **LLM rút quy phạm** từ nguyên văn khoản luật: ai, phải hay được, sự kiện trước, sự kiện sau, thời hạn, điều kiện. Các sự kiện, thời hạn và điều kiện phải chép nguyên chữ. "Ai" là do LLM chọn; khi câu trích không nêu tên, bản đọc nói rõ để người duyệt tự xem.
+2. **Mã kiểm lại, không dùng LLM:** trích dẫn có thật không, thời hạn có khớp không, thứ tự có đúng chữ "before" không, có đủ các mốc "from the day" không, quyền có bị biến thành nghĩa vụ không, điều kiện mở đầu câu ("Where applicable", "if the parties agree") có bị bỏ không, người chỉ được nhận thông tin có bị ghi là người phải làm không, câu "shall be deemed" có bị coi là nghĩa vụ không. Sai thì trả lại, tối đa ba lượt. Vẫn sai thì loại.
 3. **LLM nối sự kiện với hoạt động trong log.** Không có dấu vết thì phải nói không có và nêu chứng từ cần thêm. Có nhiều cách nối thì giữ tất cả.
-4. **Mã ghép thành các cách hiểu**, thử từng cách trên phản ví dụ, chạy thử trên 125 hồ sơ dev. Chỉ kết luận khi mọi cách hiểu cho cùng một kết quả.
+4. **Mã ghép thành các cách hiểu**, thử từng cách trên phản ví dụ, chạy thử trên 125 hồ sơ dev. Chỉ kết luận khi mọi cách hiểu cho cùng một kết quả. Quy phạm có điều kiện thì mọi kết quả đều kèm "nếu khoản này áp dụng".
 5. **KG:** khoản luật → quy phạm → sự kiện → hoạt động, cùng các khoản dẫn tới nó có thể là ngoại lệ.
 6. **Người duyệt** chấm từng quy phạm và từng cách hiểu. Chưa duyệt thì `check` không chạy.
+
+7. **Nối với v9.0** (`join`): khi quy phạm và một quy tắc cùng khoản, cùng thứ tự hai sự kiện, mà luật cho thêm một hoạt động quy tắc không tính, mã sinh ra một câu hỏi theo đúng mẫu của [openlaw](../openlaw/README.md). openlaw trả lời bằng mã sẵn có. Không sửa v9.0, không sửa openlaw.
+
+## Kết quả nối, 23-12-2026
+
+Từ sáu khoản, bản nháp sinh ra đúng một câu hỏi, cho R07: offer chỉ gửi trực tuyến có tính là đã cung cấp thông tin không. Câu này làm đúng phép đổi của câu Q1 mà nhóm từng viết tay, nên openlaw cho cùng một ghi chú. Đó là hệ quả của cách dựng, không phải bằng chứng thống kê. `join` in đường đi từ câu hỏi về nguyên văn khoản luật.
+
+Kết quả này chỉ cho thấy đường ống chạy được từ đầu tới cuối trên **một** quy tắc:
+
+- Q1 viết tay còn áp dụng cho R05, R09, R15, R16. Bản nháp không sinh ra bốn quy tắc đó.
+- Năm câu hỏi viết tay còn lại cũng không sinh ra từ đây.
+- Quy tắc đích và cách đọc đang giả định vẫn lấy từ danh mục viết tay của v9.0.
+- Hoạt động mà openlaw chưa đọc được thì câu hỏi chỉ được in ra, không đem dùng.
 
 ## Chạy
 
@@ -17,6 +30,7 @@ Sáu khoản của Chỉ thị 2008/48/EC: 5(1), 6(1), 8(1), 8(2), 11(1), 14(1).
 $py = "$env:USERPROFILE/.venvs/nsai-compliance/Scripts/python.exe"
 & $py -X utf8 -B -m lawkg draft --confirm-external   # gọi Cerebras, 12–36 lượt
 # đọc results/loan/lawkg/REVIEW.md, điền "có" hoặc "không" vào results/loan/lawkg/review.json
+& $py -X utf8 -B -m lawkg join                       # câu hỏi đặt cho v9.0, offline
 & $py -X utf8 -B -m lawkg approve
 & $py -X utf8 -B -m lawkg check
 ```
@@ -27,9 +41,10 @@ Kiểm thử: `& $py -X utf8 -B -m pytest -q -p no:cacheprovider lawkg/tests`. C
 
 ## Giới hạn
 
+- Trên nghĩa vụ do chuyên gia đánh dấu, các phép kiểm từ chối nhầm 10,3% và còn bỏ lọt nhiều điều kiện bị mất, xem [research/oblex](../research/oblex/README.md).
 - Bước kiểm bằng mã chỉ chứng minh bản nháp **chép đúng luật**. Nó không chứng minh bản nháp hiểu đúng luật, và không biết việc nối với log có hợp lý không. Hai việc đó là của người duyệt.
 - Chỉ dịch được hai dạng: nghĩa vụ về thứ tự có chữ "before" và quyền có thời hạn tính bằng ngày. Dạng khác được ghi vào KG nhưng không kiểm.
-- Chỉ đếm hoạt động đã hoàn tất và coi log là đủ, đúng. Phần sự kiện mất hay bị giấu là việc của v8.9 và v9.0, chưa nối với bản thử này.
+- Chỉ đếm hoạt động đã hoàn tất và coi log là đủ, đúng. Phần sự kiện mất hay bị giấu là việc của v8.9 và v9.0, chỉ nối với bản thử này qua `join`.
 - Danh sách khoản dẫn tới lấy theo số hiệu, nên có khi thừa. Ví dụ Điều 25(2) nói về Điều 5a của một quyết định khác.
 - Sáu khoản không đủ để báo cáo độ chính xác. Bảng so với bản viết tay cũ chỉ cho biết hai bản nháp giống nhau tới đâu.
 - Chỉ thị 2008/48/EC đã được Chỉ thị (EU) 2023/2225 thay thế cho hợp đồng mới từ 20-11-2026.

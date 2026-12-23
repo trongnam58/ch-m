@@ -40,16 +40,17 @@ def say(r: readings.Reading) -> str:
 
     first = " và ".join(group(g) for g in r.earlier)
     where = "các bước O_ phải cùng offer" if r.by_offer else "xét chung cả hồ sơ"
+    when = f'Nếu "{r.condition}": ' if r.condition else ""
     if r.kind == readings.ORDER:
-        return f"Mỗi {group(r.later)} phải có {first} xảy ra trước, {where}."
-    return f"{group(r.later)} trong {r.days} ngày kể từ mốc muộn hơn của {first}, {where}."
+        return f"{when}Mỗi {group(r.later)} phải có {first} xảy ra trước, {where}."
+    return f"{when}{group(r.later)} trong {r.days} ngày kể từ mốc muộn hơn của {first}, {where}."
 
 
 def tally(group: list[readings.Reading], logs: list) -> tuple[dict[str, Counter], Counter]:
     """(verdicts per reading, verdicts all readings share) over the cases."""
     each, shared = {r.id: Counter() for r in group}, Counter()
     for rows in logs:
-        verdicts = [readings.verdict(r, rows) for r in group]
+        verdicts = [readings.stated(r, rows) for r in group]
         for r, v in zip(group, verdicts, strict=True):
             each[r.id][v] += 1
         shared[readings.together(verdicts)] += 1
@@ -101,11 +102,13 @@ def _norm_lines(key: str, norm: Mapping, links: Mapping | None, group: list, log
             "",
         ]
     lines.append(f"- Máy tóm tắt: {norm['meaning']}")
-    lines.append(
-        f"- Ai (LLM chọn, máy không kiểm): {norm['bearer']}. Loại: {norm['modality']}, {norm['kind']}."
-    )
+    lines.append(f"- Ai (LLM chọn): {norm['bearer']}. Loại: {norm['modality']}, {norm['kind']}.")
     if norm["condition"]:
         lines.append(f'- Chỉ áp dụng khi: "{norm["condition"]}"')
+    if not verify.names(norm["bearer"], norm["quote"]):
+        lines.append("- Câu trích không nêu ai phải làm, nên phần này cần người đọc cả điều luật.")
+    if rest := verify.limits(norm["quote"], [norm["condition"]]):
+        lines.append("- Chữ giới hạn khác, xem có phải điều kiện không: " + ", ".join(f'"{w}"' for w in rest))
     if words := verify.open_words(norm["quote"]):
         lines.append("- Log không quyết được: " + ", ".join(f'"{w}"' for w in words))
     if reason := readings.unsupported(norm):

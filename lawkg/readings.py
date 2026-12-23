@@ -19,6 +19,7 @@ ORDER, WINDOW, CONTENT = "order", "window", "content"
 MET, BROKEN, UNUSED = "đạt", "vi phạm", "không xảy ra"
 INSIDE, OUTSIDE, UNCLEAR = "trong hạn", "ngoài hạn", "thiếu mốc tính hạn"
 DEPENDS = "tùy cách hiểu"
+IF_APPLIES = ", nếu khoản này áp dụng"
 ZONE = "Europe/Amsterdam"  # periods run in calendar days of the bank
 
 
@@ -33,6 +34,7 @@ class Reading(NamedTuple):
     later: tuple[str, ...]
     days: int | None
     gaps: tuple[str, ...]  # what the chosen activities do not prove
+    condition: str = ""  # when the norm applies, in the words of the law; the log does not say
 
     @property
     def by_offer(self) -> bool:
@@ -54,6 +56,8 @@ def unsupported(norm: dict) -> str | None:
     """Why no log check can be built from this norm, whatever the log records."""
     if norm["kind"] == CONTENT:
         return "Nghĩa vụ về nội dung hoặc hình thức, phải đối chiếu chứng từ."
+    if norm["modality"] == verify.DEEMING:
+        return "Câu này chỉ nói khi nào coi như đã làm, không buộc ai làm gì."
     if norm["modality"] == "prohibition":
         return "Bản thử chưa hỗ trợ điều cấm."
     if (norm["kind"] == WINDOW) != (norm["modality"] == "right"):
@@ -80,7 +84,9 @@ def build(name: str, norm: dict, links: Mapping[str, dict]) -> list[Reading]:
         gaps = tuple(dict.fromkeys(o["gap"] for o in combo if o["gap"]))
         shape = (earlier, later)
         if shape not in out:
-            out[shape] = Reading(f"{name}.C{len(out) + 1}", norm["kind"], earlier, later, days, gaps)
+            out[shape] = Reading(
+                f"{name}.C{len(out) + 1}", norm["kind"], earlier, later, days, gaps, norm["condition"]
+            )
     return list(out.values())
 
 
@@ -127,6 +133,12 @@ def verdict(reading: Reading, rows: Sequence[Mapping]) -> str:
         groups = [[r for r in done if not _is_offer(r[ACT]) or _offer(r) == o] for o in offers]
     found = set().union(*(_judge(reading, g) for g in groups)) if groups else set()
     return next((v for v in (BROKEN, OUTSIDE, UNCLEAR, MET, INSIDE) if v in found), UNUSED)
+
+
+def stated(reading: Reading, rows: Sequence[Mapping]) -> str:
+    """The verdict as a person may hear it: a conditional norm is never judged without its condition."""
+    found = verdict(reading, rows)
+    return found + IF_APPLIES if reading.condition and found != UNUSED else found
 
 
 def together(verdicts: Sequence[str]) -> str:

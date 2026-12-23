@@ -1,7 +1,8 @@
-"""python -m lawkg draft|show|approve|check
+"""python -m lawkg draft|show|join|approve|check
 
 draft    owner run: the model reads the six clauses. Sends law text only, never case data.
 show     rebuild REVIEW.md and graph.json from the saved draft, offline
+join     the questions the draft puts to the rules of v9.0, and which handwritten one each equals
 approve  record the decisions a person wrote in review.json
 check    run the approved readings, and only those, on the 125 dev cases
 """
@@ -10,7 +11,7 @@ import argparse
 import json
 import sys
 
-from . import VERSION, review, source
+from . import VERSION, extract, review, source
 
 DRAFT, FORM, APPROVED = "draft.json", "review.json", "approved.json"
 
@@ -32,7 +33,7 @@ def _draft() -> tuple[dict, str]:
     state = _read(DRAFT, "Chạy `python -m lawkg draft --confirm-external` trước.")
     if state["source"] != review.text_sha(source.POLICY):
         raise SystemExit("Văn bản luật đã đổi sau bản nháp. Soạn lại.")
-    return state, review.text_sha(review.RESULTS / DRAFT)
+    return state | {"clauses": extract.rechecked(state["clauses"])}, review.text_sha(review.RESULTS / DRAFT)
 
 
 def _logs() -> list:
@@ -59,8 +60,6 @@ def show(args: argparse.Namespace) -> int:
 def draft(args: argparse.Namespace) -> int:
     from v90.base.llm import MODEL, Client, ServiceError
 
-    from . import extract
-
     if not args.confirm_external:
         raise SystemExit("Lệnh này gửi văn bản luật và tên hoạt động ra ngoài. Thêm --confirm-external.")
     client = Client(review.RESULTS / "cache", True, args.limit)
@@ -81,6 +80,24 @@ def draft(args: argparse.Namespace) -> int:
     )
     print(f"{client.used} lượt gọi mới.")
     return show(args)
+
+
+def join(args: argparse.Namespace) -> int:
+    from . import join as bridge
+
+    state, _ = _draft()
+    found = bridge.questions_for(state["clauses"])
+    if not found:
+        raise SystemExit("Không quy phạm nào của bản nháp đặt câu hỏi cho quy tắc của v9.0.")
+    for q in found:
+        print("\n".join(f"{step}: {text}" for step, text in bridge.trace(state["clauses"], q)))
+        if not bridge.supported(q):
+            print("openlaw chưa đọc loại hoạt động này, nên câu hỏi chỉ được in ra.\n")
+        elif same := bridge.handwritten(q):
+            print(f"Trùng với câu {same} viết tay, xét riêng {q.rule}.\n")
+        else:
+            print("Câu hỏi mới, chưa có trong openlaw. Cần người duyệt trước khi dùng.\n")
+    return 0
 
 
 def approve(args: argparse.Namespace) -> int:
@@ -114,7 +131,7 @@ def check(args: argparse.Namespace) -> int:
     return 0
 
 
-COMMANDS = {"draft": draft, "show": show, "approve": approve, "check": check}
+COMMANDS = {"draft": draft, "show": show, "join": join, "approve": approve, "check": check}
 
 
 def main(argv: list[str] | None = None) -> int:
