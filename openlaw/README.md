@@ -46,3 +46,23 @@ Số mô tả: lớp này được thiết kế trên dev. Kết luận của v9
 - Ba câu hỏi Q2, Q1, Q4 làm rõ 169/237 cặp còn tùy cách hiểu.
 - **Hai giả thuyết không đạt trên dev và được giữ nguyên:** L1 và L2, đều vì nhóm F10–F18, nơi chính v9.0 sai 1,43%. L5 được thêm sau khi thấy điều đó, trước lượt External.
 - Ở lỗi F1–F9, 12% kết luận không có nhãn, vì v9.0 chưa thử hết các nhật ký có thể có.
+
+## Kết quả External
+
+Chủ dự án chạy một lần ngày 23-12-2026, bằng đúng mã đã đẩy lên GitHub trước đó (`7305de8`). 1.000 hồ sơ log sạch, 300 hồ sơ có lỗi cài thêm. Kết luận của v9.0 trùng số đã công bố ở cả sáu tình huống. Đạt 4/5 giả thuyết.
+
+| Tình huống | Số kết luận | `HOLDS` | `DEPENDS` | `UNSEEN` | `HOLDS` sai | `DEPENDS` sai |
+|---|---:|---:|---:|---:|---:|---:|
+| Log sạch | 5.483 | 72,1% | 27,9% | 0,0% | 0,00% | 0,00% |
+| Lỗi F1–F9 | 71.560 | 67,7% | 31,4% | 0,0% | 0,21% | 0,38% |
+| Lỗi F10–F18 | 21.044 | 68,6% | 31,4% | 0,0% | 1,02% | 0,79% |
+| Thiếu quyền | 15.433 | 0,1% | 16,7% | 83,3% | 0/11 | 0,00% |
+| Thiếu quyền + F1–F9 | 39.595 | 0,1% | 10,6% | 89,1% | 16/53 | 0,00% |
+| Thiếu quyền + F10–F18 | 10.402 | 0,1% | 13,1% | 86,8% | 0/7 | 0,00% |
+
+- **L1 không đạt.** Cận trên của `HOLDS` sai là 1,57% ở F10–F18, và 16 trên 53 nhãn sai ở thiếu quyền + F1–F9. L2 đến L5 đạt. L5 được thêm sau khi thấy dev, trước lượt này.
+- **Lớp này không thêm lỗi nào** ở hai nhãn đó: nhãn chỉ sai khi v9.0 đã sai.
+- `LOG_ONLY` sai 633/643 lần ở F1–F9, nên không phải là một kết luận.
+- Ba câu Q2, Q1, Q4 làm rõ 1.138/1.563 cặp còn tùy cách hiểu (72,8%).
+- 73/1.636 vi phạm đúng với mọi cách hiểu.
+- Khi thiếu quyền, lớp này giúp được ít: phần lớn là "không đủ quyền để biết", và `HOLDS` gần như không xuất hiện.
