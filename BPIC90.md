@@ -11,7 +11,7 @@ Mọi lệnh đều offline, trừ `Live`. Không lệnh nào đọc D4. Đáp �
 ## Chạy
 
 ```powershell
-.\Run-Study90.ps1 -Mode Test        # kiểm thử, khoảng 2 phút
+.\Run-Study90.ps1 -Mode Test        # kiểm thử, khoảng 3 phút
 .\Run-Study90.ps1 -Mode Dev         # 125 hồ sơ dev, khoảng 9 phút; ghi mô hình phát hành
 .\Run-Study90.ps1 -Mode Verify      # đối chiếu tệp, in dấu mã
 ```
@@ -97,6 +97,45 @@ Xấu đi, cần nêu khi viết bài:
 Lợi nhất cho kẻ đoán: đoán đúng `O_Cancelled` có xảy ra hay không tăng từ 83,1% lên 91,1%. Kẻ đoán giỏi hơn có thể biết thêm nhiều hơn. Nên duyệt càng ít cặp vai trò và quy tắc càng tốt.
 
 Phần trả lời riêng của người hỏi thì không đổi khi phần bị giấu bị sửa: 0/3.092 lần.
+
+## Kết quả External
+
+Chạy một lần ngày 23-12-2026, mã `d7ac7623…`. Mỗi ô là độ phủ / tỉ lệ sai. **Đạt 10/11 giả thuyết.**
+
+Tám quy tắc có vi phạm thật:
+
+| Phương pháp | log sạch | thiếu quyền | lỗi F1–F9 | lỗi F10–F18 | thiếu quyền + F1–F9 | thiếu quyền + F10–F18 |
+|---|---|---|---|---|---|---|
+| SQL trên phần được xem | 100,0% / 0,00% | 51,2% / 30,62% | 70,6% / 11,87% | 89,1% / 3,20% | 40,5% / 43,65% | 47,6% / 30,05% |
+| v8.9 | 99,5% / 0,00% | 31,2% / 0,14% | 58,5% / 1,26% | 84,0% / 0,86% | 19,0% / 2,28% | 28,3% / 0,60% |
+| v9.0, mức đặt 0,5% (chính) | 98,1% / 0,00% | 44,0% / 0,09% | 79,1% / 1,17% | 84,7% / 0,95% | 38,1% / 1,30% | 41,9% / 0,66% |
+| v9.0 và câu trả lời của bộ kiểm | 98,1% / 0,00% | 98,1% / 0,04% | 79,1% / 1,17% | 84,7% / 0,95% | 79,6% / 1,42% | 84,8% / 1,04% |
+
+Cả 21 quy tắc:
+
+| Phương pháp | log sạch | thiếu quyền | lỗi F1–F9 | lỗi F10–F18 | thiếu quyền + F1–F9 | thiếu quyền + F10–F18 |
+|---|---|---|---|---|---|---|
+| SQL trên phần được xem | 100,0% / 0,00% | 50,5% / 24,52% | 66,9% / 8,29% | 89,0% / 4,65% | 36,6% / 32,24% | 46,7% / 26,06% |
+| v8.9 | 99,8% / 0,00% | 36,4% / 0,05% | 59,9% / 0,50% | 83,9% / 0,35% | 23,2% / 0,75% | 32,5% / 0,21% |
+| v9.0, mức đặt 0,5% (chính) | 99,3% / 0,00% | 32,3% / 0,05% | 78,9% / 0,47% | 84,2% / 0,38% | 27,4% / 0,73% | 29,5% / 0,38% |
+| v9.0 và câu trả lời của bộ kiểm | 99,3% / 0,00% | 99,1% / 0,02% | 78,9% / 0,47% | 84,2% / 0,38% | 79,2% / 0,57% | 84,2% / 0,42% |
+
+- **H3 không đạt:** ở thiếu quyền + F10–F18, cận trên của Δ tỉ lệ sai so với v8.9 là 0,27 điểm, ngưỡng là 0,25.
+- **H10 đạt** (83,2% ở F10–F18), dù không đạt trên dev.
+- **Mức 1% chỉ đúng khi tính cả 21 quy tắc.** Riêng tám quy tắc có vi phạm, tỉ lệ sai là 1,17% ở F1–F9 và 1,30% khi thêm thiếu quyền.
+- **Phủ khi thiếu quyền thấp hơn dev ở mọi phương pháp**, vì các vai trò đề xuất từ mẫu External được xem ít loại sự kiện hơn.
+
+## Kết quả Live
+
+Chạy ngày 23-12-2026, 122 lượt gọi. Đo LLM ở hai việc được phép, không phải ở việc kiểm quy tắc.
+
+| Cách đọc 70 câu hỏi | Đúng | Hỏi lại | Sai quy tắc | Sai ý hỏi |
+|---|---|---|---|---|
+| Bộ đọc offline | 45 | 21 | 3 | 1 |
+| LLM một mình | 58 | 4 | 4 | 4 |
+| Offline, chưa rõ thì hỏi LLM | 61 | 2 | 5 | 2 |
+
+LLM bớt số câu phải hỏi lại (21 còn 2), đổi lại số câu đọc sai tăng từ 4 lên 7. Với lời giải thích, bộ soát nhận 58/60 đoạn; đoạn bị từ chối được thay bằng dữ kiện gốc. 70 câu hỏi do tác giả viết.
 
 ## Giả thuyết cho lượt ngoài dev
 

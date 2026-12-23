@@ -4,37 +4,21 @@ Ghi ngày 23-12-2026, cho v9.0. Xong việc nào thì xóa mục đó.
 
 ## Theo thứ tự
 
-### 1. Chạy External cho v9.0
-
-```powershell
-.\Run-Study90.ps1 -Mode External
-```
-
-Offline, ước 20–40 phút, cần khoảng 2,5 GB RAM trống (ít hơn thì thêm `-Workers 2`). Chỉ chạy được một lần. Lượt này chấm cả v8.9 trên cùng hồ sơ. Chạy sau khi nhánh `development/v9.0` (bản gốc của giả thuyết) và nhánh này đã nằm trên GitHub, để có bằng chứng giả thuyết được chốt trước.
-
-### 2. Quyết định về D4, trước khi mở
+### 1. Quyết định về D4, trước khi mở
 
 D4 là 512 hồ sơ duy nhất chưa ai đụng tới, và **chỉ mở được một lần**. V8.9 và v9.0 chưa được nối vào lượt chạy đó. Mã mở D4 chỉ có ở nhánh `development/v9.0`; nhánh đã làm sạch này không có lệnh nào mở D4 và luôn loại 512 hồ sơ đó ra.
 
-- **Nối v9.0 trước (khuyên chọn).** Một lần mở cho số của v8.8, v8.9 và v9.0. Làm trên nhánh `development/v9.0`: phải sửa `v88/heldout.py`, nên dấu mã v8.8 đổi và phải chạy lại `dev` và `rehearse` của v8.8.
+- **Nối v9.0 trước (khuyên chọn).** Một lần mở cho số của v8.8, v8.9 và v9.0. Làm trên nhánh `development/v9.0`. Dự kiến bọc bên ngoài lượt chạy v8.8, không sửa `v88/`, nên dấu mã và kết quả diễn tập của v8.8 giữ nguyên; chưa làm. Cần chốt trước: vai trò lấy từ 125 hồ sơ dev, hay từ một phần của 512 hồ sơ.
 - **Không nối.** Chỉ v8.8 có số trên D4, và về sau không thêm được nữa.
 
 **Đừng chạy `Run-Study88.ps1 -Mode Heldout` hay `Run-Study841.ps1 -Mode Heldout` trước khi quyết định.** Lệnh đầy đủ và cách chuẩn bị máy nằm ở phần D4 của `BPIC88.md` trên nhánh đó. Lượt này cần các kết quả dev cũ trong `results/loan/`, nên đừng xóa chúng trước khi quyết định.
 
-### 3. Chạy Live
-
-```powershell
-.\Run-Study90.ps1 -Mode Live -ConfirmExternal
-```
-
-Tối đa 140 lượt gọi Cerebras bằng khóa của bạn, khoảng 30 phút. Đây là cách duy nhất để biết LLM có giúp gì không. Không cần chạy thêm Live của v8.9.
-
-### 4. Tìm người
+### 2. Tìm người
 
 | Cần ai | Làm gì | Vì sao |
 |---|---|---|
-| 1–2 người am hiểu luật tín dụng | Chấm độc lập một mẫu nhỏ cặp hồ sơ–quy tắc, không xem kết quả của hệ thống | Nhãn chuẩn hiện do chính ta sinh ra |
-| Cùng người đó | Trả lời sáu câu về cách hiểu quy tắc, ở bảng dưới | Trên dev chỉ 14/251 vi phạm đúng với mọi cách hiểu |
+| 1–2 người am hiểu luật tín dụng | Điền [phiếu đã soạn sẵn](research/expert/README.md): chấm độc lập 35 hồ sơ, không xem kết quả của hệ thống | Nhãn chuẩn hiện do chính ta sinh ra |
+| Cùng người đó | Trả lời sáu câu về cách hiểu quy tắc, ở bảng dưới; phần A của cùng phiếu | Trên dev chỉ 14/251 vi phạm đúng với mọi cách hiểu |
 | Vài người làm nghiệp vụ | Đặt câu hỏi thật; duyệt một số hồ sơ có và không có hệ thống, bấm giờ | 70 câu hỏi thử do tác giả viết; chưa biết tiết kiệm được bao nhiêu thời gian |
 
 | Quy tắc | Câu cần hỏi |
@@ -46,10 +30,10 @@ Tối đa 140 lượt gọi Cerebras bằng khóa của bạn, khoảng 30 phút
 | R17 | Điểm tín dụng 0 của khoản nâng hạn mức có nghĩa là chưa ghi không? |
 | R20 | Số tiền yêu cầu 0 của hồ sơ do nhân viên tạo có nghĩa là chưa ghi không? |
 
-### 5. Khi viết bài
+### 3. Khi viết bài
 
 - Khi so với kienquang, dùng hàng "cùng quy ước R12" trong [bản so sánh](research/compare_github/README.md), và luôn nêu độ phủ cùng tỉ lệ sai. V9.0 sai ít hơn nhiều; bộ kiểm của họ kết luận nhiều hơn và tìm được nhiều vi phạm hơn.
-- Đưa phần Giới hạn của [BPIC90.md](BPIC90.md) và [v8.9](docs/nen-tang/V8.9.md) vào bài.
+- Phần Giới hạn đã có [bản nháp tiếng Anh](research/iciit2027/limitations.md), đã dùng số External.
 - Báo riêng tám quy tắc có vi phạm thật. Ở 13 quy tắc còn lại, luôn nói "đạt" cũng đúng 100% trên dev.
 - Gọi phần "có vi phạm hay không" là **tiết lộ có kiểm soát**, không gọi là không lộ gì. Nêu số bit và nêu rằng kẻ đoán được đo là một mô hình đơn giản.
 
