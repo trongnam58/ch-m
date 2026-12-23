@@ -125,7 +125,12 @@ def check(args: argparse.Namespace) -> int:
         chosen = [r for r in group if r.id in signed["readings"]]
         if chosen:
             _, shared = review.tally(chosen, logs)
-            print(f"{key}, {len(chosen)} cách hiểu được duyệt, nếu khoản này áp dụng: {dict(shared)}")
+            print(f"{key}, {len(chosen)} cách hiểu được duyệt. Quan sát trên log {dict(shared)}")
+            for reading in chosen:
+                if reading.condition:
+                    print(f"  {reading.id} chỉ xét nếu {reading.condition}")
+                for gap in reading.gaps:
+                    print(f"  {reading.id} chưa chứng minh được {gap}")
     if not signed["readings"]:
         print("Người duyệt không cho chạy cách hiểu nào.")
     return 0

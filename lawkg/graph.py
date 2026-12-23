@@ -44,7 +44,8 @@ def _norm(clause: source.Clause, key: str, norm: Mapping, links: Mapping, known:
 
 def build(clauses: Mapping[str, Mapping]) -> KnowledgeGraph:
     """Refused norms stay out. Every norm and reading enters as a draft."""
-    base = KnowledgeGraph.from_dict(source.policy()["policy"])
+    active, _ = source.law_view()
+    base = KnowledgeGraph.from_dict(active)
     known = set(base.node_index())
     nodes = [KGNode(f"Activity:{a}", NodeLabel.ACTIVITY, {"name": a}) for a in source.activities()]
     edges = []

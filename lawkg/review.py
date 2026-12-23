@@ -40,6 +40,8 @@ def say(r: readings.Reading) -> str:
 
     first = " và ".join(group(g) for g in r.earlier)
     where = "các bước O_ phải cùng offer" if r.by_offer else "xét chung cả hồ sơ"
+    if r.by_offer and not all(a.startswith("O_") for a in r.later):
+        where += "; bước sau thuộc cả hồ sơ thì bước trước ở offer nào cũng được"
     when = f'Nếu "{r.condition}": ' if r.condition else ""
     if r.kind == readings.ORDER:
         return f"{when}Mỗi {group(r.later)} phải có {first} xảy ra trước, {where}."
@@ -50,10 +52,10 @@ def tally(group: list[readings.Reading], logs: list) -> tuple[dict[str, Counter]
     """(verdicts per reading, verdicts all readings share) over the cases."""
     each, shared = {r.id: Counter() for r in group}, Counter()
     for rows in logs:
-        verdicts = [readings.stated(r, rows) for r in group]
-        for r, v in zip(group, verdicts, strict=True):
-            each[r.id][v] += 1
-        shared[readings.together(verdicts)] += 1
+        observations = [readings.observe(r, rows) for r in group]
+        for r, obs in zip(group, observations, strict=True):
+            each[r.id][obs.label()] += 1
+        shared[readings.combine(observations).label()] += 1
     return each, shared
 
 
@@ -126,7 +128,7 @@ def _norm_lines(key: str, norm: Mapping, links: Mapping | None, group: list, log
     lines += ["", "| Cách hiểu | Quy tắc | Chưa chứng minh được | Thử trên dev |", "|---|---|---|---|"]
     for r in group:
         lines.append(f"| {r.id} | {say(r)} | {' '.join(r.gaps) or '–'} | {_count(each[r.id])} |")
-    lines += ["", f"Mọi cách hiểu cùng kết luận: {_count(shared)}.", ""]
+    lines += ["", f"Tổng hợp quan sát trên log — {_count(shared)}.", ""]
     return lines
 
 
@@ -144,10 +146,16 @@ def markdown(state: Mapping, logs: list) -> str:
         "",
         (
             "**Chưa quy tắc nào có hiệu lực.** Số ở cột thử chỉ để người duyệt hình dung, trên "
-            f"{len(logs)} hồ sơ dev, coi log là đủ. Chúng không nói hồ sơ có phạm luật hay không."
+            f"{len(logs)} hồ sơ dev. Đúng thứ tự chỉ mô tả dấu vết. Vẫn cần kiểm tra chứng từ và phạm vi áp dụng."
         ),
         "",
     ]
+    _, excluded = source.law_view()
+    for entry in excluded:
+        edge = entry["edge"]
+        lines.append(f"- Đã tách {edge['source']} → {edge['target']} vì dẫn văn bản {entry['document']}.")
+    if excluded:
+        lines.append("")
     for name, drafted in clauses.items():
         lines += [f"## {name}", ""]
         if cited := source.clause(name).cited_by:

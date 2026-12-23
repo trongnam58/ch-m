@@ -26,8 +26,32 @@ def activities() -> tuple[str, ...]:
     return tuple(policy()["activities"])
 
 
+def law_view() -> tuple[dict, list[dict]]:
+    """The graph of the law without two references known to be wrong, and those two with the reason.
+
+    Article 25(2) speaks of Articles 5a and 8 of Decision 1999/468/EC, not of this directive. The
+    file itself stays as it is, because v9.0 reads it too.
+    """
+    raw = policy()["policy"]
+    text = next((n["props"].get("text", "") for n in raw["nodes"] if n["id"] == "Art25(2)"), "")
+    external = all(s in text for s in ("Article 5a(1) to (4)", "Decision 1999/468/EC", "Article 8 thereof"))
+    if not external:
+        return raw, []
+    kept, excluded = [], []
+    for edge in raw["edges"]:
+        if (
+            edge["type"] == "REFERS_TO"
+            and edge["source"] == "Art25(2)"
+            and edge["target"] in {"Art5", "Art8"}
+        ):
+            excluded.append({"edge": edge, "reason": "external_reference", "document": "1999/468/EC"})
+        else:
+            kept.append(edge)
+    return {**raw, "edges": kept}, excluded
+
+
 def clause(name: str) -> Clause:
-    graph = policy()["policy"]
+    graph, _ = law_view()
     props = {n["id"]: n["props"] for n in graph["nodes"]}
     article = name.split("(")[0]
     terms = [e["target"] for e in graph["edges"] if e["type"] == "MENTIONS" and e["source"] == name]

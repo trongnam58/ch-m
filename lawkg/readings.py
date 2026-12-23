@@ -11,12 +11,14 @@ from typing import NamedTuple
 
 import pandas as pd
 
-from v90.core.graph import ACT, CREATE, LIFE, TIME
+from v90.core.graph import ACT, CREATE, LIFE, TIME, identifier
 
 from . import verify
 
 ORDER, WINDOW, CONTENT = "order", "window", "content"
-MET, BROKEN, UNUSED = "đạt", "vi phạm", "không xảy ra"
+# Technical observations only. An absent trace never proves a legal breach.
+MET, BROKEN, UNUSED = "đúng thứ tự", "không thấy bước trước", "không thấy mốc sau"
+UNKNOWN_OFFER = "chưa xác định offer"
 INSIDE, OUTSIDE, UNCLEAR = "trong hạn", "ngoài hạn", "thiếu mốc tính hạn"
 DEPENDS = "tùy cách hiểu"
 IF_APPLIES = ", nếu khoản này áp dụng"
@@ -39,7 +41,7 @@ class Reading(NamedTuple):
     @property
     def by_offer(self) -> bool:
         """An offer event answers for its own offer. Work on the whole case counts for each."""
-        return all(map(_is_offer, self.later)) and any(_is_offer(a) for g in self.earlier for a in g)
+        return any(map(_is_offer, self.later)) and any(_is_offer(a) for g in self.earlier for a in g)
 
     @property
     def activities(self) -> tuple[str, ...]:
@@ -83,7 +85,10 @@ def build(name: str, norm: dict, links: Mapping[str, dict]) -> list[Reading]:
             continue  # one activity cannot be both events
         gaps = tuple(dict.fromkeys(o["gap"] for o in combo if o["gap"]))
         shape = (earlier, later)
-        if shape not in out:
+        if shape in out:
+            previous = out[shape]
+            out[shape] = previous._replace(gaps=tuple(dict.fromkeys((*previous.gaps, *gaps))))
+        else:
             out[shape] = Reading(
                 f"{name}.C{len(out) + 1}", norm["kind"], earlier, later, days, gaps, norm["condition"]
             )
@@ -100,7 +105,7 @@ def of(drafted: Mapping, key: str) -> list[Reading]:
 
 def _offer(row: Mapping) -> str | None:
     offer = row.get("EventID") if row[ACT] == CREATE else row.get("OfferID")
-    return offer if isinstance(offer, str) else None
+    return identifier(offer) if isinstance(offer, str) else None
 
 
 def _day(row: Mapping):
@@ -113,10 +118,21 @@ def _judge(reading: Reading, rows: Sequence[Mapping]) -> set[str]:
         if row[ACT] not in reading.later:
             continue
         before = [r for r in rows[:i] if r[TIME] < row[TIME]]
+        unclear: set[str] = set()  # activities that may be there, on an offer nobody can name
+        if reading.by_offer and _is_offer(row[ACT]):
+            mine = _offer(row)
+            if mine is None:
+                unclear = {a for g in reading.earlier for a in g if _is_offer(a)}
+            else:
+                unclear = {r[ACT] for r in before if _is_offer(r[ACT]) and _offer(r) is None}
+            before = [r for r in before if not _is_offer(r[ACT]) or mine and _offer(r) == mine]
         starts = [next((r for r in before if r[ACT] in g), None) for g in reading.earlier]
-        if reading.kind == ORDER:
-            out.add(BROKEN if None in starts else MET)
-        elif None in starts:
+        absent = [g for g, start in zip(reading.earlier, starts, strict=True) if start is None]
+        if absent and all(unclear.intersection(g) for g in absent):
+            out.add(UNKNOWN_OFFER)
+        elif reading.kind == ORDER:
+            out.add(BROKEN if absent else MET)
+        elif absent:
             out.add(UNCLEAR)
         else:
             used = (_day(row) - max(_day(s) for s in starts)).days
@@ -126,19 +142,45 @@ def _judge(reading: Reading, rows: Sequence[Mapping]) -> set[str]:
 
 def verdict(reading: Reading, rows: Sequence[Mapping]) -> str:
     """The rows of one case, sorted by time. Only completed activities count."""
-    done = [r for r in rows if str(r.get(LIFE)).lower() == "complete"]
-    groups = [done]
-    if reading.by_offer:
-        offers = dict.fromkeys(_offer(r) for r in done if r[ACT] in reading.later)
-        groups = [[r for r in done if not _is_offer(r[ACT]) or _offer(r) == o] for o in offers]
-    found = set().union(*(_judge(reading, g) for g in groups)) if groups else set()
-    return next((v for v in (BROKEN, OUTSIDE, UNCLEAR, MET, INSIDE) if v in found), UNUSED)
+    found = _judge(reading, [r for r in rows if str(r.get(LIFE)).lower() == "complete"])
+    order = (BROKEN, OUTSIDE, UNKNOWN_OFFER, UNCLEAR, MET, INSIDE)
+    return next((v for v in order if v in found), UNUSED)
+
+
+class Observation(NamedTuple):
+    """What the log shows, with what it cannot show kept beside it."""
+
+    result: str
+    gaps: tuple[str, ...]
+    conditions: tuple[str, ...]
+
+    def label(self) -> str:
+        """The result as a person may hear it: never without its condition and its gaps."""
+        if self.result == UNUSED:
+            return UNUSED
+        condition = IF_APPLIES if self.conditions else ""
+        warning = ", thiếu bằng chứng" if self.gaps else ""
+        return self.result + condition + warning
+
+
+def observe(reading: Reading, rows: Sequence[Mapping]) -> Observation:
+    return Observation(
+        verdict(reading, rows), reading.gaps, (reading.condition,) if reading.condition else ()
+    )
+
+
+def combine(items: Sequence[Observation]) -> Observation:
+    """Readings disagree about what was observed, never about the wording of a warning."""
+    settled = [i.result for i in items if i.result != UNKNOWN_OFFER]
+    unsettled = len(settled) < len(items) and len(set(settled)) < 2
+    result = UNKNOWN_OFFER if unsettled else together(settled)
+    gaps = tuple(dict.fromkeys(g for i in items for g in i.gaps))
+    conditions = tuple(dict.fromkeys(c for i in items for c in i.conditions))
+    return Observation(result, gaps, conditions)
 
 
 def stated(reading: Reading, rows: Sequence[Mapping]) -> str:
-    """The verdict as a person may hear it: a conditional norm is never judged without its condition."""
-    found = verdict(reading, rows)
-    return found + IF_APPLIES if reading.condition and found != UNUSED else found
+    return observe(reading, rows).label()
 
 
 def together(verdicts: Sequence[str]) -> str:
@@ -189,7 +231,7 @@ def examples(reading: Reading) -> list[tuple[str, list[Step]]]:
             late = [*rest, (group[0], 3, "a")]  # the period runs from the last start
             out += [(INSIDE, then(late, 3 + limit)), (OUTSIDE, then(late, 4 + limit))]
     if (steps := _elsewhere(reading)) is not None:
-        out.append((bad, then(steps)))
+        out.append((bad, then(steps, activity=next(filter(_is_offer, reading.later)))))
     return out
 
 
