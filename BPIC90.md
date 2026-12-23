@@ -54,7 +54,7 @@ Không có phiếu được duyệt thì dòng cuối không xuất hiện. Sử
 
 Mỗi ô là **độ phủ / tỉ lệ sai**. Số dev là mô tả: thiết kế và ngưỡng được chọn trên dev.
 
-Bảng chính, tám quy tắc có vi phạm thật trong dev (R05, R07, R09, R12, R15, R16, R17, R20):
+Bảng chính, tám quy tắc có vi phạm thật trong dev (R05, R07, R09, R12, R15, R16, R17, R20). R05 và R09 có cùng nhãn ở cả 125 hồ sơ, nên thực chất là bảy quy tắc khác nhau; bảng này đếm cả hai:
 
 | Phương pháp | log sạch | thiếu quyền | lỗi F1–F9 | lỗi F10–F18 | thiếu quyền + F1–F9 | thiếu quyền + F10–F18 |
 |---|---|---|---|---|---|---|
@@ -73,16 +73,18 @@ Cả 21 quy tắc:
 
 Tốt lên:
 
-- **Phủ tăng, sai không tăng.** Ở F1–F9 thêm 19,7 điểm trên tám quy tắc. Tỉ lệ sai trên mọi câu kết luận của 21 quy tắc từ 0,34% đến 0,46% ở các tình huống có lỗi.
+- **Phủ tăng, tỉ lệ sai gần như giữ nguyên.** Ở F1–F9 thêm 19,7 điểm trên tám quy tắc. Khi tính R05 và R09 một lần, tỉ lệ sai ở thiếu quyền + F1–F9 **tăng** từ 0,62% lên 1,05%. Tỉ lệ sai trên mọi câu kết luận của 21 quy tắc từ 0,34% đến 0,46% ở các tình huống có lỗi.
 - **Chịu được sự kiện mất cùng lúc.** Mất ba thời khắc: sai 0,17% so với 1,44% của v8.9. Mất phần cuối nhật ký, kiểu không học: 0,30% so với 3,02%.
 - **Không bỏ qua vi phạm mà nhật ký có ghi.** Với 463 vi phạm cài thêm trên log đủ, v9.0 nêu ra 90% (v8.9: 10%) và không trấn an trường hợp nào (v8.9: 57%).
 
 Xấu đi, cần nêu khi viết bài:
 
+- **Nhiều vi phạm bị nói đạt hoặc không áp dụng hơn:** ở thiếu quyền + F1–F9 từ 10 lên 108 trên 15.575, ở F1–F9 từ 125 lên 157. 100 trong 108 đến từ F6 (một sự kiện bị ghi hai lần với trạng thái mâu thuẫn), và tất cả đều ở R12. Đổi lại, số vi phạm bị nói "nghiêng về đạt" giảm từ 2.188 xuống 123.
+- **Kết luận nhầm là không đạt ở lỗi F4:** 89 câu, v8.9 không có câu nào.
 - **Thiếu quyền, cả 21 quy tắc: phủ giảm từ 54,2% xuống 45,5%.** Phần mất là các câu "đạt" ở quy tắc chưa ai từng vi phạm, nói ra khi không thấy bằng chứng. Đó là chủ ý.
 - **Dự đoán "nghiêng về" ở F10–F18 kém đi:** đúng 78,7% so với 95,7%, và 20% đầu hàng đợi chứa 72,6% vi phạm so với 89,6%. Bộ lỗi này đổi giá trị thành 0, nên nhật ký trông như có vi phạm thật.
 - **Vi phạm chỉ làm thiếu một sự kiện vẫn khó thấy:** khi thiếu quyền, v9.0 nêu ra 11% so với 23% của v8.9. Nó trông giống hệt một bản ghi bị mất.
-- **Mất trọn nguồn O hoặc trọn một offer:** không hơn v8.9.
+- **Mất trọn nguồn O:** không hơn v8.9. **Mất trọn một offer (F15):** đủ quyền thì ít câu sai hơn v8.9 (54 so với 68), thiếu quyền thì nhiều hơn (39 so với 29).
 - **Ngân sách 0,25% không dùng được:** phủ thấp hơn v8.9 (mức 0,5%) ở mọi tình huống, chỉ trừ F1–F9 khi tính cả 21 quy tắc.
 
 ### Câu trả lời của bộ kiểm làm lộ bao nhiêu
@@ -94,7 +96,7 @@ Xấu đi, cần nêu khi viết bài:
 | log sạch | 2,26 bit mỗi góc nhìn | 0,99 bit |
 | log hỏng | 3,53 bit | 1,46 bit |
 
-Lợi nhất cho kẻ đoán: đoán đúng `O_Cancelled` có xảy ra hay không tăng từ 83,1% lên 91,1%. Kẻ đoán giỏi hơn có thể biết thêm nhiều hơn. Nên duyệt càng ít cặp vai trò và quy tắc càng tốt.
+Lợi nhất cho kẻ đoán: đoán đúng `O_Cancelled` có xảy ra hay không tăng từ 83,1% lên 91,1% trên dev, và tới 99,2% trên External, 99,7% trên D4 (từ 88 xuống 2 lần đoán sai trong 598). Dùng hai câu thì còn 44 lần sai trong 598. Vì vậy với log sạch, ba câu gần như nói ra việc offer có bị hủy hay không. Kẻ đoán giỏi hơn có thể biết thêm nhiều hơn. Nên duyệt càng ít cặp vai trò và quy tắc càng tốt.
 
 Phần trả lời riêng của người hỏi thì không đổi khi phần bị giấu bị sửa: 0/3.092 lần.
 
@@ -120,7 +122,8 @@ Cả 21 quy tắc:
 | v9.0, mức đặt 0,5% (chính) | 99,3% / 0,00% | 32,3% / 0,05% | 78,9% / 0,47% | 84,2% / 0,38% | 27,4% / 0,73% | 29,5% / 0,38% |
 | v9.0 và câu trả lời của bộ kiểm | 99,3% / 0,00% | 99,1% / 0,02% | 78,9% / 0,47% | 84,2% / 0,38% | 79,2% / 0,57% | 84,2% / 0,42% |
 
-- **H3 không đạt:** ở thiếu quyền + F10–F18, cận trên của Δ tỉ lệ sai so với v8.9 là 0,27 điểm, ngưỡng là 0,25.
+- **H3 không đạt:** ở thiếu quyền + F10–F18, cận trên của Δ tỉ lệ sai so với v8.9 là 0,27 điểm, ngưỡng là 0,25. 17 trong 27 câu sai tăng thêm nằm ở F15 (mất trọn một offer).
+- **Vi phạm bị nói đạt hoặc không áp dụng tăng**, tám quy tắc: từ 356 lên 565 ở F1–F9, từ 54 lên 440 khi thêm thiếu quyền.
 - **H10 đạt** (83,2% ở F10–F18), dù không đạt trên dev.
 - **Mức 1% chỉ đúng khi tính cả 21 quy tắc.** Riêng tám quy tắc có vi phạm, tỉ lệ sai là 1,17% ở F1–F9 và 1,30% khi thêm thiếu quyền.
 - **Phủ khi thiếu quyền thấp hơn dev ở mọi phương pháp**, vì các vai trò đề xuất từ mẫu External được xem ít loại sự kiện hơn.
@@ -147,7 +150,18 @@ Cả 21 quy tắc:
 | v9.0, mức đặt 0,5% (chính) | 99,1% / 0,00% | 45,3% / 0,00% | 79,1% / 0,48% | 84,4% / 0,51% | 37,6% / 0,48% | 40,9% / 0,41% |
 | v9.0 và câu trả lời của bộ kiểm | 99,1% / 0,00% | 99,0% / 0,00% | 79,1% / 0,48% | 84,4% / 0,51% | 79,4% / 0,55% | 84,4% / 0,51% |
 
-- **H3 không đạt, lần thứ hai, ở đúng chỗ cũ.** Ở thiếu quyền + F10–F18, Δ tỉ lệ sai so với v8.9 là [0,03; 0,30] điểm, ngưỡng là 0,25. Cả khoảng nằm trên 0: ở đây v9.0 sai nhiều hơn v8.9 thật, dù ít.
+- **H3 không đạt, lần thứ hai, ở đúng chỗ cũ.** Ở thiếu quyền + F10–F18, Δ tỉ lệ sai so với v8.9 là [0,03; 0,30] điểm, ngưỡng là 0,25. Cả khoảng nằm trên 0: ở đây v9.0 sai nhiều hơn v8.9 thật, dù ít. Số câu sai, kể cả câu "không áp dụng" nói sai, từ 105 lên 153; cả 48 câu tăng thêm nằm ở F15, tức mất trọn một offer (79 lên 127). Khi đủ quyền thì ngược lại: F15 giảm từ 210 xuống 135.
+- **Bỏ sót nhiều vi phạm hơn, trấn an nhầm ít hơn.** Ở thiếu quyền + F1–F9, tám quy tắc, trong 32.514 vi phạm:
+
+  | | v8.9 | v9.0 |
+  |---|---:|---:|
+  | Vi phạm bị nói đạt hoặc không áp dụng | 11 | 375 |
+  | Như trên, cộng cả "nghiêng về đạt" | 2.604 | 506 |
+  | Kết luận nhầm là không đạt | 449 | 115 |
+
+  322 trong 375 đến từ F6. Khi đủ quyền, dòng đầu tăng từ 494 lên 634 trên 32.731.
+- **Lỗi F4, đủ quyền: 328 câu kết luận nhầm là không đạt**, v8.9 không có câu nào (External: 361).
+- D4 không có hồ sơ nào nhận lỗi F12. Nhóm F10–F18 ở đây chỉ gồm F10, F11, F14, F15, F18.
 - **Mức 1% chỉ đúng khi tính cả 21 quy tắc** (cận trên cao nhất 0,73%). Riêng tám quy tắc có vi phạm, tỉ lệ sai là 1,17% ở F1–F9, 1,24% ở F10–F18 và 1,05% ở thiếu quyền + F1–F9.
 - **Phủ tăng rõ ở F1–F9** (thêm 18,6 đến 20,9 điểm trên tám quy tắc), nhưng ở F10–F18 chỉ ngang v8.9, và trên tám quy tắc đó còn sai nhiều hơn một chút (Δ [0,05; 0,24] điểm).
 - **Thiếu quyền, cả 21 quy tắc: phủ thấp hơn v8.9** (45,3% so với 53,3%), như trên dev và External.
@@ -183,4 +197,6 @@ Bản gốc của giả thuyết nằm ở commit `23192e3`, nhánh `development
 - Mức đặt 0,5% là quy tắc thiết kế, không phải bảo đảm. Chỉ đổi thứ tự rút mẫu bootstrap, tỉ lệ sai của v8.9 ở F1–F9 đã đổi từ 0,48% thành 0,53%.
 - Một câu "không đạt" có thể dựa trên cách hiểu chưa được chuyên gia xác nhận. Khi bộ kiểm báo vi phạm, hệ thống nêu cách hiểu đó.
 - Câu trả lời của bộ kiểm được chốt một lần; vi phạm xảy ra sau ngày chốt không được báo.
+- Khi chỉ thiếu quyền mà log không hỏng, 0% sai không phải thành tích riêng của v9.0: trên dev, chỉ trả lời khi thấy đủ thứ quy tắc đọc cũng được vậy, phủ 48,3% so với 49,5%. So với một SQL biết từ chối, v9.0 phủ nhiều hơn hẳn khi log hỏng, đổi lại tỉ lệ sai cao hơn (F1–F9: 77,4% / 0,93% so với 48,2% / 0,48%), xem [research/abstaining_sql](research/abstaining_sql/README.md) (chỉ dev, làm sau khi biết kết quả).
+- Trên chính các vi phạm còn đứng vững ở mọi cách hiểu luật, v9.0 gần như không kết luận: 0/14 trên dev, 1/73 trên External, 0/44 trên D4. Bước chưa từng làm trông giống bản ghi bị mất. Phần lớn được báo "nghiêng về không đạt" (ít nhất 38/44 trên D4).
 - Các giới hạn khác của [v8.9](docs/nen-tang/V8.9.md) vẫn đúng: vai trò suy từ hành vi, một bộ dữ liệu, lỗi mô phỏng, quy tắc do người viết.

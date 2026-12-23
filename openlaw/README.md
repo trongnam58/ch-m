@@ -2,6 +2,8 @@
 
 v9.0 kiểm mỗi quy tắc theo một cách hiểu luật. Có sáu chỗ cách hiểu đó chưa chắc. Gói này cho biết từng kết luận **có đổi không nếu luật được hiểu khác đi**, và nếu có thì cần hỏi câu nào.
 
+**Đọc như một phát hiện về quy tắc, không như một phương pháp.** Cả sáu câu hỏi chỉ có thể nới quy tắc, không thể siết. Vì vậy trên log sạch, kết luận "đạt" luôn là `HOLDS`, và chỉ cần nhìn kết luận của v9.0 cũng đoán đúng nhãn: 671/671 trên dev, 5.482/5.483 trên External, 2.814/2.814 trên D4. Ở lỗi F1–F9 trên dev, trong 29.366 cặp mà lớp này trả lời, cách đoán đơn giản đúng 29.244, lớp này đúng 29.013. Điều đáng báo cáo là bao nhiêu vi phạm còn đứng vững ở mọi cách hiểu: 14/251, 73/1.636 và 44/858. v9.0 chỉ kết luận được 0, 1 và 0 trong số đó.
+
 Nó không sửa kết luận nào. Không gọi gói này thì v9.0 chạy y như cũ: `v90/` không biết tới nó và dấu mã không đổi.
 
 | Nhãn | Nghĩa |
@@ -20,7 +22,7 @@ Nó không sửa kết luận nào. Không gọi gói này thì v9.0 chạy y nh
 3. So các kết quả rồi gắn nhãn. Phần tính chỉ dùng những gì người hỏi được xem.
 4. [graph.py](graph.py) đưa câu hỏi vào đồ thị luật: khoản luật → quy tắc → câu hỏi → chứng từ.
 
-Sáu câu hỏi do nhóm viết tay, chưa có chuyên gia xác nhận. Cách hiểu do LLM soạn trong [lawkg](../lawkg/README.md) chưa nối vào đây.
+Sáu câu hỏi do nhóm viết tay, chưa có chuyên gia xác nhận. Từ `lawkg` có thể sinh câu hỏi theo cùng mẫu, xem [lawkg](../lawkg/README.md); các số dưới đây chỉ dùng sáu câu viết tay.
 
 ## Chạy
 
@@ -33,6 +35,11 @@ $py = "$env:USERPROFILE/.venvs/nsai-compliance/Scripts/python.exe"
 ```
 
 `external` chỉ chạy một lần, sau khi `dev` đã chạy xong với đúng mã này, và cần kết quả External của v9.0 còn nguyên trong `results/loan/workflow_v90/external/`. Chạy trong thư mục có các kết quả đó: Git không chép `results/` sang nhánh hay thư mục khác. Cả `dev` và `external` dừng, không ghi gì, nếu kết luận của v9.0 lệch khỏi số đã công bố.
+
+Hai giới hạn đã biết, giữ nguyên vì mã đã khóa:
+
+- **Câu Q4 khi thiếu mã offer:** một lần nhận và một lần hủy cùng thiếu mã thì được coi là cùng một offer; chỉ lần nhận thiếu mã thì được coi là offer khác. Trên dev, coi trường hợp đầu là "chưa rõ" không làm đổi nhãn nào. External và D4 chưa đo.
+- **Đồ thị luật vẫn còn hai liên kết sai** từ Điều 25(2) tới Điều 5 và Điều 8. `lawkg` đã bỏ hai liên kết này khi đọc; `openlaw graph` thì chưa.
 
 Khi `v9.0` không thử hết các nhật ký có thể có (tối đa 8), lớp này không gắn `HOLDS` hay `LOG_ONLY`.
 
@@ -80,6 +87,7 @@ Chủ dự án mở D4 đúng một lần ngày 23-12-2026, bằng đúng mã đ
 | Thiếu quyền + F1–F9 | 45.309 | 3,4% | 10,8% | 85,5% | 27/1.563 | 0,00% |
 | Thiếu quyền + F10–F18 | 12.061 | 2,9% | 12,7% | 84,4% | 24/352 | 0,13% |
 
+- Cột "Số kết luận" chỉ đếm kết luận **có nhãn**. Ở F1–F9, v9.0 đưa ra 85.850 kết luận đạt hoặc không đạt: 73.393 có nhãn, 12.457 (14,5%) không có, vì v9.0 chưa thử hết các nhật ký có thể có. Trong 85.850 đó, 85.845 thuộc các cặp mà quy tắc thật sự áp dụng.
 - **L1 không đạt, như trên dev và External.** Cận trên của `HOLDS` sai là 2,08% ở F10–F18, 3,20% ở thiếu quyền + F1–F9 và 13,77% ở thiếu quyền + F10–F18; ngưỡng là 1%. Khi log có thể hỏng, đừng viết `HOLDS` là chắc chắn. L2 đến L5 đạt.
 - **Lớp này hầu như không thêm lỗi:** `HOLDS` không sai lần nào khi v9.0 đúng; `DEPENDS` sai thêm 1/22.584 lần ở F1–F9 và 4/6.494 lần ở F10–F18.
 - `LOG_ONLY` sai 569/579 lần ở F1–F9, nên không phải là một kết luận.

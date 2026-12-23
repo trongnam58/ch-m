@@ -27,8 +27,19 @@ Ghi ngày 23-12-2026, cho v9.0. Xong việc nào thì xóa mục đó.
 - Khi so với kienquang, dùng hàng "cùng quy ước R12" trong [bản so sánh](research/compare_github/README.md), và luôn nêu độ phủ cùng tỉ lệ sai. V9.0 sai ít hơn nhiều; bộ kiểm của họ kết luận nhiều hơn và tìm được nhiều vi phạm hơn.
 - Phần Giới hạn đã có [bản nháp tiếng Anh](research/iciit2027/limitations.md), đã dùng số External và D4.
 - D4 đã mở một lần ngày 23-12-2026 ([kết quả](BPIC90.md#kết-quả-d4)). Không chạy lại, không chỉnh hệ thống theo số đó. Nêu cả hai giả thuyết không đạt: H3 của v9.0 và L1 của lớp cách hiểu luật.
-- Báo riêng tám quy tắc có vi phạm thật. Ở 13 quy tắc còn lại, luôn nói "đạt" cũng đúng 100% trên dev.
+- Báo riêng tám quy tắc có vi phạm thật. Ở 13 quy tắc còn lại, luôn nói "đạt" cũng đúng 100% trên dev. R05 và R09 có cùng nhãn ở cả 125 hồ sơ: tính một lần, hoặc nói rõ là đếm đôi. Báo R12 riêng.
+- Nêu cả ba số ở thiếu quyền + F1–F9 trên D4: vi phạm bị nói đạt hoặc không áp dụng 11 lên 375, cộng cả "nghiêng về đạt" 2.604 xuống 506, kết luận nhầm là không đạt 449 xuống 115.
+- Lớp `openlaw` là một phát hiện về quy tắc, không phải một phương pháp: trên log sạch, chỉ nhìn kết luận đạt hay không đạt cũng suy ra được nhãn.
+- Nhãn SQL trùng với [bộ kiểm viết lần hai](research/second_check/README.md) sau khi thống nhất hai quy ước. Người viết bản hai là AI, không gọi là độc lập.
 - Gọi phần "có vi phạm hay không" là **tiết lộ có kiểm soát**, không gọi là không lộ gì. Nêu số bit và nêu rằng kẻ đoán được đo là một mô hình đơn giản.
+
+### 3. Chạy lại bản nháp luật (tùy chọn)
+
+`lawkg` đã lên bản 0.3 nên bản nháp cũ cần soạn lại: cất `results/loan/lawkg/review.json` sang chỗ khác, rồi chạy `& $py -X utf8 -B -m lawkg draft --confirm-external` (tối đa 36 lượt gọi bằng khóa của bạn). Không bắt buộc cho bài báo.
+
+### 4. Lượt diện rộng
+
+Khi thành viên kia gửi kết quả, đọc theo [cách tách đã ghi trước](research/wide_split/README.md). Hỏi họ chạy xong lúc nào.
 
 ## Chưa làm được ngay
 
@@ -36,7 +47,7 @@ Ghi ngày 23-12-2026, cho v9.0. Xong việc nào thì xóa mục đó.
 |---|---|
 | Phần còn bỏ ngỏ sau v9.0: mất trọn một offer, mất cả nguồn O, mất phần cuối nhật ký | Thêm nguồn bằng chứng ngoài nhật ký |
 | Không phân biệt được vi phạm làm thiếu sự kiện với lỗi làm mất sự kiện đó | Như trên |
-| Không tự đọc luật để sinh quy tắc | Một hướng nghiên cứu riêng; kienquang đã làm phần này |
+| Không tự đọc luật để sinh quy tắc dùng được ngay; [lawkg](lawkg/README.md) mới là bản thử sáu khoản | Một hướng nghiên cứu riêng; kienquang đã làm phần này |
 | Chỉ có BPIC2017 | Chọn thêm một nhật ký và viết quy tắc cho nó |
 | Quyền truy cập là suy đoán từ hành vi | Dữ liệu quyền thật của một tổ chức |
 | Lỗi nhật ký là mô phỏng | Một nhật ký có lỗi thật đã được xác nhận |

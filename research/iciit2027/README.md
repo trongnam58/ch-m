@@ -4,6 +4,8 @@
 
 *Who May See the Evidence? Access-Controlled Explanations for Event-Log Compliance Checking*
 
+> **Đây là bản đề xuất cũ, giữ để tham khảo.** Đề tài hiện tại là v9.0: kiểm tuân thủ khi nhật ký mất bằng chứng và người hỏi thiếu quyền xem. Xem [BPIC90.md](../../BPIC90.md) và [bản nháp phần Giới hạn](limitations.md). Hạn nộp mới nằm ở mục 7.
+
 Bản thảo luận ngày 20/12/2026 · Nền tảng v5.5, commit `afadd47` · [Đối chiếu tài liệu](related-work.md) · [Mã thử nghiệm](https://github.com/trongnam58/ch-m/blob/v8.9/research/iciit2027/probe.py) · [Số liệu](https://github.com/trongnam58/ch-m/blob/v8.9/research/iciit2027/probe.json)
 
 > **Câu hỏi chính** — Khi một người được phép biết kết quả kiểm tra, họ được phép biết đến đâu về các sự kiện tạo ra kết quả đó? Có thể đưa ra lời giải thích cụ thể nhất còn đúng trong mọi hồ sơ tương thích với phần thông tin họ được xem hay không?
@@ -155,7 +157,7 @@ Với R17, quyền biết “điểm dương” có thể cho phép suy ra một
 
 ## 7. Kế hoạch nộp
 
-Theo [lịch ICIIT 2027](https://www.iciit.org/date.html), hạn full paper là **20/12/2026**, hạn abstract là **25/12/2026**, hội nghị diễn ra tại TP.HCM từ 04 đến 07/03/2027. [Hướng dẫn nộp](https://iciit.org/sub.html) ghi abstract chỉ dùng cho trình bày, full paper bằng tiếng Anh thường tối thiểu 4 trang hai cột hoặc 8 trang một cột kể cả tài liệu tham khảo. Phí đăng ký thông thường bao gồm 5 trang hai cột hoặc 10 trang một cột. Trang lịch không ghi giờ đóng cổng. Không giả định còn hạn hay có gia hạn.
+Theo [lịch ICIIT 2027](https://www.iciit.org/date.html), hạn full paper là **10/01/2027**, hạn abstract là **15/01/2027**, báo kết quả ngày 25/01/2027, hạn đăng ký ngày 30/01/2027 (xem ngày 23/12/2026; kiểm lại trước khi nộp), hội nghị diễn ra tại TP.HCM từ 04 đến 07/03/2027. [Hướng dẫn nộp](https://iciit.org/sub.html) ghi abstract chỉ dùng cho trình bày, full paper bằng tiếng Anh thường tối thiểu 4 trang hai cột hoặc 8 trang một cột kể cả tài liệu tham khảo. Phí đăng ký thông thường bao gồm 5 trang hai cột hoặc 10 trang một cột. Trang lịch không ghi giờ đóng cổng. Không giả định sẽ có gia hạn.
 
 - Ưu tiên [Track 6 về bảo mật thông tin thông minh](https://www.iciit.org/cfp.html) nếu trọng tâm là quyền công bố và kiểm soát suy luận. Track 1 phù hợp khi có đánh giá XAI. Track 2 phù hợp nếu chứng minh được lợi ích truy xuất và suy luận đồ thị.
 - Nếu nhóm đã có bản thảo gần hoàn chỉnh, kiểm tra cổng ngay, xác minh thông tin tác giả, đóng góp so với RET và phạm vi kết quả. Nếu chưa có, liên hệ ban tổ chức qua [địa chỉ công bố](https://iciit.org/sub.html) để hỏi về khả năng nhận full paper trễ. Một phương án khác là trình bày abstract và giữ nghiên cứu đầy đủ cho đợt xuất bản phù hợp.

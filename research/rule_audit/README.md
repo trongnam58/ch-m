@@ -20,7 +20,15 @@ Trên 125 hồ sơ dev, ba nhóm có lần lượt 109, 70 và 72 vi phạm. V�
 
 - "Vi phạm" trong BPIC2017 của dự án nghĩa là **lệch quy tắc đã đặt ra**, không phải đã phạm Chỉ thị 2008/48/EC. Bài báo phải nói rõ điều này.
 - Gọi các quy tắc là "kiểm soát quy trình có dẫn chiếu tới Chỉ thị". Không gọi là "nghĩa vụ rút ra từ Chỉ thị".
-- Kết quả về mất bằng chứng và quyền truy cập không dựa vào nội dung luật, nên không đổi theo bảng này.
+- Kết quả **có** đổi khi tách theo bảng này (dev, v9.0 so với v8.9):
+
+  | Tình huống | R07, R12, R17 (khớp một phần): độ phủ | Năm quy tắc còn lại: độ phủ |
+  |---|---|---|
+  | lỗi F1–F9 | 54,6% lên 77,9%, sai 1,48% và 1,45% | 59,2% lên 77,1%, sai 1,06% và 0,68% |
+  | chỉ thiếu quyền | 31,1%, **không tăng** | 51,5% lên 60,3%, không sai |
+  | thiếu quyền + F1–F9 | 17,4% lên 24,7%, **sai tăng từ 0,25% lên 3,35%** | 32,9% lên 48,8%, sai 1,44% và 0,37% |
+
+  R12 gây ra 115 trong 116 kết luận sai ở ô xấu nhất. Bảng tách này làm sau khi đã biết kết quả, chỉ trên dev.
 - R07 là quy tắc duy nhất có thứ tự khớp với chữ "before" của luật và cả hai đầu đều có dấu vết trong log. R17 cũng theo một chữ "before", nhưng chỉ thấy điểm tín dụng.
 
 ## Từng quy tắc

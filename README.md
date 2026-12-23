@@ -1,6 +1,6 @@
 # Kiểm tra tuân thủ hồ sơ vay bằng Knowledge Graph và AI nơ-ron–ký hiệu
 
-Hệ thống kiểm 22 quy tắc kỹ thuật, dựa trên Chỉ thị 2008/48/EC, trên nhật ký sự kiện **BPIC 2017**. Nó trả lời đúng trong phần hồ sơ mà người hỏi được xem, kể cả khi nhật ký bị lỗi, và nói rõ khi chưa đủ căn cứ. Đáp án để chấm là kết luận SQL trên log sạch: một chuẩn kỹ thuật, không phải kết luận pháp lý.
+Hệ thống kiểm 22 quy tắc kiểm soát nội bộ, có dẫn chiếu tới Chỉ thị 2008/48/EC, trên nhật ký sự kiện **BPIC 2017**. Nó chỉ trả lời từ phần hồ sơ mà người hỏi được xem, chịu được một số kiểu lỗi nhật ký, và nói rõ khi chưa đủ căn cứ. Nó vẫn có lúc sai: 1,17% kết luận ở lỗi F1–F9 trên D4, tính trên tám quy tắc có vi phạm. Đáp án để chấm là kết luận SQL trên log sạch: một chuẩn kỹ thuật, không phải kết luận pháp lý.
 
 Đây là **v9.0**, bản duy nhất trong nhánh này. Cách chạy, kết quả và giới hạn: **[BPIC90.md](BPIC90.md)**. Việc còn lại của chủ dự án: [VIEC-CAN-LAM.md](VIEC-CAN-LAM.md).
 
@@ -34,9 +34,15 @@ Git không chứa dữ liệu. Chép từ máy đã có, giữ nguyên đường
 | [v90/logic/](v90/logic) | Lớp v8.8: giả định của từng kết luận và các bất biến bác giả định |
 | [v90/core/](v90/core) | Phần dùng chung: đồ thị hồ sơ, 22 quy tắc, SQL chuẩn, bộ sinh lỗi F1–F18, cách chọn hồ sơ |
 | [lawkg/](lawkg/README.md) | Bản thử: từ sáu khoản luật gốc đến quy tắc trong đồ thị |
-| [openlaw/](openlaw/README.md) | Kết luận của v9.0 có đổi không nếu luật được hiểu khác đi, và cần hỏi câu nào. Không gọi thì v9.0 chạy như cũ |
+| [openlaw/](openlaw/README.md) | Phát hiện về quy tắc: vi phạm nào còn đứng vững khi luật được hiểu khác đi. Không gọi thì v9.0 chạy như cũ |
 | [research/compare_github/](research/compare_github/README.md) | So với bộ kiểm của kienquang/neuron_symbolic_MDE |
 | [research/expert/](research/expert/README.md) | Phiếu cho chuyên gia tín dụng chấm độc lập, và chương trình chấm phiếu |
+| [research/queue_without_r06/](research/queue_without_r06/README.md) | Dòng lệnh v9.0 với danh sách "nên kiểm trước" không có R06 |
+| [research/rule_audit/](research/rule_audit/README.md) | Từng quy tắc có khớp với khoản luật nó trích không |
+| [research/linking/](research/linking/README.md), [research/oblex/](research/oblex/README.md) | Nối sự kiện trong luật với nhật ký; thử phép kiểm của `lawkg` trên dữ liệu do người khác gán nhãn |
+| [research/second_check/](research/second_check/README.md) | Viết lại 22 quy tắc lần thứ hai bằng PM4Py để soát nhãn SQL, và các quy ước SQL đang chọn |
+| [research/abstaining_sql/](research/abstaining_sql/README.md), [research/sensitivity/](research/sensitivity/README.md) | So với SQL biết từ chối; độ nhạy theo quyền xem |
+| [research/wide_split/](research/wide_split/README.md) | Cách tách quy tắc khi đọc lượt diện rộng, ghi trước khi thấy kết quả |
 | [research/access_policies/](research/access_policies/README.md) | Kết quả có đổi không khi chính sách quyền chặt hay lỏng hơn |
 | [docs/](docs) | Nền tảng [v8.8](docs/nen-tang/V8.8.md) và [v8.9](docs/nen-tang/V8.9.md), [giới hạn dữ liệu](docs/GIOI-HAN-DU-LIEU.md), tài liệu thiết kế |
 | [research/iciit2027/](research/iciit2027/README.md), [paper.txt](paper.txt), [paprerRCM/](paprerRCM) | Đề xuất bài báo và tài liệu liên quan |
