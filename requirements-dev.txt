@@ -3,3 +3,4 @@ pytest==9.2.0
 pytest-cov==7.1.0
 coverage==7.17.2
 ruff==0.17.4
+pm4py==2.7.23.11  # chỉ cho research/second_check; giấy phép AGPL-3.0
