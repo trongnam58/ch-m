@@ -1,65 +1,261 @@
 {
  "readings": [
-  {"id": "Q1", "rules": ["R05", "R07", "R09", "R15", "R16"], "clause": "Art5(1)", "ours": "no",
+  {
+   "id": "Q1",
+   "rules": [
+    "R05",
+    "R07",
+    "R09",
+    "R15",
+    "R16"
+   ],
+   "clause": "Art5(1)",
+   "ours": "no",
    "question": "Ngân hàng gửi đề nghị vay chỉ qua kênh trực tuyến, không gửi thư hay email. Khách đã được cung cấp thông tin trước hợp đồng chưa?",
-   "context": "Nhật ký có hai loại sự kiện gửi: \"qua thư/email và trực tuyến\" và \"chỉ trực tuyến\". Nhật ký không cho biết khách nhận được nội dung gì.",
-   "options": {"yes": "Rồi, kênh trực tuyến là đủ", "no": "Chưa, chỉ trực tuyến thì không đủ", "depends": "Tùy trường hợp"}},
-  {"id": "Q2", "rules": ["R12"], "clause": "Art5(6)", "ours": "no",
-   "question": "Cuộc gọi sau khi gửi đề nghị được ghi là \"bị bỏ dở\", không bao giờ ghi \"hoàn tất\". Có coi như ngân hàng đã gọi để giải thích cho khách không?",
-   "context": "Việc gọi điện được mở, có thể tạm dừng và tiếp tục nhiều lần, rồi kết thúc với trạng thái \"bị bỏ dở\". Phần lớn hồ sơ có dạng này.",
-   "options": {"yes": "Có, coi như đã gọi", "no": "Không, chưa coi là đã gọi", "depends": "Tùy trường hợp"}},
-  {"id": "Q3", "rules": ["R15"], "clause": "Art14(1)", "ours": "yes",
+   "context": "Nhật ký có hai loại sự kiện gửi: \"qua thư/email và trực tuyến\" (139 lần) và \"chỉ trực tuyến\" (19 lần). Nhật ký không cho biết khách nhận được nội dung gì, có được báo là có tài liệu mới không, và có lưu hay tải về được không.",
+   "options": {
+    "yes": "Rồi, kênh trực tuyến là đủ",
+    "no": "Chưa, chỉ trực tuyến thì không đủ",
+    "depends": "Tùy trường hợp (xin ghi chú cần thêm thông tin gì)"
+   },
+   "cites": [
+    {
+     "ref": "Điều 5(1)",
+     "node": "Art5(1)",
+     "gist": "Kịp thời trước khi khách bị ràng buộc bởi hợp đồng hoặc đề nghị tín dụng, bên cho vay cung cấp thông tin cần thiết để so sánh các đề nghị. Thông tin này ở trên giấy hoặc phương tiện lưu giữ lâu dài khác.",
+     "text": "1. In good time before the consumer is bound by any credit agreement or offer, the creditor and, where applicable, the credit intermediary shall, on the basis of the credit terms and conditions offered by the creditor and, if applicable, the preferences expressed and information supplied by the consumer, provide the consumer with the information needed to compare different offers in order to take an informed decision on whether to conclude a credit agreement. Such information, on paper or on another durable medium, shall be provided by means of the Standard European Consumer Credit Information form set out in Annex II."
+    },
+    {
+     "ref": "Điều 10(1)",
+     "node": "Art10(1)",
+     "gist": "Hợp đồng tín dụng được lập trên giấy hoặc phương tiện lưu giữ lâu dài khác. Mọi bên ký hợp đồng đều nhận một bản.",
+     "text": "1. Credit agreements shall be drawn up on paper or on another durable medium. All the contracting parties shall receive a copy of the credit agreement."
+    },
+    {
+     "ref": "Điều 3(m)",
+     "node": "Art3",
+     "gist": "Phương tiện lưu giữ lâu dài là mọi công cụ cho phép khách lưu thông tin gửi riêng cho mình, xem lại được trong khoảng thời gian đủ dài và sao lại nguyên vẹn.",
+     "text": "‘durable medium’ means any instrument which enables the consumer to store information addressed personally to him in a way accessible for future reference for a period of time adequate for the purposes of the information and which allows the unchanged reproduction of the information stored"
+    }
+   ]
+  },
+  {
+   "id": "Q2",
+   "rules": [
+    "R12"
+   ],
+   "clause": "Art5(6)",
+   "ours": "no",
+   "question": "Việc gọi sau khi gửi đề nghị được ghi là \"bị bỏ dở\", không bao giờ ghi \"hoàn tất\". Có coi như ngân hàng đã gọi để giải thích cho khách không?",
+   "context": "120 hồ sơ có việc gọi này: 7 hồ sơ ghi \"hoàn tất\", 113 hồ sơ ghi \"bị bỏ dở\". Cả 113 việc gọi bị bỏ dở đều đã được bắt đầu. Dòng \"bị bỏ dở\" luôn được ghi cách lúc hồ sơ chuyển sang thẩm định (85 hồ sơ) hoặc bị hủy (28 hồ sơ) không quá 3 giây. Nhật ký không ghi khách có nghe máy không và hai bên đã trao đổi gì.",
+   "options": {
+    "yes": "Có, coi như đã gọi",
+    "no": "Không, chưa coi là đã gọi",
+    "depends": "Tùy trường hợp (xin ghi chú cần thêm thông tin gì)"
+   },
+   "cites": [
+    {
+     "ref": "Điều 5(6)",
+     "node": "Art5(6)",
+     "gist": "Bên cho vay giải thích thỏa đáng để khách đánh giá được khoản vay có phù hợp với nhu cầu và tình hình tài chính của mình không. Nước thành viên có thể điều chỉnh cách thức và mức độ giải thích.",
+     "text": "6. Member States shall ensure that creditors and, where applicable, credit intermediaries provide adequate explanations to the consumer, in order to place the consumer in a position enabling him to assess whether the proposed credit agreement is adapted to his needs and to his financial situation, where appropriate by explaining the pre-contractual information to be provided in accordance with paragraph 1, the essential characteristics of the products proposed and the specific effects they may have on the consumer, including the consequences of default in payment by the consumer. Member States may adapt the manner by which and the extent to which such assistance is given, as well as by whom it is given, to the particular circumstances of the situation in which the credit agreement is offered, the person to whom it is offered and the type of credit offered."
+    }
+   ]
+  },
+  {
+   "id": "Q3",
+   "rules": [
+    "R15"
+   ],
+   "clause": "Art14(1)",
+   "ours": "yes",
    "question": "Hồ sơ bị hủy khi khách chưa ký hợp đồng nào. Thời hạn 14 ngày của Điều 14(1) có áp dụng cho việc hủy này không?",
-   "context": "Nhật ký chỉ ghi ngày gửi đề nghị và ngày hủy hồ sơ, không ghi ngày ký hợp đồng.",
-   "options": {"yes": "Có áp dụng", "no": "Không áp dụng", "depends": "Tùy trường hợp"}},
-  {"id": "Q4", "rules": ["R16"], "clause": "Art13(1)", "ours": "yes",
+   "context": "41 hồ sơ bị hủy đều chưa có đề nghị nào được chấp nhận. Nhật ký ghi ngày gửi đề nghị và ngày hủy hồ sơ, không ghi ngày ký hợp đồng và không cho biết bên nào muốn hủy.",
+   "options": {
+    "yes": "Có áp dụng",
+    "no": "Không áp dụng",
+    "depends": "Tùy trường hợp (xin ghi chú cần thêm thông tin gì)"
+   },
+   "cites": [
+    {
+     "ref": "Điều 14(1)",
+     "node": "Art14(1)",
+     "gist": "Khách có 14 ngày để rút khỏi hợp đồng tín dụng mà không cần nêu lý do. Thời hạn tính từ ngày ký kết hợp đồng, hoặc từ ngày khách nhận được điều khoản và thông tin theo Điều 10 nếu ngày đó muộn hơn.",
+     "text": "1. The consumer shall have a period of 14 calendar days in which to withdraw from the credit agreement without giving any reason. That period of withdrawal shall begin (a) either from the day of the conclusion of the credit agreement, or (b) from the day on which the consumer receives the contractual terms and conditions and information in accordance with Article 10, if that day is later than the date referred to in point (a) of this subparagraph."
+    },
+    {
+     "ref": "Điều 3(c)",
+     "node": "Art3",
+     "gist": "Hợp đồng tín dụng là thỏa thuận trong đó bên cho vay cấp, hoặc hứa cấp, tín dụng cho khách dưới dạng trả chậm, khoản vay hay hình thức tài chính tương tự.",
+     "text": "‘credit agreement’ means an agreement whereby a creditor grants or promises to grant to a consumer credit in the form of a deferred payment, loan or other similar financial accommodation"
+    }
+   ]
+  },
+  {
+   "id": "Q4",
+   "rules": [
+    "R16"
+   ],
+   "clause": "Art13(1)",
+   "ours": "yes",
    "question": "Một đề nghị vay bị hủy khi chưa ai ký. Thời hạn báo trước tối đa một tháng của Điều 13(1) có áp dụng cho việc hủy này không?",
-   "context": "Điều 13(1) nói về chấm dứt hợp đồng tín dụng không xác định thời hạn.",
-   "options": {"yes": "Có áp dụng", "no": "Không áp dụng", "depends": "Tùy trường hợp"}},
-  {"id": "Q5", "rules": ["R17"], "clause": "Art8(1)", "ours": "no",
+   "context": "78 lần hủy đề nghị đều là đề nghị chưa được chấp nhận. Mọi đề nghị trong nhật ký đều ghi sẵn số kỳ trả nợ. Nhật ký không cho biết bên nào muốn hủy.",
+   "options": {
+    "yes": "Có áp dụng",
+    "no": "Không áp dụng",
+    "depends": "Tùy trường hợp (xin ghi chú cần thêm thông tin gì)"
+   },
+   "cites": [
+    {
+     "ref": "Điều 13(1)",
+     "node": "Art13(1)",
+     "gist": "Khách được chấm dứt hợp đồng tín dụng không xác định thời hạn bất cứ lúc nào, trừ khi hai bên đã thỏa thuận thời hạn báo trước. Thời hạn đó không quá một tháng. Nếu hợp đồng có thỏa thuận, bên cho vay chấm dứt được khi báo trước ít nhất hai tháng.",
+     "text": "1. The consumer may effect standard termination of an open-end credit agreement free of charge at any time unless the parties have agreed on a period of notice. Such a period may not exceed one month. If agreed in the credit agreement, the creditor may effect standard termination of an open-end credit agreement by giving the consumer at least two months' notice drawn up on paper or on another durable medium."
+    },
+    {
+     "ref": "Điều 3(c)",
+     "node": "Art3",
+     "gist": "Hợp đồng tín dụng là thỏa thuận trong đó bên cho vay cấp, hoặc hứa cấp, tín dụng cho khách dưới dạng trả chậm, khoản vay hay hình thức tài chính tương tự.",
+     "text": "‘credit agreement’ means an agreement whereby a creditor grants or promises to grant to a consumer credit in the form of a deferred payment, loan or other similar financial accommodation"
+    }
+   ]
+  },
+  {
+   "id": "Q5",
+   "rules": [
+    "R17"
+   ],
+   "clause": "Art8(1)",
+   "ours": "no",
    "question": "Đề nghị vay được chấp nhận có điểm tín dụng ghi là 0. Có coi như ngân hàng đã đánh giá khả năng trả nợ không?",
-   "context": "Nhiều đề nghị loại nâng hạn mức có điểm 0. Nhật ký không giải thích số 0 là điểm thật hay là chưa ghi.",
-   "options": {"yes": "Có, coi như đã đánh giá", "no": "Không, thiếu đánh giá", "depends": "Tùy trường hợp"}},
-  {"id": "Q6", "rules": ["R20"], "clause": "Art8(1)", "ours": "no",
+   "context": "Với vay mới, cả 46 đề nghị được chấp nhận đều có điểm lớn hơn 0. Với nâng hạn mức, 14 trên 18 đề nghị được chấp nhận có điểm 0. Đề nghị không được chấp nhận luôn ghi điểm 0. Nhật ký không giải thích số 0 là điểm thật hay là chưa ghi.",
+   "options": {
+    "yes": "Có, coi như đã đánh giá",
+    "no": "Không, thiếu đánh giá",
+    "depends": "Tùy trường hợp (xin ghi chú cần thêm thông tin gì)"
+   },
+   "cites": [
+    {
+     "ref": "Điều 8(1)",
+     "node": "Art8(1)",
+     "gist": "Trước khi ký hợp đồng tín dụng, bên cho vay đánh giá khả năng trả nợ của khách dựa trên thông tin đầy đủ, lấy từ khách khi phù hợp và tra cơ sở dữ liệu khi cần.",
+     "text": "1. Member States shall ensure that, before the conclusion of the credit agreement, the creditor assesses the consumer's creditworthiness on the basis of sufficient information, where appropriate obtained from the consumer and, where necessary, on the basis of a consultation of the relevant database."
+    }
+   ]
+  },
+  {
+   "id": "Q6",
+   "rules": [
+    "R20"
+   ],
+   "clause": "Art8(1)",
+   "ours": "no",
    "question": "Hồ sơ do nhân viên tạo có số tiền yêu cầu vay ghi là 0. Có coi như hồ sơ đã đủ thông tin về số tiền vay không?",
-   "context": "Hồ sơ khách tự nộp thường có số tiền lớn hơn 0. Nhật ký không giải thích số 0.",
-   "options": {"yes": "Có, coi như đủ", "no": "Không, thiếu thông tin", "depends": "Tùy trường hợp"}}
+   "context": "Cả 71 hồ sơ khách tự nộp đều có số tiền lớn hơn 0. Trong 54 hồ sơ do nhân viên tạo, 20 hồ sơ ghi 0. Số tiền của từng đề nghị được ghi riêng. Nhật ký không giải thích số 0.",
+   "options": {
+    "yes": "Có, coi như đủ",
+    "no": "Không, thiếu thông tin",
+    "depends": "Tùy trường hợp (xin ghi chú cần thêm thông tin gì)"
+   },
+   "cites": [
+    {
+     "ref": "Điều 8(1)",
+     "node": "Art8(1)",
+     "gist": "Trước khi ký hợp đồng tín dụng, bên cho vay đánh giá khả năng trả nợ của khách dựa trên thông tin đầy đủ, lấy từ khách khi phù hợp và tra cơ sở dữ liệu khi cần.",
+     "text": "1. Member States shall ensure that, before the conclusion of the credit agreement, the creditor assesses the consumer's creditworthiness on the basis of sufficient information, where appropriate obtained from the consumer and, where necessary, on the basis of a consultation of the relevant database."
+    }
+   ]
+  }
  ],
  "rules": [
-  {"id": "R05", "clause": "Art5(1)",
+  {
+   "id": "R05",
+   "clause": "Art5(1)",
    "gist": "Trước khi khách bị ràng buộc, ngân hàng phải cung cấp kịp thời thông tin cần thiết để so sánh các đề nghị, trên giấy hoặc phương tiện lưu giữ lâu dài khác.",
-   "question": "Mọi đề nghị vay đã tạo trong hồ sơ này có được gửi cho khách sau đó không?"},
-  {"id": "R07", "clause": "Art5(1)",
+   "question": "Mọi đề nghị vay đã tạo trong hồ sơ này có được gửi cho khách sau đó không?",
+   "convention": "Sau mỗi dòng \"Xác nhận đã tạo đề nghị\", chính đề nghị đó phải có một lần \"Gửi đề nghị cho khách qua thư/email và trực tuyến\". Lần gửi chỉ trực tuyến không tính. Chỉ cần một đề nghị thiếu thì trả lời \"Không\"."
+  },
+  {
+   "id": "R07",
+   "clause": "Art5(1)",
    "gist": "Trước khi khách bị ràng buộc, ngân hàng phải cung cấp kịp thời thông tin cần thiết để so sánh các đề nghị, trên giấy hoặc phương tiện lưu giữ lâu dài khác.",
-   "question": "Trước khi khách chấp nhận một đề nghị, chính đề nghị đó đã được gửi cho khách chưa?"},
-  {"id": "R12", "clause": "Art5(6)",
+   "question": "Trước khi khách chấp nhận một đề nghị, chính đề nghị đó đã được gửi cho khách chưa?",
+   "convention": "Trước lúc một đề nghị được chấp nhận, chính đề nghị đó phải có một lần \"Gửi đề nghị cho khách qua thư/email và trực tuyến\". Lần gửi chỉ trực tuyến không tính."
+  },
+  {
+   "id": "R12",
+   "clause": "Art5(6)",
    "gist": "Ngân hàng phải giải thích thỏa đáng để khách đánh giá được khoản vay có phù hợp với nhu cầu và tình hình tài chính của mình không.",
-   "question": "Trước mỗi lần hồ sơ vào bước thẩm định, ngân hàng đã gọi cho khách để giải thích đề nghị chưa?"},
-  {"id": "R15", "clause": "Art14(1)",
+   "question": "Trước mỗi lần hồ sơ vào bước thẩm định, ngân hàng đã gọi cho khách để giải thích đề nghị chưa?",
+   "convention": "Trước mỗi dòng \"Bắt đầu thẩm định hồ sơ\" phải có ít nhất một việc gọi được ghi \"hoàn tất\". Việc gọi \"bị bỏ dở\" không tính. Không cần xét nội dung cuộc gọi. Các dòng cùng phút được xếp đúng thứ tự trong nhật ký."
+  },
+  {
+   "id": "R15",
+   "clause": "Art14(1)",
    "gist": "Khách có 14 ngày để rút khỏi hợp đồng tín dụng mà không cần nêu lý do.",
-   "question": "Việc hủy hồ sơ có diễn ra trong 14 ngày sau một lần gửi đề nghị cho khách không?"},
-  {"id": "R16", "clause": "Art13(1)",
+   "question": "Việc hủy hồ sơ có diễn ra trong 14 ngày sau một lần gửi đề nghị cho khách không?",
+   "convention": "Trong 14 × 24 giờ trước lúc hủy hồ sơ phải có ít nhất một lần gửi qua thư/email và trực tuyến, của bất kỳ đề nghị nào. Lần gửi chỉ trực tuyến không tính. Áp dụng cả khi khách chưa ký. Không có lần gửi nào thì trả lời \"Không\"."
+  },
+  {
+   "id": "R16",
+   "clause": "Art13(1)",
    "gist": "Khách được chấm dứt hợp đồng tín dụng không xác định thời hạn; thời hạn báo trước, nếu có, không quá một tháng.",
-   "question": "Mỗi đề nghị bị hủy có được hủy trong 30 ngày sau khi chính đề nghị đó được gửi không?"},
-  {"id": "R17", "clause": "Art8(1)",
+   "question": "Mỗi đề nghị bị hủy có được hủy trong 30 ngày sau khi chính đề nghị đó được gửi không?",
+   "convention": "Với mỗi đề nghị bị hủy, chính đề nghị đó phải có một lần gửi qua thư/email và trực tuyến trong 30 × 24 giờ trước lúc hủy. Lần gửi chỉ trực tuyến không tính. Áp dụng cả khi khách chưa ký. Đề nghị chưa từng được gửi thì trả lời \"Không\"."
+  },
+  {
+   "id": "R17",
+   "clause": "Art8(1)",
    "gist": "Trước khi ký hợp đồng, ngân hàng phải đánh giá khả năng trả nợ của khách dựa trên thông tin đầy đủ.",
-   "question": "Đề nghị được chấp nhận có dấu hiệu ngân hàng đã đánh giá khả năng trả nợ (điểm tín dụng) không?"},
-  {"id": "R20", "clause": "Art8(1)",
+   "question": "Đề nghị được chấp nhận có dấu hiệu ngân hàng đã đánh giá khả năng trả nợ (điểm tín dụng) không?",
+   "convention": "Đề nghị được chấp nhận phải có điểm tín dụng lớn hơn 0. Điểm 0 coi như chưa có đánh giá."
+  },
+  {
+   "id": "R20",
+   "clause": "Art8(1)",
    "gist": "Trước khi ký hợp đồng, ngân hàng phải đánh giá khả năng trả nợ của khách dựa trên thông tin đầy đủ.",
-   "question": "Hồ sơ có ghi nhận số tiền khách yêu cầu vay không?"}
+   "question": "Hồ sơ có ghi nhận số tiền khách yêu cầu vay không?",
+   "convention": "Số tiền yêu cầu vay ở dòng đầu hồ sơ phải lớn hơn 0. Số 0 coi như chưa ghi. Số tiền của đề nghị không thay thế được."
+  }
  ],
- "answers": {"yes": "Có", "no": "Không", "off": "Không áp dụng cho hồ sơ này", "unknown": "Không đủ thông tin để trả lời"},
+ "answers": {
+  "yes": "Có",
+  "no": "Không",
+  "off": "Không áp dụng cho hồ sơ này",
+  "unknown": "Không đủ thông tin để trả lời"
+ },
  "activities": {
-  "A_Create Application": "Tạo hồ sơ vay", "A_Submitted": "Khách nộp hồ sơ qua mạng", "A_Concept": "Hồ sơ ở dạng nháp",
-  "A_Accepted": "Hồ sơ đủ điều kiện để đưa đề nghị", "A_Complete": "Hồ sơ hoàn chỉnh, chờ khách trả giấy tờ",
-  "A_Validating": "Bắt đầu thẩm định hồ sơ", "A_Incomplete": "Hồ sơ còn thiếu giấy tờ", "A_Pending": "Hồ sơ được duyệt, chờ giải ngân",
-  "A_Denied": "Ngân hàng từ chối hồ sơ", "A_Cancelled": "Hủy hồ sơ",
-  "O_Create Offer": "Tạo đề nghị vay", "O_Created": "Xác nhận đã tạo đề nghị",
+  "A_Create Application": "Tạo hồ sơ vay",
+  "A_Submitted": "Khách nộp hồ sơ qua mạng",
+  "A_Concept": "Hồ sơ ở dạng nháp",
+  "A_Accepted": "Hồ sơ đủ điều kiện để đưa đề nghị",
+  "A_Complete": "Hồ sơ hoàn chỉnh, chờ khách trả giấy tờ",
+  "A_Validating": "Bắt đầu thẩm định hồ sơ",
+  "A_Incomplete": "Hồ sơ còn thiếu giấy tờ",
+  "A_Pending": "Hồ sơ được duyệt, chờ giải ngân",
+  "A_Denied": "Ngân hàng từ chối hồ sơ",
+  "A_Cancelled": "Hủy hồ sơ",
+  "O_Create Offer": "Tạo đề nghị vay",
+  "O_Created": "Xác nhận đã tạo đề nghị",
   "O_Sent (mail and online)": "Gửi đề nghị cho khách qua thư/email và trực tuyến",
   "O_Sent (online only)": "Gửi đề nghị cho khách, chỉ trực tuyến",
-  "O_Returned": "Khách gửi lại đề nghị", "O_Accepted": "Đề nghị được chấp nhận", "O_Refused": "Đề nghị bị từ chối", "O_Cancelled": "Hủy đề nghị",
+  "O_Returned": "Khách gửi lại đề nghị",
+  "O_Accepted": "Đề nghị được chấp nhận",
+  "O_Refused": "Đề nghị bị từ chối",
+  "O_Cancelled": "Hủy đề nghị",
   "W_Call after offers": "Gọi khách sau khi gửi đề nghị"
  },
- "calls": {"schedule": "lên lịch", "start": "bắt đầu", "suspend": "tạm dừng", "resume": "tiếp tục", "complete": "hoàn tất", "ate_abort": "bị bỏ dở", "withdraw": "rút lại"},
- "kinds": {"New credit": "Vay mới", "Limit raise": "Nâng hạn mức"}
+ "calls": {
+  "schedule": "lên lịch",
+  "start": "bắt đầu",
+  "suspend": "tạm dừng",
+  "resume": "tiếp tục",
+  "complete": "hoàn tất",
+  "ate_abort": "bị bỏ dở",
+  "withdraw": "rút lại"
+ },
+ "kinds": {
+  "New credit": "Vay mới",
+  "Limit raise": "Nâng hạn mức"
+ }
 }

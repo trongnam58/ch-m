@@ -18,7 +18,7 @@ D4 là 512 hồ sơ duy nhất chưa ai đụng tới, và **chỉ mở được
 | Cần ai | Làm gì | Vì sao |
 |---|---|---|
 | 1–2 người am hiểu luật tín dụng | Điền [phiếu đã soạn sẵn](research/expert/README.md): chấm độc lập 35 hồ sơ, không xem kết quả của hệ thống | Nhãn chuẩn hiện do chính ta sinh ra |
-| Cùng người đó | Trả lời sáu câu về cách hiểu quy tắc, ở bảng dưới; phần A của cùng phiếu | Trên dev chỉ 14/251 vi phạm đúng với mọi cách hiểu |
+| Cùng người đó | Trả lời sáu câu về cách hiểu quy tắc, ở bảng dưới; phần A của cùng phiếu | Trên dev chỉ 14/251 vi phạm đúng với mọi cách hiểu. Tạm dùng [bản chốt do AI soạn](research/expert/CHOT-CACH-HIEU.md), không phải ý kiến chuyên gia |
 | Vài người làm nghiệp vụ | Đặt câu hỏi thật; duyệt một số hồ sơ có và không có hệ thống, bấm giờ | 70 câu hỏi thử do tác giả viết; chưa biết tiết kiệm được bao nhiêu thời gian |
 
 | Quy tắc | Câu cần hỏi |
@@ -32,6 +32,7 @@ D4 là 512 hồ sơ duy nhất chưa ai đụng tới, và **chỉ mở được
 
 ### 3. Khi viết bài
 
+- Gọi là "quy tắc vận hành lấy cảm hứng từ Chỉ thị 2008/48/EC". Không viết "phát hiện vi phạm luật" hay "được chuyên gia xác nhận".
 - Khi so với kienquang, dùng hàng "cùng quy ước R12" trong [bản so sánh](research/compare_github/README.md), và luôn nêu độ phủ cùng tỉ lệ sai. V9.0 sai ít hơn nhiều; bộ kiểm của họ kết luận nhiều hơn và tìm được nhiều vi phạm hơn.
 - Phần Giới hạn đã có [bản nháp tiếng Anh](research/iciit2027/limitations.md), đã dùng số External.
 - Báo riêng tám quy tắc có vi phạm thật. Ở 13 quy tắc còn lại, luôn nói "đạt" cũng đúng 100% trên dev.

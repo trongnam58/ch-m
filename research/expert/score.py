@@ -23,18 +23,22 @@ LONGEST_NOTE = 2000
 
 def load(path: Path, secret: Mapping) -> dict:
     """One reader's answers. Anything that does not fit this form is refused."""
-    data = json.loads(path.read_text(encoding="utf-8-sig"))
+    return check(json.loads(path.read_text(encoding="utf-8-sig")), secret, path.name)
+
+
+def check(data: object, secret: Mapping, source: str) -> dict:
+    """name -> (answer, note) for every question of the form"""
     if not isinstance(data, dict) or data.get("form") != secret["form"]:
-        raise SystemExit(f"{path.name}: không phải câu trả lời của phiếu {secret['form']}.")
+        raise SystemExit(f"{source}: không phải câu trả lời của phiếu {secret['form']}.")
     words = questions()
     allowed = {q["id"]: set(q["options"]) for q in words["readings"]}
     allowed |= dict.fromkeys(secret["items"], set(words["answers"]))
     given = data.get("answers")
     if not isinstance(given, dict) or not given.keys() <= allowed.keys():
-        raise SystemExit(f"{path.name}: có câu không thuộc phiếu.")
+        raise SystemExit(f"{source}: có câu không thuộc phiếu.")
     for name, a in given.items():
         if not isinstance(a, dict) or a.get("answer") not in {None, *allowed[name]}:
-            raise SystemExit(f"{path.name}: câu {name} có lựa chọn lạ.")
+            raise SystemExit(f"{source}: câu {name} có lựa chọn lạ.")
     clean = {n: (a.get("answer"), str(a.get("note") or "")[:LONGEST_NOTE]) for n, a in given.items()}
     return {n: clean.get(n, (None, "")) for n in allowed}
 
@@ -102,8 +106,11 @@ def report(readers: Sequence[Mapping], secret: Mapping) -> str:
             rows.append((name, item["rule"], words[SAID[item["label"]]], shown, notes))
     parts = [
         f"# Chuyên gia so với đáp án chuẩn · phiếu {secret['form']}",
-        "Mẫu nhỏ và cố ý chọn nhiều vi phạm. Các tỉ lệ chỉ mô tả những hồ sơ này, "
-        "không phải độ chính xác trên mọi hồ sơ.",
+        (
+            "Mẫu nhỏ và cố ý chọn nhiều vi phạm. Các tỉ lệ chỉ mô tả những hồ sơ này, "
+            "không phải độ chính xác trên mọi hồ sơ. Phần hồ sơ được chấm theo quy ước in sẵn trong phiếu, nên tỉ lệ "
+            "chỉ cho biết đáp án chuẩn có đọc hồ sơ đúng quy ước không, không cho biết quy ước đó đúng luật."
+        ),
         "## Cách hiểu quy tắc\n\n" + _readings(readers, secret),
         "## Đồng ý với đáp án chuẩn\n\n" + _agreement(readers, secret),
     ]

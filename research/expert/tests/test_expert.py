@@ -5,6 +5,7 @@ import json
 import pytest
 
 from v90.base.tests.conftest import loan, raw, rows, small  # noqa: F401 - shared fixtures
+from v90.core.graph import sources
 from v90.logic.assumptions import NO, YES
 
 from .. import form, score
@@ -45,6 +46,29 @@ def test_every_question_is_complete():
     assert set(words["answers"]) == {"yes", "no", "off", "unknown"}
 
 
+def test_the_law_is_quoted_word_for_word():
+    law = {n["id"]: n["props"].get("text", "") for n in sources()[1]["policy"]["nodes"]}
+    for q in form.questions()["readings"]:
+        assert q["cites"]
+        for c in q["cites"]:
+            assert c["gist"] and c["text"] in law[c["node"]], (q["id"], c["ref"])
+
+
+def test_part_b_states_the_convention_and_part_a_does_not(built):
+    page, _ = built
+    stated = {r["question"]: r["convention"] for r in form.questions()["rules"]}
+    assert all(g["convention"] == stated[g["question"]] for g in page["groups"])
+    assert "Quy ước" not in json.dumps(page["readings"], ensure_ascii=False)
+    for rule in ("R05", "R07", "R15", "R16"):  # the channel was missing from the first form
+        text = next(r["convention"] for r in form.questions()["rules"] if r["id"] == rule)
+        assert "chỉ trực tuyến không tính" in text
+
+
+def test_part_b_waits_for_part_a(built):
+    text = form.render(built[0])
+    assert "partB.hidden = data.readings.some(" in text
+
+
 def answers(secret, change=()):
     said = {n: {"answer": score.SAID[i["label"]], "note": ""} for n, i in secret["items"].items()}
     said |= {q: {"answer": r["ours"]} for q, r in secret["readings"].items()}
@@ -66,6 +90,7 @@ def test_agreement_and_differences_are_counted(built, tmp_path):
     rule = secret["items"][other]["rule"]
     assert score.against(a, secret)[rule][f"{NO} same"] == score.against(b, secret)[rule][f"{NO} same"] + 1
     text = score.report([a, b], secret)
+    assert "không cho biết quy ước đó đúng luật" in text
     assert "**xem lại**" in text and "đã gửi / &lt;b>" in text and "kappa" in text
     assert text.count(f"| {other} |") == 1
 

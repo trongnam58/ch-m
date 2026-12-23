@@ -35,7 +35,7 @@ button { font: inherit; font-weight: 600; color: #fff; background: var(--mark); 
 <body>
 <main id="main">
 <h1>Phiếu hỏi chuyên gia tín dụng</h1>
-<p>Phiếu có hai phần. Phần A hỏi cách anh/chị hiểu sáu điểm chưa rõ. Phần B đưa ra các hồ sơ vay thật đã ẩn danh, mỗi hồ sơ một câu hỏi.</p>
+<p>Phiếu có hai phần. Phần A hỏi cách anh/chị hiểu luật ở sáu điểm chưa rõ. Phần B đưa ra các hồ sơ vay thật đã ẩn danh; ở đó anh/chị chỉ đọc hồ sơ theo quy ước in sẵn. Phần B hiện ra khi phần A đã trả lời hết.</p>
 <ul>
 <li>Trả lời theo chuyên môn của anh/chị. Không có đáp án mẫu, và phiếu này không chấm điểm người trả lời.</li>
 <li>Nếu dữ liệu chưa đủ để trả lời, hãy chọn đúng mục đó. Đừng đoán.</li>
@@ -65,6 +65,7 @@ function el(tag, text, parent, more) {
 function keep() {
   try { localStorage.setItem(slot, JSON.stringify(state)); } catch { /* the download still works */ }
   const open = names.filter(n => !(state[n] && state[n].answer)).length;
+  partB.hidden = data.readings.some(q => !(state[q.id] && state[q.id].answer));
   document.getElementById("left").textContent = open ? `Còn ${open} trên ${names.length} câu` : "Đã trả lời hết";
 }
 function ask(name, title, options, card) {
@@ -89,21 +90,29 @@ function law(text, parent) {
 }
 
 el("h2", "Phần A. Sáu điểm về cách hiểu", main);
+el("p", "Lời tóm tắt tiếng Việt là của nhóm tác giả. Khi có chỗ khác nhau, hãy theo nguyên văn tiếng Anh in bên dưới. Số đếm lấy từ 125 hồ sơ dùng khi xây dựng hệ thống.", main, { className: "soft" });
 data.readings.forEach((q, i) => {
   const card = el("section", "", main, { className: "card" });
   el("h3", `Câu A${i + 1}`, card);
-  el("p", q.context, card, { className: "soft" });
-  law(q.law, card);
+  q.cites.forEach(c => {
+    el("p", `${c.ref}: ${c.gist}`, card);
+    el("p", c.text, card, { className: "soft", lang: "en" });
+  });
+  el("p", `Nhật ký cho thấy: ${q.context}`, card);
+  if (!q.cites.some(c => c.text === q.law)) law(q.law, card);
   ask(q.id, q.question, q.options, card);
 });
-el("h2", "Phần B. Hồ sơ thật", main);
-el("p", "Ngày 0 là ngày tạo hồ sơ, giờ theo UTC. Phiếu đã lược các việc nội bộ khác của ngân hàng.", main, { className: "soft" });
+const partB = el("section", "", main);
+el("h2", "Phần B. Hồ sơ thật", partB);
+el("p", "Mỗi nhóm có một quy ước. Hãy trả lời theo đúng quy ước đó, kể cả khi anh/chị hiểu luật khác. Quy ước không phải đáp án của phần A, nên xin đừng quay lại sửa phần A.", partB);
+el("p", "Ngày 0 là ngày tạo hồ sơ, giờ theo UTC. Phiếu đã lược các việc nội bộ khác của ngân hàng.", partB, { className: "soft" });
 data.groups.forEach((g, i) => {
-  el("h2", `Nhóm ${i + 1}`, main);
-  el("p", `Điều ${g.clause}, tóm tắt: ${g.gist}`, main);
-  law(g.law, main);
+  el("h2", `Nhóm ${i + 1}`, partB);
+  el("p", `Điều ${g.clause}, tóm tắt: ${g.gist}`, partB);
+  law(g.law, partB);
+  el("strong", `Quy ước: ${g.convention}`, el("p", "", partB));
   g.cases.forEach(c => {
-    const card = el("section", "", main, { className: "card" });
+    const card = el("section", "", partB, { className: "card" });
     el("h3", `Hồ sơ ${c.id}`, card);
     el("p", c.heading, card);
     const table = el("table", "", el("div", "", card, { className: "scroll", tabIndex: 0 }));

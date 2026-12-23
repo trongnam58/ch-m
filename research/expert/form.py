@@ -106,11 +106,11 @@ def build(world: facts.World, violations: int, others: int) -> tuple[dict, dict]
         groups.setdefault(rule, []).append(shown)
     page = {
         "readings": [
-            {k: q[k] for k in ("id", "question", "context", "options")} | {"law": law[q["clause"]]["text"]}
+            {k: q[k] for k in ("id", "question", "context", "options", "cites")} | {"law": law[q["clause"]]["text"]}
             for q in words["readings"]
         ],
         "groups": [
-            {"question": rules[r]["question"], "gist": rules[r]["gist"], "cases": cases}
+            {k: rules[r][k] for k in ("question", "gist", "convention")} | {"cases": cases}
             | {"clause": rules[r]["clause"].removeprefix("Art"), "law": law[rules[r]["clause"]]["text"]}
             for r, cases in groups.items()
         ],

@@ -10,7 +10,13 @@ Our system leaves such cases open and names the assumption that blocks a conclus
 
 ## Reference labels
 
-Accuracy is measured against closed-world SQL verdicts on the complete, clean log. These are technical labels produced by the authors' reading of Directive 2008/48/EC, not legal findings. Six points of that reading are open, for example whether an offer sent only online counts as sent. Of the 251 violations in the development cases, 14 hold under every reading. A blind form for credit-law experts has been prepared; until it is answered, results should be read as agreement with a stated technical reading.
+Accuracy is measured against closed-world SQL verdicts on the complete, clean log. They encode operational rules inspired by Directive 2008/48/EC. They are not legal findings, and no credit-law expert has confirmed them. "Violation" in this paper means a breach of such a rule.
+
+Six points of the reading are open, for example whether an offer sent only online counts as sent. Of the 251 violations in the development cases, 14 hold under every reading of these points; of the 1,636 in the external cases, 73 do. Even the 14 are not established breaches of the Directive: they concern offers that were never sent, and none of those offers was accepted.
+
+We reviewed the six points with the help of a language model that also assisted in building the system, so this review is not independent. On its reading, the 14-day and 30-day rules (72 of the 251 violations) do not apply to offers that nobody signed, and the log is insufficient to decide the other points. We kept the labels, because the external run had already been scored against them.
+
+The rule that a call must precede validation is the weakest. It counts only completed calls, and accounts for 85 of the 251 violations. All 113 calls marked as aborted in the development cases had been started, and all were closed within three seconds of the application moving to validation or being cancelled. This suggests that the system closes the task automatically. The checker of an earlier system that uses the same rules counts these calls and reports none of the 85 as violations.
 
 ## Data
 
