@@ -114,3 +114,14 @@ def test_answers_to_another_form_or_question_are_refused(built, tmp_path):
 def test_kappa():
     assert score.kappa("yyn", "yyn") == 1 and score.kappa("yyy", "yyy") is None
     assert score.kappa("yynn", "ynyn") == 0 and score.kappa("", "") is None
+
+
+def test_one_set_of_answers_is_not_two_readers(built, tmp_path):
+    _, secret = built
+    bare = {n: {"answer": a["answer"]} for n, a in answers(secret)["answers"].items()}
+    files = {"a": answers(secret), "b": answers(secret, bare), "c": answers(secret, {"Q1": {"answer": None}})}
+    one, copy, other = (score.load(saved(tmp_path, f"{n}.json", d), secret) for n, d in files.items())
+    score.distinct([one])
+    score.distinct([one, other])
+    with pytest.raises(SystemExit, match="cùng một bộ"):
+        score.distinct([one, copy])

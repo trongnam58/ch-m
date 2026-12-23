@@ -13,7 +13,7 @@ from pathlib import Path
 
 import numpy as np
 
-from research.expert.score import kappa
+from research.expert.score import distinct, kappa
 from v90.base.report import share, table
 
 from .form import NOTHING, OUT, page
@@ -114,7 +114,12 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--out", type=Path, default=OUT)
     args = parser.parse_args(argv)
     models = {n: load(p) for n in MODELS if (p := args.out / f"llm-{n}.json").is_file()}
-    text = report([load(p) for p in args.readers], models)
+    readers = [load(p) for p in args.readers]
+    distinct(readers)
+    for path, said in zip(args.readers, readers, strict=True):
+        if said in models.values():
+            raise SystemExit(f"{path.name}: đây là câu trả lời của mô hình, không phải của người.")
+    text = report(readers, models)
     (args.out / "KET-QUA.md").write_text(text, encoding="utf-8", newline="\n")
     print(text)
     return 0

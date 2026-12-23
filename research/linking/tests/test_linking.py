@@ -76,8 +76,23 @@ def test_nothing_is_sent_without_consent(tmp_path):
         llm.main(["--out", str(tmp_path)])
 
 
+def saved(folder, **files):
+    for name, data in files.items():
+        (folder / f"{name}.json".replace("_", "-")).write_text(json.dumps(data), encoding="utf-8")
+    return [str(folder / "a.json"), str(folder / "b.json"), "--out", str(folder)]
+
+
 def test_the_command_scores_two_files(tmp_path, capsys):
-    for n in "ab":
-        (tmp_path / f"{n}.json").write_text(json.dumps(filled(E01=["O_Accepted"])), encoding="utf-8")
-    score.main([str(tmp_path / "a.json"), str(tmp_path / "b.json"), "--out", str(tmp_path)])
-    assert "100,0%" in capsys.readouterr().out
+    score.main(saved(tmp_path, a=filled(E01=["O_Accepted"]), b=filled()))
+    assert "35/36" in capsys.readouterr().out
+
+
+def test_one_set_of_answers_is_not_two_readers(tmp_path):
+    one, turned = filled(E01=["O_Accepted", "A_Pending"]), filled(E01=["A_Pending", "O_Accepted"])
+    with pytest.raises(SystemExit, match="cùng một bộ"):
+        score.main(saved(tmp_path, a=one, b=turned))
+
+
+def test_answers_of_the_model_are_not_a_reader(tmp_path):
+    with pytest.raises(SystemExit, match="của mô hình"):
+        score.main(saved(tmp_path, a=filled(), b=filled(E01=["O_Accepted"]), llm_names=filled()))

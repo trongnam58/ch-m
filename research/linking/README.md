@@ -2,7 +2,7 @@
 
 Bước dễ sai nhất khi đưa luật vào nhật ký là nói "ký hợp đồng" ứng với hoạt động nào. Phép đo này nhờ hai người độc lập làm việc đó trên 36 sự kiện chép nguyên văn từ 20 khoản của Chỉ thị 2008/48/EC, rồi so với LLM.
 
-**Tình trạng 23-12-2026:** không có người làm phiếu. Mối nối được chốt từ câu trả lời của các mô hình, KG viết tay và KG do module soạn; xem [bản chốt](CHOT-NOI-SU-KIEN.md). Phần dưới là quy trình dành cho người, dùng khi tìm được. Không đưa câu trả lời của AI vào bước 4 như của người.
+**Tình trạng 23-12-2026:** không có người làm phiếu. Mối nối được chốt từ câu trả lời của các mô hình, KG viết tay và KG do module soạn; xem [bản chốt](CHOT-NOI-SU-KIEN.md). Phần dưới là quy trình dành cho người, dùng khi tìm được. Không đưa câu trả lời của AI vào bước 4 như của người: chương trình từ chối hai file trùng nhau và file của LLM ở bước 2, nhưng không nhận ra được câu trả lời của AI khác.
 
 **Nói được:** các mối nối khớp tới đâu với lời mô tả quy trình mà ban tổ chức BPIC2017 đã công bố. **Không nói được:** mối nối đúng về mặt pháp lý, vì người làm phiếu không phải luật sư.
 

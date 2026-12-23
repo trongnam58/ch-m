@@ -21,6 +21,12 @@ SAID = {YES: "yes", NO: "no"}
 LONGEST_NOTE = 2000
 
 
+def distinct(readers: Sequence[Mapping]) -> None:
+    """The same answers counted twice would look like two readers in full agreement."""
+    if len(readers) == 2 and readers[0] == readers[1]:
+        raise SystemExit("Hai file có cùng một bộ câu trả lời. Cần câu trả lời của hai người khác nhau.")
+
+
 def load(path: Path, secret: Mapping) -> dict:
     """One reader's answers. Anything that does not fit this form is refused."""
     return check(json.loads(path.read_text(encoding="utf-8-sig")), secret, path.name)
@@ -135,7 +141,9 @@ def main(argv: Sequence[str] | None = None) -> int:
     if len(args.answers) > 2:
         parser.error("One or two readers.")
     secret = json.loads((args.out / "KHONG-GUI-dap-an.json").read_text(encoding="utf-8"))
-    text = report([load(p, secret) for p in args.answers], secret)
+    readers = [load(p, secret) for p in args.answers]
+    distinct(readers)
+    text = report(readers, secret)
     (args.out / "KET-QUA.md").write_text(text, encoding="utf-8", newline="\n")
     print(text)
     return 0
