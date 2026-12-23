@@ -1,6 +1,6 @@
 # BPIC 2017 · v9.0 · Phục hồi sự kiện mất, báo vi phạm không kèm bằng chứng, bớt trấn an sai
 
-V9.0 thêm ba phần vào [v8.9](BPIC89.md), không sửa v8.9:
+V9.0 thêm ba phần vào [v8.9](docs/nen-tang/V8.9.md), giữ nguyên cách làm của v8.9 ở những chỗ khác:
 
 1. **Phục hồi.** Suy lại sự kiện bị mất từ dấu vết ghi cùng thời khắc, rồi mới kiểm.
 2. **Báo vi phạm.** Vai trò được quản trị viên duyệt có thể biết một quy tắc có bị vi phạm hay không, mà không được xem bằng chứng.
@@ -16,7 +16,9 @@ Mọi lệnh đều offline, trừ `Live`. Không lệnh nào đọc D4. Đáp �
 .\Run-Study90.ps1 -Mode Verify      # đối chiếu tệp, in dấu mã
 ```
 
-Kết quả nằm ở `results/loan/workflow_v90/<dev|external|live|desk>/`; Git không theo dõi thư mục này. `Dev` dừng nếu không tái lập được số v8.9 đã công bố. Dữ liệu cần chép sang máy khác giống v8.9; `External` cần thêm kết quả `Dev` của cả v8.9 và v9.0.
+Kết quả nằm ở `results/loan/workflow_v90/<dev|external|live|desk>/`; Git không theo dõi thư mục này. `Dev` dừng nếu không tái lập được số v8.9 đã công bố. Dữ liệu cần chép sang máy khác nằm trong [README.md](README.md). `External` cần mô hình do `Dev` ghi. Mô hình v8.9 đã công bố nằm sẵn trong `v90/base/release.json`.
+
+Ngày 23-12-2026 mã được gom từ các thư mục phiên bản cũ vào một gói `v90/`. Cách tính không đổi: chạy lại `Dev` ra đúng mô hình và các bảng cũ. Riêng số bit của kẻ đoán lệch ở chữ số thập phân thứ năm, vì mã cũ duyệt một tập hợp không có thứ tự; nay đã sắp xếp nên chạy lại luôn ra cùng số.
 
 Hai lượt của chủ dự án:
 
@@ -100,6 +102,8 @@ Phần trả lời riêng của người hỏi thì không đổi khi phần b�
 
 Chốt ngày 23-12-2026 trong [protocol.py](v90/protocol.py), sau dev và trước External. Trên dev đạt 10/11. H10 (nghiêng về đúng từ 80%) không đạt ở F10–F18; ngưỡng giữ nguyên từ v8.9.
 
+Bản gốc của giả thuyết nằm ở commit `23192e3`, nhánh `development/v9.0`, trước khi gom mã. Khi gom, chỉ các dòng import của `protocol.py` đổi. Dấu mã vì vậy khác bản trong commit đó; giả thuyết, ngưỡng và cỡ mẫu giữ nguyên.
+
 ## Giới hạn
 
 - Phụ thuộc giữa các sự kiện học từ log dev. Quy trình khác phải học lại.
@@ -108,4 +112,4 @@ Chốt ngày 23-12-2026 trong [protocol.py](v90/protocol.py), sau dev và trư�
 - Mức đặt 0,5% là quy tắc thiết kế, không phải bảo đảm. Chỉ đổi thứ tự rút mẫu bootstrap, tỉ lệ sai của v8.9 ở F1–F9 đã đổi từ 0,48% thành 0,53%.
 - Một câu "không đạt" có thể dựa trên cách hiểu chưa được chuyên gia xác nhận. Khi bộ kiểm báo vi phạm, hệ thống nêu cách hiểu đó.
 - Câu trả lời của bộ kiểm được chốt một lần; vi phạm xảy ra sau ngày chốt không được báo.
-- Các giới hạn khác của [v8.9](BPIC89.md) vẫn đúng: vai trò suy từ hành vi, một bộ dữ liệu, lỗi mô phỏng, quy tắc do người viết.
+- Các giới hạn khác của [v8.9](docs/nen-tang/V8.9.md) vẫn đúng: vai trò suy từ hành vi, một bộ dữ liệu, lỗi mô phỏng, quy tắc do người viết.

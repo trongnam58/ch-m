@@ -14,14 +14,13 @@ from collections.abc import Mapping, Sequence
 from functools import cache
 from typing import NamedTuple
 
-from v5.graph import ACT, CREATE, catalog
-from v52 import controls
-from v88 import invariants
-from v88.assumptions import NO, OFF, UNK, YES, activities, roles
-from v89 import gate as gate89
-from v89 import judge as judge89
-
 from . import repair
+from .base import gate as gate89
+from .base import judge as judge89
+from .core import sql as controls
+from .core.graph import ACT, CREATE, catalog
+from .logic import invariants
+from .logic.assumptions import NO, OFF, UNK, YES, activities, roles
 
 CHAINS = frozenset(k for k, r in catalog().items() if r.template.startswith("Chain"))
 CALL = "W_Call after offers"

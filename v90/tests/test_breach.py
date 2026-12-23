@@ -5,11 +5,11 @@ from dataclasses import replace
 
 import pytest
 
-from v5.graph import ACT, DAY
-from v88 import invariants
-from v88.assumptions import NO, OFF, UNK, YES
-from v89 import rights
-from v89 import service as service89
+from v90.base import rights
+from v90.base import service as service89
+from v90.core.graph import ACT, DAY
+from v90.logic import invariants
+from v90.logic.assumptions import NO, OFF, UNK, YES
 
 from .. import breach, service
 from .conftest import dependencies, flat_gate, loan

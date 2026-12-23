@@ -17,14 +17,13 @@ import numpy as np
 from scipy import sparse
 from scipy.special import softmax
 
-from v5.graph import ACT, DAY, LIFE
-from v88.evaluate import fold
-from v89 import facts as facts89
-from v89 import gate as gate89
-from v89 import noise, rights
-from v89.gate import CONCLUDED
-
 from . import breach
+from .base import facts as facts89
+from .base import gate as gate89
+from .base import noise, rights
+from .base.gate import CONCLUDED
+from .core.cohort import fold
+from .core.graph import ACT, DAY, LIFE
 from .repair import when
 from .service import Desk
 
@@ -56,7 +55,7 @@ def _known(sight, view: Sequence[Mapping]) -> dict:
         names.add(f"last|{last[ACT]}")
     role = sight.access.role
     out = {"one": 1.0, f"role|{role}": 1.0, "events": np.log1p(len(view)) / 3}
-    return out | dict.fromkeys((x for n in names for x in (n, f"{role}&{n}")), 1.0)
+    return out | dict.fromkeys((x for n in sorted(names) for x in (n, f"{role}&{n}")), 1.0)
 
 
 def _heard(

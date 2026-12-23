@@ -20,11 +20,10 @@ import numpy as np
 from scipy import sparse
 from scipy.special import softmax
 
-from v88.assumptions import BINARY, NO, OFF, UNK, YES
-from v89 import gate as gate89
-from v89.gate import BUDGET, CONCLUDED, LABELS, LEAN, LEANING, OPEN, PARTS, SCORED, situation
-
+from .base import gate as gate89
+from .base.gate import BUDGET, CONCLUDED, LABELS, LEAN, LEANING, OPEN, PARTS, SCORED, situation
 from .judge import Finding, signature
+from .logic.assumptions import BINARY, NO, OFF, UNK, YES
 
 
 class Learned(NamedTuple):

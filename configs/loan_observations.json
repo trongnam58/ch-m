@@ -1,7 +1,0 @@
-[
-  {"id":"creation_seen","kind":"existence","activity":"O_Create Offer"},
-  {"id":"send_after_creation","kind":"response","trigger":"O_Created","activity":"O_Sent (online only)","alternatives":["O_Sent (mail and online)"]},
-  {"id":"sent_before_acceptance","kind":"precedence","trigger":"O_Accepted","activity":"O_Sent (online only)","alternatives":["O_Sent (mail and online)"]},
-  {"id":"no_refusal_for_accepted_offer","kind":"absence","when":"O_Accepted","activity":"O_Refused"},
-  {"id":"positive_score_on_creation","kind":"positive_score","when":"O_Accepted","activity":"O_Create Offer"}
-]

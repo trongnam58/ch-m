@@ -2,9 +2,9 @@
 
 import pytest
 
-from v5.graph import ACT, CREATE, TIME
-from v52 import controls
-from v88.assumptions import NO, UNK, YES
+from v90.core import sql as controls
+from v90.core.graph import ACT, CREATE, TIME
+from v90.logic.assumptions import NO, UNK, YES
 
 from .. import plant, repair
 from .conftest import loan, raw

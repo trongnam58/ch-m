@@ -1,6 +1,6 @@
 # v8.9 · Một cơ chế cho bằng chứng bị mất và bằng chứng bị giấu
 
-Ngày 22-12-2026. Hướng B, chủ dự án đã duyệt ("triển khai hướng B"). Nối tiếp [DIRECTION.md](../../../research/recipient_xref_v83/DIRECTION.md) và [BPIC88.md](../../../BPIC88.md).
+Ngày 22-12-2026. Hướng B, chủ dự án đã duyệt ("triển khai hướng B"). Nối tiếp [DIRECTION.md](https://github.com/trongnam58/ch-m/blob/v8.9/research/recipient_xref_v83/DIRECTION.md) và [BPIC88.md](https://github.com/trongnam58/ch-m/blob/v8.9/BPIC88.md).
 
 ## Vấn đề
 

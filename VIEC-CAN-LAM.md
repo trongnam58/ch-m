@@ -1,6 +1,6 @@
 # Việc còn lại của chủ dự án
 
-Ghi ngày 23-12-2026, cho v8.8 đến v9.0. Xong việc nào thì xóa mục đó.
+Ghi ngày 23-12-2026, cho v9.0. Xong việc nào thì xóa mục đó.
 
 ## Theo thứ tự
 
@@ -10,16 +10,16 @@ Ghi ngày 23-12-2026, cho v8.8 đến v9.0. Xong việc nào thì xóa mục đ�
 .\Run-Study90.ps1 -Mode External
 ```
 
-Offline, ước 20–40 phút, cần khoảng 2,5 GB RAM trống (ít hơn thì thêm `-Workers 2`). Chỉ chạy được một lần. Lượt này chấm cả v8.9 trên cùng hồ sơ, nên **không chạy** `Run-Study89.ps1 -Mode External` nữa. Chạy sau khi nhánh v9.0 đã nằm trên GitHub, để có bằng chứng giả thuyết được chốt trước.
+Offline, ước 20–40 phút, cần khoảng 2,5 GB RAM trống (ít hơn thì thêm `-Workers 2`). Chỉ chạy được một lần. Lượt này chấm cả v8.9 trên cùng hồ sơ. Chạy sau khi nhánh `development/v9.0` (bản gốc của giả thuyết) và nhánh này đã nằm trên GitHub, để có bằng chứng giả thuyết được chốt trước.
 
 ### 2. Quyết định về D4, trước khi mở
 
-D4 là 512 hồ sơ duy nhất chưa ai đụng tới, và **chỉ mở được một lần**. V8.9 và v9.0 chưa được nối vào lượt chạy đó.
+D4 là 512 hồ sơ duy nhất chưa ai đụng tới, và **chỉ mở được một lần**. V8.9 và v9.0 chưa được nối vào lượt chạy đó. Mã mở D4 chỉ có ở nhánh `development/v9.0`; nhánh đã làm sạch này không có lệnh nào mở D4 và luôn loại 512 hồ sơ đó ra.
 
-- **Nối v9.0 trước (khuyên chọn).** Một lần mở cho số của v8.8, v8.9 và v9.0. Phải sửa `v88/heldout.py`, nên dấu mã v8.8 đổi và phải chạy lại `dev` và `rehearse` của v8.8.
+- **Nối v9.0 trước (khuyên chọn).** Một lần mở cho số của v8.8, v8.9 và v9.0. Làm trên nhánh `development/v9.0`: phải sửa `v88/heldout.py`, nên dấu mã v8.8 đổi và phải chạy lại `dev` và `rehearse` của v8.8.
 - **Không nối.** Chỉ v8.8 có số trên D4, và về sau không thêm được nữa.
 
-**Đừng chạy `Run-Study88.ps1 -Mode Heldout` hay `Run-Study841.ps1 -Mode Heldout` trước khi quyết định.** Lệnh đầy đủ và cách chuẩn bị máy nằm ở phần D4 của [BPIC88.md](BPIC88.md).
+**Đừng chạy `Run-Study88.ps1 -Mode Heldout` hay `Run-Study841.ps1 -Mode Heldout` trước khi quyết định.** Lệnh đầy đủ và cách chuẩn bị máy nằm ở phần D4 của `BPIC88.md` trên nhánh đó. Lượt này cần các kết quả dev cũ trong `results/loan/`, nên đừng xóa chúng trước khi quyết định.
 
 ### 3. Chạy Live
 
@@ -48,8 +48,8 @@ Tối đa 140 lượt gọi Cerebras bằng khóa của bạn, khoảng 30 phút
 
 ### 5. Khi viết bài
 
-- Khi so với kienquang, dùng hàng "cùng quy ước R12" trong [bản so sánh](research/compare_v89/README.md), và luôn nêu độ phủ cùng tỉ lệ sai. V8.9 sai ít hơn nhiều; bộ kiểm của họ kết luận nhiều hơn và tìm được nhiều vi phạm hơn.
-- Đưa phần Giới hạn của [BPIC90.md](BPIC90.md) và [BPIC89.md](BPIC89.md) vào bài.
+- Khi so với kienquang, dùng hàng "cùng quy ước R12" trong [bản so sánh](research/compare_github/README.md), và luôn nêu độ phủ cùng tỉ lệ sai. V9.0 sai ít hơn nhiều; bộ kiểm của họ kết luận nhiều hơn và tìm được nhiều vi phạm hơn.
+- Đưa phần Giới hạn của [BPIC90.md](BPIC90.md) và [v8.9](docs/nen-tang/V8.9.md) vào bài.
 - Báo riêng tám quy tắc có vi phạm thật. Ở 13 quy tắc còn lại, luôn nói "đạt" cũng đúng 100% trên dev.
 - Gọi phần "có vi phạm hay không" là **tiết lộ có kiểm soát**, không gọi là không lộ gì. Nêu số bit và nêu rằng kẻ đoán được đo là một mô hình đơn giản.
 
@@ -66,7 +66,3 @@ Tối đa 140 lượt gọi Cerebras bằng khóa của bạn, khoảng 30 phút
 | Lệnh `ask` tin tên người gõ vào | Đặt đăng nhập phía trước nếu đem dùng thật |
 | Người sửa được cả tệp nhật ký truy cập có thể bỏ trọn một yêu cầu | Định kỳ chép `newest_hash` mà lệnh `audit` in ra sang nơi khác |
 | Tên khách viết thường không bị che | Đừng gõ tên khách vào câu hỏi khi bật LLM |
-
-## Để nguyên, không phải lỗi
-
-Ba kiểm thử trong `v52/tests/test_release.py` báo lỗi vì khóa v3.6 băm mọi tệp trong `qa/`, và các bản v6.5–v6.9 đã thêm 7 tệp vào đó, còn `.gitattributes` cũng đã đổi. Sửa thì phải phá khóa của kết quả cũ. Đường chạy D4 dùng bản sao riêng nên không bị ảnh hưởng.

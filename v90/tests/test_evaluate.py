@@ -3,12 +3,12 @@
 import numpy as np
 import pytest
 
-from v88.assumptions import NO, OFF, YES
-from v89 import rights
-from v89.gate import LABELS
-from v89.tests.conftest import flat_gate as flat_gate89
+from v90.base import rights
+from v90.base.gate import LABELS
+from v90.base.tests.conftest import flat_gate as flat_gate89
+from v90.logic.assumptions import NO, OFF, YES
 
-from .. import evaluate, facts, judge, plant, protocol, report
+from .. import evaluate, facts, judge, output, plant, protocol, report
 from .conftest import flat_gate
 
 
@@ -106,3 +106,27 @@ def test_the_measured_findings_are_the_ones_the_desk_gives(world):
         measured, same = look(v.case, v.rows, hidden, [0, 0])
         found = judge.judge(judge.mend(v.rows, hidden, world.known[v.case][0]), model)
         assert measured == same == {k: judge.signature(f) for k, f in found.items()}
+
+
+def test_results_are_saved_and_guarded(measured, tmp_path, monkeypatch):
+    metrics = {**measured, "audit": {**measured["audit"], "split": "dev"}}
+    output.save(metrics, tmp_path, output.code_digest(), flat_gate(0.3))
+    assert output.problems(tmp_path) == []
+    model = (tmp_path / output.MODEL).read_text(encoding="utf-8")
+    (tmp_path / output.MODEL).write_text(model + " ", encoding="utf-8", newline="\n")
+    assert output.problems(tmp_path) == ["changed model.json"]
+    monkeypatch.setattr(output, "code_digest", lambda: "other")
+    assert len(output.problems(tmp_path)) == 2
+
+
+def test_intervals_of_equal_arms_differ_by_nothing():
+    one = np.random.default_rng(3).integers(1, 9, (40, 1, len(evaluate.COUNTS))).astype(float)
+    got = evaluate.intervals(np.repeat(one, len(evaluate.ARMS), axis=1))
+    pairs = [v for k, v in got.items() if " - " in k]
+    assert pairs and all(v["coverage"] == [0.0, 0.0] for v in pairs)
+
+
+def test_a_scope_ignores_cases_it_never_measured():
+    counts = np.ones((30, len(evaluate.ARMS), len(evaluate.COUNTS)))
+    padded = np.concatenate([counts, np.zeros((500, *counts.shape[1:]))])
+    assert evaluate.intervals(padded) == evaluate.intervals(counts)

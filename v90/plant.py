@@ -11,10 +11,9 @@ from random import Random
 
 import pandas as pd
 
-from v5.graph import ACT, CREATE, LIFE, TIME, catalog, identifier
-from v52 import controls
-from v88.assumptions import EXISTENCE_FIELD, GUARDS, NO, roles
-
+from .core import sql as controls
+from .core.graph import ACT, CREATE, LIFE, TIME, catalog, identifier
+from .logic.assumptions import EXISTENCE_FIELD, GUARDS, NO, roles
 from .repair import CASE
 
 HOUR = pd.Timedelta(hours=1)

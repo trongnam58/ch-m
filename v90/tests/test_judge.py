@@ -2,10 +2,10 @@
 
 import numpy as np
 
-from v5.graph import ACT, catalog
-from v88 import invariants
-from v88.assumptions import NO, OFF, UNK, YES, activities, roles
-from v89.gate import CONCLUDED, LABELS, LEANING, OPEN, SCORED, situation
+from v90.base.gate import CONCLUDED, LABELS, LEANING, OPEN, SCORED, situation
+from v90.core.graph import ACT, catalog
+from v90.logic import invariants
+from v90.logic.assumptions import NO, OFF, UNK, YES, activities, roles
 
 from .. import evaluate, facts, gate
 from ..judge import CHAINS, Sight, judge, mend, sight, signature

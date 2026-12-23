@@ -4,9 +4,6 @@ import hashlib
 import json
 from pathlib import Path
 
-from v88.output import read_json, sha, write_json
-from v89 import output as output89
-
 from . import VERSION
 from .gate import Gate
 
@@ -16,11 +13,28 @@ FILES = ("metrics.json", "REPORT.md", "coverage.png")
 MODEL = "model.json"
 
 
+def sha(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def read_json(path: Path) -> dict:
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def write_json(path: Path, data: object) -> None:
+    text = json.dumps(data, indent=1, ensure_ascii=False, sort_keys=True)
+    path.write_text(text, encoding="utf-8", newline="\n")
+
+
 def code_digest() -> str:
-    """Pins every module here, the fixed hypotheses in protocol.py and the v8.9 code underneath."""
-    h = hashlib.sha256(output89.code_digest().encode())
-    for p in sorted((ROOT / "v90").glob("*.py")):
-        h.update(p.name.encode())
+    """Pins every module, the fixed hypotheses in protocol.py and the packaged data. Tests are left out."""
+    home = ROOT / "v90"
+    files = {p.relative_to(home).as_posix(): p for e in ("py", "json") for p in home.rglob(f"*.{e}")}
+    h = hashlib.sha256()
+    for name, p in sorted(files.items()):
+        if "tests" in p.relative_to(home).parts:
+            continue
+        h.update(name.encode())
         h.update(p.read_bytes().replace(b"\r\n", b"\n"))
     return h.hexdigest()
 
@@ -30,7 +44,7 @@ def render(folder: Path) -> None:
 
     metrics = read_json(folder / "metrics.json")
     write(metrics, folder)
-    names = [*FILES, *([MODEL] if (folder / MODEL).is_file() else [])]
+    names = [*FILES, MODEL] if (folder / MODEL).is_file() else FILES
     files = {n: sha(folder / n) for n in names}
     write_json(
         folder / "manifest.json", {"version": VERSION, "code": metrics["audit"]["code"], "files": files}
@@ -59,5 +73,5 @@ def problems(folder: Path) -> list[str]:
         if not (folder / n).is_file() or sha(folder / n) != h
     ]
     if manifest["code"] != code_digest():
-        out.append(f"v90 or v89 code differs from the code that produced {folder}")
+        out.append(f"v90 code differs from the code that produced {folder}")
     return out

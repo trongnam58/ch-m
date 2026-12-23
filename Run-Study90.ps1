@@ -2,7 +2,7 @@
 <#
 BPIC2017 v9.0. Every mode except Live is offline. No mode reads D4.
 
-  Test      run the v9.0 tests
+  Test      run every test
   Dev       evaluate on the 125 dev cases and write the release model (about 9 minutes)
   External  owner run on other real cases with the frozen dev model
   Live      owner run of the language model; sends requests with your key
@@ -30,7 +30,7 @@ if ($ConfirmExternal.IsPresent -ne ($Mode -eq 'Live')) {
 $out = Join-Path $PSScriptRoot "results/loan/workflow_v90/$Result"
 $base = @('-B','-X','utf8','-u','-m')
 switch ($Mode) {
-    'Test' { $arguments = $base + @('pytest','-q','--tb=short','-p','no:cacheprovider','v90/tests') }
+    'Test' { $arguments = $base + @('pytest','-q','--tb=short','-p','no:cacheprovider','v90','lawkg') }
     'Dev' { $arguments = $base + @('v90','dev','--workers',"$Workers") }
     'External' { $arguments = $base + @('v90','external','--events',$Events,'--workers',"$Workers") }
     'Live' { $arguments = $base + @('v90','live','--confirm-external','--limit',"$Limit") }

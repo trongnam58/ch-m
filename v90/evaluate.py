@@ -18,16 +18,15 @@ from typing import NamedTuple
 import numpy as np
 from scipy.special import softmax
 
-from v5.graph import key
-from v88.assumptions import NO, OFF, YES
-from v88.evaluate import fold
-from v89 import evaluate as evaluate89
-from v89 import facts as facts89
-from v89 import gate as gate89
-from v89 import study
-from v89.gate import BUDGET, LABELS, LEAN, SCORED, situation
-
 from . import facts, gate, leak, loss, plant, protocol
+from .base import evaluate as evaluate89
+from .base import facts as facts89
+from .base import gate as gate89
+from .base import study
+from .base.gate import BUDGET, LABELS, LEAN, SCORED, situation
+from .core.cohort import fold
+from .core.graph import key
+from .logic.assumptions import NO, OFF, YES
 from .service import Desk
 
 SAYS = SATISFIED, VIOLATED, INACTIVE, LEAN_YES, LEAN_NO, SILENT, BREACH, NO_BREACH = range(8)

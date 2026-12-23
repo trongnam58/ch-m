@@ -6,10 +6,9 @@ proposed roles get, and what a role may see drives every result under rights.
 
 from pathlib import Path
 
-from v89 import external as external89
-from v89 import facts as facts89
-
 from . import facts, repair
+from .base import external as external89
+from .base import facts as facts89
 from .protocol import CASES, ERROR_CASES, POLICY_CASES
 
 

@@ -3,9 +3,9 @@
 import numpy as np
 import pytest
 
-from v89.gate import BUDGET
-from v89.tests.conftest import loan, raw, rows, small  # noqa: F401 - shared fixtures
-from v89.tests.test_rights import policy  # noqa: F401 - shared fixture
+from v90.base.gate import BUDGET
+from v90.base.tests.conftest import loan, raw, rows, small  # noqa: F401 - shared fixtures
+from v90.base.tests.test_rights import policy  # noqa: F401 - shared fixture
 
 from .. import evaluate, facts, gate, repair
 

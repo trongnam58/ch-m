@@ -4,7 +4,7 @@
 
 *Who May See the Evidence? Access-Controlled Explanations for Event-Log Compliance Checking*
 
-Bản thảo luận ngày 20/12/2026 · Nền tảng v5.5, commit `afadd47` · [Đối chiếu tài liệu](related-work.md) · [Mã thử nghiệm](probe.py) · [Số liệu](probe.json)
+Bản thảo luận ngày 20/12/2026 · Nền tảng v5.5, commit `afadd47` · [Đối chiếu tài liệu](related-work.md) · [Mã thử nghiệm](https://github.com/trongnam58/ch-m/blob/v8.9/research/iciit2027/probe.py) · [Số liệu](https://github.com/trongnam58/ch-m/blob/v8.9/research/iciit2027/probe.json)
 
 > **Câu hỏi chính** — Khi một người được phép biết kết quả kiểm tra, họ được phép biết đến đâu về các sự kiện tạo ra kết quả đó? Có thể đưa ra lời giải thích cụ thể nhất còn đúng trong mọi hồ sơ tương thích với phần thông tin họ được xem hay không?
 
@@ -21,12 +21,12 @@ Giữ bộ kiểm ký hiệu của v5.5 trong môi trường tin cậy. Thêm m�
 | Hướng | Kết quả có thể kiểm tra | Quyết định |
 |---|---|---|
 | Chọn chứng cứ theo quyền, kiểm tra cả suy luận từ câu trả lời | Có phản ví dụ chạy được, đối chứng và tiêu chí bác bỏ rõ | Trọng tâm bài |
-| Dự đoán liên kết offer bị thiếu | [Kết quả dev đã ghi](../../v55/RANKING.md) cho MLP đầy đủ so với offer gần nhất chênh −0,45 điểm phần trăm top-1, khoảng 95% từ −2,79 đến +1,93 | Chỉ xếp ưu tiên tra cứu. Không biến dự đoán thành chứng cứ |
+| Dự đoán liên kết offer bị thiếu | [Kết quả dev đã ghi](https://github.com/trongnam58/ch-m/blob/v8.9/v55/RANKING.md) cho MLP đầy đủ so với offer gần nhất chênh −0,45 điểm phần trăm top-1, khoảng 95% từ −2,79 đến +1,93 | Chỉ xếp ưu tiên tra cứu. Không biến dự đoán thành chứng cứ |
 | Thêm LLM lớn hơn hoặc nhiều tác tử | Chỉ có giá trị nếu người đọc hiểu đúng hơn, nhanh hơn hoặc ít chuyển sai bộ phận | Thí nghiệm bổ sung sau khi có đối chứng dùng mẫu câu |
 
 ## 2. Phản ví dụ có thể trình bày trong một hình
 
-R15 trong [mã nguồn](../../v55/policy.py#L51) tìm một lần gửi đúng kênh, liên kết hợp lệ tới offer và trong 14 × 24 giờ trước `A_Cancelled`. [Bộ kiểm liên kết](../../v5/graph.py#L177) xem cả lịch sử lân cận. Một lần gửi thứ hai cùng giai đoạn có thể khiến bằng chứng đó mất hiệu lực theo quy tắc kỹ thuật này.
+R15 trong [mã nguồn](https://github.com/trongnam58/ch-m/blob/v8.9/v55/policy.py#L51) tìm một lần gửi đúng kênh, liên kết hợp lệ tới offer và trong 14 × 24 giờ trước `A_Cancelled`. [Bộ kiểm liên kết](https://github.com/trongnam58/ch-m/blob/v8.9/v5/graph.py#L177) xem cả lịch sử lân cận. Một lần gửi thứ hai cùng giai đoạn có thể khiến bằng chứng đó mất hiệu lực theo quy tắc kỹ thuật này.
 
 Trong ví dụ sau, hai hồ sơ đều có đúng ba offer. Người xem biết giới hạn này và được thấy ba offer, các lần gửi chính, lần hủy ngày 30 và nhãn đạt. Lần gửi chính của A ở ngày 16, B ở ngày 17, C ở ngày 11. C nằm ngoài cửa sổ. Hai hồ sơ chỉ khác bản ghi bổ sung bị ẩn.
 
@@ -57,7 +57,7 @@ Từ thư mục gốc, dùng Python của dự án để chạy lại. Script ch
 & "$env:USERPROFILE/.venvs/nsai-compliance/Scripts/python.exe" -B -m research.iciit2027.probe
 ```
 
-Đã kiểm tra 14 ca sẵn có của [v5.5](../../v55/controls.py) trước khi chạy thử. Mỗi offer trong ba offer có bốn dạng. V là gửi hợp lệ, L là gửi quá sớm, O là chỉ gửi online, X là có thêm một lần gửi cùng giai đoạn bị ẩn. Duyệt hết 4³ = 64 vết, mỗi vết có 2³ = 8 tập offer được xem. Có 512 tổ hợp, trong đó 296 tổ hợp có nhãn đạt trên hồ sơ đầy đủ, 169 có ít nhất một căn cứ hợp lệ thuộc phạm vi xem. **Đây là 512 tổ hợp tổng hợp, độc lập với con số 512 hồ sơ chọn trước lọc trong giao thức v5.5.** Không xem chúng như 512 quan sát độc lập.
+Đã kiểm tra 14 ca sẵn có của [v5.5](https://github.com/trongnam58/ch-m/blob/v8.9/v55/controls.py) trước khi chạy thử. Mỗi offer trong ba offer có bốn dạng. V là gửi hợp lệ, L là gửi quá sớm, O là chỉ gửi online, X là có thêm một lần gửi cùng giai đoạn bị ẩn. Duyệt hết 4³ = 64 vết, mỗi vết có 2³ = 8 tập offer được xem. Có 512 tổ hợp, trong đó 296 tổ hợp có nhãn đạt trên hồ sơ đầy đủ, 169 có ít nhất một căn cứ hợp lệ thuộc phạm vi xem. **Đây là 512 tổ hợp tổng hợp, độc lập với con số 512 hồ sơ chọn trước lọc trong giao thức v5.5.** Không xem chúng như 512 quan sát độc lập.
 
 | Cách đưa ra một trích dẫn cụ thể | Đã trích | Đúng cả nhãn và căn cứ | Sai nhãn đạt | Đúng nhãn nhưng sai căn cứ |
 |---|---:|---:|---:|---:|
@@ -110,10 +110,10 @@ Nếu tồn tại một g không có căn cứ được xem, không thể nêu m
 
 Đặt bản thử trong một mô-đun mới bên cạnh v5.5. Giữ khóa, báo cáo, biểu mẫu và bộ kiểm cũ để so sánh.
 
-1. **Miền tin cậy** chạy [`assess`](../../v55/policy.py#L342) một lần trên vết có đầy đủ dữ liệu mà hệ thống được phép xử lý. Giữ kết luận, lý do, bằng chứng, mã nội bộ và tác vụ tách riêng. Mở rộng bước [tìm đường](../../v55/policy.py#L51) để liệt kê các căn cứ thay thế, kiểm tra toàn bộ điều kiện và phụ thuộc vào các sự kiện ngoài đường trích dẫn. Phiên bản hiện tại trả ngay khi tìm được đường phù hợp đầu tiên cho một mốc R15.
+1. **Miền tin cậy** chạy [`assess`](https://github.com/trongnam58/ch-m/blob/v8.9/v55/policy.py#L342) một lần trên vết có đầy đủ dữ liệu mà hệ thống được phép xử lý. Giữ kết luận, lý do, bằng chứng, mã nội bộ và tác vụ tách riêng. Mở rộng bước [tìm đường](https://github.com/trongnam58/ch-m/blob/v8.9/v55/policy.py#L51) để liệt kê các căn cứ thay thế, kiểm tra toàn bộ điều kiện và phụ thuộc vào các sự kiện ngoài đường trích dẫn. Phiên bản hiện tại trả ngay khi tìm được đường phù hợp đầu tiên cho một mốc R15.
 2. **Kiểm quyền** với chủ thể đã xác thực, vai trò, phân công hồ sơ, mục đích, thời điểm và lịch sử hành động có nguồn tin cậy. Xét riêng quyền biết hồ sơ tồn tại, biết nhãn, đọc trường, xem liên kết, nhận kết quả suy ra, xem đề xuất hành động và xuất tệp. Mặc định từ chối nếu thiếu thuộc tính quyết định. Không suy quyền từ `org:resource`, lời tự khai trong prompt hoặc việc từng thực hiện một bước.
-3. **Chọn mệnh đề** cụ thể, dạng “ít nhất một”, chỉ trạng thái hoặc thông báo chung. P1 là xác nhận được phép công bố do bộ kiểm tạo, không phải điểm xác suất. Đổi mã nội bộ thành bí danh cục bộ sau khi lọc. [UID sự kiện](../../v5/graph.py#L270) phụ thuộc vào cả dòng, nên không dùng nó, mã băm, số dòng toàn cục hoặc thứ tự hàng đợi làm bằng chứng công khai.
-4. **GraphRAG** dùng hai nguồn. Phần quy định bắt đầu từ [ánh xạ](../../v55/mapping.py) để lấy điều khoản, phạm vi và bằng chứng nghiệp vụ còn thiếu. Phần hồ sơ chỉ truy xuất các mệnh đề đã duyệt, bao gồm quan hệ giữa sự kiện, offer và lần kích hoạt. Áp quyền trước khi xếp hạng. Không dùng embedding hoặc tóm tắt dựng từ phần hồ sơ cấm cho nhánh người xem. Kiểm cả quyền của dịch vụ LLM. Tách chỉ mục, bộ đệm, tệp HTML và nhật ký theo phạm vi phù hợp.
+3. **Chọn mệnh đề** cụ thể, dạng “ít nhất một”, chỉ trạng thái hoặc thông báo chung. P1 là xác nhận được phép công bố do bộ kiểm tạo, không phải điểm xác suất. Đổi mã nội bộ thành bí danh cục bộ sau khi lọc. [UID sự kiện](https://github.com/trongnam58/ch-m/blob/v8.9/v5/graph.py#L270) phụ thuộc vào cả dòng, nên không dùng nó, mã băm, số dòng toàn cục hoặc thứ tự hàng đợi làm bằng chứng công khai.
+4. **GraphRAG** dùng hai nguồn. Phần quy định bắt đầu từ [ánh xạ](https://github.com/trongnam58/ch-m/blob/v8.9/v55/mapping.py) để lấy điều khoản, phạm vi và bằng chứng nghiệp vụ còn thiếu. Phần hồ sơ chỉ truy xuất các mệnh đề đã duyệt, bao gồm quan hệ giữa sự kiện, offer và lần kích hoạt. Áp quyền trước khi xếp hạng. Không dùng embedding hoặc tóm tắt dựng từ phần hồ sơ cấm cho nhánh người xem. Kiểm cả quyền của dịch vụ LLM. Tách chỉ mục, bộ đệm, tệp HTML và nhật ký theo phạm vi phù hợp.
 5. **Sinh văn bản có kiểm chứng.** Đối chứng đầu tiên dùng mẫu câu. Ở nhánh LLM, mô hình chỉ chọn mã mệnh đề đã cấp và cách diễn đạt trong danh sách cho phép. Kiểm tra lượng từ, thứ tự, liên kết, phủ định, con số và trích dẫn, rồi kết xuất văn bản bằng mẫu đã kiểm tra. Nếu thử sinh tự do, đánh giá riêng rủi ro diễn giải sai và lui về mẫu khi không xác minh được. Chỉ báo cáo bảo đảm hình thức cho phần cấu trúc đã chứng minh.
 
 Ví dụ chính sách **mô phỏng**, cần người phụ trách nghiệp vụ thẩm định trước khi xem là chính sách thật.
@@ -126,7 +126,7 @@ Ví dụ chính sách **mô phỏng**, cần người phụ trách nghiệp vụ
 
 Với R17, quyền biết “điểm dương” có thể cho phép suy ra một phần thông tin điểm. Chỉ phát hành khi chính sách cho phép chính mệnh đề đó. Với R21, chứng minh một phản ví dụ và chứng minh mọi offer đều đạt là hai nhiệm vụ khác nhau. Trường hợp thứ hai cần căn cứ về phạm vi đầy đủ. Không áp dụng nguyên xi thuật toán R15 cho kết luận phủ định, nhiều mốc hoặc lượng từ “mọi”.
 
-[Chỉ thị 2008/48/EC, Điều 14](https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A02008L0048-20231230) là nguồn lịch sử về quyền rút khỏi hợp đồng. Phép tính từ lúc gửi đến `A_Cancelled` của R15 là một chỉ báo kỹ thuật. [Danh mục](../../v55/mapping.py) nêu các chứng từ còn thiếu, gồm ngày ký và thông báo rút thực tế. Giữ `legal_verdict = None`.
+[Chỉ thị 2008/48/EC, Điều 14](https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A02008L0048-20231230) là nguồn lịch sử về quyền rút khỏi hợp đồng. Phép tính từ lúc gửi đến `A_Cancelled` của R15 là một chỉ báo kỹ thuật. [Danh mục](https://github.com/trongnam58/ch-m/blob/v8.9/v55/mapping.py) nêu các chứng từ còn thiếu, gồm ngày ký và thông báo rút thực tế. Giữ `legal_verdict = None`.
 
 ## 6. Thực nghiệm để đủ sức thuyết phục phản biện
 
@@ -138,11 +138,11 @@ Với R17, quyền biết “điểm dương” có thể cho phép suy ra một
 
 **Đơn vị chấm.** Hồ sơ × quy tắc × lần kích hoạt × người nhận × mục đích × phiên bản quyền. Chỉ so cùng tập truy vấn. Ghi mẫu số khi câu hỏi không áp dụng. Không gộp nhãn đủ chứng cứ với nhãn cần đối soát. Phân biệt tình huống người duyệt không có quyền xem với tình huống bộ kiểm thiếu dữ kiện.
 
-**Dữ liệu.** Bắt đầu bằng [BPIC2017](https://research.tue.nl/p/en/datasets/bpi-challenge-2017) theo phân hoạch dev của dự án, đo số ca đủ điều kiện cho từng quy tắc, tỷ lệ nhiều offer, nhiều căn cứ thay thế và tần suất trường hợp P1 thực sự hữu ích. Duy trì hai bảng độc lập cho log quan sát và các lỗi nhân tạo từ [giao thức v5.5](../../v55/protocol.json). Gắn chính sách mô phỏng độc lập với nhãn. Nếu số ca R15 có nhiều đường quá ít, thêm R12 cho chuỗi thời gian và R21 cho phản ví dụ. Giữ R17 để kiểm rò rỉ suy luận. Không chọn thêm ca theo kết quả thắng. Nếu chỉ chạy được dữ liệu tổng hợp, mô tả là nghiên cứu phương pháp có kiểm chứng hữu hạn.
+**Dữ liệu.** Bắt đầu bằng [BPIC2017](https://research.tue.nl/p/en/datasets/bpi-challenge-2017) theo phân hoạch dev của dự án, đo số ca đủ điều kiện cho từng quy tắc, tỷ lệ nhiều offer, nhiều căn cứ thay thế và tần suất trường hợp P1 thực sự hữu ích. Duy trì hai bảng độc lập cho log quan sát và các lỗi nhân tạo từ [giao thức v5.5](https://github.com/trongnam58/ch-m/blob/v8.9/v55/protocol.json). Gắn chính sách mô phỏng độc lập với nhãn. Nếu số ca R15 có nhiều đường quá ít, thêm R12 cho chuỗi thời gian và R21 cho phản ví dụ. Giữ R17 để kiểm rò rỉ suy luận. Không chọn thêm ca theo kết quả thắng. Nếu chỉ chạy được dữ liệu tổng hợp, mô tả là nghiên cứu phương pháp có kiểm chứng hữu hạn.
 
-**Thiết kế xác nhận.** Khóa danh sách truy vấn, phép đo và chính sách trước khi đánh giá tập mới. Không dùng lại tập đã xem để kết luận xác nhận. Không tự mở heldout chính thức của [v5.5](../../V5.5.md). Nếu có tập đánh giá độc lập được phê duyệt, lấy bootstrap ghép cặp theo hồ sơ gốc, giữ mọi biến thể của cùng hồ sơ trong một cụm và báo khoảng tin cậy 95%. Không gắn p-value cho bảng vét cạn 512 tổ hợp.
+**Thiết kế xác nhận.** Khóa danh sách truy vấn, phép đo và chính sách trước khi đánh giá tập mới. Không dùng lại tập đã xem để kết luận xác nhận. Không tự mở heldout chính thức của [v5.5](https://github.com/trongnam58/ch-m/blob/v8.9/V5.5.md). Nếu có tập đánh giá độc lập được phê duyệt, lấy bootstrap ghép cặp theo hồ sơ gốc, giữ mọi biến thể của cùng hồ sơ trong một cụm và báo khoảng tin cậy 95%. Không gắn p-value cho bảng vét cạn 512 tổ hợp.
 
-**Nhãn độc lập.** Hai người đọc độc lập xác định các đường được chấp nhận, mệnh đề được phép và hành động phù hợp trước khi xem đầu ra hệ thống. Người thứ ba phân xử. Cho phép nhiều bằng chứng tương đương. Báo mức nhất trí và số trường hợp bất đồng. Tái sử dụng cách làm mù và xoay vòng từ [BPIC55](../../v55/STUDY.md) trong một nghiên cứu mới. Tách nhóm tạo nhãn khỏi nhóm thử giao diện. Mẫu 15 hồ sơ chỉ phù hợp cho thăm dò. Ước lượng cỡ mẫu từ độ biến thiên của thí điểm trước khi tuyên bố hiệu quả với con người.
+**Nhãn độc lập.** Hai người đọc độc lập xác định các đường được chấp nhận, mệnh đề được phép và hành động phù hợp trước khi xem đầu ra hệ thống. Người thứ ba phân xử. Cho phép nhiều bằng chứng tương đương. Báo mức nhất trí và số trường hợp bất đồng. Tái sử dụng cách làm mù và xoay vòng từ [BPIC55](https://github.com/trongnam58/ch-m/blob/v8.9/v55/STUDY.md) trong một nghiên cứu mới. Tách nhóm tạo nhãn khỏi nhóm thử giao diện. Mẫu 15 hồ sơ chỉ phù hợp cho thăm dò. Ước lượng cỡ mẫu từ độ biến thiên của thí điểm trước khi tuyên bố hiệu quả với con người.
 
 **Chỉ số ưu tiên.**
 

@@ -7,8 +7,8 @@ never re-specified. "Broken" rules are those with a real violation in the dev lo
 
 from collections.abc import Callable, Mapping, Sequence
 
-from v89 import protocol as protocol89
-from v89.protocol import pct, span
+from .base import protocol as protocol89
+from .base.protocol import pct, span
 
 FIXED = "2026-12-23"
 # External cases: the first propose roles, as many as on dev, because more cases make wider

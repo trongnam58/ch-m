@@ -7,10 +7,9 @@ trains the release model. The KINDS measure it; those in UNSEEN never appear in 
 from collections.abc import Callable
 from random import Random
 
-from v5.graph import ACT
-from v52 import controls
-from v89 import noise
-
+from .base import noise
+from .core import sql as controls
+from .core.graph import ACT
 from .repair import SECOND, when
 
 HOUR = 3600 * SECOND
