@@ -78,46 +78,47 @@ def load() -> dict:
 
 
 def recall(found: Sequence[str], answer: Sequence[str], k: int) -> float:
-    return len(set(found[:k]) & set(answer)) / min(k, len(answer))
+    """Share of all answers among the first k. Below 1 for certain when there are more than k."""
+    return len(set(found[:k]) & set(answer)) / len(answer)
 
 
 def ranking(questions: Mapping, ask: Callable[[Mapping], Mapping[str, float]]) -> dict:
-    """Recall and first hits where an answer exists. Where none does, how often the best score is lower."""
+    """Over the questions with an answer: any answer, every answer, the mean share of answers among
+    the first k, and `capped`, the share of as many answers as fit in k. Over both kinds: how often the best score is lower where there is none."""
     best = {n: max(ask(q).values(), default=0.0) for n, q in questions.items()}
     found = {n: find.order(ask(q)) for n, q in questions.items()}
-    answered = [n for n, q in questions.items() if q["answer"]]
-    empty = [n for n in questions if n not in answered]
-    pairs = [(best[a], best[e]) for a in answered for e in empty]
+    key = {n: q["answer"] for n, q in questions.items() if q["answer"]}
+    empty = [n for n in questions if n not in key]
+    pairs = [(best[a], best[e]) for a in key for e in empty]
     return {
-        "questions": len(answered),
+        "questions": len(key),
         "without answer": len(empty),
-        "hit": {k: sum(bool(set(found[n][:k]) & set(questions[n]["answer"])) for n in answered) for k in KS},
-        "recall": {
-            k: sum(recall(found[n], questions[n]["answer"], k) for n in answered) / len(answered) for k in KS
+        "any": {k: sum(recall(found[n], a, k) > 0 for n, a in key.items()) for k in KS},
+        "every": {k: sum(recall(found[n], a, k) == 1 for n, a in key.items()) for k in KS},
+        "recall": {k: sum(recall(found[n], a, k) for n, a in key.items()) / len(key) for k in KS},
+        "capped": {
+            k: sum(recall(found[n], a, k) * len(a) / min(k, len(a)) for n, a in key.items()) / len(key)
+            for k in KS
         },
         "tells apart": sum((a > e) + 0.5 * (a == e) for a, e in pairs) / len(pairs),
     }
 
 
 def chosen(questions: Mapping, picks: Mapping[str, Sequence[str] | None]) -> dict:
-    """The model's sets against the key. A refused reply counts as no answer given."""
-    hits = said = wanted = silent = wrong = 0
-    for n, q in questions.items():
-        got, answer = set(picks[n] or ()), set(q["answer"])
-        if answer:
-            hits, said, wanted = hits + len(got & answer), said + len(got), wanted + len(answer)
-            wrong += not got & answer
-        else:
-            silent += picks[n] == []
-    precision, recalled = hits / said if said else 0.0, hits / wanted
-    f1 = 2 * precision * recalled / (precision + recalled) if hits else 0.0
-    empty = sum(not q["answer"] for q in questions.values())
+    """The model's sets against the key, over every question. A provision given where the key has
+    none counts against precision. A refused reply counts as no answer given."""
+    given = {n: set(picks[n] or ()) for n in questions}
+    key = {n: set(q["answer"]) for n, q in questions.items()}
+    empty = [n for n, a in key.items() if not a]
+    hits, said = (sum(len(given[n] & key[n]) for n in questions), sum(map(len, given.values())))
+    wanted = sum(map(len, key.values()))
     return {
-        "precision": precision,
-        "recall": recalled,
-        "f1": f1,
-        "answered without a hit": wrong,
-        "said nothing": [silent, empty],
+        "precision": hits / said if said else None,
+        "recall": hits / wanted,
+        "f1": 2 * hits / (said + wanted),
+        "answered without a hit": sum(bool(a) and not given[n] & a for n, a in key.items()),
+        "without answer": len(empty),
+        "invented there": sum(bool(given[n]) for n in empty),
         "refused": sum(p is None for p in picks.values()),
     }
 

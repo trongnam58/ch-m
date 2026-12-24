@@ -1,0 +1,26 @@
+Đủ bản ghi: ['[R07] Phiếu duyệt chưa có quyết định cho Art5(1).N1.Q1.V2: Không tính "O_Sent (mail and online)" là đã làm bước này? Người duyệt cần điền có hoặc không.'] 
+Mất bản ghi: ['[R07] Đối chiếu chứng từ. Nhật ký không cho thấy bước luật đòi. Đối chiếu chứng từ trước khi kết luận.'] 
+Truy ngược: ['Câu luật: In good time before the consumer is bound by any credit agreement or offer, the creditor and, where applicable, the credit intermediary shall, on the basis of the credit terms and conditions offered by the creditor and, if applica', "Quy tắc: {'id': 'Art5(1).N1.Q1', 'op': 'before', 'trigger': ['A_Pending', 'O_Accepted'], 'needed': [['A_Complete', 'O_Sent (mail and online)', 'O_Sent (online only)']], 'within': None, 'same_offer': True, 'counts': 'complete', 'every': True, 'ties': False, 'calendar': False, 'gaps': [], 'condition': '', 'field': '', 'blank': False, 'open_end': False, 'ban': False}"]
+.
+1 passed, 7 deselected in 39.31s
+Đủ bản ghi: ['[Art5(1).N1.Q1] Phiếu duyệt chưa có quyết định cho Art5(1).N1.Q1.V2: Không tính "O_Sent (mail and online)" là đã làm bước này? Người duyệt cần điền có hoặc không.'] 
+Mất bản ghi: ['[Art5(1).N1.Q1] Tìm bản ghi A_Complete. Không có dấu vết nào nói được là chưa làm hay mất bản ghi.'] 
+Truy ngược: ['Câu luật: In good time before the consumer is bound by any credit agreement or offer, the creditor and, where applicable, the credit intermediary shall, on the basis of the credit terms and conditions offered by the creditor and, if applica', "Quy tắc: {'id': 'Art5(1).N1.Q1', 'op': 'before', 'trigger': ['A_Pending', 'O_Accepted'], 'needed': [['A_Complete', 'O_Sent (mail and online)', 'O_Sent (online only)']], 'within': None, 'same_offer': True, 'counts': 'complete', 'every': True, 'ties': False, 'calendar': False, 'gaps': [], 'condition': '', 'field': '', 'blank': False, 'open_end': False, 'ban': False}"]
+.Đủ bản ghi: ['Không còn việc nào cần làm thêm trong phần bạn được xem.'] 
+Mất bản ghi: ['[Art8(1).N1.Q1] Tìm bản ghi A_Validating. Không có dấu vết nào nói được là chưa làm hay mất bản ghi.'] 
+Truy ngược: ["Câu luật: Member States shall ensure that, before the conclusion of the credit agreement, the creditor assesses the consumer's creditworthiness on the basis of sufficient information, where appropriate obtained from the consumer and, where ", "Quy tắc: {'id': 'Art8(1).N1.Q1', 'op': 'before', 'trigger': ['A_Pending'], 'needed': [['A_Validating']], 'within': None, 'same_offer': False, 'counts': 'complete', 'every': True, 'ties': False, 'calendar': False, 'gaps': [], 'condition': '', 'field': '', 'blank': False, 'open_end': False, 'ban': False}"]
+.
+2 passed, 6 deselected in 74.58s (0:01:14)
+Đủ bản ghi: ['Không còn việc nào cần làm thêm trong phần bạn được xem.'] 
+Mất bản ghi: ['[Art8(1).N1.Q1] Tìm bản ghi A_Validating. Không có dấu vết nào nói được là chưa làm hay mất bản ghi.'] 
+Truy ngược: ["Câu luật: Member States shall ensure that, before the conclusion of the credit agreement, the creditor assesses the consumer's creditworthiness on the basis of sufficient information, where appropriate obtained from the consumer and, where ", "Quy tắc: {'id': 'Art8(1).N1.Q1', 'op': 'before', 'trigger': ['A_Pending'], 'needed': [['A_Validating']], 'within': None, 'same_offer': False, 'counts': 'complete', 'every': True, 'ties': False, 'calendar': False, 'gaps': [], 'condition': '', 'field': '', 'blank': False, 'open_end': False, 'ban': False}"]
+.Đủ bản ghi: ['Không còn việc nào cần làm thêm trong phần bạn được xem.'] 
+Mất bản ghi: ['[Art18(1).N1.Q1] Tìm bản ghi A_Validating. Không có dấu vết nào nói được là chưa làm hay mất bản ghi.'] 
+Truy ngược: ['Câu luật: Member States shall ensure that, before concluding a credit agreement, the creditor makes a thorough assessment of the consumer’s creditworthiness', "Quy tắc: {'id': 'Art18(1).N1.Q1', 'op': 'before', 'trigger': ['A_Pending'], 'needed': [['A_Validating']], 'within': None, 'same_offer': False, 'counts': 'complete', 'every': True, 'ties': False, 'calendar': False, 'gaps': [], 'condition': '', 'field': '', 'blank': False, 'open_end': False, 'ban': False}"]
+.
+2 passed, 6 deselected in 135.73s (0:02:15)
+..
+Trước: {'id': 'Art5(1).N1.Q1', 'op': 'before', 'trigger': ['A_Pending', 'O_Accepted'], 'needed': [['A_Complete', 'O_Sent (mail and online)', 'O_Sent (online only)']], 'within': None, 'same_offer': True, 'counts': 'complete', 'every': True, 'ties': False, 'calendar': False, 'gaps': [], 'condition': '', 'field': '', 'blank': False, 'open_end': False, 'ban': False} 
+Sau: {'Art5(1).N1.Q1': {'id': 'Art5(1).N1.Q1', 'op': 'before', 'trigger': ['A_Complete', 'O_Sent (mail and online)', 'O_Sent (online only)'], 'needed': [['A_Pending', 'O_Accepted']], 'within': None, 'same_offer': True, 'counts': 'complete', 'every': True, 'ties': False, 'calendar': False, 'gaps': [], 'condition': '', 'field': '', 'blank': False, 'open_end': False, 'ban': True}, 'Art8(1).N1.Q1': {'id': 'Art8(1).N1.Q1', 'op': 'before', 'trigger': ['A_Pending'], 'needed': [['A_Validating']], 'within': None, 'same_offer': False, 'counts': 'complete', 'every': True, 'ties': False, 'calendar': False, 'gaps': [], 'condition': '', 'field': '', 'blank': False, 'open_end': False, 'ban': False}}
+.
+3 passed, 5 deselected in 45.73s

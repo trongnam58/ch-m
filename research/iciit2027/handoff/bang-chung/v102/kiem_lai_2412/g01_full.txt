@@ -1,0 +1,35 @@
+PDF occurrences with offsets: 226
+.Product checks accepted the empty stored offset
+.V01, V02 · chỉ duyệt quy tắc, cách hiểu để trống (chưa trả lời; Q1 có; Q1 có và đã xem tài liệu; Q1 không):
+    61 ((), (), (), ())
+    52 (('PROOF', 'DECIDE'), ('PROOF', 'DECIDE'), ('DECIDE',), ('PROOF',))
+    7 (('ASK_POLICY',), ('PROOF',), (), ('CONFIRM',))
+    3 (('ASK_POLICY', 'DECIDE'), ('PROOF',), (), ('CONFIRM', 'DECIDE'))
+    2 (('PROOF', 'DECIDE', 'DECIDE'), ('PROOF', 'DECIDE', 'DECIDE'), ('DECIDE', 'DECIDE'), ('PROOF',))
+V01, V02 · duyệt cách hiểu 'không tính gửi online', bác các cách khác (chưa trả lời; Q1 có; Q1 có và đã xem tài liệu; Q1 không):
+    61 ((), (), (), ())
+    54 (('PROOF',), ('PROOF',), (), ('PROOF',))
+    10 (('ASK_POLICY',), ('PROOF',), (), ('CONFIRM',))
+V01, V02 · bác mọi cách hiểu (chưa trả lời; Q1 có; Q1 có và đã xem tài liệu; Q1 không):
+    61 ((), (), (), ())
+    54 (('PROOF',), ('PROOF',), (), ('PROOF',))
+    10 (('PROOF',), ('PROOF',), (), ('CONFIRM',))
+no policy dừng: Chưa có chính sách. Chạy `python -m v90 policy`, đọc file, rồi `approve`.
+policy Đề xuất ở <tmp>\policy.json. Chưa cấp quyền cho ai. Đọc, sửa, rồi chạy `approve`.
+no grants dừng: Chưa có quyền theo trường. Chạy `python -m v10 fields`, đọc, sửa, rồi `fields approve`.
+draft grants Đề xuất ở <tmp>\fields.json. Chưa cấp quyền cho ai. Không trường nào được xem giá trị gốc.
+approve grants for simulated audit Đã duyệt <tmp>\fields.json. Sửa file sau lúc này thì phải duyệt lại.
+policy unsigned Không có hồ sơ này hoặc không có quyền xem.
+approve simulated policy VT1: 33 người, xem 11 loại: A_Accepted, A_Complete, A_Concept, A_Create Application, O_Cancelled, O_Create Offer, O_Created, O_Sent (mail and online), W_Call after offers, W_Call incomplete files, W_Complete application | VT2: 22 người, xem 9 loại: A_Accepted, A_Complete, A_Concept, A_Create Application, O_Create Offer, O_Created, O_Sent
+unanswered [R07] Hỏi người phụ trách chính sách, một lần cho mọi hồ sơ: Offer chỉ gửi bằng kênh online có tính là đã gửi không?
+review 105 chỗ có thể loại trừ, 7 quy tắc, 21 cách hiểu khác. | Trong đó 1 quy tắc nối bằng tay, không phải máy soạn.
+approved candidate [R07] Đã hỏi người phụ trách chính sách, đang chờ trả lời: Offer chỉ gửi bằng kênh online có tính là đã gửi không?
+simulated Q1 yes Đã ghi. Câu Q1 không được hỏi lại, trừ khi câu hỏi hoặc văn bản luật đổi.
+after Q1 [R07] Xem tài liệu: Bản sao của Standard European Consumer Credit Information (SECCI) đã được gửi đi hoặc xác nhận về việc người tiêu dùng đã nhận được tài liệu này. Thứ tự đã đúng. Cần thấy trong tài liệu: Log chỉ ghi nhận việc gửi đi (sent) mà không xác nhận nội dung tài liệu là SECCI (Standard European Consumer Credit Information) hay
+document examined Không còn việc nào cần làm thêm trong phần bạn được xem.
+invalid code dừng: --have nhận mã kiểm tra, mã quy tắc hoặc tên hoạt động: R7
+all checks [R16, R18] Tìm bản ghi O_Sent (mail and online) của 1 offer. Dấu vết đi kèm khớp với một bước khác, nên nhiều khả năng bước này không diễn ra. | [R12] Hỏi người phụ trách chính sách, một lần cho mọi hồ sơ: Cuộc gọi bị bỏ dở có tính là đã gọi không?
+outsider Không có hồ sơ này hoặc không có quyền xem.
+withdraw grants dừng: Chưa có quyền theo trường. Chạy `python -m v10 fields`, đọc, sửa, rồi `fields approve`.
+.
+3 passed in 52.63s

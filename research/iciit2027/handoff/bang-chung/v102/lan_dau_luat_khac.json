@@ -1,0 +1,2082 @@
+{
+ "code": {
+  "citations": "5fbaabe695e2c5b0ed0544a5cb91a5aa67ace74366c8718e99cbaffc7b4a84e1",
+  "effects": "6aecf06871753aeda3b5616092f890a0c5ec6ca127a3aa3338fdb88b4fea8ce4",
+  "document": "64ef64538fb38a7148be558b4df2909a41f6a046166ae97140889b9c29211d0e"
+ },
+ "seed": 2026,
+ "links": {
+  "2014/17#Art11(3)@3-215": [
+   {
+    "act": "",
+    "target": "Art11(2)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraph 2"
+   },
+   {
+    "act": "",
+    "target": "Art11(3)",
+    "points": [
+     "(a)",
+     "(b)",
+     "(j)"
+    ],
+    "effect": "relies on",
+    "status": "missing",
+    "words": "points (a), (b) or (j)"
+   }
+  ],
+  "2014/17#Art12(3)@3-422": [
+   {
+    "act": "",
+    "target": "Art12(1)",
+    "points": [],
+    "effect": "overrides",
+    "status": "resolved",
+    "words": "paragraph 1"
+   }
+  ],
+  "2014/17#Art14(9)@3-297": [
+   {
+    "act": "",
+    "target": "Art40",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 40"
+   },
+   {
+    "act": "",
+    "target": "AnnexII",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Part A of Annex II"
+   }
+  ],
+  "2014/17#Art15(1)@3-616": [
+   {
+    "act": "",
+    "target": "Art4",
+    "points": [
+     "(5)"
+    ],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "point 5 of Article 4"
+   }
+  ],
+  "2014/17#Art15(1)@774-1603": [
+   {
+    "act": "",
+    "target": "Art22(4)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 22(4)"
+   }
+  ],
+  "2014/17#Art16(1)@407-1060": [
+   {
+    "act": "",
+    "target": "Art14",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Article 14"
+   },
+   {
+    "act": "",
+    "target": "Art14",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 14 and 15"
+   },
+   {
+    "act": "",
+    "target": "Art15",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 14 and 15"
+   }
+  ],
+  "2014/17#Art17(1)@3-95": [
+   {
+    "act": "",
+    "target": "AnnexI",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Annex I"
+   }
+  ],
+  "2014/17#Art17(8)@3-404": [
+   {
+    "act": "",
+    "target": "Art40",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 40"
+   },
+   {
+    "act": "",
+    "target": "AnnexI",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Annex I"
+   },
+   {
+    "act": "",
+    "target": "AnnexI",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Annex I"
+   }
+  ],
+  "2014/17#Art18(4)@285-440": [
+   {
+    "act": "",
+    "target": "Art20",
+    "points": [],
+    "effect": "definition",
+    "status": "resolved",
+    "words": "Article 20"
+   }
+  ],
+  "2014/17#Art18(5)@3-616": [
+   {
+    "act": "95/46",
+    "target": "Art10",
+    "points": [],
+    "effect": "relies on",
+    "status": "external",
+    "words": "Article 10"
+   }
+  ],
+  "2014/17#Art2(2)@3-456": [
+   {
+    "act": "",
+    "target": "Art2(1)",
+    "points": [],
+    "effect": "overrides",
+    "status": "resolved",
+    "words": "paragraph 1"
+   },
+   {
+    "act": "",
+    "target": "Art14(2)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 14(2)"
+   },
+   {
+    "act": "",
+    "target": "AnnexII",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Annex II"
+   },
+   {
+    "act": "",
+    "target": "Art17(1)",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Article 17(1) to (5), (7) and (8)"
+   },
+   {
+    "act": "",
+    "target": "Art17(2)",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Article 17(1) to (5), (7) and (8)"
+   },
+   {
+    "act": "",
+    "target": "Art17(3)",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Article 17(1) to (5), (7) and (8)"
+   },
+   {
+    "act": "",
+    "target": "Art17(4)",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Article 17(1) to (5), (7) and (8)"
+   },
+   {
+    "act": "",
+    "target": "Art17(5)",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Article 17(1) to (5), (7) and (8)"
+   },
+   {
+    "act": "",
+    "target": "Art17(7)",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Article 17(1) to (5), (7) and (8)"
+   },
+   {
+    "act": "",
+    "target": "Art17(8)",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Article 17(1) to (5), (7) and (8)"
+   },
+   {
+    "act": "",
+    "target": "AnnexI",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Annex I"
+   }
+  ],
+  "2014/17#Art21(2)@3-143": [
+   {
+    "act": "",
+    "target": "Art21(1)",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Paragraph 1"
+   }
+  ],
+  "2014/17#Art22(2)@3-816": [
+   {
+    "act": "",
+    "target": "Art22(3)",
+    "points": [
+     "(b)"
+    ],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "point (b) of paragraph 3"
+   },
+   {
+    "act": "",
+    "target": "Art22(3)",
+    "points": [
+     "(c)"
+    ],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "point (c) of paragraph 3"
+   }
+  ],
+  "2014/17#Art22(3)@3-403": [
+   {
+    "act": "",
+    "target": "Art7",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 7 and 9"
+   },
+   {
+    "act": "",
+    "target": "Art9",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 7 and 9"
+   }
+  ],
+  "2014/17#Art22(3)@404-1802": [
+   {
+    "act": "",
+    "target": "Art22(3)",
+    "points": [
+     "(a)",
+     "(b)",
+     "(c)"
+    ],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "points (a), (b) and (c)"
+   }
+  ],
+  "2014/17#Art22(4)@840-973": [],
+  "2014/17#Art22(7)@3-251": [
+   {
+    "act": "",
+    "target": "Art16",
+    "points": [],
+    "effect": "without prejudice",
+    "status": "resolved",
+    "words": "Article 16"
+   }
+  ],
+  "2014/17#Art23(2)@475-811": [
+   {
+    "act": "",
+    "target": "Art23(2)",
+    "points": [
+     "(a)",
+     "(b)"
+    ],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "points (a) and (b) of the first subparagraph"
+   },
+   {
+    "act": "",
+    "target": "Art23(2)",
+    "points": [
+     "(a)",
+     "(b)"
+    ],
+    "effect": "condition",
+    "status": "resolved",
+    "words": "points (a) and (b) of the first subparagraph"
+   }
+  ],
+  "2014/17#Art25(5)@3-254": [
+   {
+    "act": "",
+    "target": "Art25(1)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraph 1"
+   }
+  ],
+  "2014/17#Art29(1)@230-409": [
+   {
+    "act": "",
+    "target": "Art31",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 31"
+   }
+  ],
+  "2014/17#Art29(2)@3-430": [
+   {
+    "act": "",
+    "target": "Art9",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 9"
+   }
+  ],
+  "2014/17#Art29(4)@518-1035": [
+   {
+    "act": "",
+    "target": "Art32(3)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 32(3)"
+   }
+  ],
+  "2014/17#Art29(4)@1227-1519": [
+   {
+    "act": "",
+    "target": "Art31",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 31"
+   }
+  ],
+  "2014/17#Art29(7)@180-244": [
+   {
+    "act": "",
+    "target": "Art30",
+    "points": [],
+    "effect": "without prejudice",
+    "status": "resolved",
+    "words": "Articles 30 and 31"
+   },
+   {
+    "act": "",
+    "target": "Art31",
+    "points": [],
+    "effect": "without prejudice",
+    "status": "resolved",
+    "words": "Articles 30 and 31"
+   }
+  ],
+  "2014/17#Art29(8)@3-419": [
+   {
+    "act": "",
+    "target": "Art4",
+    "points": [
+     "(5)"
+    ],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "point 5 of Article 4"
+   }
+  ],
+  "2014/17#Art3(2)@3-1421": [
+   {
+    "act": "",
+    "target": "Art3(1)",
+    "points": [
+     "(a)"
+    ],
+    "effect": "condition",
+    "status": "resolved",
+    "words": "point (a) of paragraph 1"
+   }
+  ],
+  "2014/17#Art30(1)@3-265": [
+   {
+    "act": "",
+    "target": "Art31(1)",
+    "points": [],
+    "effect": "without prejudice",
+    "status": "resolved",
+    "words": "Article 31(1)"
+   },
+   {
+    "act": "",
+    "target": "Art4",
+    "points": [
+     "(a)(7)"
+    ],
+    "effect": "relies on",
+    "status": "missing",
+    "words": "point (a) of point 7 of Article 4"
+   }
+  ],
+  "2014/17#Art31(2)@3-155": [
+   {
+    "act": "",
+    "target": "Art29(2)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 29(2)"
+   }
+  ],
+  "2014/17#Art31(3)@3-177": [
+   {
+    "act": "",
+    "target": "Art34",
+    "points": [],
+    "effect": "without prejudice",
+    "status": "resolved",
+    "words": "Article 34"
+   }
+  ],
+  "2014/17#Art32(1)@3-495": [
+   {
+    "act": "",
+    "target": "Art29(1)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 29(1)"
+   }
+  ],
+  "2014/17#Art32(4)@3-504": [
+   {
+    "act": "",
+    "target": "Art32(3)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "the second subparagraph of paragraph 3"
+   },
+   {
+    "act": "",
+    "target": "Art34",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 34"
+   }
+  ],
+  "2014/17#Art33(1)@3-921": [
+   {
+    "act": "",
+    "target": "Art29",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 29"
+   },
+   {
+    "act": "",
+    "target": "Art4",
+    "points": [
+     "(5)"
+    ],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "point 5 of Article 4"
+   }
+  ],
+  "2014/17#Art34(2)@3-359": [
+   {
+    "act": "",
+    "target": "Art7(1)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 7(1)"
+   },
+   {
+    "act": "",
+    "target": "Art8",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art9",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art10",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art11",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art13",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art14",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art15",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art16",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art17",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art20",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art22",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art39",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   }
+  ],
+  "2014/17#Art34(2)@360-743": [
+   {
+    "act": "",
+    "target": "Art7(1)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 7(1)"
+   },
+   {
+    "act": "",
+    "target": "Art8",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art9",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art10",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art11",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art13",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art14",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art15",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art16",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art17",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art20",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art22",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art39",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 8, 9, 10, 11, 13, 14, 15, 16, 17, 20, 22 and 39"
+   }
+  ],
+  "2014/17#Art34(4)@3-622": [
+   {
+    "act": "",
+    "target": "Art34(2)",
+    "points": [],
+    "effect": "except",
+    "status": "resolved",
+    "words": "paragraph 2"
+   }
+  ],
+  "2014/17#Art36(2)@3-138": [
+   {
+    "act": "",
+    "target": "Art36(1)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraph 1"
+   }
+  ],
+  "2014/17#Art36(4)@3-685": [
+   {
+    "act": "",
+    "target": "Art36(3)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraph 3"
+   }
+  ],
+  "2014/17#Art46@80-308": [
+   {
+    "act": "",
+    "target": "Art46",
+    "points": [
+     "(2)(c)"
+    ],
+    "effect": "overrides",
+    "status": "missing",
+    "words": "point (c) of paragraph 2"
+   }
+  ],
+  "2014/17#Art48@0-399": [
+   {
+    "act": "",
+    "target": "Art13(1)",
+    "points": [],
+    "effect": "amends",
+    "status": "resolved",
+    "words": "second subparagraph of Article 13(1)"
+   }
+  ],
+  "2014/17#Art7(1)@791-944": [
+   {
+    "act": "",
+    "target": "Art22(3)",
+    "points": [
+     "(a)"
+    ],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "point (a) of Article 22(3)"
+   }
+  ],
+  "2014/17#Art7(2)@3-281": [
+   {
+    "act": "",
+    "target": "Art7(1)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraph 1"
+   }
+  ],
+  "2014/17#Art9(1)@3-405": [
+   {
+    "act": "",
+    "target": "Art4",
+    "points": [
+     "(5)"
+    ],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "point 5 of Article 4"
+   }
+  ],
+  "2014/17#Art9(2)@3-271": [
+   {
+    "act": "",
+    "target": "Art9(3)",
+    "points": [],
+    "effect": "except",
+    "status": "resolved",
+    "words": "paragraph 3"
+   },
+   {
+    "act": "",
+    "target": "AnnexIII",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Annex III"
+   }
+  ],
+  "2014/17#Art9(3)@3-685": [
+   {
+    "act": "",
+    "target": "AnnexIII",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Annex III"
+   },
+   {
+    "act": "",
+    "target": "Art9(1)",
+    "points": [
+     "(b)",
+     "(c)",
+     "(e)",
+     "(f)"
+    ],
+    "effect": "relies on",
+    "status": "missing",
+    "words": "points (b), (c), (e) and (f) of paragraph 1"
+   },
+   {
+    "act": "",
+    "target": "AnnexIII",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Annex III"
+   }
+  ],
+  "2014/17#Art9(4)@3-343": [
+   {
+    "act": "",
+    "target": "Art9(1)",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "paragraph 1"
+   }
+  ],
+  "2023/2225#Art10(1)@717-1176": [
+   {
+    "act": "",
+    "target": "Art26",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 26"
+   }
+  ],
+  "2023/2225#Art10(2)@297-493": [
+   {
+    "act": "2002/65",
+    "target": "Art3(1)",
+    "points": [],
+    "effect": "cites",
+    "status": "external",
+    "words": "Article 3(1) and (2)"
+   },
+   {
+    "act": "2002/65",
+    "target": "Art3(2)",
+    "points": [],
+    "effect": "cites",
+    "status": "external",
+    "words": "Article 3(1) and (2)"
+   }
+  ],
+  "2023/2225#Art11(2)@3-1788": [
+   {
+    "act": "",
+    "target": "Art2(6)",
+    "points": [],
+    "effect": "condition",
+    "status": "resolved",
+    "words": "Article 2(6) or (7)"
+   },
+   {
+    "act": "",
+    "target": "Art2(7)",
+    "points": [],
+    "effect": "condition",
+    "status": "resolved",
+    "words": "Article 2(6) or (7)"
+   },
+   {
+    "act": "",
+    "target": "Art10(1)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 10(1)"
+   },
+   {
+    "act": "",
+    "target": "Art10(3)",
+    "points": [],
+    "effect": "overrides",
+    "status": "resolved",
+    "words": "Article 10(3)"
+   }
+  ],
+  "2023/2225#Art12(1)@480-1072": [
+   {
+    "act": "",
+    "target": "Art10",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 10, 11 and 38"
+   },
+   {
+    "act": "",
+    "target": "Art11",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 10, 11 and 38"
+   },
+   {
+    "act": "",
+    "target": "Art38",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 10, 11 and 38"
+   }
+  ],
+  "2023/2225#Art16(3)@3-1241": [
+   {
+    "act": "",
+    "target": "Art16(3)",
+    "points": [
+     "(a)"
+    ],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "point (a)"
+   }
+  ],
+  "2023/2225#Art16(4)@754-887": [],
+  "2023/2225#Art18(4)@3-159": [
+   {
+    "act": "",
+    "target": "Art18(1)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraph 1"
+   }
+  ],
+  "2023/2225#Art18(6)@3-348": [
+   {
+    "act": "",
+    "target": "Art18(1)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraph 1"
+   }
+  ],
+  "2023/2225#Art18(7)@288-462": [
+   {
+    "act": "",
+    "target": "Art18(3)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraph 3"
+   }
+  ],
+  "2023/2225#Art19(5)@3-270": [
+   {
+    "act": "2016/679",
+    "target": "Art9(1)",
+    "points": [],
+    "effect": "relies on",
+    "status": "external",
+    "words": "Article 9(1)"
+   },
+   {
+    "act": "",
+    "target": "Art19(1)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraph 1"
+   }
+  ],
+  "2023/2225#Art19(6)@3-356": [
+   {
+    "act": "",
+    "target": "Art19(1)",
+    "points": [],
+    "effect": "condition",
+    "status": "resolved",
+    "words": "paragraph 1"
+   }
+  ],
+  "2023/2225#Art2(4)@3-229": [
+   {
+    "act": "",
+    "target": "Art1",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50"
+   },
+   {
+    "act": "",
+    "target": "Art2",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50"
+   },
+   {
+    "act": "",
+    "target": "Art3",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50"
+   },
+   {
+    "act": "",
+    "target": "Art17",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50"
+   },
+   {
+    "act": "",
+    "target": "Art19",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50"
+   },
+   {
+    "act": "",
+    "target": "Art25",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50"
+   },
+   {
+    "act": "",
+    "target": "Art31",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50"
+   },
+   {
+    "act": "",
+    "target": "Art35",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50"
+   },
+   {
+    "act": "",
+    "target": "Art36",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50"
+   },
+   {
+    "act": "",
+    "target": "Art39",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50"
+   },
+   {
+    "act": "",
+    "target": "Art40",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50"
+   },
+   {
+    "act": "",
+    "target": "Art41",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50"
+   },
+   {
+    "act": "",
+    "target": "Art42",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50"
+   },
+   {
+    "act": "",
+    "target": "Art43",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50"
+   },
+   {
+    "act": "",
+    "target": "Art44",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50"
+   },
+   {
+    "act": "",
+    "target": "Art45",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50"
+   },
+   {
+    "act": "",
+    "target": "Art46",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50"
+   },
+   {
+    "act": "",
+    "target": "Art47",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50"
+   },
+   {
+    "act": "",
+    "target": "Art48",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50"
+   },
+   {
+    "act": "",
+    "target": "Art49",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50"
+   },
+   {
+    "act": "",
+    "target": "Art50",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50"
+   },
+   {
+    "act": "",
+    "target": "Art18",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Article 18"
+   }
+  ],
+  "2023/2225#Art2(8)@3-493": [
+   {
+    "act": "",
+    "target": "Art8(3)",
+    "points": [
+     "(d)",
+     "(e)",
+     "(f)"
+    ],
+    "effect": "disapplies",
+    "status": "resolved",
+    "words": "Article 8(3), points (d), (e) and (f)"
+   },
+   {
+    "act": "",
+    "target": "Art10(5)",
+    "points": [],
+    "effect": "disapplies",
+    "status": "resolved",
+    "words": "Article 10(5)"
+   },
+   {
+    "act": "",
+    "target": "Art11(4)",
+    "points": [],
+    "effect": "disapplies",
+    "status": "resolved",
+    "words": "Article 11(4)"
+   },
+   {
+    "act": "",
+    "target": "Art21(3)",
+    "points": [],
+    "effect": "disapplies",
+    "status": "resolved",
+    "words": "Article 21(3)"
+   }
+  ],
+  "2023/2225#Art21(2)@3-253": [
+   {
+    "act": "",
+    "target": "Art21(1)",
+    "points": [
+     "(i)"
+    ],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "paragraph 1, first subparagraph, point (i)"
+   }
+  ],
+  "2023/2225#Art21(3)@3-615": [
+   {
+    "act": "",
+    "target": "Art21(1)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraph 1"
+   }
+  ],
+  "2023/2225#Art23(2)@3-691": [
+   {
+    "act": "",
+    "target": "Art23(1)",
+    "points": [],
+    "effect": "overrides",
+    "status": "resolved",
+    "words": "paragraph 1"
+   },
+   {
+    "act": "",
+    "target": "Art23(1)",
+    "points": [],
+    "effect": "cites",
+    "status": "pending",
+    "words": "in that paragraph"
+   }
+  ],
+  "2023/2225#Art26(1)@519-757": [
+   {
+    "act": "",
+    "target": "Art26(5)",
+    "points": [
+     "(a)"
+    ],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraph 5, first subparagraph, point (a)"
+   }
+  ],
+  "2023/2225#Art26(2)@3-247": [
+   {
+    "act": "",
+    "target": "Art20",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 20 and 21"
+   },
+   {
+    "act": "",
+    "target": "Art21",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 20 and 21"
+   }
+  ],
+  "2023/2225#Art26(2)@248-408": [
+   {
+    "act": "",
+    "target": "Art21(1)",
+    "points": [
+     "(p)"
+    ],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 21(1), first subparagraph, point (p)"
+   }
+  ],
+  "2023/2225#Art26(4)@3-425": [
+   {
+    "act": "",
+    "target": "Art26(1)",
+    "points": [],
+    "effect": "overrides",
+    "status": "resolved",
+    "words": "paragraph 1"
+   },
+   {
+    "act": "",
+    "target": "Art26(1)",
+    "points": [],
+    "effect": "cites",
+    "status": "pending",
+    "words": "in that paragraph"
+   }
+  ],
+  "2023/2225#Art26(5)@3-695": [
+   {
+    "act": "",
+    "target": "Art21(1)",
+    "points": [
+     "(p)"
+    ],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 21(1), first subparagraph, point (p)"
+   },
+   {
+    "act": "",
+    "target": "Art26(1)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraph 1"
+   },
+   {
+    "act": "",
+    "target": "Art26(5)",
+    "points": [
+     "(a)"
+    ],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "point (a)"
+   }
+  ],
+  "2023/2225#Art26(5)@696-821": [
+   {
+    "act": "",
+    "target": "Art26(5)",
+    "points": [
+     "(b)"
+    ],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "point (b)"
+   }
+  ],
+  "2023/2225#Art26(7)@3-147": [
+   {
+    "act": "",
+    "target": "Art26(1)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraphs 1, 5 and 6"
+   },
+   {
+    "act": "",
+    "target": "Art26(5)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraphs 1, 5 and 6"
+   },
+   {
+    "act": "",
+    "target": "Art26(6)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraphs 1, 5 and 6"
+   },
+   {
+    "act": "2002/65",
+    "target": "Art6",
+    "points": [],
+    "effect": "disapplies",
+    "status": "external",
+    "words": "Articles 6 and 7"
+   },
+   {
+    "act": "2002/65",
+    "target": "Art7",
+    "points": [],
+    "effect": "disapplies",
+    "status": "external",
+    "words": "Articles 6 and 7"
+   }
+  ],
+  "2023/2225#Art26(8)@3-316": [
+   {
+    "act": "",
+    "target": "Art26(1)",
+    "points": [],
+    "effect": "disapplies",
+    "status": "resolved",
+    "words": "paragraphs 1 to 6"
+   },
+   {
+    "act": "",
+    "target": "Art26(2)",
+    "points": [],
+    "effect": "disapplies",
+    "status": "resolved",
+    "words": "paragraphs 1 to 6"
+   },
+   {
+    "act": "",
+    "target": "Art26(3)",
+    "points": [],
+    "effect": "disapplies",
+    "status": "resolved",
+    "words": "paragraphs 1 to 6"
+   },
+   {
+    "act": "",
+    "target": "Art26(4)",
+    "points": [],
+    "effect": "disapplies",
+    "status": "resolved",
+    "words": "paragraphs 1 to 6"
+   },
+   {
+    "act": "",
+    "target": "Art26(5)",
+    "points": [],
+    "effect": "disapplies",
+    "status": "resolved",
+    "words": "paragraphs 1 to 6"
+   },
+   {
+    "act": "",
+    "target": "Art26(6)",
+    "points": [],
+    "effect": "disapplies",
+    "status": "resolved",
+    "words": "paragraphs 1 to 6"
+   },
+   {
+    "act": "",
+    "target": "Art10",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 10, 11, 20 and 21"
+   },
+   {
+    "act": "",
+    "target": "Art11",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 10, 11, 20 and 21"
+   },
+   {
+    "act": "",
+    "target": "Art20",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 10, 11, 20 and 21"
+   },
+   {
+    "act": "",
+    "target": "Art21",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 10, 11, 20 and 21"
+   }
+  ],
+  "2023/2225#Art29(3)@3-419": [
+   {
+    "act": "",
+    "target": "Art29(2)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraph 2"
+   }
+  ],
+  "2023/2225#Art29(4)@3-518": [
+   {
+    "act": "",
+    "target": "Art29(2)",
+    "points": [],
+    "effect": "overrides",
+    "status": "resolved",
+    "words": "paragraph 2"
+   },
+   {
+    "act": "",
+    "target": "Art29(2)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraph 2"
+   },
+   {
+    "act": "",
+    "target": "Art29(2)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraph 2"
+   }
+  ],
+  "2023/2225#Art3@0-6861": [
+   {
+    "act": "",
+    "target": "Art30",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 30"
+   },
+   {
+    "act": "",
+    "target": "Art3",
+    "points": [
+     "(a)"
+    ],
+    "effect": "condition",
+    "status": "missing",
+    "words": "point (a)"
+   },
+   {
+    "act": "",
+    "target": "Art4(4)",
+    "points": [],
+    "effect": "definition",
+    "status": "missing",
+    "words": "Article 4, point (4)"
+   },
+   {
+    "act": "",
+    "target": "Art3",
+    "points": [
+     "(12)"
+    ],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "point (12)"
+   },
+   {
+    "act": "",
+    "target": "Art3",
+    "points": [
+     "(6)",
+     "(8)"
+    ],
+    "effect": "definition",
+    "status": "resolved",
+    "words": "Article 3, points (6) and (8)"
+   }
+  ],
+  "2023/2225#Art30(1)@3-135": [
+   {
+    "act": "",
+    "target": "AnnexIII",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Part I of Annex III"
+   }
+  ],
+  "2023/2225#Art30(5)@146-647": [
+   {
+    "act": "",
+    "target": "AnnexIII",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Part II of Annex III"
+   },
+   {
+    "act": "",
+    "target": "Art45",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 45"
+   },
+   {
+    "act": "",
+    "target": "AnnexIII",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Part II of Annex III"
+   }
+  ],
+  "2023/2225#Art31(3)@3-141": [
+   {
+    "act": "",
+    "target": "Art31(1)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraph 1"
+   }
+  ],
+  "2023/2225#Art31(4)@3-142": [
+   {
+    "act": "",
+    "target": "Art31(1)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraph 1"
+   }
+  ],
+  "2023/2225#Art32(1)@3-531": [
+   {
+    "act": "",
+    "target": "Art7",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 7 and 8"
+   },
+   {
+    "act": "",
+    "target": "Art8",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Articles 7 and 8"
+   }
+  ],
+  "2023/2225#Art32(1)@532-845": [
+   {
+    "act": "",
+    "target": "Art32(1)",
+    "points": [
+     "(c)",
+     "(d)"
+    ],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "points (c) and (d)"
+   }
+  ],
+  "2023/2225#Art35(2)@3-213": [
+   {
+    "act": "",
+    "target": "Art35(1)",
+    "points": [
+     "(b)"
+    ],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "paragraph 1, third subparagraph, point (b)"
+   }
+  ],
+  "2023/2225#Art37(3)@3-614": [
+   {
+    "act": "",
+    "target": "Art37(1)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraph 1"
+   }
+  ],
+  "2023/2225#Art38@0-666": [
+   {
+    "act": "",
+    "target": "Art38",
+    "points": [
+     "(b)"
+    ],
+    "effect": "condition",
+    "status": "resolved",
+    "words": "point (b)"
+   },
+   {
+    "act": "",
+    "target": "Art38",
+    "points": [
+     "(b)"
+    ],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "point (b)"
+   }
+  ],
+  "2023/2225#Art42(2)@3-472": [
+   {
+    "act": "",
+    "target": "Art2(5)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 2(5) to (8)"
+   },
+   {
+    "act": "",
+    "target": "Art2(6)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 2(5) to (8)"
+   },
+   {
+    "act": "",
+    "target": "Art2(7)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 2(5) to (8)"
+   },
+   {
+    "act": "",
+    "target": "Art2(8)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 2(5) to (8)"
+   },
+   {
+    "act": "",
+    "target": "Art8(8)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 8(8)"
+   },
+   {
+    "act": "",
+    "target": "Art14(2)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 14(2) and (3)"
+   },
+   {
+    "act": "",
+    "target": "Art14(3)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 14(2) and (3)"
+   },
+   {
+    "act": "",
+    "target": "Art16(4)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 16(4) and (6)"
+   },
+   {
+    "act": "",
+    "target": "Art16(6)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 16(4) and (6)"
+   },
+   {
+    "act": "",
+    "target": "Art18(11)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 18(11)"
+   },
+   {
+    "act": "",
+    "target": "Art24(5)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 24(5)"
+   },
+   {
+    "act": "",
+    "target": "Art25(6)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 25(6)"
+   },
+   {
+    "act": "",
+    "target": "Art26(4)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 26(4) and (8)"
+   },
+   {
+    "act": "",
+    "target": "Art26(8)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 26(4) and (8)"
+   },
+   {
+    "act": "",
+    "target": "Art29(4)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 29(4)"
+   },
+   {
+    "act": "",
+    "target": "Art31(2)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 31(2)"
+   },
+   {
+    "act": "",
+    "target": "Art32(4)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 32(4) and (5)"
+   },
+   {
+    "act": "",
+    "target": "Art32(5)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 32(4) and (5)"
+   },
+   {
+    "act": "",
+    "target": "Art35(3)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 35(3) and (4)"
+   },
+   {
+    "act": "",
+    "target": "Art35(4)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 35(3) and (4)"
+   },
+   {
+    "act": "",
+    "target": "Art37(3)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 37(3)"
+   },
+   {
+    "act": "",
+    "target": "Art41(9)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Article 41(9)"
+   }
+  ],
+  "2023/2225#Art44(2)@3-284": [
+   {
+    "act": "2017/2394",
+    "target": "Art21",
+    "points": [],
+    "effect": "relies on",
+    "status": "external",
+    "words": "Article 21"
+   }
+  ],
+  "2023/2225#Art46(2)@3-338": [
+   {
+    "act": "2020/1503",
+    "target": "Art2(1)",
+    "points": [
+     "(d)"
+    ],
+    "effect": "definition",
+    "status": "external",
+    "words": "Article 2(1), point (d)"
+   }
+  ],
+  "2023/2225#Art46(4)@3-212": [
+   {
+    "act": "",
+    "target": "Art46(1)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraphs 1, 2 and 3"
+   },
+   {
+    "act": "",
+    "target": "Art46(2)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraphs 1, 2 and 3"
+   },
+   {
+    "act": "",
+    "target": "Art46(3)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraphs 1, 2 and 3"
+   }
+  ],
+  "2023/2225#Art47@225-416": [
+   {
+    "act": "",
+    "target": "Art23",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 23 and 24"
+   },
+   {
+    "act": "",
+    "target": "Art24",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 23 and 24"
+   },
+   {
+    "act": "",
+    "target": "Art25(1)",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Article 25(1), second sentence"
+   },
+   {
+    "act": "",
+    "target": "Art25(2)",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Article 25(2)"
+   },
+   {
+    "act": "",
+    "target": "Art28",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 28 and 39"
+   },
+   {
+    "act": "",
+    "target": "Art39",
+    "points": [],
+    "effect": "cites",
+    "status": "resolved",
+    "words": "Articles 28 and 39"
+   }
+  ],
+  "2023/2225#Art47@417-584": [
+   {
+    "act": "",
+    "target": "AnnexIV",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "Annex IV"
+   }
+  ],
+  "2023/2225#Art8(4)@3-132": [
+   {
+    "act": "",
+    "target": "Art8(3)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraph 3, first subparagraph"
+   }
+  ],
+  "2023/2225#Art8(6)@3-458": [
+   {
+    "act": "",
+    "target": "Art8(3)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraph 3"
+   },
+   {
+    "act": "",
+    "target": "Art8(6)",
+    "points": [
+     "(e)",
+     "(f)"
+    ],
+    "effect": "relies on",
+    "status": "missing",
+    "words": "points (e) and (f) of the first subparagraph"
+   },
+   {
+    "act": "",
+    "target": "Art8(6)",
+    "points": [],
+    "effect": "cites",
+    "status": "pending",
+    "words": "of that paragraph"
+   }
+  ],
+  "2023/2225#Art9(2)@3-1561": [
+   {
+    "act": "",
+    "target": "Art9(1)",
+    "points": [],
+    "effect": "relies on",
+    "status": "resolved",
+    "words": "paragraph 1"
+   }
+  ]
+ }
+}

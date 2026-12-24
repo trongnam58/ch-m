@@ -44,16 +44,26 @@ SHARDS = 3
 
 
 def aligned(rows):
-    return [r for r in rows if not (r[ACT] == CALL and str(r.get(LIFE)).lower() in UNFINISHED)]
+    return [
+        r
+        for r in rows
+        if not (r[ACT] == CALL and str(r.get(LIFE)).lower() in UNFINISHED)
+    ]
 
 
 def _errors(shard):
     world, github = facts.dev(), upstream.checker()
     out = defaultdict(Counter)
-    for cid, _, rows, families in facts.benchmark(world, sorted(world.clean)[shard::SHARDS]):
+    for cid, _, rows, families in facts.benchmark(
+        world, sorted(world.clean)[shard::SHARDS]
+    ):
         said = github(rows) if rows else dict.fromkeys(CODES, OFF)
         finished = aligned(rows)
-        r12 = github(finished)["R12"] if len(finished) < len(rows) and finished else said["R12"]
+        r12 = (
+            github(finished)["R12"]
+            if len(finished) < len(rows) and finished
+            else said["R12"]
+        )
         for arm, answers in (("github", said), (ALIGNED, {**said, "R12": r12})):
             for code, y in world.gold[cid].items():
                 if y not in BINARY:
@@ -93,7 +103,9 @@ def errors(args):
         c = total[scope, "github"]
         if (c["pairs"], c["concluded"], c["wrong"]) != expected:
             raise ValueError(f"Published upstream counts changed on {scope}: {dict(c)}")
-    ours = json.loads((output.RESULTS / "dev" / "metrics.json").read_text(encoding="utf-8"))["methods"]["all"]
+    ours = json.loads(
+        (output.RESULTS / "dev" / "metrics.json").read_text(encoding="utf-8")
+    )["methods"]["all"]
     keep = ("pairs", "coverage", "risk", "precision", "recall")
     out = {s: {a: rates(total[s, a]) for a in ("github", ALIGNED)} for s in FROZEN}
     for s, arms in out.items():
@@ -110,10 +122,13 @@ def restored(item, raw):
     events = item["events"]
     if not item["trace_origin"].startswith("BPIC2017_REAL"):
         rows = [
-            {"EventID": f"{item['benchmark_id']}-{i}", LIFE: "complete", **e} for i, e in enumerate(events)
+            {"EventID": f"{item['benchmark_id']}-{i}", LIFE: "complete", **e}
+            for i, e in enumerate(events)
         ]
         return controls.visible(rows)
-    if Counter((e[ACT], e[TIME]) for e in events) != Counter((r[ACT], str(r[TIME])) for r in raw):
+    if Counter((e[ACT], e[TIME]) for e in events) != Counter(
+        (r[ACT], str(r[TIME])) for r in raw
+    ):
         raise ValueError("A real item differs from the log: " + item["benchmark_id"])
     return controls.visible(raw)
 
@@ -135,31 +150,54 @@ def items(args):
     release = gate.released()
     github, out, rows_out = upstream.checker(), defaultdict(Counter), []
     for x in chosen:
-        cid, code, gold = x["events"][0][CASE], x["rule_id"], LABEL[x["ground_truth_label"]]
+        cid, code, gold = (
+            x["events"][0][CASE],
+            x["rule_id"],
+            LABEL[x["ground_truth_label"]],
+        )
         seen = observe(restored(x, raw.get(cid)))
         level, said, _ = release.level(judge(seen, model)[code], False)
         theirs = github(x["events"])[code]
         ours = said if level == gate.CONCLUDED else UNK
         group = (
-            "altered" if cid not in raw else "real, dev case" if key(cid) in dev.clean else "real, other case"
+            "altered"
+            if cid not in raw
+            else "real, dev case"
+            if key(cid) in dev.clean
+            else "real, other case"
         )
         # They label a rule that never applies as satisfied. We say so in a verdict of its own.
         for arm, v in (("github", theirs), ("v89_0.5%", ours)):
             v = YES if v == OFF else v
             out[group, arm].update(
-                items=1, concluded=v in BINARY, right=v == gold, wrong=v in BINARY and v != gold
+                items=1,
+                concluded=v in BINARY,
+                right=v == gold,
+                wrong=v in BINARY and v != gold,
             )
         rows_out.append(
-            {"item": x["benchmark_id"], "rule": code, "group": group, "label": gold, "github": theirs}
+            {
+                "item": x["benchmark_id"],
+                "rule": code,
+                "group": group,
+                "label": gold,
+                "github": theirs,
+            }
             | {"v89": ours, "v89_level": level, "sql": seen.sql[code]}
         )
     different = [
-        r for r in rows_out if r["v89"] != UNK and (YES if r["v89"] == OFF else r["v89"]) != r["label"]
+        r
+        for r in rows_out
+        if r["v89"] != UNK and (YES if r["v89"] == OFF else r["v89"]) != r["label"]
     ]
     return {
         "groups": {f"{g} | {a}": dict(c) for (g, a), c in sorted(out.items())},
-        "v89 differs from the label": Counter(f"{r['rule']} {r['label']}->{r['v89']}" for r in different),
-        "v89 not concluded": Counter(f"{r['rule']} {r['group']}" for r in rows_out if r["v89"] == UNK),
+        "v89 differs from the label": Counter(
+            f"{r['rule']} {r['label']}->{r['v89']}" for r in different
+        ),
+        "v89 not concluded": Counter(
+            f"{r['rule']} {r['group']}" for r in rows_out if r["v89"] == UNK
+        ),
         "items": rows_out,
     }
 
@@ -171,7 +209,9 @@ def speed(args):
     logs = list(world.clean.values())
 
     def ours(release, rows):
-        return {k: release.level(f, False) for k, f in judge(observe(rows), model).items()}
+        return {
+            k: release.level(f, False) for k, f in judge(observe(rows), model).items()
+        }
 
     def clock(check):
         begin = time.perf_counter()
@@ -184,13 +224,18 @@ def speed(args):
     for _ in range(3):
         release = gate.load(data)
         times["v89_0.5%"].append(clock(lambda rows, r=release: ours(r, rows)))
-    return {a: {"ms per case, median of 3": statistics.median(t), "rounds": t} for a, t in times.items()}
+    return {
+        a: {"ms per case, median of 3": statistics.median(t), "rounds": t}
+        for a, t in times.items()
+    }
 
 
 MODES = {"errors": errors, "items": items, "speed": speed}
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap = argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
+    )
     ap.add_argument("mode", choices=MODES)
     ap.add_argument("--events", type=Path)
     args = ap.parse_args()
@@ -199,4 +244,10 @@ if __name__ == "__main__":
     result = MODES[args.mode](args)
     OUT.mkdir(parents=True, exist_ok=True)
     output.write_json(OUT / f"{args.mode}.json", result)
-    print(json.dumps({k: v for k, v in result.items() if k != "items"}, indent=1, ensure_ascii=False))
+    print(
+        json.dumps(
+            {k: v for k, v in result.items() if k != "items"},
+            indent=1,
+            ensure_ascii=False,
+        )
+    )

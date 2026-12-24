@@ -8,6 +8,9 @@ agree with it on every control both can express.
 BEFORE      each trigger needs the other events before it
 AFTER       each trigger needs the other events after it, within the period if there is one
 NOT_WITHIN  a trigger may not follow the other event within the period
+
+A step no activity shows leaves its group out: the trigger alone then calls for the document. With
+`field`, the evidence is a value on the record that created the offer, not the record itself.
 """
 
 from collections.abc import Mapping, Sequence
@@ -16,13 +19,14 @@ from typing import NamedTuple
 
 import pandas as pd
 
-from lawkg import readings, verify
+from lawkg import capability, readings, verify
 from v90.core.graph import ACT, CREATE, DAY, LIFE, TIME, catalog, identifier
 from v90.core.sql import NO, OFF, UNK, YES, timestamp
 
+from . import intake
+
 BEFORE, AFTER, NOT_WITHIN = "before", "after", "not within"
 COMPLETE, BEGUN = "complete", "begun"
-UNITS = ("day", "month", "year")
 
 
 class Rule(NamedTuple):
@@ -38,6 +42,10 @@ class Rule(NamedTuple):
     calendar: bool = False  # days of the calendar, or periods of 24 hours
     gaps: tuple[str, ...] = ()  # what these activities do not prove
     condition: str = ""
+    field: str = ""  # of the offer's creation; it has to hold a number above zero
+    blank: bool = False  # zero in that field means that nobody filled it in
+    open_end: bool = False  # a log that stops before the period does proves nothing yet
+    ban: bool = False  # the law forbids the trigger too early; it orders nobody to do it
 
     @property
     def activities(self) -> tuple[str, ...]:
@@ -87,27 +95,51 @@ def _relation(rule: Rule, x: int, y: int) -> bool:
     return (first < last or (rule.ties and first == last)) and _inside(rule, first, last)
 
 
+def _created(rows: Sequence[Mapping], name: str | None) -> list[int]:
+    """When this offer was made, once for each completed record of it."""
+    return [
+        t for r in rows
+        if name and r[ACT] == CREATE and identifier(r.get("EventID")) == name
+        and str(r.get(LIFE)).lower() == "complete" and (t := timestamp(r.get(TIME))) is not None
+    ]  # fmt: skip
+
+
+def _filled(rule: Rule, row: Mapping) -> bool | None:
+    """Does the record show the value the rule needs? None when it does not say."""
+    if not rule.field:
+        return True
+    value = intake.number(row.get(rule.field))
+    if value is None or (value == 0 and rule.blank):
+        return None
+    return value > 0
+
+
 def _known_offer(rows: Sequence[Mapping], name: str | None, t: int) -> bool:
     """An offer counts as identified when exactly one completed creation of it came first."""
-    made = [
-        r for r in rows
-        if name and r[ACT] == CREATE and identifier(r.get("EventID")) == name
-        and str(r.get(LIFE)).lower() == "complete" and (u := timestamp(r.get(TIME))) is not None and u <= t
-    ]  # fmt: skip
-    return len(made) == 1
+    return sum(u <= t for u in _created(rows, name)) == 1
 
 
 def _group(rule: Rule, rows: Sequence[Mapping], group: tuple, x: Mapping, t: int) -> bool | None:
-    """Did an activity of the group happen where it should? None when the log cannot say."""
+    """Did an activity of the group happen where it should? None when the log cannot say.
+
+    Stricter than the SQL of v9.0 in two places: a record without its offer may be the missing one,
+    and a record dated before its offer was made has a wrong time.
+    """
     scoped, unclear = rule.same_offer and is_offer(x[ACT]), False
     for y in rows:
-        if y[ACT] not in group or y is x or (scoped and is_offer(y[ACT]) and offer(y) != offer(x)):
+        if y[ACT] not in group or y is x:
+            continue
+        own = offer(y) if scoped and is_offer(y[ACT]) else offer(x)
+        if own not in (offer(x), None):
             continue
         u = timestamp(y.get(TIME))
         if u is not None and _relation(rule, t, u):
-            if _done(rule, y):
+            sound = own is not None or not scoped
+            early = scoped and is_offer(y[ACT]) and any(u < c for c in _created(rows, own))
+            filled = _filled(rule, y)
+            if filled and _done(rule, y) and sound and not early:
                 return True
-            unclear = True
+            unclear |= filled is not False
         unclear |= u is None or (u == t and not rule.ties)
     return None if unclear else False
 
@@ -123,19 +155,65 @@ def _instance(rule: Rule, rows: Sequence[Mapping], x: Mapping) -> Instance:
         states = {s for s, _ in found}
         return Instance(event, name, NO if True in states else UNK if None in states else YES, ())
     absent = next((g for s, g in found if s is False), ())
+    if absent and rule.open_end and _still_running(rule, rows, t):
+        return Instance(event, name, UNK, absent)
     return Instance(event, name, NO if absent else UNK if any(s is None for s, _ in found) else YES, absent)
 
 
+def _still_running(rule: Rule, rows: Sequence[Mapping], t: int) -> bool:
+    """Does the log end before the period that began at t?"""
+    last = max((u for r in rows if (u := timestamp(r.get(TIME))) is not None), default=t)
+    return rule.within is not None and _inside(rule, t, last)
+
+
+def deadlines(rule: Rule, rows: Sequence[Mapping]) -> list[str]:
+    """The last days, as 2016-03-31, of periods this log ends before."""
+    if not rule.open_end or rule.within is None:
+        return []
+    n, unit = rule.within
+    waits = {i.event for i in instances(rule, rows) if i.verdict == UNK and i.missing}
+    begun = [
+        timestamp(r[TIME]) for r in rows if r[ACT] in rule.trigger and identifier(r.get("EventID")) in waits
+    ]
+    days = [
+        pd.Timestamp(t, tz="UTC").tz_convert(readings.ZONE) + pd.DateOffset(**{f"{unit}s": n}) for t in begun
+    ]
+    return sorted({f"{d:%Y-%m-%d}" for d in days})
+
+
 def instances(rule: Rule, rows: Sequence[Mapping]) -> list[Instance]:
+    found = [_instance(rule, rows, x) for x in first(rule, rows)]
+    if not rule.every and len({i.verdict for i in found}) > 1:
+        # Which of them came first decides, and the log does not say which did.
+        return [i._replace(verdict=UNK, missing=()) for i in found]
+    return found
+
+
+def supported(rule: Rule, rows: Sequence[Mapping]) -> list[tuple[Instance, tuple]]:
+    """Each trigger with the records its verdict rests on: itself, the creation of its offer, and every
+    record that alone fulfils a step for it. A record of another offer never appears."""
+    out = []
+    for x, i in zip(first(rule, rows), instances(rule, rows), strict=True):
+        base = [r for r in rows if r[ACT] == CREATE and i.offer and identifier(r.get("EventID")) == i.offer]
+        t = timestamp(x.get(TIME))
+        mine = [
+            y
+            for y in rows
+            if t is not None and any(y[ACT] in g and _group(rule, [*base, y], g, x, t) for g in rule.needed)
+        ]
+        used = [x, *(r for r in base if r is not x), *(y for y in mine if y not in base)]
+        out.append((i, tuple(identifier(r.get("EventID")) for r in used)))
+    return out
+
+
+def first(rule: Rule, rows: Sequence[Mapping]) -> list[Mapping]:
+    """The triggers to check: each of them, or else every one that may have been the first."""
     triggers = [r for r in rows if r[ACT] in rule.trigger]
-    if not rule.every:
-        timed = [r for r in triggers if timestamp(r.get(TIME)) is not None]
-        triggers = (
-            [min(timed, key=lambda r: timestamp(r[TIME]))]
-            if len(timed) == len(triggers) and timed
-            else triggers
-        )
-    return [_instance(rule, rows, x) for x in triggers]
+    if rule.every:
+        return triggers
+    times = [timestamp(r.get(TIME)) for r in triggers]
+    start = min((t for t in times if t is not None), default=None)
+    return [r for r, t in zip(triggers, times, strict=True) if t in (None, start)]
 
 
 def verdict(rule: Rule, rows: Sequence[Mapping]) -> str:
@@ -160,39 +238,50 @@ def catalogue() -> dict[str, Rule]:
 
 
 def refusal(norm: Mapping) -> str | None:
-    """Why no rule is made from this norm. A right is never a duty, so using it late breaks nothing."""
-    if norm["problems"]:
-        return "Bộ kiểm đã từ chối bản nháp này."
-    if norm["kind"] == readings.CONTENT:
-        return "Nghĩa vụ về nội dung, phải đối chiếu chứng từ."
-    if norm["modality"] not in ("obligation", "prohibition"):
-        return "Không phải nghĩa vụ hay điều cấm."
-    limit = verify.OPEN.sub("", norm["limit"]).strip(" ,")
-    if norm["kind"] == readings.ORDER:
-        # "At least 14 days before" and "within 14 days before" look alike and mean the opposite.
-        return "Chưa hỗ trợ thứ tự kèm thời hạn." if limit else None
-    if len(norm["earlier"]) != 1:
-        return "Chưa hỗ trợ thời hạn tính từ nhiều mốc."
-    if [u in UNITS for _, u in verify.durations(limit)] != [True]:
-        return "Chỉ hỗ trợ một thời hạn tính bằng ngày, tháng hoặc năm."
+    """Why no rule is made from this norm, from the one table of what is supported."""
+    return capability.refusal(norm)
+
+
+OPERATORS = {
+    capability.NEEDS_BEFORE: BEFORE,
+    capability.NOT_UNTIL: BEFORE,  # the act that is not allowed yet calls for the event it waits for
+    capability.DUE_AFTER: AFTER,
+    capability.NOT_WITHIN: NOT_WITHIN,
+}
+
+
+def unlinked(name: str, norm: Mapping, links: Mapping[str, Mapping]) -> str | None:
+    """Why a norm the table supports still gives no rule: some event has nothing that could call for it."""
+    events = list(readings.event_ids(name, norm))
+    if any(e not in links for e in events):
+        return "Chưa nối sự kiện của quy phạm này với hoạt động nào."
+    calls = capability.calling(norm, events)
+    if not links[calls]["options"]:
+        return "Nhật ký không ghi sự kiện làm phát sinh việc kiểm."
+    if capability.operator(norm) == capability.NOT_WITHIN and not all(links[e]["options"] for e in events):
+        return "Nhật ký không ghi một trong hai sự kiện của điều cấm."
     return None
 
 
 def compile_norm(name: str, norm: Mapping, links: Mapping[str, Mapping]) -> list[Rule]:
     """One rule for each way to link the events. Empty when an event has no trace in the log."""
-    if refusal(norm):
+    if refusal(norm) or unlinked(name, norm, links):
         return []
     out: dict[tuple, Rule] = {}
-    window = norm["kind"] == readings.WINDOW
-    for combo in product(*(links[e]["options"] for e in readings.event_ids(name, norm))):
+    window, op = norm["kind"] == readings.WINDOW, OPERATORS[capability.operator(norm)]
+    events = list(readings.event_ids(name, norm))
+    calls = events.index(capability.calling(norm, events))
+    # An event without a trace stays in the rule as a gap: it can only be seen in a document.
+    untraced = {"activities": [], "gap": "nhật ký không ghi bước này"}
+    for combo in product(*(links[e]["options"] or [untraced] for e in events)):
         groups = [tuple(sorted(o["activities"])) for o in combo]
-        first, last = tuple(groups[:-1]), groups[-1]
-        if set(last) & {a for g in first for a in g}:
+        trigger, others = groups[calls], [g for i, g in enumerate(groups) if i != calls]
+        if set(trigger) & {a for g in others for a in g}:
             continue  # one activity cannot be both events
-        op = BEFORE if not window else NOT_WITHIN if norm["modality"] == "prohibition" else AFTER
-        trigger, needed = (first[0], (last,)) if op == AFTER else (last, first)
+        needed = tuple(g for g in others if g)
         gaps = tuple(dict.fromkeys(o["gap"] for o in combo if o["gap"]))
-        shape = (trigger, needed)
+        field = next((o["field"] for o in combo if o.get("field")), "")
+        shape = (trigger, needed, field)
         if shape in out:
             out[shape] = out[shape]._replace(gaps=tuple(dict.fromkeys((*out[shape].gaps, *gaps))))
             continue
@@ -204,22 +293,33 @@ def compile_norm(name: str, norm: Mapping, links: Mapping[str, Mapping]) -> list
             verify.durations(norm["limit"])[0] if window else None,
             any(map(is_offer, trigger)) and any(is_offer(a) for g in needed for a in g),
             calendar=window,
+            open_end=op == AFTER,
+            ban=norm["modality"] == capability.BAN,
             gaps=gaps,
             condition=norm["condition"],
+            field=field,
         )
     return list(out.values())
 
 
 # --- examples, written without the engine ---------------------------------------------------
 
-Step = tuple  # activity, day, offer, and the state when it is not "complete"
+Step = tuple  # activity, day, offer, then the state when it is not "complete", then the value of `field`
 
 
-def trace(steps: Sequence[Step]) -> list[dict]:
+def trace(steps: Sequence[Step], field: str = "") -> list[dict]:
     return [
         {**row, "EventID": row["OfferID"] if row[ACT] == CREATE else f"e{i}"}
-        for i, row in enumerate(readings._trace(steps))
+        | ({field: s[4] if len(s) > 4 else None} if field and row[ACT] == CREATE else {})
+        for i, (row, s) in enumerate(zip(readings._trace(steps), steps, strict=True))
     ]
+
+
+OTHER = "A_later record"  # no activity of the bank: it only shows that the log goes on
+
+
+def _made(offer_name: str, value: float | None) -> Step:
+    return CREATE, -1, offer_name, "complete", value
 
 
 def _end(rule: Rule) -> int:
@@ -233,6 +333,19 @@ def _end(rule: Rule) -> int:
 
 def examples(rule: Rule) -> list[tuple[str, list[Step]]]:
     """(expected verdict, small log) on both sides of each choice the rule makes."""
+    if rule.field:
+        x = (rule.trigger[0], 1, "a")
+        zero = UNK if rule.blank else NO
+        return [
+            (OFF, [_made("a", 500)]),
+            (YES, [_made("a", 500), x]),
+            (zero, [_made("a", 0), x]),
+            (zero, [_made("a", 0), _made("b", 500), x]),
+            (UNK, [_made("a", None), x]),
+        ]
+    if not rule.needed:
+        made = _made("a", None)
+        return [(OFF, [made]), *((YES, [made, (t, 1, "a")]) for t in rule.trigger)]
     base, last = [(CREATE, -1, "a"), (CREATE, -1, "b")], _end(rule)
     first = [(g[0], 0, "a") for g in rule.needed]
     x = rule.trigger[0]
@@ -246,7 +359,14 @@ def examples(rule: Rule) -> list[tuple[str, list[Step]]]:
             out.append((NO, [*((a, 0, "b") for a, *_ in first), (x, 1, "a")]))
     elif rule.op == AFTER:
         y = rule.needed[0][0]
-        out = [(OFF, [(y, 0, "a")]), (NO, [(x, 0, "a")]), (NO, [(y, 0, "a"), (x, 1, "a")])]
+        past = [(OTHER, last + 1, "")] if rule.open_end else []  # the log goes on until the period is over
+        out = [
+            (OFF, [(y, 0, "a")]),
+            (NO, [(x, 0, "a"), *past]),
+            (NO, [(y, 0, "a"), (x, 1, "a"), *([(OTHER, last + 2, "")] if past else [])]),
+        ]
+        if rule.open_end:
+            out.append((UNK, [(x, 0, "a"), (OTHER, last, "")]))
         out += [(YES, [(x, 0, "a"), (a, last, "a")]) for a in rule.needed[0]]
         if rule.within:
             out.append((NO, [(x, 0, "a"), (y, last + 1, "a")]))
@@ -262,5 +382,5 @@ def examples(rule: Rule) -> list[tuple[str, list[Step]]]:
 
 def failures(rule: Rule) -> list[str]:
     """Examples the engine judges differently. Must be empty before a person sees the rule."""
-    found = [(want, verdict(rule, trace(steps)), steps) for want, steps in examples(rule)]
+    found = [(want, verdict(rule, trace(steps, rule.field)), steps) for want, steps in examples(rule)]
     return [f"{steps}: {got}, cần {want}" for want, got, steps in found if want != got]

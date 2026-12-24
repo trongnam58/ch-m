@@ -14,7 +14,18 @@ from pathlib import Path
 from openlaw.questions import ANSWERS, Question
 from v90.core.graph import key
 
+from . import files
+
 BLANK = ""
+
+
+def _shown(item: Mapping) -> dict:
+    return {k: v for k, v in item.items() if k not in ("decision", "digest")}
+
+
+def _intact(item: Mapping) -> bool:
+    """The words on the form are the ones the digest was made for."""
+    return item.get("digest") == key(_shown(item))
 
 
 def form(candidates: Mapping[str, Mapping], old: Mapping | None = None) -> dict:
@@ -24,24 +35,32 @@ def form(candidates: Mapping[str, Mapping], old: Mapping | None = None) -> dict:
     items = {n: x for n, x in kept.items() if n not in candidates and x["decision"] != BLANK}
     for name, body in candidates.items():
         before = kept.get(name, {})
-        same = before.get("digest") == key(body)
+        same = before.get("digest") == key(body) and _intact(before)
         items[name] = {"decision": before["decision"] if same else BLANK, "digest": key(body), **body}
     return {"reviewer": (old or {}).get("reviewer", ""), "items": items}
 
 
-def verified(candidates: Mapping[str, Mapping], signed: Mapping) -> dict[str, Mapping]:
-    """The candidates a named person confirmed, as they stand today."""
+def decided(candidates: Mapping[str, Mapping], signed: Mapping, decision: str) -> dict[str, Mapping]:
+    """The candidates a named person gave this decision, as they stand today."""
     if not str(signed.get("reviewer", "")).strip():
         return {}
     items = signed.get("items", {})
     for name, x in items.items():
         if x.get("decision") not in (*ANSWERS, BLANK):
             raise ValueError(f"{name}: decision phải là có, không hoặc để trống")
+        if x["decision"] != BLANK and not _intact(x):
+            raise ValueError(f"{name}: câu chữ trên phiếu đã bị sửa, quyết định này không dùng được")
     return {
         n: body
         for n, body in candidates.items()
-        if items.get(n, {}).get("decision") == "có" and items[n].get("digest") == key(body)
+        if items.get(n, {}).get("decision") == decision and items[n].get("digest") == key(body)
     }
+
+
+def verified(candidates: Mapping[str, Mapping], signed: Mapping) -> dict[str, Mapping]:
+    """The confirmed candidates. A reading waits until the rule it reads is confirmed too."""
+    found = decided(candidates, signed, "có")
+    return {n: x for n, x in found.items() if x.get("of") is None or x["of"] in found}
 
 
 def _digest(q: Question) -> str:
@@ -55,7 +74,9 @@ class Answers:
         self.path, self.book, self.law = path, book, law
 
     def _all(self) -> dict:
-        return json.loads(self.path.read_text(encoding="utf-8")) if self.path.exists() else {}
+        if not self.path.exists():
+            return {}
+        return files.load(self.path, lambda d: files.entries(d, "answer", "law", "question"))
 
     def current(self) -> dict[str, str]:
         return {
@@ -66,6 +87,7 @@ class Answers:
         """Given for this law text and this wording of the question."""
         return (
             entry is not None
+            and not entry.get("lapsed")
             and name in self.book
             and (entry["law"], entry["question"]) == (self.law, _digest(self.book[name]))
         )
@@ -74,6 +96,13 @@ class Answers:
         self.path.parent.mkdir(parents=True, exist_ok=True)
         text = json.dumps(self._all() | dict(more), ensure_ascii=False, indent=1)
         self.path.write_text(text + "\n", encoding="utf-8", newline="\n")
+
+    def retire(self) -> list[str]:
+        """Marks what no longer fits the book, so that approving again does not revive an old answer."""
+        old = {n: x for n, x in self._all().items() if not x.get("lapsed") and not self._same(x, n)}
+        if old:
+            self._write({n: x | {"lapsed": True} for n, x in old.items()})
+        return list(old)
 
     def _entry(self, name: str, answer: str | None, by: str) -> dict:
         return {"answer": answer, "by": by, "law": self.law, "question": _digest(self.book[name])}

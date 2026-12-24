@@ -1,0 +1,341 @@
+{
+ "1500": {
+  "nhan_mo_hinh": {
+   "BM25 đọc tiếp": {
+    "provisions": 74,
+    "grounds": 156,
+    "found": 19,
+    "all found": 8,
+    "characters": 109400
+   },
+   "KG cộng điểm lân cận": {
+    "provisions": 74,
+    "grounds": 156,
+    "found": 40,
+    "all found": 17,
+    "characters": 109594
+   },
+   "KG nối mọi khoản liên quan": {
+    "provisions": 74,
+    "grounds": 156,
+    "found": 56,
+    "all found": 27,
+    "characters": 96934
+   },
+   "KG chọn lọc": {
+    "provisions": 74,
+    "grounds": 156,
+    "found": 56,
+    "all found": 29,
+    "characters": 95985
+   },
+   "bảng SQL cùng quan hệ": {
+    "provisions": 74,
+    "grounds": 156,
+    "found": 56,
+    "all found": 29,
+    "characters": 95985
+   }
+  },
+  "nhan_mo_hinh_2": {
+   "BM25 đọc tiếp": {
+    "provisions": 56,
+    "grounds": 106,
+    "found": 12,
+    "all found": 8,
+    "characters": 83037
+   },
+   "KG cộng điểm lân cận": {
+    "provisions": 56,
+    "grounds": 106,
+    "found": 29,
+    "all found": 20,
+    "characters": 83057
+   },
+   "KG nối mọi khoản liên quan": {
+    "provisions": 56,
+    "grounds": 106,
+    "found": 41,
+    "all found": 27,
+    "characters": 72089
+   },
+   "KG chọn lọc": {
+    "provisions": 56,
+    "grounds": 106,
+    "found": 59,
+    "all found": 30,
+    "characters": 68923
+   },
+   "bảng SQL cùng quan hệ": {
+    "provisions": 56,
+    "grounds": 106,
+    "found": 59,
+    "all found": 30,
+    "characters": 68923
+   }
+  },
+  "nhan_mo_hinh_3": {
+   "BM25 đọc tiếp": {
+    "provisions": 40,
+    "grounds": 92,
+    "found": 9,
+    "all found": 1,
+    "characters": 59278
+   },
+   "KG cộng điểm lân cận": {
+    "provisions": 40,
+    "grounds": 92,
+    "found": 18,
+    "all found": 7,
+    "characters": 59181
+   },
+   "KG nối mọi khoản liên quan": {
+    "provisions": 40,
+    "grounds": 92,
+    "found": 34,
+    "all found": 14,
+    "characters": 41639
+   },
+   "KG chọn lọc": {
+    "provisions": 40,
+    "grounds": 92,
+    "found": 60,
+    "all found": 18,
+    "characters": 25208
+   },
+   "bảng SQL cùng quan hệ": {
+    "provisions": 40,
+    "grounds": 92,
+    "found": 60,
+    "all found": 18,
+    "characters": 25208
+   }
+  }
+ },
+ "3000": {
+  "nhan_mo_hinh": {
+   "BM25 đọc tiếp": {
+    "provisions": 74,
+    "grounds": 156,
+    "found": 35,
+    "all found": 16,
+    "characters": 220575
+   },
+   "KG cộng điểm lân cận": {
+    "provisions": 74,
+    "grounds": 156,
+    "found": 74,
+    "all found": 35,
+    "characters": 220611
+   },
+   "KG nối mọi khoản liên quan": {
+    "provisions": 74,
+    "grounds": 156,
+    "found": 79,
+    "all found": 39,
+    "characters": 182806
+   },
+   "KG chọn lọc": {
+    "provisions": 74,
+    "grounds": 156,
+    "found": 81,
+    "all found": 40,
+    "characters": 181866
+   },
+   "bảng SQL cùng quan hệ": {
+    "provisions": 74,
+    "grounds": 156,
+    "found": 81,
+    "all found": 40,
+    "characters": 181866
+   }
+  },
+  "nhan_mo_hinh_2": {
+   "BM25 đọc tiếp": {
+    "provisions": 56,
+    "grounds": 106,
+    "found": 31,
+    "all found": 17,
+    "characters": 166909
+   },
+   "KG cộng điểm lân cận": {
+    "provisions": 56,
+    "grounds": 106,
+    "found": 47,
+    "all found": 30,
+    "characters": 166870
+   },
+   "KG nối mọi khoản liên quan": {
+    "provisions": 56,
+    "grounds": 106,
+    "found": 70,
+    "all found": 36,
+    "characters": 125869
+   },
+   "KG chọn lọc": {
+    "provisions": 56,
+    "grounds": 106,
+    "found": 74,
+    "all found": 39,
+    "characters": 135351
+   },
+   "bảng SQL cùng quan hệ": {
+    "provisions": 56,
+    "grounds": 106,
+    "found": 74,
+    "all found": 39,
+    "characters": 135351
+   }
+  },
+  "nhan_mo_hinh_3": {
+   "BM25 đọc tiếp": {
+    "provisions": 40,
+    "grounds": 92,
+    "found": 8,
+    "all found": 1,
+    "characters": 119185
+   },
+   "KG cộng điểm lân cận": {
+    "provisions": 40,
+    "grounds": 92,
+    "found": 31,
+    "all found": 15,
+    "characters": 119136
+   },
+   "KG nối mọi khoản liên quan": {
+    "provisions": 40,
+    "grounds": 92,
+    "found": 48,
+    "all found": 22,
+    "characters": 74425
+   },
+   "KG chọn lọc": {
+    "provisions": 40,
+    "grounds": 92,
+    "found": 71,
+    "all found": 23,
+    "characters": 84562
+   },
+   "bảng SQL cùng quan hệ": {
+    "provisions": 40,
+    "grounds": 92,
+    "found": 71,
+    "all found": 23,
+    "characters": 84562
+   }
+  }
+ },
+ "6000": {
+  "nhan_mo_hinh": {
+   "BM25 đọc tiếp": {
+    "provisions": 74,
+    "grounds": 156,
+    "found": 47,
+    "all found": 22,
+    "characters": 442473
+   },
+   "KG cộng điểm lân cận": {
+    "provisions": 74,
+    "grounds": 156,
+    "found": 85,
+    "all found": 40,
+    "characters": 442555
+   },
+   "KG nối mọi khoản liên quan": {
+    "provisions": 74,
+    "grounds": 156,
+    "found": 100,
+    "all found": 50,
+    "characters": 310452
+   },
+   "KG chọn lọc": {
+    "provisions": 74,
+    "grounds": 156,
+    "found": 101,
+    "all found": 52,
+    "characters": 268387
+   },
+   "bảng SQL cùng quan hệ": {
+    "provisions": 74,
+    "grounds": 156,
+    "found": 101,
+    "all found": 52,
+    "characters": 268387
+   }
+  },
+  "nhan_mo_hinh_2": {
+   "BM25 đọc tiếp": {
+    "provisions": 56,
+    "grounds": 106,
+    "found": 42,
+    "all found": 21,
+    "characters": 335001
+   },
+   "KG cộng điểm lân cận": {
+    "provisions": 56,
+    "grounds": 106,
+    "found": 60,
+    "all found": 32,
+    "characters": 335146
+   },
+   "KG nối mọi khoản liên quan": {
+    "provisions": 56,
+    "grounds": 106,
+    "found": 83,
+    "all found": 42,
+    "characters": 215761
+   },
+   "KG chọn lọc": {
+    "provisions": 56,
+    "grounds": 106,
+    "found": 85,
+    "all found": 43,
+    "characters": 200421
+   },
+   "bảng SQL cùng quan hệ": {
+    "provisions": 56,
+    "grounds": 106,
+    "found": 85,
+    "all found": 43,
+    "characters": 200421
+   }
+  },
+  "nhan_mo_hinh_3": {
+   "BM25 đọc tiếp": {
+    "provisions": 40,
+    "grounds": 92,
+    "found": 30,
+    "all found": 9,
+    "characters": 239145
+   },
+   "KG cộng điểm lân cận": {
+    "provisions": 40,
+    "grounds": 92,
+    "found": 63,
+    "all found": 23,
+    "characters": 239112
+   },
+   "KG nối mọi khoản liên quan": {
+    "provisions": 40,
+    "grounds": 92,
+    "found": 80,
+    "all found": 30,
+    "characters": 186219
+   },
+   "KG chọn lọc": {
+    "provisions": 40,
+    "grounds": 92,
+    "found": 81,
+    "all found": 31,
+    "characters": 130862
+   },
+   "bảng SQL cùng quan hệ": {
+    "provisions": 40,
+    "grounds": 92,
+    "found": 81,
+    "all found": 31,
+    "characters": 130862
+   }
+  }
+ }
+}

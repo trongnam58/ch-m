@@ -1,0 +1,56 @@
+.F...FFFF.FF.                                                            [100%]
+================================== FAILURES ===================================
+E   AssertionError: Candidate construction consulted the old graph
+<repo>\research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:30: AssertionError: Candidate construction consulted the old graph
+E   AssertionError: assert set() == {'Art10(2)(a)...0(2)(f)', ...}
+      
+      Extra items in the right set:
+      'Art10(2)(e)'
+      'Art10(2)(l)'
+      'Art10(2)(c)'
+      'Art10(2)(h)'
+      'Art10(2)(a)'...
+      
+      ...Full output truncated, use '-vv' to show
+<repo>\research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:91: AssertionError: assert set() == {'Art10(2)(a)...0(2)(f)', ...}
+E   AssertionError: assert set() == {'Art10(2)(a)...0(2)(f)', ...}
+      
+      Extra items in the right set:
+      'Art10(2)(e)'
+      'Art10(2)(l)'
+      'Art10(2)(c)'
+      'Art10(2)(h)'
+      'Art10(2)(a)'...
+      
+      ...Full output truncated, use '-vv' to show
+<repo>\research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:91: AssertionError: assert set() == {'Art10(2)(a)...0(2)(f)', ...}
+E   AssertionError: assert set() == {'Art5(1)(c)'... 'Art5(1)(h)'}
+      
+      Extra items in the right set:
+      'Art5(1)(c)'
+      'Art5(1)(d)'
+      'Art5(1)(e)'
+      'Art5(1)(f)'
+      'Art5(1)(h)'
+      Use -v to get more diff
+<repo>\research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:91: AssertionError: assert set() == {'Art5(1)(c)'... 'Art5(1)(h)'}
+E   AssertionError: assert set() == {'Art6(1)(c)'... 'Art6(1)(h)'}
+      
+      Extra items in the right set:
+      'Art6(1)(f)'
+      'Art6(1)(c)'
+      'Art6(1)(e)'
+      'Art6(1)(h)'
+      Use -v to get more diff
+<repo>\research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:91: AssertionError: assert set() == {'Art6(1)(c)'... 'Art6(1)(h)'}
+E   AssertionError: assert set() == {('Art30(2)',...4)', 'first')}
+      
+      Extra items in the right set:
+      ('Art6(5)', 'Art6(4)', 'first')
+      ('Art30(2)', 'Art18(1)', 'second')
+      Use -v to get more diff
+<repo>\research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:110: AssertionError: assert set() == {('Art30(2)',...4)', 'first')}
+E   assert False
+     +  where False = any(<generator object test_external_references_and_annex.<locals>.<genexpr> at 0x000001F30686AC20>)
+<repo>\research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:124: assert False
+7 failed, 6 passed in 0.61s

@@ -13,9 +13,9 @@ import pandas as pd
 
 from v90.core.graph import ACT, CREATE, LIFE, TIME, identifier
 
-from . import verify
+from . import capability, verify
+from .capability import CONTENT, ORDER, WINDOW  # noqa: F401 - read by callers of this module
 
-ORDER, WINDOW, CONTENT = "order", "window", "content"
 # Technical observations only. An absent trace never proves a legal breach.
 MET, BROKEN, UNUSED = "đúng thứ tự", "không thấy bước trước", "không thấy mốc sau"
 UNKNOWN_OFFER = "chưa xác định offer"
@@ -56,22 +56,9 @@ def event_ids(name: str, norm: dict) -> dict[str, str]:
     return {f"{name}.E{i}": t for i, t in enumerate(texts, 1)}
 
 
-def unsupported(norm: dict) -> str | None:
-    """Why no log check can be built from this norm, whatever the log records."""
-    if norm["kind"] == CONTENT:
-        return "Nghĩa vụ về nội dung hoặc hình thức, phải đối chiếu chứng từ."
-    if norm["modality"] == verify.DEEMING:
-        return "Câu này chỉ nói khi nào coi như đã làm, không buộc ai làm gì."
-    if norm["modality"] == "prohibition":
-        return "Bản thử chưa hỗ trợ điều cấm."
-    if (norm["kind"] == WINDOW) != (norm["modality"] == "right"):
-        return "Bản thử chỉ hỗ trợ nghĩa vụ về thứ tự và quyền có thời hạn."
-    # "In good time" sets no date: the order is still checkable, and the review lists the open words.
-    if norm["kind"] == ORDER and verify.OPEN.sub("", norm["limit"]).strip(" ,"):
-        return "Bản thử chưa hỗ trợ nghĩa vụ vừa có thứ tự vừa có thời hạn."
-    if norm["kind"] == WINDOW and [u for _, u in verify.durations(norm["limit"])] != ["day"]:
-        return "Bản thử chỉ tính thời hạn theo ngày."
-    return None
+def unsupported(norm: Mapping) -> str | None:
+    """Why no log check can be described from this norm, whatever the log records."""
+    return capability.undescribed(norm)
 
 
 def build(name: str, norm: dict, links: Mapping[str, dict]) -> list[Reading]:

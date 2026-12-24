@@ -1,0 +1,25 @@
+﻿person,task,minutes,requests,routed,answer
+P91Y,T01,3,O_Create Offer; O_Created; O_Sent (mail and online),không,đạt
+P92Y,T01,1.5,,không,đạt
+P91Y,T02,3,A_Pending; O_Accepted; O_Create Offer,không,đạt
+P92Y,T02,1.5,,không,đạt
+P91Y,T03,3,O_Create Offer; O_Sent (mail and online),không,đạt
+P92Y,T03,1.5,,không,đạt
+P91Y,T04,3,A_Pending; O_Accepted; O_Create Offer,không,đạt
+P92Y,T04,1.5,,có,chưa đủ
+P91Y,T05,3,O_Create Offer; O_Sent (mail and online),không,đạt
+P92Y,T05,1.5,,có,chưa đủ
+P91Y,T06,3,A_Pending; O_Accepted; O_Create Offer,không,đạt
+P92Y,T06,1.5,,không,đạt
+P91Y,T07,3,O_Accepted; O_Create Offer; O_Sent (mail and online),không,đạt
+P92Y,T07,1.5,,có,chưa đủ
+P91Y,T08,3,O_Create Offer; O_Sent (mail and online),không,đạt
+P92Y,T08,1.5,,không,đạt
+P91Y,T09,3,A_Pending; O_Accepted; O_Create Offer,không,đạt
+P92Y,T09,1.5,,có,chưa đủ
+P91Y,T10,3,O_Create Offer; O_Sent (mail and online),không,đạt
+P92Y,T10,1.5,,không,không đạt
+P91Y,T11,3,O_Create Offer; O_Created; O_Sent (mail and online),không,đạt
+P92Y,T11,1.5,O_Sent (mail and online),không,chưa đủ
+P91Y,T12,3,O_Create Offer; O_Created; O_Sent (mail and online),không,đạt
+P92Y,T12,1.5,,không,đạt

@@ -1,0 +1,556 @@
+{
+ "mã": "f399c612672a94afa4732bf2dfcbde151fd2322d3d4ea51d3ce9ba465ee9f408",
+ "đáp án đọc từ mã của họ": {
+  "Q1": "không",
+  "Q2": "có",
+  "Q3": "có",
+  "Q4": "có",
+  "Q5": "không",
+  "Q6": "không"
+ },
+ "hỏi thử bộ kiểm của họ": [
+  [
+   "Q1",
+   "R05",
+   "VIOLATION"
+  ],
+  [
+   "Q1",
+   "R07",
+   "VIOLATION"
+  ],
+  [
+   "Q1",
+   "R09",
+   "VIOLATION"
+  ],
+  [
+   "Q1",
+   "R15",
+   "VIOLATION"
+  ],
+  [
+   "Q1",
+   "R16",
+   "VIOLATION"
+  ],
+  [
+   "Q2",
+   "R12",
+   "SATISFIED"
+  ],
+  [
+   "Q3",
+   "R15",
+   "VIOLATION"
+  ],
+  [
+   "Q4",
+   "R16",
+   "VIOLATION"
+  ],
+  [
+   "Q5",
+   "R17",
+   "VIOLATION"
+  ],
+  [
+   "Q6",
+   "R20",
+   "VIOLATION"
+  ]
+ ],
+ "nhãn đổi so với cách hiểu của v9.0": [
+  [
+   "R12",
+   "VIOLATION",
+   "SATISFIED",
+   85
+  ]
+ ],
+ "vi phạm trong nhãn": [
+  251,
+  166
+ ],
+ "nhãn mới khác bộ kiểm của họ trên log sạch": [
+  [
+   "R07",
+   "VIOLATION",
+   "SATISFIED",
+   3
+  ],
+  [
+   "R16",
+   "VIOLATION",
+   "SATISFIED",
+   4
+  ],
+  [
+   "R05",
+   "VIOLATION",
+   "SATISFIED",
+   3
+  ],
+  [
+   "R09",
+   "VIOLATION",
+   "SATISFIED",
+   3
+  ]
+ ],
+ "cách": {
+  "clean": {
+   "kienquang 1310a41": {
+    "đếm": {
+     "pairs": 1708,
+     "concluded": 1708,
+     "wrong": 13,
+     "violations": 166,
+     "claimed": 153,
+     "claimed right": 153,
+     "with grounds": 0,
+     "grounds right": 0
+    },
+    "tỷ lệ": {
+     "độ phủ": 1.0,
+     "sai trong kết luận": 0.007611241217798595,
+     "sai trên mọi lượt": 0.007611241217798595,
+     "precision vi phạm": 1.0,
+     "recall vi phạm": 0.9216867469879518,
+     "F1 vi phạm": 0.9592476489028213,
+     "đúng căn cứ trong kết luận có căn cứ": null
+    },
+    "khoảng 95% theo hồ sơ gốc": {
+     "độ phủ": [
+      1.0,
+      1.0
+     ],
+     "sai trong kết luận": [
+      0.0029992206226618235,
+      0.013348810214741729
+     ],
+     "sai trên mọi lượt": [
+      0.0029992206226618235,
+      0.013348810214741729
+     ],
+     "precision vi phạm": [
+      1.0,
+      1.0
+     ],
+     "recall vi phạm": [
+      0.8662770226007206,
+      0.9655221674876847
+     ],
+     "F1 vi phạm": [
+      0.9283477340856991,
+      0.9824586903304773
+     ],
+     "đúng căn cứ trong kết luận có căn cứ": null
+    }
+   },
+   "v10.2": {
+    "đếm": {
+     "pairs": 1708,
+     "concluded": 1457,
+     "wrong": 0,
+     "violations": 166,
+     "claimed": 0,
+     "claimed right": 0,
+     "with grounds": 529,
+     "grounds right": 529
+    },
+    "tỷ lệ": {
+     "độ phủ": 0.8530444964871194,
+     "sai trong kết luận": 0.0,
+     "sai trên mọi lượt": 0.0,
+     "precision vi phạm": null,
+     "recall vi phạm": 0.0,
+     "F1 vi phạm": 0.0,
+     "đúng căn cứ trong kết luận có căn cứ": 1.0
+    },
+    "khoảng 95% theo hồ sơ gốc": {
+     "độ phủ": [
+      0.8363199244751665,
+      0.8696966545798708
+     ],
+     "sai trong kết luận": [
+      0.0,
+      0.0
+     ],
+     "sai trên mọi lượt": [
+      0.0,
+      0.0
+     ],
+     "precision vi phạm": null,
+     "recall vi phạm": [
+      0.0,
+      0.0
+     ],
+     "F1 vi phạm": [
+      0.0,
+      0.0
+     ],
+     "đúng căn cứ trong kết luận có căn cứ": [
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+    "đếm": {
+     "pairs": 1708,
+     "concluded": 1688,
+     "wrong": 0,
+     "violations": 166,
+     "claimed": 146,
+     "claimed right": 146,
+     "with grounds": 641,
+     "grounds right": 641
+    },
+    "tỷ lệ": {
+     "độ phủ": 0.9882903981264637,
+     "sai trong kết luận": 0.0,
+     "sai trên mọi lượt": 0.0,
+     "precision vi phạm": 1.0,
+     "recall vi phạm": 0.8795180722891566,
+     "F1 vi phạm": 0.9358974358974359,
+     "đúng căn cứ trong kết luận có căn cứ": 1.0
+    },
+    "khoảng 95% theo hồ sơ gốc": {
+     "độ phủ": [
+      0.9792132761694109,
+      0.9953757225433526
+     ],
+     "sai trong kết luận": [
+      0.0,
+      0.0
+     ],
+     "sai trên mọi lượt": [
+      0.0,
+      0.0
+     ],
+     "precision vi phạm": [
+      1.0,
+      1.0
+     ],
+     "recall vi phạm": [
+      0.7987795290688756,
+      0.9506248579868212
+     ],
+     "F1 vi phạm": [
+      0.8881350005926277,
+      0.9746875248785924
+     ],
+     "đúng căn cứ trong kết luận có căn cứ": [
+      1.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "edits": {
+   "kienquang 1310a41": {
+    "đếm": {
+     "pairs": 5124,
+     "concluded": 5033,
+     "wrong": 654,
+     "violations": 498,
+     "claimed": 930,
+     "claimed right": 384,
+     "with grounds": 0,
+     "grounds right": 0
+    },
+    "tỷ lệ": {
+     "độ phủ": 0.98224043715847,
+     "sai trong kết luận": 0.12994238029008542,
+     "sai trên mọi lượt": 0.12763466042154567,
+     "precision vi phạm": 0.4129032258064516,
+     "recall vi phạm": 0.7710843373493976,
+     "F1 vi phạm": 0.5378151260504201,
+     "đúng căn cứ trong kết luận có căn cứ": null
+    },
+    "khoảng 95% theo hồ sơ gốc": {
+     "độ phủ": [
+      0.9761897896413467,
+      0.9870852047126213
+     ],
+     "sai trong kết luận": [
+      0.11305166841964398,
+      0.1489928052581952
+     ],
+     "sai trên mọi lượt": [
+      0.11091387807720642,
+      0.1462460826648811
+     ],
+     "precision vi phạm": [
+      0.34200974473956536,
+      0.4798012001743269
+     ],
+     "recall vi phạm": [
+      0.70973828420257,
+      0.8299798219063912
+     ],
+     "F1 vi phạm": [
+      0.4687414430758801,
+      0.597478956906336
+     ],
+     "đúng căn cứ trong kết luận có căn cứ": null
+    }
+   },
+   "v10.2": {
+    "đếm": {
+     "pairs": 5124,
+     "concluded": 3303,
+     "wrong": 24,
+     "violations": 498,
+     "claimed": 16,
+     "claimed right": 0,
+     "with grounds": 1171,
+     "grounds right": 1026
+    },
+    "tỷ lệ": {
+     "độ phủ": 0.6446135831381733,
+     "sai trong kết luận": 0.007266121707538601,
+     "sai trên mọi lượt": 0.00468384074941452,
+     "precision vi phạm": 0.0,
+     "recall vi phạm": 0.0,
+     "F1 vi phạm": 0.0,
+     "đúng căn cứ trong kết luận có căn cứ": 0.8761742100768574
+    },
+    "khoảng 95% theo hồ sơ gốc": {
+     "độ phủ": [
+      0.6131130250950428,
+      0.6736539022874234
+     ],
+     "sai trong kết luận": [
+      0.004281602671362408,
+      0.010798250655212466
+     ],
+     "sai trên mọi lượt": [
+      0.0027434036763977388,
+      0.00691235518694049
+     ],
+     "precision vi phạm": [
+      0.0,
+      0.0
+     ],
+     "recall vi phạm": [
+      0.0,
+      0.0
+     ],
+     "F1 vi phạm": [
+      0.0,
+      0.0
+     ],
+     "đúng căn cứ trong kết luận có căn cứ": [
+      0.8452544773929456,
+      0.9041229606269264
+     ]
+    }
+   },
+   "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+    "đếm": {
+     "pairs": 5124,
+     "concluded": 3858,
+     "wrong": 33,
+     "violations": 498,
+     "claimed": 330,
+     "claimed right": 305,
+     "with grounds": 1396,
+     "grounds right": 1218
+    },
+    "tỷ lệ": {
+     "độ phủ": 0.752927400468384,
+     "sai trong kết luận": 0.008553654743390357,
+     "sai trên mọi lượt": 0.006440281030444965,
+     "precision vi phạm": 0.9242424242424242,
+     "recall vi phạm": 0.6124497991967871,
+     "F1 vi phạm": 0.7367149758454107,
+     "đúng căn cứ trong kết luận có căn cứ": 0.8724928366762178
+    },
+    "khoảng 95% theo hồ sơ gốc": {
+     "độ phủ": [
+      0.7194304207141645,
+      0.7832703854348247
+     ],
+     "sai trong kết luận": [
+      0.005485678788859945,
+      0.011935693215186952
+     ],
+     "sai trên mọi lượt": [
+      0.0040935074389656205,
+      0.009004231723584987
+     ],
+     "precision vi phạm": [
+      0.8832306166887005,
+      0.9557304953231293
+     ],
+     "recall vi phạm": [
+      0.5389485514485515,
+      0.686281002467212
+     ],
+     "F1 vi phạm": [
+      0.6774109543010752,
+      0.7880689472099399
+     ],
+     "đúng căn cứ trong kết luận có căn cứ": [
+      0.8431087821349451,
+      0.8985821204683665
+     ]
+    }
+   }
+  },
+  "outage": {
+   "kienquang 1310a41": {
+    "đếm": {
+     "pairs": 5124,
+     "concluded": 5091,
+     "wrong": 457,
+     "violations": 498,
+     "claimed": 712,
+     "claimed right": 375,
+     "with grounds": 0,
+     "grounds right": 0
+    },
+    "tỷ lệ": {
+     "độ phủ": 0.9935597189695551,
+     "sai trong kết luận": 0.08976625417403261,
+     "sai trên mọi lượt": 0.08918813427010149,
+     "precision vi phạm": 0.526685393258427,
+     "recall vi phạm": 0.7530120481927711,
+     "F1 vi phạm": 0.6198347107438017,
+     "đúng căn cứ trong kết luận có căn cứ": null
+    },
+    "khoảng 95% theo hồ sơ gốc": {
+     "độ phủ": [
+      0.9893635710967524,
+      0.9967954455051711
+     ],
+     "sai trong kết luận": [
+      0.07647769448435686,
+      0.10334051968414688
+     ],
+     "sai trên mọi lượt": [
+      0.07600308641975309,
+      0.10269834758969149
+     ],
+     "precision vi phạm": [
+      0.4457564707332741,
+      0.597876362927024
+     ],
+     "recall vi phạm": [
+      0.6966250287699036,
+      0.8084311567620446
+     ],
+     "F1 vi phạm": [
+      0.5528140165171722,
+      0.6756761840847619
+     ],
+     "đúng căn cứ trong kết luận có căn cứ": null
+    }
+   },
+   "v10.2": {
+    "đếm": {
+     "pairs": 5124,
+     "concluded": 3334,
+     "wrong": 18,
+     "violations": 498,
+     "claimed": 16,
+     "claimed right": 0,
+     "with grounds": 1152,
+     "grounds right": 1116
+    },
+    "tỷ lệ": {
+     "độ phủ": 0.650663544106167,
+     "sai trong kết luận": 0.005398920215956809,
+     "sai trên mọi lượt": 0.00351288056206089,
+     "precision vi phạm": 0.0,
+     "recall vi phạm": 0.0,
+     "F1 vi phạm": 0.0,
+     "đúng căn cứ trong kết luận có căn cứ": 0.96875
+    },
+    "khoảng 95% theo hồ sơ gốc": {
+     "độ phủ": [
+      0.6221890497374561,
+      0.6784453063946809
+     ],
+     "sai trong kết luận": [
+      0.0028685518666495204,
+      0.008239569232855773
+     ],
+     "sai trên mọi lượt": [
+      0.0018124166462535043,
+      0.005410741380212421
+     ],
+     "precision vi phạm": [
+      0.0,
+      0.0
+     ],
+     "recall vi phạm": [
+      0.0,
+      0.0
+     ],
+     "F1 vi phạm": [
+      0.0,
+      0.0
+     ],
+     "đúng căn cứ trong kết luận có căn cứ": [
+      0.9530199854824123,
+      0.9821296768079848
+     ]
+    }
+   },
+   "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+    "đếm": {
+     "pairs": 5124,
+     "concluded": 3759,
+     "wrong": 19,
+     "violations": 498,
+     "claimed": 231,
+     "claimed right": 214,
+     "with grounds": 1290,
+     "grounds right": 1242
+    },
+    "tỷ lệ": {
+     "độ phủ": 0.7336065573770492,
+     "sai trong kết luận": 0.005054535780792764,
+     "sai trên mọi lượt": 0.003708040593286495,
+     "precision vi phạm": 0.9264069264069265,
+     "recall vi phạm": 0.42971887550200805,
+     "F1 vi phạm": 0.5871056241426612,
+     "đúng căn cứ trong kết luận có căn cứ": 0.9627906976744186
+    },
+    "khoảng 95% theo hồ sơ gốc": {
+     "độ phủ": [
+      0.7048600756072699,
+      0.7611656242644339
+     ],
+     "sai trong kết luận": [
+      0.002833054871232286,
+      0.007615846674019422
+     ],
+     "sai trên mọi lượt": [
+      0.002021274359480139,
+      0.005623424471592011
+     ],
+     "precision vi phạm": [
+      0.8864704430457856,
+      0.9596421596991176
+     ],
+     "recall vi phạm": [
+      0.3561054925043088,
+      0.507799942429476
+     ],
+     "F1 vi phạm": [
+      0.5134272036046184,
+      0.6569855152365677
+     ],
+     "đúng căn cứ trong kết luận có căn cứ": [
+      0.9464976710759521,
+      0.9769199305431816
+     ]
+    }
+   }
+  }
+ }
+}

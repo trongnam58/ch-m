@@ -1,0 +1,100 @@
+{
+ "mã": "c822d58b278a4bba1077d9442b4674d3d6da7c9b6fdaf503263ed99b3f5e2aaa",
+ "hồ sơ": 125,
+ "nghĩa vụ có nhiều cách nối loại trừ nhau": 1,
+ "số cách nối của chúng": 5,
+ "cấu hình": {
+  "như cấu hình trên máy": {
+   "quy tắc được dùng": 0,
+   "nghĩa vụ của luật": 0,
+   "kiểm tra": 21,
+   "đếm": {
+    "nghĩa vụ còn mở": 356,
+    "việc riêng, bộ chọn cũ chỉ giữ bước đầu": 80,
+    "việc riêng làm được ngay": 80,
+    "ghi chú": 125,
+    "hồ sơ còn mở": 121,
+    "hồ sơ có việc riêng": 80,
+    "hồ sơ chờ câu chính sách": 119,
+    "hồ sơ chỉ có ghi chú": 4,
+    "hồ sơ không còn gì": 0
+   },
+   "loại việc sau khi gộp": {
+    "ASK_POLICY": 6,
+    "FIND_RECORD": 80
+   },
+   "câu chính sách khác nhau": 6,
+   "hồ sơ mà mỗi câu phục vụ": [
+    85,
+    34,
+    32,
+    20,
+    18,
+    14
+   ]
+  },
+  "giả lập, một cách nối cho mỗi nghĩa vụ": {
+   "quy tắc được dùng": 3,
+   "nghĩa vụ của luật": 3,
+   "kiểm tra": 23,
+   "đếm": {
+    "nghĩa vụ còn mở": 538,
+    "việc riêng, bộ chọn cũ chỉ giữ bước đầu": 272,
+    "việc riêng làm được ngay": 352,
+    "ghi chú": 125,
+    "hồ sơ còn mở": 121,
+    "hồ sơ có việc riêng": 93,
+    "hồ sơ chờ câu chính sách": 119,
+    "hồ sơ chỉ có ghi chú": 4,
+    "hồ sơ không còn gì": 0
+   },
+   "loại việc sau khi gộp": {
+    "ASK_POLICY": 6,
+    "CHECK_RECORD": 120,
+    "FIND_RECORD": 80,
+    "PROOF": 152
+   },
+   "câu chính sách khác nhau": 6,
+   "hồ sơ mà mỗi câu phục vụ": [
+    85,
+    34,
+    32,
+    20,
+    18,
+    14
+   ]
+  },
+  "giả lập, mọi cách nối cùng lúc như v10.1": {
+   "quy tắc được dùng": 7,
+   "nghĩa vụ của luật": 3,
+   "kiểm tra": 27,
+   "đếm": {
+    "nghĩa vụ còn mở": 916,
+    "việc riêng, bộ chọn cũ chỉ giữ bước đầu": 566,
+    "việc riêng làm được ngay": 646,
+    "ghi chú": 125,
+    "hồ sơ còn mở": 125,
+    "hồ sơ có việc riêng": 125,
+    "hồ sơ chờ câu chính sách": 119,
+    "hồ sơ chỉ có ghi chú": 0,
+    "hồ sơ không còn gì": 0
+   },
+   "loại việc sau khi gộp": {
+    "ASK_POLICY": 6,
+    "CHECK_RECORD": 120,
+    "CONFIRM": 107,
+    "FIND_RECORD": 237,
+    "PROOF": 182
+   },
+   "câu chính sách khác nhau": 6,
+   "hồ sơ mà mỗi câu phục vụ": [
+    85,
+    34,
+    32,
+    20,
+    18,
+    14
+   ]
+  }
+ }
+}

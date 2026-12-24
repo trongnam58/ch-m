@@ -1,0 +1,904 @@
+FFFFFFFFFFFFFFFF.FFFFF                                                   [100%]
+================================== FAILURES ===================================
+_____ test_a_broken_file_of_a_folder_of_loans_is_named[policy.json-more0] _____
+
+home = <v10.tests.test_flow.Bench object at 0x000001980A701350>
+folder = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_file_of_a_folder0/bank')
+name = 'policy.json', more = [b'{}', b'{"roles": []}']
+
+    @pytest.mark.parametrize(("name", "more"), [
+        ("policy.json", [b"{}", b'{"roles": []}']),
+        ("fields.json", [b"{}", b'{"rows": [1], "approved": ""}']),
+        ("cases.json", [b"{}", b'{"cases": 1, "digest": ""}']),
+        ("review.json", [b'{"items": [1]}', b'{"reviewer": "a", "items": {"x": 1}}']),
+        ("answers.json", [b'{"Q1": 1}', b'{"Q1": {}}']),
+    ])  # fmt: skip
+    def test_a_broken_file_of_a_folder_of_loans_is_named(home, folder, name, more):  # noqa: F811
+>       stops(lambda: ask(home, folder), folder / name, (*EMPTY_OR_WRONG, *more))
+
+v10\tests\test_broken_files.py:43: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+v10\tests\test_broken_files.py:27: in stops
+    run()
+v10\tests\test_broken_files.py:43: in <lambda>
+    stops(lambda: ask(home, folder), folder / name, (*EMPTY_OR_WRONG, *more))
+                  ^^^^^^^^^^^^^^^^^
+v10\tests\test_dataset.py:53: in ask
+    return home.say(
+v10\tests\test_flow.py:94: in say
+    assert cli.main(list(argv)) == 0
+           ^^^^^^^^^^^^^^^^^^^^
+v10\__main__.py:701: in main
+    return _run(args)
+           ^^^^^^^^^^
+v10\__main__.py:708: in _run
+    return MODES[args.mode](args)
+           ^^^^^^^^^^^^^^^^^^^^^^
+v10\__main__.py:468: in next_
+    d, loans, ledger, name = _opened(checks, exceptions, waits)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+v10\__main__.py:428: in _opened
+    d = desk.Desk(_access(), *learned, cases.release(), *rest, _grants())
+                  ^^^^^^^^^
+v10\__main__.py:353: in _access
+    return rights.load(json.loads(path.read_text(encoding="utf-8")))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\..\..\..\..\Programs\Python\Python311\Lib\json\__init__.py:346: in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\..\..\..\..\Programs\Python\Python311\Lib\json\decoder.py:337: in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <json.decoder.JSONDecoder object at 0x00000198022EF390>, s = '', idx = 0
+
+    def raw_decode(self, s, idx=0):
+        """Decode a JSON document from ``s`` (a ``str`` beginning with
+        a JSON document) and return a 2-tuple of the Python
+        representation and the index in ``s`` where the document ended.
+    
+        This can be used to decode a JSON document from a string that may
+        have extraneous data at the end.
+    
+        """
+        try:
+            obj, end = self.scan_once(s, idx)
+        except StopIteration as err:
+>           raise JSONDecodeError("Expecting value", s, err.value) from None
+E           json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+..\..\..\..\..\..\..\Programs\Python\Python311\Lib\json\decoder.py:355: JSONDecodeError
+_____ test_a_broken_file_of_a_folder_of_loans_is_named[fields.json-more1] _____
+
+home = <v10.tests.test_flow.Bench object at 0x000001980A512150>
+folder = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_file_of_a_folder1/bank')
+name = 'fields.json', more = [b'{}', b'{"rows": [1], "approved": ""}']
+
+    @pytest.mark.parametrize(("name", "more"), [
+        ("policy.json", [b"{}", b'{"roles": []}']),
+        ("fields.json", [b"{}", b'{"rows": [1], "approved": ""}']),
+        ("cases.json", [b"{}", b'{"cases": 1, "digest": ""}']),
+        ("review.json", [b'{"items": [1]}', b'{"reviewer": "a", "items": {"x": 1}}']),
+        ("answers.json", [b'{"Q1": 1}', b'{"Q1": {}}']),
+    ])  # fmt: skip
+    def test_a_broken_file_of_a_folder_of_loans_is_named(home, folder, name, more):  # noqa: F811
+>       stops(lambda: ask(home, folder), folder / name, (*EMPTY_OR_WRONG, *more))
+
+v10\tests\test_broken_files.py:43: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+v10\tests\test_broken_files.py:27: in stops
+    run()
+v10\tests\test_broken_files.py:43: in <lambda>
+    stops(lambda: ask(home, folder), folder / name, (*EMPTY_OR_WRONG, *more))
+                  ^^^^^^^^^^^^^^^^^
+v10\tests\test_dataset.py:53: in ask
+    return home.say(
+v10\tests\test_flow.py:94: in say
+    assert cli.main(list(argv)) == 0
+           ^^^^^^^^^^^^^^^^^^^^
+v10\__main__.py:701: in main
+    return _run(args)
+           ^^^^^^^^^^
+v10\__main__.py:708: in _run
+    return MODES[args.mode](args)
+           ^^^^^^^^^^^^^^^^^^^^^^
+v10\__main__.py:468: in next_
+    d, loans, ledger, name = _opened(checks, exceptions, waits)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+v10\__main__.py:428: in _opened
+    d = desk.Desk(_access(), *learned, cases.release(), *rest, _grants())
+                                                               ^^^^^^^^^
+v10\__main__.py:439: in _grants
+    return fields.load(json.loads(path.read_text(encoding="utf-8")))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+data = 1
+
+    def load(data: Mapping) -> Grants:
+>       if set(data) != {"rows", "approved"} or not isinstance(data["rows"], list):
+           ^^^^^^^^^
+E       TypeError: 'int' object is not iterable
+
+v10\fields.py:73: TypeError
+_____ test_a_broken_file_of_a_folder_of_loans_is_named[cases.json-more2] ______
+
+home = <v10.tests.test_flow.Bench object at 0x000001980AB4AC90>
+folder = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_file_of_a_folder2/bank')
+name = 'cases.json', more = [b'{}', b'{"cases": 1, "digest": ""}']
+
+    @pytest.mark.parametrize(("name", "more"), [
+        ("policy.json", [b"{}", b'{"roles": []}']),
+        ("fields.json", [b"{}", b'{"rows": [1], "approved": ""}']),
+        ("cases.json", [b"{}", b'{"cases": 1, "digest": ""}']),
+        ("review.json", [b'{"items": [1]}', b'{"reviewer": "a", "items": {"x": 1}}']),
+        ("answers.json", [b'{"Q1": 1}', b'{"Q1": {}}']),
+    ])  # fmt: skip
+    def test_a_broken_file_of_a_folder_of_loans_is_named(home, folder, name, more):  # noqa: F811
+>       stops(lambda: ask(home, folder), folder / name, (*EMPTY_OR_WRONG, *more))
+
+v10\tests\test_broken_files.py:43: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+run = <function test_a_broken_file_of_a_folder_of_loans_is_named.<locals>.<lambda> at 0x000001980A3F1940>
+path = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_file_of_a_folder2/bank/cases.json')
+texts = (b'', b'{', b'[]', b'1', b'null', b'"x"', ...)
+
+    def stops(run, path, texts):
+        """Every text in this file ends the command with a message that names the file."""
+        old = path.read_bytes() if path.is_file() else None
+        for text in texts:
+            path.write_bytes(text)
+            with pytest.raises(SystemExit) as stopped:
+                run()
+>           assert path.name in str(stopped.value.code), text
+E           AssertionError: b''
+E           assert 'cases.json' in 'Expecting value: line 1 column 1 (char 0)'
+E            +  where 'cases.json' = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_file_of_a_folder2/bank/cases.json').name
+E            +  and   'Expecting value: line 1 column 1 (char 0)' = str('Expecting value: line 1 column 1 (char 0)')
+E            +    where 'Expecting value: line 1 column 1 (char 0)' = SystemExit('Expecting value: line 1 column 1 (char 0)').code
+E            +      where SystemExit('Expecting value: line 1 column 1 (char 0)') = <ExceptionInfo SystemExit('Expecting value: line 1 column 1 (char 0)') tblen=9>.value
+
+v10\tests\test_broken_files.py:28: AssertionError
+_____ test_a_broken_file_of_a_folder_of_loans_is_named[review.json-more3] _____
+
+home = <v10.tests.test_flow.Bench object at 0x000001980A7AE0D0>
+folder = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_file_of_a_folder3/bank')
+name = 'review.json'
+more = [b'{"items": [1]}', b'{"reviewer": "a", "items": {"x": 1}}']
+
+    @pytest.mark.parametrize(("name", "more"), [
+        ("policy.json", [b"{}", b'{"roles": []}']),
+        ("fields.json", [b"{}", b'{"rows": [1], "approved": ""}']),
+        ("cases.json", [b"{}", b'{"cases": 1, "digest": ""}']),
+        ("review.json", [b'{"items": [1]}', b'{"reviewer": "a", "items": {"x": 1}}']),
+        ("answers.json", [b'{"Q1": 1}', b'{"Q1": {}}']),
+    ])  # fmt: skip
+    def test_a_broken_file_of_a_folder_of_loans_is_named(home, folder, name, more):  # noqa: F811
+>       stops(lambda: ask(home, folder), folder / name, (*EMPTY_OR_WRONG, *more))
+
+v10\tests\test_broken_files.py:43: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+v10\tests\test_broken_files.py:27: in stops
+    run()
+v10\tests\test_broken_files.py:43: in <lambda>
+    stops(lambda: ask(home, folder), folder / name, (*EMPTY_OR_WRONG, *more))
+                  ^^^^^^^^^^^^^^^^^
+v10\tests\test_dataset.py:53: in ask
+    return home.say(
+v10\tests\test_flow.py:94: in say
+    assert cli.main(list(argv)) == 0
+           ^^^^^^^^^^^^^^^^^^^^
+v10\__main__.py:701: in main
+    return _run(args)
+           ^^^^^^^^^^
+v10\__main__.py:708: in _run
+    return MODES[args.mode](args)
+           ^^^^^^^^^^^^^^^^^^^^^^
+v10\__main__.py:467: in next_
+    checks, exceptions, waits = _form()
+                                ^^^^^^^
+v10\__main__.py:157: in _form
+    form, signed = _signed(found)
+                   ^^^^^^^^^^^^^^
+v10\__main__.py:138: in _signed
+    form = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\..\..\..\..\Programs\Python\Python311\Lib\json\__init__.py:346: in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\..\..\..\..\Programs\Python\Python311\Lib\json\decoder.py:337: in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <json.decoder.JSONDecoder object at 0x00000198022EF390>, s = '', idx = 0
+
+    def raw_decode(self, s, idx=0):
+        """Decode a JSON document from ``s`` (a ``str`` beginning with
+        a JSON document) and return a 2-tuple of the Python
+        representation and the index in ``s`` where the document ended.
+    
+        This can be used to decode a JSON document from a string that may
+        have extraneous data at the end.
+    
+        """
+        try:
+            obj, end = self.scan_once(s, idx)
+        except StopIteration as err:
+>           raise JSONDecodeError("Expecting value", s, err.value) from None
+E           json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+..\..\..\..\..\..\..\Programs\Python\Python311\Lib\json\decoder.py:355: JSONDecodeError
+____ test_a_broken_file_of_a_folder_of_loans_is_named[answers.json-more4] _____
+
+home = <v10.tests.test_flow.Bench object at 0x000001980AAE60D0>
+folder = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_file_of_a_folder4/bank')
+name = 'answers.json', more = [b'{"Q1": 1}', b'{"Q1": {}}']
+
+    @pytest.mark.parametrize(("name", "more"), [
+        ("policy.json", [b"{}", b'{"roles": []}']),
+        ("fields.json", [b"{}", b'{"rows": [1], "approved": ""}']),
+        ("cases.json", [b"{}", b'{"cases": 1, "digest": ""}']),
+        ("review.json", [b'{"items": [1]}', b'{"reviewer": "a", "items": {"x": 1}}']),
+        ("answers.json", [b'{"Q1": 1}', b'{"Q1": {}}']),
+    ])  # fmt: skip
+    def test_a_broken_file_of_a_folder_of_loans_is_named(home, folder, name, more):  # noqa: F811
+>       stops(lambda: ask(home, folder), folder / name, (*EMPTY_OR_WRONG, *more))
+
+v10\tests\test_broken_files.py:43: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+v10\tests\test_broken_files.py:27: in stops
+    run()
+v10\tests\test_broken_files.py:43: in <lambda>
+    stops(lambda: ask(home, folder), folder / name, (*EMPTY_OR_WRONG, *more))
+                  ^^^^^^^^^^^^^^^^^
+v10\tests\test_dataset.py:53: in ask
+    return home.say(
+v10\tests\test_flow.py:94: in say
+    assert cli.main(list(argv)) == 0
+           ^^^^^^^^^^^^^^^^^^^^
+v10\__main__.py:701: in main
+    return _run(args)
+           ^^^^^^^^^^
+v10\__main__.py:708: in _run
+    return MODES[args.mode](args)
+           ^^^^^^^^^^^^^^^^^^^^^^
+v10\__main__.py:476: in next_
+    answers = _answers()
+              ^^^^^^^^^^
+v10\__main__.py:323: in _answers
+    answers.retire()  # so that approving a reading again later does not revive an old answer
+    ^^^^^^^^^^^^^^^^
+v10\store.py:98: in retire
+    old = {n: x for n, x in self._all().items() if not x.get("lapsed") and not self._same(x, n)}
+                            ^^^^^^^^^^^
+v10\store.py:75: in _all
+    return json.loads(self.path.read_text(encoding="utf-8")) if self.path.exists() else {}
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\..\..\..\..\Programs\Python\Python311\Lib\json\__init__.py:346: in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\..\..\..\..\Programs\Python\Python311\Lib\json\decoder.py:337: in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <json.decoder.JSONDecoder object at 0x00000198022EF390>, s = '', idx = 0
+
+    def raw_decode(self, s, idx=0):
+        """Decode a JSON document from ``s`` (a ``str`` beginning with
+        a JSON document) and return a 2-tuple of the Python
+        representation and the index in ``s`` where the document ended.
+    
+        This can be used to decode a JSON document from a string that may
+        have extraneous data at the end.
+    
+        """
+        try:
+            obj, end = self.scan_once(s, idx)
+        except StopIteration as err:
+>           raise JSONDecodeError("Expecting value", s, err.value) from None
+E           json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+..\..\..\..\..\..\..\Programs\Python\Python311\Lib\json\decoder.py:355: JSONDecodeError
+_____________________ test_a_broken_policy_is_not_signed ______________________
+
+home = <v10.tests.test_flow.Bench object at 0x000001980AA0D850>
+folder = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_policy_is_not_si0/bank')
+
+    def test_a_broken_policy_is_not_signed(home, folder):  # noqa: F811
+        approve = lambda: home.say("policy", "approve", "--data", str(folder))  # noqa: E731
+>       stops(approve, folder / "policy.json", EMPTY_OR_WRONG)
+
+v10\tests\test_broken_files.py:48: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+v10\tests\test_broken_files.py:27: in stops
+    run()
+v10\tests\test_broken_files.py:47: in <lambda>
+    approve = lambda: home.say("policy", "approve", "--data", str(folder))  # noqa: E731
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+v10\tests\test_flow.py:94: in say
+    assert cli.main(list(argv)) == 0
+           ^^^^^^^^^^^^^^^^^^^^
+v10\__main__.py:701: in main
+    return _run(args)
+           ^^^^^^^^^^
+v10\__main__.py:708: in _run
+    return MODES[args.mode](args)
+           ^^^^^^^^^^^^^^^^^^^^^^
+v10\__main__.py:362: in policy
+    _write(path, rights.dump(rights.approve(_access())))
+                                            ^^^^^^^^^
+v10\__main__.py:353: in _access
+    return rights.load(json.loads(path.read_text(encoding="utf-8")))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\..\..\..\..\Programs\Python\Python311\Lib\json\__init__.py:346: in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\..\..\..\..\Programs\Python\Python311\Lib\json\decoder.py:337: in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <json.decoder.JSONDecoder object at 0x00000198022EF390>, s = '', idx = 0
+
+    def raw_decode(self, s, idx=0):
+        """Decode a JSON document from ``s`` (a ``str`` beginning with
+        a JSON document) and return a 2-tuple of the Python
+        representation and the index in ``s`` where the document ended.
+    
+        This can be used to decode a JSON document from a string that may
+        have extraneous data at the end.
+    
+        """
+        try:
+            obj, end = self.scan_once(s, idx)
+        except StopIteration as err:
+>           raise JSONDecodeError("Expecting value", s, err.value) from None
+E           json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+..\..\..\..\..\..\..\Programs\Python\Python311\Lib\json\decoder.py:355: JSONDecodeError
+______________________ test_a_broken_model_file_is_named ______________________
+
+home = <v10.tests.test_flow.Bench object at 0x000001980AC0F9D0>
+folder = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_model_file_is_na0/bank')
+
+    def test_a_broken_model_file_is_named(home, folder):  # noqa: F811
+>       stops(lambda: ask(home, folder), cli.MODEL, (*EMPTY_OR_WRONG, b'{"digest": 1}'))
+
+v10\tests\test_broken_files.py:52: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+run = <function test_a_broken_model_file_is_named.<locals>.<lambda> at 0x000001980A897C40>
+path = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_model_file_is_na0/model.json')
+texts = (b'', b'{', b'[]', b'1', b'null', b'"x"', ...)
+
+    def stops(run, path, texts):
+        """Every text in this file ends the command with a message that names the file."""
+        old = path.read_bytes() if path.is_file() else None
+        for text in texts:
+            path.write_bytes(text)
+            with pytest.raises(SystemExit) as stopped:
+                run()
+>           assert path.name in str(stopped.value.code), text
+E           AssertionError: b''
+E           assert 'model.json' in 'Expecting value: line 1 column 1 (char 0)'
+E            +  where 'model.json' = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_model_file_is_na0/model.json').name
+E            +  and   'Expecting value: line 1 column 1 (char 0)' = str('Expecting value: line 1 column 1 (char 0)')
+E            +    where 'Expecting value: line 1 column 1 (char 0)' = SystemExit('Expecting value: line 1 column 1 (char 0)').code
+E            +      where SystemExit('Expecting value: line 1 column 1 (char 0)') = <ExceptionInfo SystemExit('Expecting value: line 1 column 1 (char 0)') tblen=8>.value
+
+v10\tests\test_broken_files.py:28: AssertionError
+________________________ test_a_broken_draft_is_named _________________________
+
+home = <v10.tests.test_flow.Bench object at 0x000001980A702550>
+folder = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_draft_is_named0/bank')
+
+    def test_a_broken_draft_is_named(home, folder):  # noqa: F811
+        more = (b"{}", b'{"source": "x"}', b'{"clauses": 1, "source": "x"}')
+>       stops(lambda: ask(home, folder), cli.DRAFT, (*EMPTY_OR_WRONG, *more))
+
+v10\tests\test_broken_files.py:57: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+v10\tests\test_broken_files.py:27: in stops
+    run()
+v10\tests\test_broken_files.py:57: in <lambda>
+    stops(lambda: ask(home, folder), cli.DRAFT, (*EMPTY_OR_WRONG, *more))
+                  ^^^^^^^^^^^^^^^^^
+v10\tests\test_dataset.py:53: in ask
+    return home.say(
+v10\tests\test_flow.py:94: in say
+    assert cli.main(list(argv)) == 0
+           ^^^^^^^^^^^^^^^^^^^^
+v10\__main__.py:701: in main
+    return _run(args)
+           ^^^^^^^^^^
+v10\__main__.py:708: in _run
+    return MODES[args.mode](args)
+           ^^^^^^^^^^^^^^^^^^^^^^
+v10\__main__.py:467: in next_
+    checks, exceptions, waits = _form()
+                                ^^^^^^^
+v10\__main__.py:153: in _form
+    state = _draft()
+            ^^^^^^^^
+v10\__main__.py:112: in _draft
+    state = json.loads(path.read_text(encoding="utf-8"))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\..\..\..\..\Programs\Python\Python311\Lib\json\__init__.py:346: in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\..\..\..\..\Programs\Python\Python311\Lib\json\decoder.py:337: in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <json.decoder.JSONDecoder object at 0x00000198022EF390>, s = '', idx = 0
+
+    def raw_decode(self, s, idx=0):
+        """Decode a JSON document from ``s`` (a ``str`` beginning with
+        a JSON document) and return a 2-tuple of the Python
+        representation and the index in ``s`` where the document ended.
+    
+        This can be used to decode a JSON document from a string that may
+        have extraneous data at the end.
+    
+        """
+        try:
+            obj, end = self.scan_once(s, idx)
+        except StopIteration as err:
+>           raise JSONDecodeError("Expecting value", s, err.value) from None
+E           json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+..\..\..\..\..\..\..\Programs\Python\Python311\Lib\json\decoder.py:355: JSONDecodeError
+______________________ test_a_broken_law_folder_is_named ______________________
+
+home = <v10.tests.test_flow.Bench object at 0x000001980AAA4C10>
+folder = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_law_folder_is_na0/bank')
+tmp_path = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_law_folder_is_na0')
+
+    def test_a_broken_law_folder_is_named(home, folder, tmp_path):  # noqa: F811
+        law = tmp_path / "law"
+        law.mkdir()
+        run = lambda: ask(home, folder, "L1", "--law", str(law))  # noqa: E731
+>       stops(run, law / "law.json", (*EMPTY_OR_WRONG, b"{}"))
+
+v10\tests\test_broken_files.py:64: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+v10\tests\test_broken_files.py:27: in stops
+    run()
+v10\tests\test_broken_files.py:63: in <lambda>
+    run = lambda: ask(home, folder, "L1", "--law", str(law))  # noqa: E731
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+v10\tests\test_dataset.py:53: in ask
+    return home.say(
+v10\tests\test_flow.py:94: in say
+    assert cli.main(list(argv)) == 0
+           ^^^^^^^^^^^^^^^^^^^^
+v10\__main__.py:701: in main
+    return _run(args)
+           ^^^^^^^^^^
+v10\__main__.py:711: in _run
+    with source.using(importing.load(args.law)):
+                      ^^^^^^^^^^^^^^^^^^^^^^^^
+v10\importing.py:63: in load
+    return source.Law(json.loads(path.read_text(encoding="utf-8")), folder)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\..\..\..\..\Programs\Python\Python311\Lib\json\__init__.py:346: in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\..\..\..\..\Programs\Python\Python311\Lib\json\decoder.py:337: in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <json.decoder.JSONDecoder object at 0x00000198022EF390>, s = '', idx = 0
+
+    def raw_decode(self, s, idx=0):
+        """Decode a JSON document from ``s`` (a ``str`` beginning with
+        a JSON document) and return a 2-tuple of the Python
+        representation and the index in ``s`` where the document ended.
+    
+        This can be used to decode a JSON document from a string that may
+        have extraneous data at the end.
+    
+        """
+        try:
+            obj, end = self.scan_once(s, idx)
+        except StopIteration as err:
+>           raise JSONDecodeError("Expecting value", s, err.value) from None
+E           json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+..\..\..\..\..\..\..\Programs\Python\Python311\Lib\json\decoder.py:355: JSONDecodeError
+____________________ test_a_broken_table_of_costs_is_named ____________________
+
+home = <v10.tests.test_flow.Bench object at 0x000001980AA56E90>
+folder = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_table_of_costs_i0/bank')
+tmp_path = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_table_of_costs_i0')
+
+    def test_a_broken_table_of_costs_is_named(home, folder, tmp_path):  # noqa: F811
+        costs = tmp_path / "costs.json"
+        who = ("--person", "User_9", "--purpose", "audit", "--batch")
+        run = lambda: home.say("plan", "--data", str(folder), *who, "--costs", str(costs))  # noqa: E731
+        wrong = (b'{"open": []}', b'{"weights": 1}', b'{"content": "a"}', b'{"other": 1}')
+>       stops(run, costs, (*EMPTY_OR_WRONG, *wrong))
+
+v10\tests\test_broken_files.py:72: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+v10\tests\test_broken_files.py:27: in stops
+    run()
+v10\tests\test_broken_files.py:70: in <lambda>
+    run = lambda: home.say("plan", "--data", str(folder), *who, "--costs", str(costs))  # noqa: E731
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+v10\tests\test_flow.py:94: in say
+    assert cli.main(list(argv)) == 0
+           ^^^^^^^^^^^^^^^^^^^^
+v10\__main__.py:701: in main
+    return _run(args)
+           ^^^^^^^^^^
+v10\__main__.py:708: in _run
+    return MODES[args.mode](args)
+           ^^^^^^^^^^^^^^^^^^^^^^
+v10\__main__.py:494: in plan_
+    prices = choose.costs(json.loads(args.costs.read_text(encoding="utf-8")) if args.costs else {})
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+data = []
+
+    def costs(data: Mapping) -> Costs:
+        """From a file. Every cost and weight is above zero."""
+>       if odd := data.keys() - set(Costs._fields):
+                  ^^^^^^^^^
+E       AttributeError: 'list' object has no attribute 'keys'
+
+v10\choose.py:109: AttributeError
+____________________ test_a_broken_map_of_columns_is_named ____________________
+
+home = <v10.tests.test_flow.Bench object at 0x000001980A881690>
+tmp_path = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_map_of_columns_i0')
+
+    def test_a_broken_map_of_columns_is_named(home, tmp_path):  # noqa: F811
+        names, source = tmp_path / "map.json", table(tmp_path, "x.csv", case("L1"))
+        run = lambda: take(home, tmp_path, source, "--map", str(names))  # noqa: E731
+>       stops(run, names, (*EMPTY_OR_WRONG, b'{"a": [1]}'))
+
+v10\tests\test_broken_files.py:82: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+run = <function test_a_broken_map_of_columns_is_named.<locals>.<lambda> at 0x000001980A8F0E00>
+path = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_map_of_columns_i0/map.json')
+texts = (b'', b'{', b'[]', b'1', b'null', b'"x"', ...)
+
+    def stops(run, path, texts):
+        """Every text in this file ends the command with a message that names the file."""
+        old = path.read_bytes() if path.is_file() else None
+        for text in texts:
+            path.write_bytes(text)
+            with pytest.raises(SystemExit) as stopped:
+                run()
+>           assert path.name in str(stopped.value.code), text
+E           AssertionError: b''
+E           assert 'map.json' in 'Không nhập được: Expecting value: line 1 column 1 (char 0)'
+E            +  where 'map.json' = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_map_of_columns_i0/map.json').name
+E            +  and   'Không nhập được: Expecting value: line 1 column 1 (char 0)' = str('Không nhập được: Expecting value: line 1 column 1 (char 0)')
+E            +    where 'Không nhập được: Expecting value: line 1 column 1 (char 0)' = SystemExit('Không nhập được: Expecting value: line 1 column 1 (char 0)').code
+E            +      where SystemExit('Không nhập được: Expecting value: line 1 column 1 (char 0)') = <ExceptionInfo SystemExit('Không nhập được: Expecting value: line 1 column 1 (char 0)') tblen=7>.value
+
+v10\tests\test_broken_files.py:28: AssertionError
+________________ test_a_broken_file_of_loans_is_named[x.csv-] _________________
+
+home = <v10.tests.test_flow.Bench object at 0x000001980A7B7710>
+tmp_path = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_file_of_loans_is0')
+name = 'x.csv', text = b''
+
+    @pytest.mark.parametrize(("name", "text"), [
+        ("x.csv", b""), ("x.csv", b"\xff\xfe\x00"), ("x.csv", b"a" * 200_000),
+        ("x.jsonl", b""), ("x.jsonl", b"\xff\xfe\x00"), ("x.jsonl", b"1"), ("x.jsonl", b"{}"),
+        ("x.jsonl", json.dumps(ROW | {"case:concept:name": ["a"]}).encode()),
+        ("x.jsonl", json.dumps(ROW | {"EventID": {"b": 1}}).encode()),
+    ])  # fmt: skip
+    def test_a_broken_file_of_loans_is_named(home, tmp_path, name, text):  # noqa: F811
+        path = tmp_path / name
+        path.write_bytes(text)
+>       with pytest.raises(SystemExit, match=name.replace(".", r"\.")):
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'x\\.csv'
+E         Actual message: 'Không nhập được: Thiếu cột bắt buộc: case:concept:name, concept:name, time:timestamp, EventID, OfferID, lifecycle:transition, org:resource'
+
+v10\tests\test_broken_files.py:106: AssertionError
+__________ test_a_broken_file_of_loans_is_named[x.csv-\xff\xfe\x00] ___________
+
+home = <v10.tests.test_flow.Bench object at 0x000001980A6EC310>
+tmp_path = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_file_of_loans_is1')
+name = 'x.csv', text = b'\xff\xfe\x00'
+
+    @pytest.mark.parametrize(("name", "text"), [
+        ("x.csv", b""), ("x.csv", b"\xff\xfe\x00"), ("x.csv", b"a" * 200_000),
+        ("x.jsonl", b""), ("x.jsonl", b"\xff\xfe\x00"), ("x.jsonl", b"1"), ("x.jsonl", b"{}"),
+        ("x.jsonl", json.dumps(ROW | {"case:concept:name": ["a"]}).encode()),
+        ("x.jsonl", json.dumps(ROW | {"EventID": {"b": 1}}).encode()),
+    ])  # fmt: skip
+    def test_a_broken_file_of_loans_is_named(home, tmp_path, name, text):  # noqa: F811
+        path = tmp_path / name
+        path.write_bytes(text)
+>       with pytest.raises(SystemExit, match=name.replace(".", r"\.")):
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'x\\.csv'
+E         Actual message: "Không nhập được: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte"
+
+v10\tests\test_broken_files.py:106: AssertionError
+______________ test_a_broken_file_of_loans_is_named[x.csv-text2] ______________
+
+home = <v10.tests.test_flow.Bench object at 0x000001980A6E1E50>
+tmp_path = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_file_of_loans_is2')
+name = 'x.csv'
+text = b'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'
+
+    @pytest.mark.parametrize(("name", "text"), [
+        ("x.csv", b""), ("x.csv", b"\xff\xfe\x00"), ("x.csv", b"a" * 200_000),
+        ("x.jsonl", b""), ("x.jsonl", b"\xff\xfe\x00"), ("x.jsonl", b"1"), ("x.jsonl", b"{}"),
+        ("x.jsonl", json.dumps(ROW | {"case:concept:name": ["a"]}).encode()),
+        ("x.jsonl", json.dumps(ROW | {"EventID": {"b": 1}}).encode()),
+    ])  # fmt: skip
+    def test_a_broken_file_of_loans_is_named(home, tmp_path, name, text):  # noqa: F811
+        path = tmp_path / name
+        path.write_bytes(text)
+        with pytest.raises(SystemExit, match=name.replace(".", r"\.")):
+>           take(home, tmp_path, path)
+
+v10\tests\test_broken_files.py:107: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+v10\tests\test_broken_files.py:76: in take
+    home.say("cases", str(source), "--data", str(tmp_path / "new"), "--source", "n", *more)
+v10\tests\test_flow.py:94: in say
+    assert cli.main(list(argv)) == 0
+           ^^^^^^^^^^^^^^^^^^^^
+v10\__main__.py:701: in main
+    return _run(args)
+           ^^^^^^^^^^
+v10\__main__.py:708: in _run
+    return MODES[args.mode](args)
+           ^^^^^^^^^^^^^^^^^^^^^^
+v10\__main__.py:384: in cases_
+    made = dataset.read(Path(args.text), args.source, names)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+v10\dataset.py:91: in read
+    rows = _named(_lines(path), names or {})
+                  ^^^^^^^^^^^^
+v10\dataset.py:41: in _lines
+    head, *rows = [r for r in csv.reader(f) if r] or [[]]
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+.0 = <_csv.reader object at 0x000001980A3BEB00>
+
+>   head, *rows = [r for r in csv.reader(f) if r] or [[]]
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   _csv.Error: field larger than field limit (131072)
+
+v10\dataset.py:41: Error
+_______________ test_a_broken_file_of_loans_is_named[x.jsonl-] ________________
+
+home = <v10.tests.test_flow.Bench object at 0x000001980A6E3190>
+tmp_path = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_file_of_loans_is3')
+name = 'x.jsonl', text = b''
+
+    @pytest.mark.parametrize(("name", "text"), [
+        ("x.csv", b""), ("x.csv", b"\xff\xfe\x00"), ("x.csv", b"a" * 200_000),
+        ("x.jsonl", b""), ("x.jsonl", b"\xff\xfe\x00"), ("x.jsonl", b"1"), ("x.jsonl", b"{}"),
+        ("x.jsonl", json.dumps(ROW | {"case:concept:name": ["a"]}).encode()),
+        ("x.jsonl", json.dumps(ROW | {"EventID": {"b": 1}}).encode()),
+    ])  # fmt: skip
+    def test_a_broken_file_of_loans_is_named(home, tmp_path, name, text):  # noqa: F811
+        path = tmp_path / name
+        path.write_bytes(text)
+>       with pytest.raises(SystemExit, match=name.replace(".", r"\.")):
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'x\\.jsonl'
+E         Actual message: 'Không nhập được: Thiếu cột bắt buộc: case:concept:name, concept:name, time:timestamp, EventID, OfferID, lifecycle:transition, org:resource'
+
+v10\tests\test_broken_files.py:106: AssertionError
+_________ test_a_broken_file_of_loans_is_named[x.jsonl-\xff\xfe\x00] __________
+
+home = <v10.tests.test_flow.Bench object at 0x000001980A7A9690>
+tmp_path = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_file_of_loans_is4')
+name = 'x.jsonl', text = b'\xff\xfe\x00'
+
+    @pytest.mark.parametrize(("name", "text"), [
+        ("x.csv", b""), ("x.csv", b"\xff\xfe\x00"), ("x.csv", b"a" * 200_000),
+        ("x.jsonl", b""), ("x.jsonl", b"\xff\xfe\x00"), ("x.jsonl", b"1"), ("x.jsonl", b"{}"),
+        ("x.jsonl", json.dumps(ROW | {"case:concept:name": ["a"]}).encode()),
+        ("x.jsonl", json.dumps(ROW | {"EventID": {"b": 1}}).encode()),
+    ])  # fmt: skip
+    def test_a_broken_file_of_loans_is_named(home, tmp_path, name, text):  # noqa: F811
+        path = tmp_path / name
+        path.write_bytes(text)
+>       with pytest.raises(SystemExit, match=name.replace(".", r"\.")):
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'x\\.jsonl'
+E         Actual message: "Không nhập được: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte"
+
+v10\tests\test_broken_files.py:106: AssertionError
+______________ test_a_broken_file_of_loans_is_named[x.jsonl-{}] _______________
+
+home = <v10.tests.test_flow.Bench object at 0x000001980A6784D0>
+tmp_path = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_file_of_loans_is6')
+name = 'x.jsonl', text = b'{}'
+
+    @pytest.mark.parametrize(("name", "text"), [
+        ("x.csv", b""), ("x.csv", b"\xff\xfe\x00"), ("x.csv", b"a" * 200_000),
+        ("x.jsonl", b""), ("x.jsonl", b"\xff\xfe\x00"), ("x.jsonl", b"1"), ("x.jsonl", b"{}"),
+        ("x.jsonl", json.dumps(ROW | {"case:concept:name": ["a"]}).encode()),
+        ("x.jsonl", json.dumps(ROW | {"EventID": {"b": 1}}).encode()),
+    ])  # fmt: skip
+    def test_a_broken_file_of_loans_is_named(home, tmp_path, name, text):  # noqa: F811
+        path = tmp_path / name
+        path.write_bytes(text)
+>       with pytest.raises(SystemExit, match=name.replace(".", r"\.")):
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'x\\.jsonl'
+E         Actual message: 'Không nhập được: Thiếu cột bắt buộc: case:concept:name, concept:name, time:timestamp, EventID, OfferID, lifecycle:transition, org:resource'
+
+v10\tests\test_broken_files.py:106: AssertionError
+_____________ test_a_broken_file_of_loans_is_named[x.jsonl-text7] _____________
+
+home = <v10.tests.test_flow.Bench object at 0x000001980A631C50>
+tmp_path = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_file_of_loans_is7')
+name = 'x.jsonl'
+text = b'{"case:concept:name": ["a"], "concept:name": "A_Concept", "time:timestamp": "2016-01-01T00:00:00+00:00", "EventID": "e", "OfferID": null, "lifecycle:transition": "complete", "org:resource": "u"}'
+
+    @pytest.mark.parametrize(("name", "text"), [
+        ("x.csv", b""), ("x.csv", b"\xff\xfe\x00"), ("x.csv", b"a" * 200_000),
+        ("x.jsonl", b""), ("x.jsonl", b"\xff\xfe\x00"), ("x.jsonl", b"1"), ("x.jsonl", b"{}"),
+        ("x.jsonl", json.dumps(ROW | {"case:concept:name": ["a"]}).encode()),
+        ("x.jsonl", json.dumps(ROW | {"EventID": {"b": 1}}).encode()),
+    ])  # fmt: skip
+    def test_a_broken_file_of_loans_is_named(home, tmp_path, name, text):  # noqa: F811
+        path = tmp_path / name
+        path.write_bytes(text)
+>       with pytest.raises(SystemExit, match=name.replace(".", r"\.")):
+E       Failed: DID NOT RAISE SystemExit
+
+v10\tests\test_broken_files.py:106: Failed
+_____________ test_a_broken_file_of_loans_is_named[x.jsonl-text8] _____________
+
+home = <v10.tests.test_flow.Bench object at 0x000001980A6A8A90>
+tmp_path = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_broken_file_of_loans_is8')
+name = 'x.jsonl'
+text = b'{"case:concept:name": "a", "concept:name": "A_Concept", "time:timestamp": "2016-01-01T00:00:00+00:00", "EventID": {"b": 1}, "OfferID": null, "lifecycle:transition": "complete", "org:resource": "u"}'
+
+    @pytest.mark.parametrize(("name", "text"), [
+        ("x.csv", b""), ("x.csv", b"\xff\xfe\x00"), ("x.csv", b"a" * 200_000),
+        ("x.jsonl", b""), ("x.jsonl", b"\xff\xfe\x00"), ("x.jsonl", b"1"), ("x.jsonl", b"{}"),
+        ("x.jsonl", json.dumps(ROW | {"case:concept:name": ["a"]}).encode()),
+        ("x.jsonl", json.dumps(ROW | {"EventID": {"b": 1}}).encode()),
+    ])  # fmt: skip
+    def test_a_broken_file_of_loans_is_named(home, tmp_path, name, text):  # noqa: F811
+        path = tmp_path / name
+        path.write_bytes(text)
+>       with pytest.raises(SystemExit, match=name.replace(".", r"\.")):
+E       Failed: DID NOT RAISE SystemExit
+
+v10\tests\test_broken_files.py:106: Failed
+______________ test_a_file_saved_with_a_byte_order_mark_is_read _______________
+
+home = <v10.tests.test_flow.Bench object at 0x000001980A7E8C50>
+folder = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_file_saved_with_a_byte_0/bank')
+tmp_path = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_file_saved_with_a_byte_0')
+
+    def test_a_file_saved_with_a_byte_order_mark_is_read(home, folder, tmp_path):  # noqa: F811
+        path = tmp_path / "x.jsonl"
+        path.write_bytes(b"\xef\xbb\xbf" + json.dumps(ROW).encode())
+>       take(home, tmp_path, path)
+
+v10\tests\test_broken_files.py:114: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+v10\tests\test_broken_files.py:76: in take
+    home.say("cases", str(source), "--data", str(tmp_path / "new"), "--source", "n", *more)
+v10\tests\test_flow.py:94: in say
+    assert cli.main(list(argv)) == 0
+           ^^^^^^^^^^^^^^^^^^^^
+v10\__main__.py:701: in main
+    return _run(args)
+           ^^^^^^^^^^
+v10\__main__.py:708: in _run
+    return MODES[args.mode](args)
+           ^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+args = Namespace(mode='cases', text='<home>\\AppData\\Local\\Temp\\pytest\\pytest-824\\test_a_file_saved_w..., say=None, workers=3, events=WindowsPath('<home>/nsai_archive_bpic2017/data/interim/bpic2017_events.parquet'))
+
+    def cases_(args: argparse.Namespace) -> int:
+        if not (args.text and args.data and args.source):
+            raise SystemExit("Cần tệp hồ sơ, --data <thư mục> và --source <tên nguồn>.")
+        try:
+            names = json.loads(args.map.read_text(encoding="utf-8")) if args.map else {}
+            made = dataset.read(Path(args.text), args.source, names)
+            print(dataset.save(made, args.data))
+            known = (
+                dataset.load_model(MODEL)[0].vocabulary
+                if MODEL.is_file()
+                else frozenset(r[ACT] for rs in made["cases"].values() for r in rs)
+            )
+        except (ValueError, OSError) as error:
+>           raise SystemExit(f"Không nhập được: {error}") from None
+E           SystemExit: Không nhập được: x.jsonl: không phải JSONL: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+
+v10\__main__.py:392: SystemExit
+________________ test_a_place_that_cannot_be_written_is_named _________________
+
+home = <v10.tests.test_flow.Bench object at 0x000001980AA99D50>
+folder = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_place_that_cannot_be_wr0/bank')
+tmp_path = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_place_that_cannot_be_wr0')
+
+    def test_a_place_that_cannot_be_written_is_named(home, folder, tmp_path):  # noqa: F811
+        out = tmp_path / "no" / "plan.txt"
+        with pytest.raises(SystemExit, match="plan.txt"):
+>           home.say("plan", "--data", str(folder), "--person", "User_9", "--purpose", "audit", "--batch",
+                     "--out", str(out))  # fmt: skip
+
+v10\tests\test_broken_files.py:123: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+v10\tests\test_flow.py:94: in say
+    assert cli.main(list(argv)) == 0
+           ^^^^^^^^^^^^^^^^^^^^
+v10\__main__.py:701: in main
+    return _run(args)
+           ^^^^^^^^^^
+v10\__main__.py:708: in _run
+    return MODES[args.mode](args)
+           ^^^^^^^^^^^^^^^^^^^^^^
+v10\__main__.py:512: in plan_
+    args.out.write_text("\n".join(text) + "\n", encoding="utf-8", newline="\n")
+..\..\..\..\..\..\..\Programs\Python\Python311\Lib\pathlib.py:1078: in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-824/test_a_place_that_cannot_be_wr0/no/plan.txt')
+mode = 'w', buffering = -1, encoding = 'utf-8', errors = None, newline = '\n'
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '<home>\\AppData\\Local\\Temp\\pytest\\pytest-824\\test_a_place_that_cannot_be_wr0\\no\\plan.txt'
+
+..\..\..\..\..\..\..\Programs\Python\Python311\Lib\pathlib.py:1044: FileNotFoundError
+---------------------------- Captured stdout call -----------------------------
+4 nghĩa vụ còn mở trong phần bạn được xem, 3 việc có thể làm ngay.
+[R03, R14, R17, R19] Đối chiếu bản ghi A_Pending với nguồn. Các bản ghi có nhưng chưa đủ chắc. Nếu được đáp ứng đủ: chưa khép được nghĩa vụ nào, làm rõ 4 điều kiện, chi phí giả định 2.
+[R03, R14, R17, R19] Đối chiếu bản ghi O_Accepted với nguồn. Các bản ghi có nhưng chưa đủ chắc. Nếu được đáp ứng đủ: chưa khép được nghĩa vụ nào, làm rõ 4 điều kiện, chi phí giả định 2.
+[R14, R17, R19] Đối chiếu bản ghi O_Create Offer với nguồn. Các bản ghi có nhưng chưa đủ chắc. Nếu được đáp ứng đủ: chưa khép được nghĩa vụ nào, làm rõ 3 điều kiện, chi phí giả định 2.
+=========================== short test summary info ===========================
+FAILED v10/tests/test_broken_files.py::test_a_broken_file_of_a_folder_of_loans_is_named[policy.json-more0]
+FAILED v10/tests/test_broken_files.py::test_a_broken_file_of_a_folder_of_loans_is_named[fields.json-more1]
+FAILED v10/tests/test_broken_files.py::test_a_broken_file_of_a_folder_of_loans_is_named[cases.json-more2]
+FAILED v10/tests/test_broken_files.py::test_a_broken_file_of_a_folder_of_loans_is_named[review.json-more3]
+FAILED v10/tests/test_broken_files.py::test_a_broken_file_of_a_folder_of_loans_is_named[answers.json-more4]
+FAILED v10/tests/test_broken_files.py::test_a_broken_policy_is_not_signed - j...
+FAILED v10/tests/test_broken_files.py::test_a_broken_model_file_is_named - As...
+FAILED v10/tests/test_broken_files.py::test_a_broken_draft_is_named - json.de...
+FAILED v10/tests/test_broken_files.py::test_a_broken_law_folder_is_named - js...
+FAILED v10/tests/test_broken_files.py::test_a_broken_table_of_costs_is_named
+FAILED v10/tests/test_broken_files.py::test_a_broken_map_of_columns_is_named
+FAILED v10/tests/test_broken_files.py::test_a_broken_file_of_loans_is_named[x.csv-]
+FAILED v10/tests/test_broken_files.py::test_a_broken_file_of_loans_is_named[x.csv-\xff\xfe\x00]
+FAILED v10/tests/test_broken_files.py::test_a_broken_file_of_loans_is_named[x.csv-text2]
+FAILED v10/tests/test_broken_files.py::test_a_broken_file_of_loans_is_named[x.jsonl-]
+FAILED v10/tests/test_broken_files.py::test_a_broken_file_of_loans_is_named[x.jsonl-\xff\xfe\x00]
+FAILED v10/tests/test_broken_files.py::test_a_broken_file_of_loans_is_named[x.jsonl-{}]
+FAILED v10/tests/test_broken_files.py::test_a_broken_file_of_loans_is_named[x.jsonl-text7]
+FAILED v10/tests/test_broken_files.py::test_a_broken_file_of_loans_is_named[x.jsonl-text8]
+FAILED v10/tests/test_broken_files.py::test_a_file_saved_with_a_byte_order_mark_is_read
+FAILED v10/tests/test_broken_files.py::test_a_place_that_cannot_be_written_is_named
+21 failed, 1 passed in 15.97s

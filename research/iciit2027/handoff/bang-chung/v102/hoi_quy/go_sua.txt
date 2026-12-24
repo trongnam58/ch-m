@@ -1,0 +1,43 @@
+P1 · câu trả lời chính sách bị bỏ qua khi phiếu bác hoặc máy không nêu cách hiểu đó
+    gỡ bản sửa: 3 failed, 43 deselected in 6.29s
+    giữ bản sửa: 3 passed, 43 deselected in 9.08s
+P2 · đã xem tài liệu thì mất luôn việc xác minh liên kết
+    gỡ bản sửa: 1 failed, 1 passed, 44 deselected in 5.14s
+    giữ bản sửa: 2 passed, 44 deselected in 5.15s
+P3 · xem một tài liệu đóng luôn tài liệu của quy tắc khác
+    gỡ bản sửa: 1 failed, 45 deselected in 1.81s
+    giữ bản sửa: 1 passed, 45 deselected in 2.56s
+P4 · mệnh đề chưa thấy hoặc còn tranh chấp không sinh yêu cầu tài liệu
+    gỡ bản sửa: 3 failed, 43 deselected in 1.49s
+    giữ bản sửa: 3 passed, 43 deselected in 1.45s
+P5 · quy tắc thế chỗ một kiểm tra có câu hỏi mà nó không đặt được
+    gỡ bản sửa: 1 failed, 45 deselected in 1.44s
+    giữ bản sửa: 1 passed, 45 deselected in 1.31s
+P6 · rút duyệt, lập lại phiếu rồi duyệt lại thì câu trả lời cũ sống lại
+    gỡ bản sửa: 1 failed, 45 deselected in 4.46s
+    giữ bản sửa: 1 passed, 45 deselected in 4.53s
+P7 · chuyển mọi việc cho người khác không bị tính là bỏ sót
+    gỡ bản sửa: 1 failed, 45 deselected in 1.26s
+    giữ bản sửa: 1 passed, 45 deselected in 1.18s
+P8 · dòng trả lời trùng được đếm hai lần
+    gỡ bản sửa: 1 failed, 45 deselected in 1.19s
+    giữ bản sửa: 1 passed, 45 deselected in 1.14s
+A1 · một kênh chứng minh đủ che mất kênh chỉ chứng minh một phần
+    gỡ bản sửa: 3 failed, 43 deselected in 5.42s
+    giữ bản sửa: 3 passed, 43 deselected in 8.56s
+A2 · kênh chưa được chính sách chấp nhận vẫn được coi là bằng chứng đủ
+    gỡ bản sửa: 1 failed, 45 deselected in 3.08s
+    giữ bản sửa: 1 passed, 45 deselected in 5.22s
+B · xem tài liệu làm mất cảnh báo phạm vi
+    gỡ bản sửa: 1 failed, 3 passed, 42 deselected in 22.38s
+    giữ bản sửa: 4 passed, 42 deselected in 25.85s
+C · số phút âm hoặc vô hạn lọt vào thống kê
+    gỡ bản sửa: 5 failed, 1 passed, 40 deselected in 1.11s
+    giữ bản sửa: 6 passed, 40 deselected in 1.37s
+D · một người nằm ở cả hai nhóm
+    gỡ bản sửa: 2 failed, 44 deselected in 1.39s
+    giữ bản sửa: 2 passed, 44 deselected in 1.48s
+E · bản ghi đã hiện và không đổi được chấm là có ích
+    gỡ bản sửa: 1 failed, 45 deselected in 2.57s
+    giữ bản sửa: 1 passed, 45 deselected in 2.21s
+Mọi kiểm thử bắt được lỗi của nó.

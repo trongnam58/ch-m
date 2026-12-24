@@ -5,15 +5,18 @@ law, the reason decides who can help:
 
 ASK_POLICY   the readings differ: one question to whoever sets the policy, once for all cases
 ROUTE        the evidence is withheld from this person: a role that may see it
+SCOPE        a confirmed exception takes this loan out of the clause
 FIND_RECORD  a step has no record: look it up at its source
 CHECK_LINK, CHECK_TIME, CHECK_RECORD   a record is there but does not say for which offer, when, or what
 CONFIRM      v9.0 concluded a violation: compare with the paper before acting on it
-PROOF        the order is right, but the log cannot show what the law asks for: the document
+PROOF        the order is right, but the log cannot show what the law asks for: the document (lawcheck.py)
+DECIDE       a reading of a confirmed rule matters here and nobody has accepted or refused it yet
 
 A step is built from the person's own view and public rules alone. Hidden events cannot change it.
 """
 
-from collections.abc import Iterable, Mapping, Sequence
+from collections import Counter
+from collections.abc import Container, Iterable, Mapping, Sequence
 from typing import NamedTuple
 
 from openlaw import layer, questions
@@ -22,22 +25,27 @@ from v90.base import rights
 from v90.base.gate import CONCLUDED, SCORED
 from v90.base.kg import READ, Knowledge
 from v90.core.graph import ACT, CREATE, LIFE, catalog, identifier
+from v90.core.sql import sql
 from v90.gate import Gate
 from v90.judge import CHAINS, judge, mend
-from v90.logic.assumptions import NO, UNK, YES, activities
+from v90.logic.assumptions import NO, OFF, UNK, YES, activities
 from v90.logic.invariants import Model
 
-from . import absence
+from . import absence, intake
 
-ASK_POLICY, ROUTE, FIND_RECORD, CHECK_LINK, CHECK_TIME, CHECK_RECORD, CONFIRM, PROOF = KINDS = (
+(ASK_POLICY, ROUTE, SCOPE, FIND_RECORD, CHECK_LINK, CHECK_TIME, CHECK_RECORD, CONFIRM, PROOF, DECIDE) = (
+    KINDS
+) = (
     "ASK_POLICY",
     "ROUTE",
+    "SCOPE",
     "FIND_RECORD",
     "CHECK_LINK",
     "CHECK_TIME",
     "CHECK_RECORD",
     "CONFIRM",
     "PROOF",
+    "DECIDE",
 )
 RECORDS = frozenset((FIND_RECORD, CHECK_LINK, CHECK_TIME, CHECK_RECORD))
 AUDITOR = rights.AUDITOR
@@ -51,12 +59,18 @@ FIELDS = {
 }
 
 
+NOT_NUMBER = "Trường {} không phải là một số hợp lệ."
+SEARCHED = "Đã tra nguồn mà không có bước luật đòi. Đối chiếu chứng từ trước khi kết luận."
+VAGUE = "Các bản ghi có nhưng chưa đủ chắc."
+
+
 class Step(NamedTuple):
     kind: str
     what: tuple[str, ...]  # an activity type, a question, a role or a document
     offers: tuple[str, ...] = ()  # those in doubt, as a hint; the look-up covers the whole case
     rules: tuple[str, ...] = ()
     why: str = ""
+    parts: tuple[tuple[tuple[str, ...], tuple[str, ...], str], ...] = ()  # (rules, offers, why) once merged
 
     @property
     def key(self) -> tuple:
@@ -98,11 +112,10 @@ def _withheld(view: Look, code: str) -> frozenset:
     return view.hidden if code in CHAINS else view.hidden & activities(code)
 
 
-def _route(view: Look, code: str, graph: Knowledge) -> Step:
-    # Everything the rule reads, not only what is missing here: else the next role sends it back.
-    needed = graph.policy.vocabulary | READ if code in CHAINS else activities(code)
+def route(graph: Knowledge, needed: frozenset, name: str) -> Step:
+    """To a role that may read everything the check needs, or else that role sends it back."""
     able = graph.holders(needed) if needed <= graph.policy.vocabulary else []  # a type no role was given
-    return Step(ROUTE, (able[0] if able else AUDITOR,), (), (code,), "Phần cần xem nằm ngoài quyền của bạn.")
+    return Step(ROUTE, (able[0] if able else AUDITOR,), (), (name,), "Phần cần xem nằm ngoài quyền của bạn.")
 
 
 def _offers(view: Look) -> list[str]:
@@ -111,7 +124,15 @@ def _offers(view: Look) -> list[str]:
 
 def _faulty(view: Look, code: str) -> list[Step]:
     """Records of this rule that are there and cannot be used."""
-    reads, out, field = activities(code), [], FIELDS.get(code)
+    field = (catalog()[code].a, CREATE) if code in FIELDS else ()
+    return faulty(view, activities(code), code, FIELDS.get(code), field)
+
+
+def faulty(
+    view: Look, reads: Iterable[str], code: str, field: str | None = None, where: Sequence[str] = ()
+) -> list[Step]:
+    """The same for any activities. `field` has to be filled in on the records of `where`."""
+    reads, out = frozenset(reads), []
     if any(a.startswith("O_") for a in reads):
         reads = reads | {CREATE}  # every other record of an offer leans on its creation
     mine = [r for r in view.rows if r[ACT] in reads]
@@ -125,8 +146,11 @@ def _faulty(view: Look, code: str) -> list[Step]:
         if repair.when(r) is None:
             out.append(Step(CHECK_TIME, (act,), _named(o), (code,), "Bản ghi thiếu thời điểm."))
         broken = act[0] in "AO" and (identifier(r.get(LIFE)) or "").lower() != "complete"
-        value = field and act in (catalog()[code].a, CREATE) and act[0] in "AO" and r.get(field) in (None, "")
-        if broken or value or seen.count(identifier(r.get("EventID"))) > 1:
+        value = field and act in where and act[0] in "AO" and r.get(field) in (None, "")
+        odd = field in intake.NUMBERS and act in where and not intake.empty(r.get(field))
+        if odd and intake.number(r.get(field)) is None:
+            out.append(Step(CHECK_RECORD, (act,), _named(o), (code,), NOT_NUMBER.format(field)))
+        elif broken or value or seen.count(identifier(r.get("EventID"))) > 1:
             out.append(
                 Step(
                     CHECK_RECORD,
@@ -137,6 +161,34 @@ def _faulty(view: Look, code: str) -> list[Step]:
                 )
             )
     return out
+
+
+def early(view: Look, acts: Iterable[str], name: str) -> list[Step]:
+    """Events of an offer dated before that offer was made. One of the two times is wrong."""
+    made: dict[str | None, object] = {}
+    for r in view.rows:
+        if r[ACT] == CREATE and (t := repair.when(r)) is not None:
+            made[repair.offer(r)] = min(t, made.get(repair.offer(r), t))
+    out = []
+    for r in view.rows:
+        o, t = repair.offer(r) if r[ACT].startswith("O_") else None, repair.when(r)
+        if r[ACT] in acts and o in made and t is not None and t < made[o]:
+            out.append(Step(CHECK_TIME, (r[ACT],), (o,), (name,), "Bản ghi có trước cả lúc tạo offer."))
+    return out
+
+
+def doubts(view: Look, acts: Iterable[str], name: str) -> list[Step]:
+    """Records of these types whose offer or time is not known, or cannot be right."""
+    acts, out = frozenset(acts), []
+    for r in view.rows:
+        if r[ACT] not in acts:
+            continue
+        o = repair.offer(r)
+        if r[ACT].startswith("O_") and o is None:
+            out.append(Step(CHECK_LINK, (r[ACT],), (), (name,), "Bản ghi không cho biết thuộc offer nào."))
+        if repair.when(r) is None:
+            out.append(Step(CHECK_TIME, (r[ACT],), _named(o), (name,), "Bản ghi thiếu thời điểm."))
+    return out + early(view, acts, name)
 
 
 def _absent(view: Look, code: str, acts: Iterable[str]) -> list[Step]:
@@ -152,15 +204,42 @@ def _absent(view: Look, code: str, acts: Iterable[str]) -> list[Step]:
     return [s for _, s in sorted(out, key=lambda x: x[0])]
 
 
-def _open(view: Look, code: str, graph: Knowledge) -> list[Step]:
+def looked(held: Container[str], act: str, offer: str | None = None) -> bool:
+    """Has somebody looked for this record at its source? Said for one offer, it holds for that offer only."""
+    return act in held or bool(offer) and f"{act}/{offer}" in held
+
+
+def _left(view: Look, code: str, acts: Iterable[str], held: Container[str]) -> list[Step]:
+    return [s for s in _absent(view, code, acts) if not looked(held, s.what[0], *s.offers)]
+
+
+def searched(view: Look, code: str, held: Container[str]) -> str | None:
+    """The plain verdict, once somebody has looked at the source for every record of this check that is
+    missing and found none. Then nothing was lost, and what v9.0 could not rule out is ruled out. None
+    while a record is in doubt, may still be found, or is withheld from this person."""
+    if view.levels[code][0] == CONCLUDED or _withheld(view, code) or _faulty(view, code):
+        return None
+    acts = activities(code)
+    if not _absent(view, code, acts) or _left(view, code, acts, held):
+        return None
+    return sql(list(view.rows), True)[code]
+
+
+def _open(view: Look, code: str, graph: Knowledge, held: Container[str] = ()) -> list[Step]:
     if _withheld(view, code) and not view.findings[code].sight.satisfied:
-        return [_route(view, code, graph)]
+        reads = graph.policy.vocabulary | READ if code in CHAINS else activities(code)
+        return [route(graph, reads, code)]
     acts, needed = sorted(activities(code)), repair.NEED.get(code, frozenset())
     # With the needed step on record, the doubt is about the event that calls for it.
-    steps = _faulty(view, code) or _absent(view, code, needed) or _absent(view, code, set(acts) - needed)
+    if (said := searched(view, code, held)) in (YES, OFF):
+        return []
+    if said == NO:
+        return [Step(CONFIRM, (code,), (), (code,), SEARCHED)]
+    missing = [_left(view, code, a, held) for a in (needed, {*acts} - needed)]
+    steps = _faulty(view, code) or missing[0] or missing[1]
     if steps:
         return steps
-    return [Step(CHECK_RECORD, (a,), (), (code,), "Các bản ghi có nhưng chưa đủ chắc.") for a in acts]
+    return [Step(CHECK_RECORD, (a,), (), (code,), VAGUE) for a in acts]
 
 
 def _concluded(view: Look, code: str, book: Mapping, answers: Mapping[str, str]) -> list[Step]:
@@ -171,22 +250,19 @@ def _concluded(view: Look, code: str, book: Mapping, answers: Mapping[str, str])
             return [Step(ASK_POLICY, (q,), (), (code,), book[q].ask) for q in left]
         # Every question has its answer: what counts is the verdict under exactly those answers.
         said = _under(view, code, book, answers)
+    acts = activities(code)
     if said == NO:
-        return [
-            Step(
-                CONFIRM,
-                (code,),
-                (),
-                (code,),
-                "Nhật ký cho thấy không đạt. Đối chiếu chứng từ trước khi kết luận.",
-            )
-        ]
+        why = "Nhật ký cho thấy không đạt. Đối chiếu chứng từ trước khi kết luận."
+        return doubts(view, acts, code) or [Step(CONFIRM, (code,), (), (code,), why)]
     if said == UNK:
         why = "Theo cách hiểu đã chốt, các bản ghi chưa đủ để kết luận."
-        return _faulty(view, code) or [
-            Step(CHECK_RECORD, (a,), (), (code,), why) for a in sorted(activities(code))
-        ]
-    return []
+        return _faulty(view, code) or [Step(CHECK_RECORD, (a,), (), (code,), why) for a in sorted(acts)]
+    if said != YES:
+        return []
+    # Right only after a missing link or time was filled in: that is a guess to verify first.
+    ids = Counter(identifier(r.get("EventID")) for r in view.rows if r[ACT] in acts | {CREATE})
+    guessed = max(ids.values(), default=0) > 1 or sql(list(view.rows), True)[code] != YES
+    return early(view, acts, code) or (_faulty(view, code) if guessed else [])
 
 
 def _under(view: Look, code: str, book: Mapping, answers: Mapping[str, str]) -> str:
@@ -202,30 +278,56 @@ def steps(
     graph: Knowledge,
     book: Mapping[str, questions.Question],
     answers: Mapping[str, str] | None = None,
-    proofs: Mapping[str, str] | None = None,
-    held: Iterable[str] = (),
+    held: Container[str] = (),
 ) -> list[Step]:
-    """What to do about one rule, the most useful first. [] when nothing is left to do.
+    """What to do about one control of v9.0, the most useful first. [] when nothing is left to do.
 
-    `answers`  question -> "có" or "không", settled before by whoever sets the policy
-    `proofs`   rule -> the document that shows what the log cannot
-    `held`     rules whose document is already in the file
+    `answers`: question -> "có" or "không", settled before by whoever sets the policy
+    `held`: activities whose missing record somebody has looked for at its source, see `looked`
     """
     if view.levels[code][0] != CONCLUDED:
-        return _open(view, code, graph)
-    out = _concluded(view, code, book, answers or {})
-    if not out and view.levels[code][1] == YES and code in (proofs or {}) and code not in held:
-        why = "Thứ tự đã đúng. Nhật ký không cho thấy nội dung."
-        return [Step(PROOF, (proofs[code],), (), (code,), why)]
-    return out
+        return _open(view, code, graph, held)
+    return _concluded(view, code, book, answers or {})
+
+
+def tied(view: Look, acts: Iterable[str], needed: Iterable[str], name: str) -> list[Step]:
+    """Needed steps recorded at the very instant of the event they should come before or after."""
+    others = [r for r in view.rows if r[ACT] in set(acts) - set(needed)]
+    at = {(repair.offer(r), repair.when(r)) for r in others if repair.when(r) is not None}
+    same = {r[ACT] for r in view.rows if r[ACT] in needed and (repair.offer(r), repair.when(r)) in at}
+    why = "Hai việc ghi cùng một thời điểm, chưa biết việc nào trước."
+    return [Step(CHECK_TIME, (a,), (), (name,), why) for a in sorted(same)]
+
+
+def named(view: Look, code: str, found: list[Step]) -> list[Step]:
+    """The measured choice only says "compare these records" when their times are odd. Say that."""
+    if found and all(s.why == VAGUE for s in found):
+        return (
+            early(view, activities(code), code)
+            or tied(view, activities(code), repair.NEED.get(code, ()), code)
+            or found
+        )
+    return found
+
+
+def _joined(same: Sequence[Step]) -> Step:
+    """Independent of the order the rules came in."""
+    parts = sorted({p for s in same for p in s.parts or [(s.rules, s.offers, s.why)]})
+    whys = dict.fromkeys(why for *_, why in parts)
+    said = {w: ", ".join(sorted({r for rs, _, why in parts if why == w for r in rs})) for w in whys}
+    return min(same, key=lambda s: KINDS.index(s.kind))._replace(
+        rules=tuple(sorted({r for s in same for r in s.rules})),
+        offers=tuple(sorted({o for s in same for o in s.offers})),
+        why=" ".join(f"[{said[w]}] {w}" for w in whys) if len(whys) > 1 else same[0].why,
+        parts=tuple(parts),
+    )
 
 
 def merged(found: Iterable[Step]) -> list[Step]:
-    """One request for all the rules it serves."""
-    out: dict[tuple, Step] = {}
+    """One request for all the rules it serves. It says for each rule what has to be seen: opening a
+    paper once is not the same as finding everything in it."""
+    same: dict[tuple, list[Step]] = {}
     for s in found:
-        kept = out.setdefault(s.key, s)
-        out[s.key] = kept._replace(
-            rules=tuple(sorted({*kept.rules, *s.rules})), offers=tuple(sorted({*kept.offers, *s.offers}))
-        )
+        same.setdefault(s.key, []).append(s)
+    out = {k: _joined(ss) for k, ss in same.items()}
     return sorted(out.values(), key=lambda s: (-len(s.rules), KINDS.index(s.kind), str(s.key)))

@@ -1,0 +1,12 @@
+v10\tests\test_explain.py:119: in test_an_aborted_call_counts_only_when_policy_says_so
+    assert said == {"": NO, "không": NO, "có": YES}
+E   AssertionError: assert {'': 'VIOLATI...: 'VIOLATION'} == {'': 'VIOLATI...: 'SATISFIED'}
+E     
+E     Omitting 2 identical items, use -vv to show
+E     Differing items:
+E     {'có': 'VIOLATION'} != {'có': 'SATISFIED'}
+E     Use -v to get more diff
+=========================== short test summary info ===========================
+FAILED v10/tests/test_explain.py::test_the_verdict_follows_the_answer_of_policy_and_not_the_one_v9_assumes
+FAILED v10/tests/test_explain.py::test_an_aborted_call_counts_only_when_policy_says_so
+2 failed, 20 deselected in 1.13s

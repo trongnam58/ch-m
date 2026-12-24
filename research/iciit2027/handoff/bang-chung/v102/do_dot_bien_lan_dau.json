@@ -1,0 +1,3650 @@
+{
+ "32008L0048.fmx4.zip": {
+  "drafted": 143,
+  "refused as drafted": 0,
+  "norms": 143,
+  "changes": {
+   "content: modality to prohibition": {
+    "refused": 122,
+    "silent": 4
+   },
+   "content: modality to right": {
+    "refused": 86,
+    "silent": 30
+   },
+   "content: bearer to another party": {
+    "put to the reviewer": 454,
+    "silent": 79,
+    "refused": 249
+   },
+   "content: period left out": {
+    "refused": 12
+   },
+   "content: condition left out": {
+    "refused": 39
+   },
+   "content: bearer left out": {
+    "put to the reviewer": 46
+   },
+   "content: modality to obligation": {
+    "refused": 26
+   },
+   "order or period: modality to prohibition": {
+    "refused": 5
+   },
+   "order or period: modality to right": {
+    "refused": 5
+   },
+   "order or period: bearer to another party": {
+    "refused": 11,
+    "silent": 1,
+    "put to the reviewer": 16
+   },
+   "order or period: bearer left out": {
+    "put to the reviewer": 2
+   },
+   "order or period: events in the wrong order": {
+    "refused": 5
+   },
+   "order or period: a thing in place of the act": {
+    "refused": 5
+   },
+   "order or period: an event of another clause": {
+    "refused": 5
+   },
+   "order or period: condition left out": {
+    "refused": 2
+   },
+   "content: another number of days": {
+    "refused": 3
+   },
+   "order or period: another number of days": {
+    "refused": 1
+   },
+   "order or period: period left out": {
+    "refused": 1
+   }
+  },
+  "silent": [
+   {
+    "norm": "Art2(2).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "This Directive shall not apply to the following: (a) credit agreements which are secured either by a mortgage or by another comparable security commonly used in a Member State on immovable property or"
+   },
+   {
+    "norm": "Art2(2).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "This Directive shall not apply to the following: (a) credit agreements which are secured either by a mortgage or by another comparable security commonly used in a Member State on immovable property or"
+   },
+   {
+    "norm": "Art2(2).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "This Directive shall not apply to the following: (a) credit agreements which are secured either by a mortgage or by another comparable security commonly used in a Member State on immovable property or"
+   },
+   {
+    "norm": "Art2(2).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "This Directive shall not apply to the following: (a) credit agreements which are secured either by a mortgage or by another comparable security commonly used in a Member State on immovable property or"
+   },
+   {
+    "norm": "Art2(5).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States may determine that only Articles 1 to 4, 6, 7 and 9, Article 10(1), points (a) to (h) and (l) of Article 10(2), Article 10(4) and Articles 11, 13 and 16 to 32 shall apply to credit agree"
+   },
+   {
+    "norm": "Art2(6).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States may determine that only Articles 1 to 4, 6, 7, 9, Article 10(1), points (a) to (i), (l) and (r) of Article 10(2), Article 10(4), Articles 11, 13, 16 and Articles 18 to 32 shall apply to "
+   },
+   {
+    "norm": "Art3.N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "For the purposes of this Directive, the following definitions shall apply: (a) ‘consumer’ means a natural person who, in transactions covered by this Directive, is acting for purposes which are outsid"
+   },
+   {
+    "norm": "Art3.N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "For the purposes of this Directive, the following definitions shall apply: (a) ‘consumer’ means a natural person who, in transactions covered by this Directive, is acting for purposes which are outsid"
+   },
+   {
+    "norm": "Art3.N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "For the purposes of this Directive, the following definitions shall apply: (a) ‘consumer’ means a natural person who, in transactions covered by this Directive, is acting for purposes which are outsid"
+   },
+   {
+    "norm": "Art3.N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "For the purposes of this Directive, the following definitions shall apply: (a) ‘consumer’ means a natural person who, in transactions covered by this Directive, is acting for purposes which are outsid"
+   },
+   {
+    "norm": "Art3.N1",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "For the purposes of this Directive, the following definitions shall apply: (a) ‘consumer’ means a natural person who, in transactions covered by this Directive, is acting for purposes which are outsid"
+   },
+   {
+    "norm": "Art3.N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "If not all borrowing rates are determined in the credit agreement, the borrowing rate shall be deemed to be fixed only for the partial periods for which the borrowing rates are determined exclusively "
+   },
+   {
+    "norm": "Art3.N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "If not all borrowing rates are determined in the credit agreement, the borrowing rate shall be deemed to be fixed only for the partial periods for which the borrowing rates are determined exclusively "
+   },
+   {
+    "norm": "Art4(1).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "This obligation shall not apply where national legislation requires the indication of the annual percentage rate of charge in advertising concerning credit agreements which does not indicate an intere"
+   },
+   {
+    "norm": "Art4(2).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The standard information shall specify in a clear, concise and prominent way by means of a representative example: (a) the borrowing rate, fixed or variable or both, together with particulars of any c"
+   },
+   {
+    "norm": "Art4(2).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The standard information shall specify in a clear, concise and prominent way by means of a representative example: (a) the borrowing rate, fixed or variable or both, together with particulars of any c"
+   },
+   {
+    "norm": "Art4(2).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "The standard information shall specify in a clear, concise and prominent way by means of a representative example: (a) the borrowing rate, fixed or variable or both, together with particulars of any c"
+   },
+   {
+    "norm": "Art5(1).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "In good time before the consumer is bound by any credit agreement or offer, the creditor and, where applicable, the credit intermediary shall, on the basis of the credit terms and conditions offered b"
+   },
+   {
+    "norm": "Art5(1).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Such information, on paper or on another durable medium, shall be provided by means of the Standard European Consumer Credit Information form set out in Annex II."
+   },
+   {
+    "norm": "Art5(1).N3",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The creditor shall be deemed to have fulfilled the information requirements in this paragraph and in Article 3, paragraphs (1) and (2) of Directive 2002/65/EC if he has supplied the Standard European "
+   },
+   {
+    "norm": "Art5(1).N4",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The information in question shall specify: (a) the type of credit; (b) the identity and the geographical address of the creditor as well as, if applicable, the identity and geographical address of the"
+   },
+   {
+    "norm": "Art5(1).N4",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The information in question shall specify: (a) the type of credit; (b) the identity and the geographical address of the creditor as well as, if applicable, the identity and geographical address of the"
+   },
+   {
+    "norm": "Art5(1).N4",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The information in question shall specify: (a) the type of credit; (b) the identity and the geographical address of the creditor as well as, if applicable, the identity and geographical address of the"
+   },
+   {
+    "norm": "Art5(1).N4",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "The information in question shall specify: (a) the type of credit; (b) the identity and the geographical address of the creditor as well as, if applicable, the identity and geographical address of the"
+   },
+   {
+    "norm": "Art5(1).N5",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "This provision shall not apply if the creditor is at the time of the request unwilling to proceed to the conclusion of the credit agreement with the consumer; and (s) if applicable, the period of time"
+   },
+   {
+    "norm": "Art5(1).N5",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "This provision shall not apply if the creditor is at the time of the request unwilling to proceed to the conclusion of the credit agreement with the consumer; and (s) if applicable, the period of time"
+   },
+   {
+    "norm": "Art5(1).N6",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Any additional information which the creditor may provide to the consumer shall be given in a separate document which may be annexed to the Standard European Consumer Credit Information form."
+   },
+   {
+    "norm": "Art5(2).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "However, in the case of voice telephony communications, as referred to in Article 3(3) of Directive 2002/65/EC, the description of the main characteristics of the financial service to be provided purs"
+   },
+   {
+    "norm": "Art5(4).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "This provision shall not apply if the creditor is at the time of the request unwilling to proceed to the conclusion of the credit agreement with the consumer."
+   },
+   {
+    "norm": "Art5(4).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "This provision shall not apply if the creditor is at the time of the request unwilling to proceed to the conclusion of the credit agreement with the consumer."
+   },
+   {
+    "norm": "Art5(5).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "In the case of a credit agreement under which payments made by the consumer do not give rise to an immediate corresponding amortisation of the total amount of credit, but are used to constitute capita"
+   },
+   {
+    "norm": "Art5(6).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall ensure that creditors and, where applicable, credit intermediaries provide adequate explanations to the consumer, in order to place the consumer in a position enabling him to asses"
+   },
+   {
+    "norm": "Art5(6).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Member States shall ensure that creditors and, where applicable, credit intermediaries provide adequate explanations to the consumer, in order to place the consumer in a position enabling him to asses"
+   },
+   {
+    "norm": "Art6(1).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "In good time before the consumer becomes bound by any credit agreement or offer concerning a credit agreement as referred to in Article 2(3), (5) or (6), the creditor and, where applicable, the credit"
+   },
+   {
+    "norm": "Art6(1).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The information in question shall specify: (a) the type of credit; (b) the identity and geographical address of the creditor as well as, if applicable, the identity and geographical address of the cre"
+   },
+   {
+    "norm": "Art6(1).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The information in question shall specify: (a) the type of credit; (b) the identity and geographical address of the creditor as well as, if applicable, the identity and geographical address of the cre"
+   },
+   {
+    "norm": "Art6(1).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The information in question shall specify: (a) the type of credit; (b) the identity and geographical address of the creditor as well as, if applicable, the identity and geographical address of the cre"
+   },
+   {
+    "norm": "Art6(1).N2",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "The information in question shall specify: (a) the type of credit; (b) the identity and geographical address of the creditor as well as, if applicable, the identity and geographical address of the cre"
+   },
+   {
+    "norm": "Art6(1).N4",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "It may be provided by means of the European Consumer Credit Information form set out in Annex III."
+   },
+   {
+    "norm": "Art6(1).N5",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The creditor shall be deemed to have fulfilled the information requirements in this paragraph and in Article 3(1) and (2) of Directive 2002/65/EC if he has supplied the European Consumer Credit Inform"
+   },
+   {
+    "norm": "Art6(3).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "In the case of a credit agreement as referred to in Article 2(5) and (6), the information provided to the consumer in accordance with paragraph 1 of this Article shall also include: (a) the amount, nu"
+   },
+   {
+    "norm": "Art6(3).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "In the case of a credit agreement as referred to in Article 2(5) and (6), the information provided to the consumer in accordance with paragraph 1 of this Article shall also include: (a) the amount, nu"
+   },
+   {
+    "norm": "Art6(3).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "In the case of a credit agreement as referred to in Article 2(5) and (6), the information provided to the consumer in accordance with paragraph 1 of this Article shall also include: (a) the amount, nu"
+   },
+   {
+    "norm": "Art6(4).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "However, in the case of voice telephony communications and where the consumer requests that the overdraft facility be made available with immediate effect, the description of the main characteristics "
+   },
+   {
+    "norm": "Art6(6).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "This provision shall not apply if the creditor is at the time of the request unwilling to proceed to the conclusion of the credit agreement with the consumer."
+   },
+   {
+    "norm": "Art6(6).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "This provision shall not apply if the creditor is at the time of the request unwilling to proceed to the conclusion of the credit agreement with the consumer."
+   },
+   {
+    "norm": "Art8(1).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States whose legislation requires creditors to assess the creditworthiness of consumers on the basis of a consultation of the relevant database may retain this requirement."
+   },
+   {
+    "norm": "Art8(2).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that, if the parties agree to change the total amount of credit after the conclusion of the credit agreement, the creditor updates the financial information at his disposal "
+   },
+   {
+    "norm": "Art9(3).N1",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "The information shall be provided unless the provision of such information is prohibited by other Community legislation or is contrary to objectives of public policy or public security."
+   },
+   {
+    "norm": "Art10(2).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The credit agreement shall specify in a clear and concise manner: (a) the type of credit; (b) the identities and geographical addresses of the contracting parties as well as, if applicable, the identi"
+   },
+   {
+    "norm": "Art10(2).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The credit agreement shall specify in a clear and concise manner: (a) the type of credit; (b) the identities and geographical addresses of the contracting parties as well as, if applicable, the identi"
+   },
+   {
+    "norm": "Art10(2).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "The credit agreement shall specify in a clear and concise manner: (a) the type of credit; (b) the identities and geographical addresses of the contracting parties as well as, if applicable, the identi"
+   },
+   {
+    "norm": "Art10(2).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The amortisation table shall indicate the payments owing and the periods and conditions relating to the payment of such amounts; the table shall contain a breakdown of each repayment showing capital a"
+   },
+   {
+    "norm": "Art10(2).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The amortisation table shall indicate the payments owing and the periods and conditions relating to the payment of such amounts; the table shall contain a breakdown of each repayment showing capital a"
+   },
+   {
+    "norm": "Art10(2).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The amortisation table shall indicate the payments owing and the periods and conditions relating to the payment of such amounts; the table shall contain a breakdown of each repayment showing capital a"
+   },
+   {
+    "norm": "Art10(4).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "In the case of a credit agreement under which payments made by the consumer do not give rise to an immediate corresponding amortisation of the total amount of credit, but are used to constitute capita"
+   },
+   {
+    "norm": "Art10(5).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "In the case of credit agreements in the form of overdraft facilities as referred to in Article 2(3), the following shall be specified in a clear and concise manner: (a) the type of credit; (b) the ide"
+   },
+   {
+    "norm": "Art10(5).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "In the case of credit agreements in the form of overdraft facilities as referred to in Article 2(3), the following shall be specified in a clear and concise manner: (a) the type of credit; (b) the ide"
+   },
+   {
+    "norm": "Art11(2).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "However, the parties may agree in the credit agreement that the information referred to in paragraph 1 is to be given to the consumer periodically in cases where the change in the borrowing rate is ca"
+   },
+   {
+    "norm": "Art11(2).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "However, the parties may agree in the credit agreement that the information referred to in paragraph 1 is to be given to the consumer periodically in cases where the change in the borrowing rate is ca"
+   },
+   {
+    "norm": "Art12(2).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "However, the parties may agree in the credit agreement that information concerning changes in the borrowing rate is to be given in the manner provided for in paragraph 1 in cases where the change in t"
+   },
+   {
+    "norm": "Art13(1).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Such a period may not exceed one month."
+   },
+   {
+    "norm": "Art13(2).N2",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "The creditor shall inform the consumer of the termination and the reasons for it on paper or on another durable medium, where possible before the termination and at the latest immediately thereafter, "
+   },
+   {
+    "norm": "Art14(1).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "That period of withdrawal shall begin (a) either from the day of the conclusion of the credit agreement, or (b) from the day on which the consumer receives the contractual terms and conditions and inf"
+   },
+   {
+    "norm": "Art14(3).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "If the consumer exercises his right of withdrawal, he shall: (a) in order to give effect to the withdrawal before the expiry of the deadline referred to in paragraph 1, notify this to the creditor in "
+   },
+   {
+    "norm": "Art14(3).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "If the consumer exercises his right of withdrawal, he shall: (a) in order to give effect to the withdrawal before the expiry of the deadline referred to in paragraph 1, notify this to the creditor in "
+   },
+   {
+    "norm": "Art14(3).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "If the consumer exercises his right of withdrawal, he shall: (a) in order to give effect to the withdrawal before the expiry of the deadline referred to in paragraph 1, notify this to the creditor in "
+   },
+   {
+    "norm": "Art14(3).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The deadline shall be deemed to have been met if that notification, if it is on paper or on another durable medium that is available and accessible to the creditor, is dispatched before the deadline e"
+   },
+   {
+    "norm": "Art14(4).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "If an ancillary service relating to the credit agreement is provided by the creditor or by a third party on the basis of an agreement between the third party and the creditor, the consumer shall no lo"
+   },
+   {
+    "norm": "Art14(4).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "If an ancillary service relating to the credit agreement is provided by the creditor or by a third party on the basis of an agreement between the third party and the creditor, the consumer shall no lo"
+   },
+   {
+    "norm": "Art14(5).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "If the consumer has a right of withdrawal under paragraphs 1, 3 and 4, Articles 6 and 7 of Directive 2002/65/EC and Article 5 of Council Directive 85/577/EEC of 20 December 1985 to protect the consume"
+   },
+   {
+    "norm": "Art14(5).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "If the consumer has a right of withdrawal under paragraphs 1, 3 and 4, Articles 6 and 7 of Directive 2002/65/EC and Article 5 of Council Directive 85/577/EEC of 20 December 1985 to protect the consume"
+   },
+   {
+    "norm": "Art14(6).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States may provide that paragraphs 1 to 4 of this Article shall not apply to credit agreements which by law are required to be concluded through the services of a notary, provided that the nota"
+   },
+   {
+    "norm": "Art14(7).N1",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "This Article shall be without prejudice to any rule of national law establishing a period of time during which the performance of the contract may not begin."
+   },
+   {
+    "norm": "Art14(7).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "This Article shall be without prejudice to any rule of national law establishing a period of time during which the performance of the contract may not begin."
+   },
+   {
+    "norm": "Art15(1).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Where the consumer has exercised a right of withdrawal, based on Community law, concerning a contract for the supply of goods or services, he shall no longer be bound by a linked credit agreement."
+   },
+   {
+    "norm": "Art15(1).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Where the consumer has exercised a right of withdrawal, based on Community law, concerning a contract for the supply of goods or services, he shall no longer be bound by a linked credit agreement."
+   },
+   {
+    "norm": "Art15(2).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Where the goods or services covered by a linked credit agreement are not supplied, or are supplied only in part, or are not in conformity with the contract for the supply thereof, the consumer shall h"
+   },
+   {
+    "norm": "Art15(3).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "This Article shall be without prejudice to any national rules rendering the creditor jointly and severally liable in respect of any claim which the consumer may have against the supplier where the pur"
+   },
+   {
+    "norm": "Art15(3).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "This Article shall be without prejudice to any national rules rendering the creditor jointly and severally liable in respect of any claim which the consumer may have against the supplier where the pur"
+   },
+   {
+    "norm": "Art15(3).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "This Article shall be without prejudice to any national rules rendering the creditor jointly and severally liable in respect of any claim which the consumer may have against the supplier where the pur"
+   },
+   {
+    "norm": "Art16(1).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The consumer shall be entitled at any time to discharge fully or partially his obligations under a credit agreement."
+   },
+   {
+    "norm": "Art16(2).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "In the event of early repayment of credit the creditor shall be entitled to fair and objectively justified compensation for possible costs directly linked to early repayment of credit provided that th"
+   },
+   {
+    "norm": "Art16(2).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Such compensation may not exceed 1 % of the amount of credit repaid early, if the period of time between the early repayment and the agreed termination of the credit agreement exceeds one year."
+   },
+   {
+    "norm": "Art16(2).N3",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "If the period does not exceed one year, the compensation may not exceed 0,5 % of the amount of credit repaid early."
+   },
+   {
+    "norm": "Art16(4).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "That threshold shall not exceed EUR 10 000 within any period of 12 months; (b) the creditor may exceptionally claim higher compensation if he can prove that the loss he suffered from early repayment e"
+   },
+   {
+    "norm": "Art16(4).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "That threshold shall not exceed EUR 10 000 within any period of 12 months; (b) the creditor may exceptionally claim higher compensation if he can prove that the loss he suffered from early repayment e"
+   },
+   {
+    "norm": "Art16(4).N4",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "In this case, the loss shall consist of the difference between the initially agreed interest rate and the interest rate at which the creditor can lend out the amount repaid early on the market at the "
+   },
+   {
+    "norm": "Art16(5).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Any compensation shall not exceed the amount of interest the consumer would have paid during the period between the early repayment and the agreed date of termination of the credit agreement."
+   },
+   {
+    "norm": "Art17(1).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "In the event of assignment to a third party of the creditor's rights under a credit agreement or the agreement itself, the consumer shall be entitled to plead against the assignee any defence which wa"
+   },
+   {
+    "norm": "Art18(1).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "In the case of an agreement to open a current account, where there is a possibility that the consumer is allowed an overrun, the agreement shall contain in addition the information referred to in Arti"
+   },
+   {
+    "norm": "Art18(3).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "This Article shall be without prejudice to any rule of national law requiring the creditor to offer another kind of credit product when the duration of the overrunning is significant."
+   },
+   {
+    "norm": "Art19(1).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The annual percentage rate of charge, equating, on an annual basis, to the present value of all commitments (drawdowns, repayments and charges), future or existing, agreed by the creditor and the cons"
+   },
+   {
+    "norm": "Art19(2).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "For the purpose of calculating the annual percentage rate of charge, the total cost of the credit to the consumer shall be determined, with the exception of any charges payable by the consumer for non"
+   },
+   {
+    "norm": "Art19(2).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The costs of maintaining an account recording both payment transactions and drawdowns, the costs of using a means of payment for both payment transactions and drawdowns, and other costs relating to pa"
+   },
+   {
+    "norm": "Art19(3).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The calculation of the annual percentage rate of charge shall be based on the assumption that the credit agreement is to remain valid for the period agreed and that the creditor and the consumer will "
+   },
+   {
+    "norm": "Art19(3).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The calculation of the annual percentage rate of charge shall be based on the assumption that the credit agreement is to remain valid for the period agreed and that the creditor and the consumer will "
+   },
+   {
+    "norm": "Art21.N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "Member States shall ensure that: (a) a credit intermediary indicates in advertising and documentation intended for consumers the extent of his powers, in particular whether he works exclusively with o"
+   },
+   {
+    "norm": "Art22(1).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Insofar as this Directive contains harmonised provisions, Member States may not maintain or introduce in their national law provisions diverging from those laid down in this Directive."
+   },
+   {
+    "norm": "Art22(2).N1",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "Member States shall ensure that consumers may not waive the rights conferred on them by the provisions of national law implementing or corresponding to this Directive."
+   },
+   {
+    "norm": "Art22(2).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall ensure that consumers may not waive the rights conferred on them by the provisions of national law implementing or corresponding to this Directive."
+   },
+   {
+    "norm": "Art24(1).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Member States shall ensure that adequate and effective out-of-court dispute resolution procedures for the settlement of consumer disputes concerning credit agreements are put in place, using existing "
+   },
+   {
+    "norm": "Art25(1).N1",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "The Commission shall be assisted by a Committee."
+   },
+   {
+    "norm": "Art26.N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Where a Member State makes use of any of the regulatory choices referred to in Article 2(5) and 2(6), Article 4(1), Article 4(2)(c), Article 6(2), Article 10(1), Article 10(2)(g), Article 14(2) and Ar"
+   },
+   {
+    "norm": "Art26.N1",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "Where a Member State makes use of any of the regulatory choices referred to in Article 2(5) and 2(6), Article 4(1), Article 4(2)(c), Article 6(2), Article 10(1), Article 10(2)(g), Article 14(2) and Ar"
+   },
+   {
+    "norm": "Art27(1).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Before 12 May 2010 Member States shall adopt and publish the provisions necessary to comply with this Directive."
+   },
+   {
+    "norm": "Art27(1).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Before 12 May 2010 Member States shall adopt and publish the provisions necessary to comply with this Directive."
+   },
+   {
+    "norm": "Art27(1).N2",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "They shall forthwith inform the Commission thereof."
+   },
+   {
+    "norm": "Art27(1).N3",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "They shall apply those provisions from 12 May 2010."
+   },
+   {
+    "norm": "Art27(1).N4",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "When Member States adopt these provisions, they shall contain a reference to this Directive or be accompanied by such reference on the occasion of their official publication."
+   },
+   {
+    "norm": "Art27(1).N5",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "The methods of making such reference shall be laid down by Member States."
+   },
+   {
+    "norm": "Art27(2).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The Commission shall undertake, every five years and for the first time 12 May 2013, a review of the thresholds laid down in this Directive and its annexes and the percentages used to calculate the co"
+   },
+   {
+    "norm": "Art28(1).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "For the purposes of this Directive, those Member States who convert the amounts expressed in euro into their national currency shall initially use in the conversion the exchange rate prevailing on the"
+   },
+   {
+    "norm": "Art29.N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Directive 87/102/EEC shall be repealed with effect from 12 May 2010."
+   }
+  ]
+ },
+ "32014L0017.xhtml": {
+  "drafted": 305,
+  "refused as drafted": 0,
+  "norms": 305,
+  "changes": {
+   "content: modality to obligation": {
+    "refused": 65
+   },
+   "content: modality to right": {
+    "refused": 216,
+    "silent": 34
+   },
+   "content: bearer to another party": {
+    "put to the reviewer": 822,
+    "silent": 132,
+    "refused": 730
+   },
+   "content: bearer left out": {
+    "put to the reviewer": 116
+   },
+   "content: condition left out": {
+    "refused": 53
+   },
+   "content: modality to prohibition": {
+    "refused": 277,
+    "silent": 6
+   },
+   "content: period left out": {
+    "refused": 16
+   },
+   "order or period: modality to prohibition": {
+    "refused": 4
+   },
+   "order or period: modality to right": {
+    "silent": 1,
+    "refused": 4
+   },
+   "order or period: bearer to another party": {
+    "put to the reviewer": 5,
+    "refused": 20
+   },
+   "order or period: bearer left out": {
+    "put to the reviewer": 5
+   },
+   "order or period: events in the wrong order": {
+    "refused": 5
+   },
+   "order or period: a thing in place of the act": {
+    "refused": 4,
+    "silent": 1
+   },
+   "order or period: an event of another clause": {
+    "refused": 5
+   },
+   "content: another number of days": {
+    "refused": 4
+   },
+   "order or period: modality to obligation": {
+    "refused": 1
+   },
+   "order or period: condition left out": {
+    "refused": 1
+   }
+  },
+  "silent": [
+   {
+    "norm": "Art2(1).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "This Directive shall not preclude Member States from maintaining or introducing more stringent provisions in order to protect consumers, provided that such provisions are consistent with their obligat"
+   },
+   {
+    "norm": "Art3(1).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "This Directive shall apply to: (a) credit agreements which are secured either by a mortgage or by another comparable security commonly used in a Member State on residential immovable property or secur"
+   },
+   {
+    "norm": "Art3(1).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "This Directive shall apply to: (a) credit agreements which are secured either by a mortgage or by another comparable security commonly used in a Member State on residential immovable property or secur"
+   },
+   {
+    "norm": "Art3(2).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "This Directive shall not apply to: (a) Equity release credit agreements where the creditor: (i) contributes a lump sum, periodic payments or other forms of credit disbursement in return for a sum deri"
+   },
+   {
+    "norm": "Art3(2).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "This Directive shall not apply to: (a) Equity release credit agreements where the creditor: (i) contributes a lump sum, periodic payments or other forms of credit disbursement in return for a sum deri"
+   },
+   {
+    "norm": "Art3(2).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "This Directive shall not apply to: (a) Equity release credit agreements where the creditor: (i) contributes a lump sum, periodic payments or other forms of credit disbursement in return for a sum deri"
+   },
+   {
+    "norm": "Art4.N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "For the purposes of this Directive, the following definitions shall apply: (1) ‘Consumer’ means a consumer as defined in point (a) of Article 3 of Directive 2008/48/EC. (2) ‘Creditor’ means a natural "
+   },
+   {
+    "norm": "Art4.N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "For the purposes of this Directive, the following definitions shall apply: (1) ‘Consumer’ means a consumer as defined in point (a) of Article 3 of Directive 2008/48/EC. (2) ‘Creditor’ means a natural "
+   },
+   {
+    "norm": "Art4.N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "For the purposes of this Directive, the following definitions shall apply: (1) ‘Consumer’ means a consumer as defined in point (a) of Article 3 of Directive 2008/48/EC. (2) ‘Creditor’ means a natural "
+   },
+   {
+    "norm": "Art4.N1",
+    "change": "bearer to another party",
+    "to": "appointed representative",
+    "quote": "For the purposes of this Directive, the following definitions shall apply: (1) ‘Consumer’ means a consumer as defined in point (a) of Article 3 of Directive 2008/48/EC. (2) ‘Creditor’ means a natural "
+   },
+   {
+    "norm": "Art5(1).N3",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "They shall not be creditors, credit intermediaries or appointed representatives."
+   },
+   {
+    "norm": "Art5(1).N3",
+    "change": "bearer to another party",
+    "to": "appointed representative",
+    "quote": "They shall not be creditors, credit intermediaries or appointed representatives."
+   },
+   {
+    "norm": "Art5(2).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "No confidential information which they may receive in the course of their duties may be divulged to any person or authority whatsoever, save in summary or aggregate form, without prejudice to cases co"
+   },
+   {
+    "norm": "Art5(6).N1",
+    "change": "bearer to another party",
+    "to": "competent authority",
+    "quote": "Where there is more than one competent authority on their territory, Member States shall ensure that their respective duties are clearly defined and that those authorities collaborate closely so that "
+   },
+   {
+    "norm": "Art7(2).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that the manner in which creditors remunerate their staff and credit intermediaries and the manner in which credit intermediaries remunerate their staff and appointed repres"
+   },
+   {
+    "norm": "Art7(3).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that, when establishing and applying remuneration policies for staff responsible for the assessment of creditworthiness, creditors comply with the following principles in a "
+   },
+   {
+    "norm": "Art7(4).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that where creditors, credit intermediaries or appointed representatives provide advisory services the remuneration structure of the staff involved does not prejudice their "
+   },
+   {
+    "norm": "Art7(4).N1",
+    "change": "bearer to another party",
+    "to": "appointed representative",
+    "quote": "Member States shall ensure that where creditors, credit intermediaries or appointed representatives provide advisory services the remuneration structure of the staff involved does not prejudice their "
+   },
+   {
+    "norm": "Art9(1).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that creditors, credit intermediaries and appointed representatives require their staff to possess and to keep up-to-date an appropriate level of knowledge and competence in"
+   },
+   {
+    "norm": "Art9(3).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Where a creditor or credit intermediary provides its services within the territory of one or more other Member States: (i) through a branch, the host Member State shall be responsible for establishing"
+   },
+   {
+    "norm": "Art9(3).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "Where a creditor or credit intermediary provides its services within the territory of one or more other Member States: (i) through a branch, the host Member State shall be responsible for establishing"
+   },
+   {
+    "norm": "Art9(3).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Where a creditor or credit intermediary provides its services within the territory of one or more other Member States: (i) through a branch, the host Member State shall be responsible for establishing"
+   },
+   {
+    "norm": "Art9(4).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that compliance with the requirements of paragraph 1 is supervised by the competent authorities, and that the competent authorities have powers to require creditors, credit "
+   },
+   {
+    "norm": "Art10.N2",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "In particular, wording that may create false expectations for a consumer regarding the availability or the cost of a credit shall be prohibited."
+   },
+   {
+    "norm": "Art10.N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "In particular, wording that may create false expectations for a consumer regarding the availability or the cost of a credit shall be prohibited."
+   },
+   {
+    "norm": "Art11(1).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States may provide that the first subparagraph shall not apply where national law requires the indication of the APRC in advertising concerning credit agreements which does not indicate an inte"
+   },
+   {
+    "norm": "Art11(2).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The standard information shall specify in a clear, concise and prominent way: (a) the identity of the creditor or, where applicable, the credit intermediary or appointed representative; (b) where appl"
+   },
+   {
+    "norm": "Art11(2).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The standard information shall specify in a clear, concise and prominent way: (a) the identity of the creditor or, where applicable, the credit intermediary or appointed representative; (b) where appl"
+   },
+   {
+    "norm": "Art11(2).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "The standard information shall specify in a clear, concise and prominent way: (a) the identity of the creditor or, where applicable, the credit intermediary or appointed representative; (b) where appl"
+   },
+   {
+    "norm": "Art11(2).N1",
+    "change": "bearer to another party",
+    "to": "appointed representative",
+    "quote": "The standard information shall specify in a clear, concise and prominent way: (a) the identity of the creditor or, where applicable, the credit intermediary or appointed representative; (b) where appl"
+   },
+   {
+    "norm": "Art11(2).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "The standard information shall specify in a clear, concise and prominent way: (a) the identity of the creditor or, where applicable, the credit intermediary or appointed representative; (b) where appl"
+   },
+   {
+    "norm": "Art11(6).N2",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "They shall notify those requirements to the Commission without delay."
+   },
+   {
+    "norm": "Art13(1).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that clear and comprehensible general information about credit agreements is made available by creditors or, where applicable, by tied credit intermediaries or their appoint"
+   },
+   {
+    "norm": "Art13(1).N3",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Such general information shall include at least the following: (a) the identity and the geographical address of the issuer of the information; (b) the purposes for which the credit may be used; (c) th"
+   },
+   {
+    "norm": "Art13(1).N3",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Such general information shall include at least the following: (a) the identity and the geographical address of the issuer of the information; (b) the purposes for which the credit may be used; (c) th"
+   },
+   {
+    "norm": "Art13(1).N3",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Such general information shall include at least the following: (a) the identity and the geographical address of the issuer of the information; (b) the purposes for which the credit may be used; (c) th"
+   },
+   {
+    "norm": "Art13(2).N2",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "They shall notify those requirements to the Commission without delay."
+   },
+   {
+    "norm": "Art14(3).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that when an offer binding on the creditor is provided to the consumer, it shall be provided on paper or on another durable medium and accompanied by an ESIS where: (a) no E"
+   },
+   {
+    "norm": "Art14(4).N2",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Where a Member State so provides, it shall require that the ESIS shall only be required to be provided again where point (b) of paragraph 3 is met."
+   },
+   {
+    "norm": "Art14(6).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall specify that the time period referred to in the first subparagraph shall be either a reflection period before the conclusion of the credit agreement or a period for exercising a ri"
+   },
+   {
+    "norm": "Art14(6).N3",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Where a Member State specifies a reflection period before the conclusion of a credit agreement: (a) the offer shall be binding on the creditor for the duration of the reflection period; and (b) the co"
+   },
+   {
+    "norm": "Art14(6).N3",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Where a Member State specifies a reflection period before the conclusion of a credit agreement: (a) the offer shall be binding on the creditor for the duration of the reflection period; and (b) the co"
+   },
+   {
+    "norm": "Art14(6).N3",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Where a Member State specifies a reflection period before the conclusion of a credit agreement: (a) the offer shall be binding on the creditor for the duration of the reflection period; and (b) the co"
+   },
+   {
+    "norm": "Art14(6).N6",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Where the consumer has a right of withdrawal in accordance with the second subparagraph of this paragraph, Article 6 of Directive 2002/65/EC shall not apply."
+   },
+   {
+    "norm": "Art14(7).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "The creditor and, where applicable, the credit intermediary or appointed representative who has supplied the ESIS to the consumer shall be deemed to have fulfilled the requirements regarding informati"
+   },
+   {
+    "norm": "Art14(7).N1",
+    "change": "bearer to another party",
+    "to": "appointed representative",
+    "quote": "The creditor and, where applicable, the credit intermediary or appointed representative who has supplied the ESIS to the consumer shall be deemed to have fulfilled the requirements regarding informati"
+   },
+   {
+    "norm": "Art14(8).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Any additional information which the creditor or, where applicable, the credit intermediary or appointed representative, may provide to the consumer or is required to provide to the consumer by nation"
+   },
+   {
+    "norm": "Art14(8).N2",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "Any additional information which the creditor or, where applicable, the credit intermediary or appointed representative, may provide to the consumer or is required to provide to the consumer by nation"
+   },
+   {
+    "norm": "Art14(8).N2",
+    "change": "bearer to another party",
+    "to": "appointed representative",
+    "quote": "Any additional information which the creditor or, where applicable, the credit intermediary or appointed representative, may provide to the consumer or is required to provide to the consumer by nation"
+   },
+   {
+    "norm": "Art14(9).N1",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "The Commission shall be empowered to adopt delegated acts in accordance with Article 40 to amend the standard wording in Part A of Annex II or the instructions in Part B thereof to address the need fo"
+   },
+   {
+    "norm": "Art14(11).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall ensure that at least where no right of withdrawal exists the creditor or, where applicable, the credit intermediary or appointed representative provides the consumer with a copy of"
+   },
+   {
+    "norm": "Art14(11).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that at least where no right of withdrawal exists the creditor or, where applicable, the credit intermediary or appointed representative provides the consumer with a copy of"
+   },
+   {
+    "norm": "Art14(11).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Where a right of withdrawal exists, Member States shall ensure that the creditor or, where applicable, the credit intermediary or appointed representative offers to provide the consumer with a copy of"
+   },
+   {
+    "norm": "Art15(1).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "Member States shall ensure that in good time before the carrying out of any of the credit intermediation activities set out in point 5 of Article 4, the credit intermediary or appointed representative"
+   },
+   {
+    "norm": "Art15(1).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Where the credit intermediary is tied to or works exclusively for one or more creditors, it shall provide the names of the creditors for which it is acting."
+   },
+   {
+    "norm": "Art15(2).N1",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "Credit intermediaries who are not tied but who receive commission from one or more creditors shall, at the consumer’s request, provide information on the variation in levels of commission payable by t"
+   },
+   {
+    "norm": "Art15(2).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The consumer shall be informed that he has the right to request such information."
+   },
+   {
+    "norm": "Art15(3).N1",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "Where the credit intermediary charges a fee to the consumer and additionally receives commission from the creditor or a third party, the credit intermediary shall explain to the consumer whether or no"
+   },
+   {
+    "norm": "Art15(4).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "Member States shall ensure that the fee, if any, payable by the consumer to the credit intermediary for its services is communicated to the creditor by the credit intermediary, for the purpose of calc"
+   },
+   {
+    "norm": "Art16(1).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The explanations shall, where applicable, include in particular: (a) the pre-contractual information to be provided in accordance with: (i) Article 14 in the case of creditors; (ii) Articles 14 and 15"
+   },
+   {
+    "norm": "Art16(1).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The explanations shall, where applicable, include in particular: (a) the pre-contractual information to be provided in accordance with: (i) Article 14 in the case of creditors; (ii) Articles 14 and 15"
+   },
+   {
+    "norm": "Art16(1).N2",
+    "change": "bearer to another party",
+    "to": "appointed representative",
+    "quote": "The explanations shall, where applicable, include in particular: (a) the pre-contractual information to be provided in accordance with: (i) Article 14 in the case of creditors; (ii) Articles 14 and 15"
+   },
+   {
+    "norm": "Art17(3).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The calculation of the APRC shall be based on the assumption that the credit agreement is to remain valid for the period agreed and that the creditor and the consumer will fulfil their obligations und"
+   },
+   {
+    "norm": "Art17(6).N3",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Where the borrowing rate is not capped, this information shall be accompanied by a warning highlighting that the total cost of the credit to the consumer, shown by the APRC, may change."
+   },
+   {
+    "norm": "Art17(8).N1",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "The Commission shall be empowered to adopt delegated acts in accordance with Article 40 in order to amend the remarks or update the assumptions used to calculate the APRC as set out in Annex I, in par"
+   },
+   {
+    "norm": "Art18(4).N1",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "Member States shall ensure that where a creditor concludes a credit agreement with a consumer the creditor shall not subsequently cancel or alter the credit agreement to the detriment of the consumer "
+   },
+   {
+    "norm": "Art18(5).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that: (a) the creditor only makes the credit available to the consumer where the result of the creditworthiness assessment indicates that the obligations resulting from the "
+   },
+   {
+    "norm": "Art19(2).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that internal and external appraisers conducting property valuations are professionally competent and sufficiently independent from the credit underwriting process so that t"
+   },
+   {
+    "norm": "Art20(1).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The information shall be obtained by the creditor from relevant internal or external sources, including the consumer, and including information provided to the credit intermediary or appointed represe"
+   },
+   {
+    "norm": "Art20(1).N2",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "The information shall be obtained by the creditor from relevant internal or external sources, including the consumer, and including information provided to the credit intermediary or appointed represe"
+   },
+   {
+    "norm": "Art20(1).N2",
+    "change": "bearer to another party",
+    "to": "appointed representative",
+    "quote": "The information shall be obtained by the creditor from relevant internal or external sources, including the consumer, and including information provided to the credit intermediary or appointed represe"
+   },
+   {
+    "norm": "Art20(2).N1",
+    "change": "bearer to another party",
+    "to": "appointed representative",
+    "quote": "Member States shall ensure that credit intermediaries or appointed representatives accurately submit the necessary information obtained from the consumer to the relevant creditor to enable the creditw"
+   },
+   {
+    "norm": "Art20(3).N5",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The second subparagraph shall not prevent Member States from allowing the termination of the credit agreement by the creditor where it is demonstrated that the consumer knowingly withheld or falsified"
+   },
+   {
+    "norm": "Art20(3).N5",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "The second subparagraph shall not prevent Member States from allowing the termination of the credit agreement by the creditor where it is demonstrated that the consumer knowingly withheld or falsified"
+   },
+   {
+    "norm": "Art20(4).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The creditor, credit intermediary or appointed representative shall warn the consumer that, where the creditor is unable to carry out an assessment of creditworthiness because the consumer chooses not"
+   },
+   {
+    "norm": "Art20(4).N2",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "The creditor, credit intermediary or appointed representative shall warn the consumer that, where the creditor is unable to carry out an assessment of creditworthiness because the consumer chooses not"
+   },
+   {
+    "norm": "Art22(1).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that the creditor, credit intermediary or appointed representative explicitly informs the consumer, in the context of a given transaction, whether advisory services are bein"
+   },
+   {
+    "norm": "Art22(2).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that before the provision of advisory services or, where applicable, the conclusion of a contract for the provision of advisory services, the creditor, credit intermediary o"
+   },
+   {
+    "norm": "Art22(3).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Such an assessment shall be based on information that is up to date at that moment in time and shall take into account reasonable assumptions as to risks to the consumer’s situation over the term of t"
+   },
+   {
+    "norm": "Art22(3).N2",
+    "change": "bearer to another party",
+    "to": "appointed representative",
+    "quote": "Such an assessment shall be based on information that is up to date at that moment in time and shall take into account reasonable assumptions as to risks to the consumer’s situation over the term of t"
+   },
+   {
+    "norm": "Art22(4).N2",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "Where Member States do not prohibit the use of the term ‘advice’ and ‘advisor’, they shall impose the following conditions on the use of the term ‘independent advice’ or ‘independent advisor’ by credi"
+   },
+   {
+    "norm": "Art22(4).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Where Member States do not prohibit the use of the term ‘advice’ and ‘advisor’, they shall impose the following conditions on the use of the term ‘independent advice’ or ‘independent advisor’ by credi"
+   },
+   {
+    "norm": "Art22(4).N2",
+    "change": "bearer to another party",
+    "to": "appointed representative",
+    "quote": "Where Member States do not prohibit the use of the term ‘advice’ and ‘advisor’, they shall impose the following conditions on the use of the term ‘independent advice’ or ‘independent advisor’ by credi"
+   },
+   {
+    "norm": "Art22(4).N2",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Where Member States do not prohibit the use of the term ‘advice’ and ‘advisor’, they shall impose the following conditions on the use of the term ‘independent advice’ or ‘independent advisor’ by credi"
+   },
+   {
+    "norm": "Art22(4).N3",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Point (b) of the second subparagraph shall apply only where the number of creditors considered is less than a majority of the market."
+   },
+   {
+    "norm": "Art22(6).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that advisory services are only provided by creditors, credit intermediaries or appointed representatives."
+   },
+   {
+    "norm": "Art22(6).N3",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Persons benefiting from the waiver in the second subparagraph shall not benefit from the right referred to in Article 32(1) to provide services for the entire territory of the Union."
+   },
+   {
+    "norm": "Art22(7).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "This Article shall be without prejudice to Article 16 and to Member States’ competence to ensure that services are made available to consumers to help them understand their financial needs and which t"
+   },
+   {
+    "norm": "Art23(1).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall ensure that, where a credit agreement relates to a foreign currency loan, an appropriate regulatory framework is in place at the time the credit agreement is concluded to at least "
+   },
+   {
+    "norm": "Art23(2).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "The alternative currency referred to in point (a) of paragraph 1 shall be either: (a) the currency in which the consumer primarily receives income or holds assets from which the credit is to be repaid"
+   },
+   {
+    "norm": "Art23(3).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Where a consumer has a right to convert the credit agreement into an alternative currency in accordance with point (a) of paragraph 1, the Member States shall ensure that the exchange rate at which th"
+   },
+   {
+    "norm": "Art23(4).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that where a consumer has a foreign currency loan, the creditor warns the consumer on a regular basis on paper or on another durable medium at least where the value of the t"
+   },
+   {
+    "norm": "Art23(4).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The warning shall inform the consumer of a rise in the total amount payable by the consumer, set out where applicable the right to convert to an alternative currency and the conditions for doing so an"
+   },
+   {
+    "norm": "Art24.N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Where the credit agreement is a variable rate credit, Member States shall ensure that: (a) any indexes or reference rates used to calculate the borrowing rate are clear, accessible, objective and veri"
+   },
+   {
+    "norm": "Art25(1).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall ensure that the consumer has a right to discharge fully or partially his obligations under a credit agreement prior to the expiry of that agreement."
+   },
+   {
+    "norm": "Art25(3).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States may provide that the creditor is entitled to fair and objective compensation, where justified, for possible costs directly linked to the early repayment but shall not impose a sanction o"
+   },
+   {
+    "norm": "Art25(3).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "In that regard, the compensation shall not exceed the financial loss of the creditor."
+   },
+   {
+    "norm": "Art25(3).N3",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Subject to those conditions Member States may provide that the compensation may not exceed a certain level or be allowed only for a certain period of time."
+   },
+   {
+    "norm": "Art26(2).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall take the necessary measures to ensure an appropriate statistical monitoring of the residential property market, including for market surveillance purposes, where appropriate by enc"
+   },
+   {
+    "norm": "Art27(4).N1",
+    "change": "a thing in place of the act",
+    "to": [
+     "be affected"
+    ],
+    "quote": "Where changes in the borrowing rate are determined by way of auction on the capital markets and it is therefore impossible for the creditor to inform the consumer of any change before the change takes"
+   },
+   {
+    "norm": "Art29(1).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Credit intermediaries shall be duly admitted to carry out all or part of the credit intermediation activities set out in point 5 of Article 4 or to provide advisory services by a competent authority i"
+   },
+   {
+    "norm": "Art29(1).N1",
+    "change": "bearer to another party",
+    "to": "competent authority",
+    "quote": "Credit intermediaries shall be duly admitted to carry out all or part of the credit intermediation activities set out in point 5 of Article 4 or to provide advisory services by a competent authority i"
+   },
+   {
+    "norm": "Art29(2).N4",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "EBA shall develop draft regulatory technical standards to stipulate the minimum monetary amount of the professional indemnity insurance or comparable guarantee referred to in the first paragraph of th"
+   },
+   {
+    "norm": "Art29(2).N5",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "EBA shall review, and if necessary, develop draft regulatory technical standards to amend the minimum monetary amount of the professional indemnity insurance or comparable guarantee referred to in the"
+   },
+   {
+    "norm": "Art29(2).N5",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "EBA shall review, and if necessary, develop draft regulatory technical standards to amend the minimum monetary amount of the professional indemnity insurance or comparable guarantee referred to in the"
+   },
+   {
+    "norm": "Art29(2).N6",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "As a minimum they shall have a clean police record or any other national equivalent in relation to serious criminal offences linked to crimes against property or other crimes related to financial acti"
+   },
+   {
+    "norm": "Art29(2).N6",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "As a minimum they shall have a clean police record or any other national equivalent in relation to serious criminal offences linked to crimes against property or other crimes related to financial acti"
+   },
+   {
+    "norm": "Art29(3).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that the criteria established in order for credit intermediaries’ or creditors’ staff to meet their professional requirements are made public."
+   },
+   {
+    "norm": "Art29(4).N1",
+    "change": "bearer to another party",
+    "to": "competent authority",
+    "quote": "Member States shall ensure that all admitted credit intermediaries, whether established as natural or legal persons, are entered into a register with a competent authority in their home Member State."
+   },
+   {
+    "norm": "Art29(5).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "Member States shall ensure that: (a) any credit intermediary which is a legal person has its head office in the same Member State as its registered office if under its national law it has a registered"
+   },
+   {
+    "norm": "Art29(6).N2",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "These information points shall provide the identification details of the competent authorities of each Member State."
+   },
+   {
+    "norm": "Art29(7).N1",
+    "change": "bearer to another party",
+    "to": "appointed representative",
+    "quote": "Home Member States shall ensure that all admitted credit intermediaries and appointed representatives comply with the requirements defined in paragraph 2 on a continuing basis."
+   },
+   {
+    "norm": "Art30(2).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "In particular, the creditor shall be responsible for monitoring compliance with the knowledge and competence requirements of the tied credit intermediary and its staff."
+   },
+   {
+    "norm": "Art31(1).N2",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "Where the appointed representative is appointed by a tied credit intermediary specified in point (a) of point 7 of Article 4, the creditor shall remain fully and unconditionally responsible for any ac"
+   },
+   {
+    "norm": "Art31(2).N1",
+    "change": "bearer to another party",
+    "to": "appointed representative",
+    "quote": "The credit intermediaries shall ensure that their appointed representatives comply at least with the professional requirements set out in Article 29(2)."
+   },
+   {
+    "norm": "Art31(3).N1",
+    "change": "bearer to another party",
+    "to": "appointed representative",
+    "quote": "Without prejudice to Article 34, credit intermediaries shall monitor the activities of their appointed representatives in order to ensure full compliance with this Directive."
+   },
+   {
+    "norm": "Art31(3).N2",
+    "change": "bearer to another party",
+    "to": "appointed representative",
+    "quote": "In particular, the credit intermediaries shall be responsible for monitoring compliance with the knowledge and competence requirements of the appointed representatives and their staff."
+   },
+   {
+    "norm": "Art31(4).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "Member States that decide to allow a credit intermediary to appoint appointed representatives shall establish a public register containing at least the information referred to in Article 29(4)."
+   },
+   {
+    "norm": "Art31(4).N1",
+    "change": "bearer to another party",
+    "to": "appointed representative",
+    "quote": "Member States that decide to allow a credit intermediary to appoint appointed representatives shall establish a public register containing at least the information referred to in Article 29(4)."
+   },
+   {
+    "norm": "Art31(4).N2",
+    "change": "bearer to another party",
+    "to": "appointed representative",
+    "quote": "Appointed representatives shall be registered in the public register in the Member State where they are established."
+   },
+   {
+    "norm": "Art32(1).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "The admission of a credit intermediary by the competent authority of its home Member State as laid down in Article 29(1) shall be effective for the entire territory of the Union without further admiss"
+   },
+   {
+    "norm": "Art32(1).N2",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "However, credit intermediaries shall not be allowed to provide their services in relation to credit agreements offered by non-credit institutions to consumers in a Member State where such non-credit i"
+   },
+   {
+    "norm": "Art32(3).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "Any admitted credit intermediary intending to carry out business for the first time in one or more Member States under the freedom to provide services or when establishing a branch shall inform the co"
+   },
+   {
+    "norm": "Art32(3).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Any admitted credit intermediary intending to carry out business for the first time in one or more Member States under the freedom to provide services or when establishing a branch shall inform the co"
+   },
+   {
+    "norm": "Art32(3).N2",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "Within a period of one month after being informed, those competent authorities shall notify the competent authorities of the host Member States concerned of the intention of the credit intermediary an"
+   },
+   {
+    "norm": "Art32(3).N2",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Within a period of one month after being informed, those competent authorities shall notify the competent authorities of the host Member States concerned of the intention of the credit intermediary an"
+   },
+   {
+    "norm": "Art32(3).N3",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "They shall notify the competent authorities of the host Member States concerned of the creditors to which the credit intermediary is tied and whether the creditors take full and unconditional responsi"
+   },
+   {
+    "norm": "Art32(3).N3",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "They shall notify the competent authorities of the host Member States concerned of the creditors to which the credit intermediary is tied and whether the creditors take full and unconditional responsi"
+   },
+   {
+    "norm": "Art32(3).N3",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "They shall notify the competent authorities of the host Member States concerned of the creditors to which the credit intermediary is tied and whether the creditors take full and unconditional responsi"
+   },
+   {
+    "norm": "Art33(1).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "The competent authority of the home Member State may withdraw the admission granted to a credit intermediary in accordance with Article 29 where such a credit intermediary: (a) expressly renounces the"
+   },
+   {
+    "norm": "Art33(2).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Where the admission of a credit intermediary is withdrawn by the competent authority of the home Member State, the latter shall notify the competent authorities of the host Member States of such withd"
+   },
+   {
+    "norm": "Art34(1).N3",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "However, if the tied credit intermediary provides services in a Member State other than the home Member State, then the tied credit intermediary shall be subject to supervision directly."
+   },
+   {
+    "norm": "Art34(1).N3",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "However, if the tied credit intermediary provides services in a Member State other than the home Member State, then the tied credit intermediary shall be subject to supervision directly."
+   },
+   {
+    "norm": "Art34(1).N4",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Home Member States which allow credit intermediaries to appoint representatives in accordance with Article 31 shall ensure that such appointed representatives are subject to supervision either directl"
+   },
+   {
+    "norm": "Art34(2).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "The competent authorities of the Member States in which a credit intermediary has a branch shall be responsible for ensuring that the services provided by the credit intermediary within its territory "
+   },
+   {
+    "norm": "Art34(2).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "The competent authorities of the Member States in which a credit intermediary has a branch shall be responsible for ensuring that the services provided by the credit intermediary within its territory "
+   },
+   {
+    "norm": "Art34(2).N2",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Where the competent authorities of a host Member State ascertain that a credit intermediary that has a branch within its territory is in breach of the measures adopted in that Member State pursuant to"
+   },
+   {
+    "norm": "Art34(2).N4",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "The nature of that action shall be communicated to the competent authorities of the home Member State."
+   },
+   {
+    "norm": "Art34(2).N5",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "If, despite the action taken by the host Member State, the credit intermediary persists in breaching the measures referred to in the first subparagraph in force in the host Member State, the host Memb"
+   },
+   {
+    "norm": "Art34(2).N7",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Where the competent authority of the home Member State disagrees with such action taken by the host Member State, it may refer the matter to EBA and request its assistance in accordance with Article 1"
+   },
+   {
+    "norm": "Art34(3).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The competent authorities of the Member States in which the branch is located shall have the right to examine branch arrangements and to request such changes as are strictly needed to fulfil its respo"
+   },
+   {
+    "norm": "Art34(3).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "The competent authorities of the Member States in which the branch is located shall have the right to examine branch arrangements and to request such changes as are strictly needed to fulfil its respo"
+   },
+   {
+    "norm": "Art34(4).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Where the competent authority of the host Member State has clear and demonstrable grounds for concluding that a credit intermediary acting within its territory under the freedom to provide services is"
+   },
+   {
+    "norm": "Art34(4).N2",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "Where the competent authority of the home Member State fails to take any action within one month from obtaining those findings or where, despite the action taken by the competent authority of the home"
+   },
+   {
+    "norm": "Art34(4).N2",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Where the competent authority of the home Member State fails to take any action within one month from obtaining those findings or where, despite the action taken by the competent authority of the home"
+   },
+   {
+    "norm": "Art34(4).N2",
+    "change": "bearer to another party",
+    "to": "competent authority",
+    "quote": "Where the competent authority of the home Member State fails to take any action within one month from obtaining those findings or where, despite the action taken by the competent authority of the home"
+   },
+   {
+    "norm": "Art34(4).N3",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The Commission and EBA shall be informed of such action without undue delay; (b) may refer the matter to EBA and request its assistance in accordance with Article 19 of Regulation (EU) No 1093/2010."
+   },
+   {
+    "norm": "Art34(5).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall provide that, where a credit intermediary admitted in another Member State has established a branch within its territory, the competent authorities of the home Member State, in the"
+   },
+   {
+    "norm": "Art34(6).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "The allocation of tasks between Member States specified in this Article shall be without prejudice to the Member States’ competences in relation to fields not covered by this Directive in conformity w"
+   },
+   {
+    "norm": "Art35.N1",
+    "change": "bearer to another party",
+    "to": "competent authority",
+    "quote": "Member States shall ensure that non-credit institutions are subject to adequate admission process including entering the non-credit institution in a register and supervision arrangements by a competen"
+   },
+   {
+    "norm": "Art36(1).N2",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Competent authorities shall render assistance to competent authorities of the other Member States."
+   },
+   {
+    "norm": "Art36(3).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Competent authorities of Member States having been designated as contact points for the purposes of this Directive in accordance with paragraph 1 shall without undue delay supply one another with the "
+   },
+   {
+    "norm": "Art36(3).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Competent authorities exchanging information with other competent authorities under this Directive may indicate at the time of communication that such information must not be disclosed without their e"
+   },
+   {
+    "norm": "Art36(3).N3",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "The competent authority having been designated as the contact point may transmit the information received to the other competent authorities, however it shall not transmit the information to other bod"
+   },
+   {
+    "norm": "Art36(3).N3",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The competent authority having been designated as the contact point may transmit the information received to the other competent authorities, however it shall not transmit the information to other bod"
+   },
+   {
+    "norm": "Art37.N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "In such cases, EBA may act in accordance with the powers conferred on it by that Article and any binding decision made by EBA in accordance with that Article shall be binding on the competent authorit"
+   },
+   {
+    "norm": "Art38(2).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall provide that the competent authority may disclose to the public any administrative sanction that will be imposed for infringement of the measures adopted in the transposition of th"
+   },
+   {
+    "norm": "Art39(1).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that appropriate and effective complaints and redress procedures are established for the out-of-court settlement of consumer disputes with creditors, credit intermediaries a"
+   },
+   {
+    "norm": "Art39(1).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that such procedures are applicable to creditors and credit intermediaries and cover the activities of appointed representatives."
+   },
+   {
+    "norm": "Art40(2).N1",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "The power to adopt delegated acts referred to in Articles 14(9) and 17(8) shall be conferred on the Commission for an indeterminate period of time from 20 March 2014."
+   },
+   {
+    "norm": "Art40(5).N1",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "A delegated act adopted pursuant to Articles 14(9) and 17(8) shall enter into force only if no objection has been expressed either by the European Parliament or the Council within a period of three mo"
+   },
+   {
+    "norm": "Art41.N1",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "Member States shall ensure that: (a) consumers may not waive the rights conferred on them by national law transposing this Directive; (b) the measures they adopt in transposing this Directive cannot b"
+   },
+   {
+    "norm": "Art41.N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall ensure that: (a) consumers may not waive the rights conferred on them by national law transposing this Directive; (b) the measures they adopt in transposing this Directive cannot b"
+   },
+   {
+    "norm": "Art42(1).N2",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "They shall forthwith communicate to the Commission the text of those measures."
+   },
+   {
+    "norm": "Art42(2).N2",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "When Member States adopt those measures, they shall contain a reference to this Directive or be accompanied by such a reference on the occasion of their official publication."
+   },
+   {
+    "norm": "Art43(2).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Credit intermediaries already carrying out credit intermediation activities set out in point 5 of Article 4 before 21 March 2016 and which have not yet been admitted in accordance with the conditions "
+   },
+   {
+    "norm": "Art43(2).N2",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "Where a credit intermediary relies on this derogation it may perform the activities only within their home Member State unless it also satisfies the necessary legal requirements of the host Member Sta"
+   },
+   {
+    "norm": "Art43(2).N2",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Where a credit intermediary relies on this derogation it may perform the activities only within their home Member State unless it also satisfies the necessary legal requirements of the host Member Sta"
+   },
+   {
+    "norm": "Art43(3).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Creditors, credit intermediaries or appointed representatives performing activities regulated by this Directive before 20 March 2014 shall comply with the national law transposing Article 9 by 21 Marc"
+   },
+   {
+    "norm": "Art43(3).N1",
+    "change": "bearer to another party",
+    "to": "appointed representative",
+    "quote": "Creditors, credit intermediaries or appointed representatives performing activities regulated by this Directive before 20 March 2014 shall comply with the national law transposing Article 9 by 21 Marc"
+   },
+   {
+    "norm": "Art44.N3",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The review shall include the following: (a) an assessment of the use and consumer understanding of and satisfaction with the ESIS; (b) an analysis of other pre-contractual disclosures; (c) an analysis"
+   },
+   {
+    "norm": "Art48.N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Regulation (EU) No 1093/2010 is amended as follows: (1) The second subparagraph of Article 13(1) is replaced by the following: ‘Where the Commission adopts a regulatory technical standard which is the"
+   },
+   {
+    "norm": "Art48.N1",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "Regulation (EU) No 1093/2010 is amended as follows: (1) The second subparagraph of Article 13(1) is replaced by the following: ‘Where the Commission adopts a regulatory technical standard which is the"
+   },
+   {
+    "norm": "Art48.N2",
+    "change": "bearer to another party",
+    "to": "competent authority",
+    "quote": "At the initiative of the European Parliament or the Council that period shall be extended for an initial period of 1 month and shall be extendable for a further period of 1 month.’ (2) The second subp"
+   }
+  ]
+ },
+ "32023L2225.fmx4.zip": {
+  "drafted": 291,
+  "refused as drafted": 0,
+  "norms": 291,
+  "changes": {
+   "content: modality to prohibition": {
+    "refused": 253,
+    "silent": 7
+   },
+   "content: modality to right": {
+    "refused": 203,
+    "silent": 42
+   },
+   "content: bearer to another party": {
+    "silent": 119,
+    "put to the reviewer": 716,
+    "refused": 704
+   },
+   "content: condition left out": {
+    "refused": 45
+   },
+   "content: another number of days": {
+    "refused": 9
+   },
+   "content: period left out": {
+    "refused": 22
+   },
+   "content: modality to obligation": {
+    "refused": 43
+   },
+   "content: bearer left out": {
+    "put to the reviewer": 129
+   },
+   "order or period: modality to prohibition": {
+    "refused": 13
+   },
+   "order or period: modality to right": {
+    "refused": 13
+   },
+   "order or period: bearer to another party": {
+    "put to the reviewer": 20,
+    "refused": 47
+   },
+   "order or period: events in the wrong order": {
+    "refused": 13
+   },
+   "order or period: a thing in place of the act": {
+    "refused": 11,
+    "silent": 2
+   },
+   "order or period: an event of another clause": {
+    "refused": 13
+   },
+   "order or period: bearer left out": {
+    "put to the reviewer": 11
+   },
+   "order or period: condition left out": {
+    "refused": 5
+   },
+   "order or period: period left out": {
+    "refused": 4
+   },
+   "order or period: another number of days": {
+    "refused": 2
+   }
+  },
+  "silent": [
+   {
+    "norm": "Art2(2).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "In the case of deferred payments offered by suppliers of goods or providers of services which are not micro, small or medium-sized enterprises as defined in Recommendation 2003/361/EC where such suppl"
+   },
+   {
+    "norm": "Art2(2).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "In the case of deferred payments offered by suppliers of goods or providers of services which are not micro, small or medium-sized enterprises as defined in Recommendation 2003/361/EC where such suppl"
+   },
+   {
+    "norm": "Art2(4).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "In the case of credit agreements in the form of overrunning, only the following Articles shall apply: (a) Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50; and (b) Article 18, unless otherwise de"
+   },
+   {
+    "norm": "Art2(7).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States may determine that only Articles 1, 2, 3, 7, 8, 11, 19 and 20, Article 21(1), first subparagraph, points (a) to (h), (l) and (r), Article 21(3) and Articles 23, 25, 28 to 38 and 40 to 50"
+   },
+   {
+    "norm": "Art3.N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "For the purposes of this Directive, the following definitions apply: (1) ‘consumer’ means a natural person who acts for purposes which are outside his or her trade, business or profession; (2) ‘credit"
+   },
+   {
+    "norm": "Art3.N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "For the purposes of this Directive, the following definitions apply: (1) ‘consumer’ means a natural person who acts for purposes which are outside his or her trade, business or profession; (2) ‘credit"
+   },
+   {
+    "norm": "Art3.N1",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "For the purposes of this Directive, the following definitions apply: (1) ‘consumer’ means a natural person who acts for purposes which are outside his or her trade, business or profession; (2) ‘credit"
+   },
+   {
+    "norm": "Art4(1).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "For the purposes of this Directive, those Member States which convert the amounts expressed in euro into their national currency shall initially use in that conversion the exchange rate prevailing on "
+   },
+   {
+    "norm": "Art6.N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Member States shall ensure that the conditions to be fulfilled for being granted a credit do not discriminate against consumers legally resident in the Union on ground of their nationality or place of"
+   },
+   {
+    "norm": "Art7.N2",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "Wording in such advertising and marketing communications that may create false expectations for a consumer regarding the availability or the cost of credit or the total amount payable by the consumer "
+   },
+   {
+    "norm": "Art7.N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Wording in such advertising and marketing communications that may create false expectations for a consumer regarding the availability or the cost of credit or the total amount payable by the consumer "
+   },
+   {
+    "norm": "Art7.N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Wording in such advertising and marketing communications that may create false expectations for a consumer regarding the availability or the cost of credit or the total amount payable by the consumer "
+   },
+   {
+    "norm": "Art8(2).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The obligation referred to in the first subparagraph shall not apply where national law requires the indication of the annual percentage rate of charge in advertising concerning credit agreements whic"
+   },
+   {
+    "norm": "Art8(3).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The standard information shall be easily legible or clearly audible, as appropriate, and adapted to the technical constraints of the medium used for advertising and shall specify, in a clear, concise "
+   },
+   {
+    "norm": "Art8(6).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Without prejudice to Directive 2005/29/EC, in specific and justified cases where the electronic medium used to communicate the standard information referred to in paragraph 3 of this Article does not "
+   },
+   {
+    "norm": "Art9(1).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Member States shall ensure that clear and comprehensible general information about credit agreements is made available to consumers by creditors or, where applicable, by credit intermediaries, at all "
+   },
+   {
+    "norm": "Art9(1).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "General information about credit agreements which is made available by creditors or, where applicable, by credit intermediaries at their premises shall be made available to consumers at least on paper"
+   },
+   {
+    "norm": "Art9(1).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "General information about credit agreements which is made available by creditors or, where applicable, by credit intermediaries at their premises shall be made available to consumers at least on paper"
+   },
+   {
+    "norm": "Art9(2).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The general information referred to in paragraph 1 shall include at least the following: (a) the identity, geographical address, telephone number and email address of the issuer of the information; (b"
+   },
+   {
+    "norm": "Art9(2).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The general information referred to in paragraph 1 shall include at least the following: (a) the identity, geographical address, telephone number and email address of the issuer of the information; (b"
+   },
+   {
+    "norm": "Art9(2).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The general information referred to in paragraph 1 shall include at least the following: (a) the identity, geographical address, telephone number and email address of the issuer of the information; (b"
+   },
+   {
+    "norm": "Art10(1).N4",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "That reminder shall be provided to the consumer, on paper or on another durable medium chosen by the consumer and specified in the credit agreement, between one and seven days after the conclusion of "
+   },
+   {
+    "norm": "Art10(2).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The pre-contractual information referred to in paragraph 1 shall be provided on paper or on another durable medium chosen by the consumer by means of the Standard European Consumer Credit Information "
+   },
+   {
+    "norm": "Art10(2).N3",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The creditor shall be deemed to have fulfilled the information requirements laid down in this paragraph and in Article 3(1) and (2) of Directive 2002/65/EC if that creditor has supplied that form."
+   },
+   {
+    "norm": "Art10(3).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The pre-contractual information referred to in paragraph 1 shall specify all of the following elements in a prominent way in the first part of the Standard European Consumer Credit Information form on"
+   },
+   {
+    "norm": "Art10(3).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The pre-contractual information referred to in paragraph 1 shall specify all of the following elements in a prominent way in the first part of the Standard European Consumer Credit Information form on"
+   },
+   {
+    "norm": "Art10(3).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The pre-contractual information referred to in paragraph 1 shall specify all of the following elements in a prominent way in the first part of the Standard European Consumer Credit Information form on"
+   },
+   {
+    "norm": "Art10(3).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "The pre-contractual information referred to in paragraph 1 shall specify all of the following elements in a prominent way in the first part of the Standard European Consumer Credit Information form on"
+   },
+   {
+    "norm": "Art10(4).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "In the event that all the elements referred to in paragraph 3 cannot be displayed in a prominent way on one page, they shall be displayed in the first part of the Standard European Consumer Credit Inf"
+   },
+   {
+    "norm": "Art10(5).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The pre-contractual information referred to in paragraph 1 shall specify all of the following elements, which shall be displayed after and noticeably separated from the elements listed in paragraph 3:"
+   },
+   {
+    "norm": "Art10(5).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The pre-contractual information referred to in paragraph 1 shall specify all of the following elements, which shall be displayed after and noticeably separated from the elements listed in paragraph 3:"
+   },
+   {
+    "norm": "Art10(5).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The pre-contractual information referred to in paragraph 1 shall specify all of the following elements, which shall be displayed after and noticeably separated from the elements listed in paragraph 3:"
+   },
+   {
+    "norm": "Art10(5).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Where the credit agreement references a benchmark as defined in Article 3(1), point (3), of Regulation (EU) 2016/1011 of the European Parliament and of the Council, the name of that benchmark and of i"
+   },
+   {
+    "norm": "Art10(5).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Where the credit agreement references a benchmark as defined in Article 3(1), point (3), of Regulation (EU) 2016/1011 of the European Parliament and of the Council, the name of that benchmark and of i"
+   },
+   {
+    "norm": "Art10(6).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Information displayed in the Standard European Consumer Credit Information form shall be consistent."
+   },
+   {
+    "norm": "Art10(6).N4",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Any additional information which the creditor may provide to the consumer shall be clearly legible and given in a separate document, which may be annexed to the Standard European Consumer Credit Infor"
+   },
+   {
+    "norm": "Art10(6).N4",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Any additional information which the creditor may provide to the consumer shall be clearly legible and given in a separate document, which may be annexed to the Standard European Consumer Credit Infor"
+   },
+   {
+    "norm": "Art10(7).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "In such case, the creditor and, where applicable, the credit intermediary shall provide the consumer with the Standard European Consumer Credit Information form on a durable medium immediately after t"
+   },
+   {
+    "norm": "Art10(8).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Upon request from the consumer, the creditor and, where applicable, the credit intermediary shall, in addition to the Standard European Consumer Credit Information form, provide the consumer free of c"
+   },
+   {
+    "norm": "Art10(9).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "In the case of a credit agreement under which payments made by the consumer do not give rise to an immediate corresponding amortisation of the total amount of credit, but are used to constitute capita"
+   },
+   {
+    "norm": "Art11(1).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "For credit agreements referred to in Article 2(6) or (7), the pre-contractual information referred to in Article 10(1) shall, by way of derogation from Article 10(2), be provided on paper or on anothe"
+   },
+   {
+    "norm": "Art11(1).N4",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The creditor shall be deemed to have fulfilled the information requirements laid down in this paragraph and in Article 3(1) and (2), of Directive 2002/65/EC if that creditor has supplied that form."
+   },
+   {
+    "norm": "Art11(2).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "For credit agreements referred to in Article 2(6) or (7), the pre-contractual information referred to in Article 10(1) shall, by way of derogation from Article 10(3), specify all of the following elem"
+   },
+   {
+    "norm": "Art11(2).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "For credit agreements referred to in Article 2(6) or (7), the pre-contractual information referred to in Article 10(1) shall, by way of derogation from Article 10(3), specify all of the following elem"
+   },
+   {
+    "norm": "Art11(2).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "For credit agreements referred to in Article 2(6) or (7), the pre-contractual information referred to in Article 10(1) shall, by way of derogation from Article 10(3), specify all of the following elem"
+   },
+   {
+    "norm": "Art11(2).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "For credit agreements referred to in Article 2(6) or (7), the pre-contractual information referred to in Article 10(1) shall, by way of derogation from Article 10(3), specify all of the following elem"
+   },
+   {
+    "norm": "Art11(3).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "In the event that all the elements referred to in paragraph 2 cannot be displayed in a prominent way on one page, they shall be displayed in the first part of the European Consumer Credit Information "
+   },
+   {
+    "norm": "Art11(4).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The pre-contractual information referred to in paragraph 1 shall specify all of the following elements, which shall be displayed after and noticeably separated from the elements listed in paragraph 2:"
+   },
+   {
+    "norm": "Art11(4).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The pre-contractual information referred to in paragraph 1 shall specify all of the following elements, which shall be displayed after and noticeably separated from the elements listed in paragraph 2:"
+   },
+   {
+    "norm": "Art11(4).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The pre-contractual information referred to in paragraph 1 shall specify all of the following elements, which shall be displayed after and noticeably separated from the elements listed in paragraph 2:"
+   },
+   {
+    "norm": "Art11(5).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Information displayed in the European Consumer Credit Information form shall be consistent."
+   },
+   {
+    "norm": "Art11(6).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "In such case, the creditor and, where applicable, the credit intermediary shall provide the consumer with the European Consumer Credit Information form on a durable medium immediately after the conclu"
+   },
+   {
+    "norm": "Art11(7).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Upon request from the consumer, the creditor and, where applicable, the credit intermediary shall, in addition to the European Consumer Credit Information form, provide the consumer free of charge wit"
+   },
+   {
+    "norm": "Art12(1).N3",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The explanations shall include the following elements: (a) the information referred to in Articles 10, 11 and 38; (b) the essential characteristics of the credit agreement or of the ancillary services"
+   },
+   {
+    "norm": "Art12(1).N3",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The explanations shall include the following elements: (a) the information referred to in Articles 10, 11 and 38; (b) the essential characteristics of the credit agreement or of the ancillary services"
+   },
+   {
+    "norm": "Art14(5).N1",
+    "change": "a thing in place of the act",
+    "to": [
+     "informed thereof"
+    ],
+    "quote": "In order for consumers to have additional time to compare insurance offers related to credit agreements before purchasing an insurance policy as referred to in paragraph 3, Member States shall require"
+   },
+   {
+    "norm": "Art15(2).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The agreement of the consumer to the conclusion of any credit agreement or to the purchase of ancillary services presented through boxes shall be given by an unambiguous and clear affirmative act esta"
+   },
+   {
+    "norm": "Art16(2).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The information referred to in the first subparagraph of this paragraph may be provided to the consumer in the form of additional pre-contractual information in accordance with Article 10(6), second s"
+   },
+   {
+    "norm": "Art16(4).N2",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "Where Member States do not prohibit the use of the terms ‘advice’ and ‘advisor’ or similar terms, they shall impose the following conditions on the use of the term ‘independent advice’ or ‘independent"
+   },
+   {
+    "norm": "Art16(4).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Where Member States do not prohibit the use of the terms ‘advice’ and ‘advisor’ or similar terms, they shall impose the following conditions on the use of the term ‘independent advice’ or ‘independent"
+   },
+   {
+    "norm": "Art16(4).N2",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Where Member States do not prohibit the use of the terms ‘advice’ and ‘advisor’ or similar terms, they shall impose the following conditions on the use of the term ‘independent advice’ or ‘independent"
+   },
+   {
+    "norm": "Art16(4).N3",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Point (b) of the second subparagraph shall apply only where the number of creditors considered is less than a majority of the market."
+   },
+   {
+    "norm": "Art16(5).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall require that creditors and, where applicable, credit intermediaries warn a consumer when a credit agreement may induce a specific risk for the consumer considering the consumer’s f"
+   },
+   {
+    "norm": "Art16(6).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall ensure that advisory services may only be provided by creditors and, where applicable, credit intermediaries."
+   },
+   {
+    "norm": "Art16(6).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that advisory services may only be provided by creditors and, where applicable, credit intermediaries."
+   },
+   {
+    "norm": "Art18(1).N1",
+    "change": "a thing in place of the act",
+    "to": [
+     "require that"
+    ],
+    "quote": "Member States shall require that, before concluding a credit agreement"
+   },
+   {
+    "norm": "Art18(1).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "That assessment shall be carried out in the interest of the consumer, to prevent irresponsible lending practices and over-indebtedness, and shall take appropriate account of factors relevant to verify"
+   },
+   {
+    "norm": "Art18(2).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Member States shall ensure that credit intermediaries accurately submit the necessary information obtained from the consumer to the relevant creditor in accordance with Regulation (EU) 2016/679 to ena"
+   },
+   {
+    "norm": "Art18(3).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The assessment of creditworthiness shall be carried out on the basis of relevant and accurate information on the consumer’s income and expenses and other financial and economic circumstances which is "
+   },
+   {
+    "norm": "Art18(3).N4",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The information shall be obtained from relevant internal or external sources, including the consumer and, where necessary, on the basis of a consultation of a database referred to in Article 19 of thi"
+   },
+   {
+    "norm": "Art18(5).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "If the credit application is submitted jointly by more than one consumer, the creditor shall perform the creditworthiness assessment on the basis of the joint repayment capacity of the consumers."
+   },
+   {
+    "norm": "Art18(7).N1",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "Member States shall ensure that, where a creditor concludes a credit agreement with a consumer, the creditor shall not subsequently cancel or modify the credit agreement to the detriment of the consum"
+   },
+   {
+    "norm": "Art18(7).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "This paragraph shall not apply where it is demonstrated that the consumer knowingly withheld or falsified the information referred to in paragraph 3 provided to the creditor."
+   },
+   {
+    "norm": "Art18(7).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "This paragraph shall not apply where it is demonstrated that the consumer knowingly withheld or falsified the information referred to in paragraph 3 provided to the creditor."
+   },
+   {
+    "norm": "Art18(8).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Where the creditworthiness assessment involves the use of automated processing of personal data, Member States shall ensure that the consumer has the right to request and obtain from the creditor huma"
+   },
+   {
+    "norm": "Art18(8).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall ensure that the consumer is informed of the right as referred to in the first subparagraph."
+   },
+   {
+    "norm": "Art18(9).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Where applicable, the creditor shall be required to inform the consumer of the fact that the assessment of creditworthiness is based on automated processing of data and about the consumer’s right to h"
+   },
+   {
+    "norm": "Art18(9).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Where applicable, the creditor shall be required to inform the consumer of the fact that the assessment of creditworthiness is based on automated processing of data and about the consumer’s right to h"
+   },
+   {
+    "norm": "Art18(11).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "However, the assessment of creditworthiness shall not be based exclusively on the consumer’s credit history."
+   },
+   {
+    "norm": "Art19(2).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that only those creditors who are under the supervision of the national competent authority and who fully comply with Regulation (EU) 2016/679 have access to the databases u"
+   },
+   {
+    "norm": "Art19(4).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The databases referred to in paragraph 1 which contain information on credit agreements for consumers shall hold at least information on consumers’ arrears in repayment of credit, the type of credit a"
+   },
+   {
+    "norm": "Art19(5).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Creditors and credit intermediaries shall not process special categories of data as referred to in Article 9(1) of Regulation (EU) 2016/679 and personal data processed from social networks that may be"
+   },
+   {
+    "norm": "Art19(8).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "For the purpose of credit agreements, Member States shall ensure that complaint procedures are in place in order to facilitate consumers’ challenges to the content of databases, including information "
+   },
+   {
+    "norm": "Art21(1).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall require that the credit agreement specify in a clear and concise manner all of the following elements: (a) the type of credit; (b) the identities, geographical addresses, telephone"
+   },
+   {
+    "norm": "Art21(2).N4",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Where the borrowing rate is not fixed or the additional costs may be changed under the credit agreement, the amortisation table shall indicate, clearly and concisely, that the data contained in the ta"
+   },
+   {
+    "norm": "Art21(3).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "In the case of a credit agreement under which payments made by the consumer do not give rise to an immediate corresponding amortisation of the total amount of credit, but are used to constitute capita"
+   },
+   {
+    "norm": "Art22.N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Without prejudice to other obligations provided for in this Directive, Member States shall ensure that prior to modifying the terms and conditions of the credit agreement, the creditor communicates on"
+   },
+   {
+    "norm": "Art22.N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Without prejudice to other obligations provided for in this Directive, Member States shall ensure that prior to modifying the terms and conditions of the credit agreement, the creditor communicates on"
+   },
+   {
+    "norm": "Art23(2).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "By way of derogation from paragraph 1, the information referred to in that paragraph may be given to the consumer periodically where all of the following conditions are fulfilled: (a) the parties have"
+   },
+   {
+    "norm": "Art23(2).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "By way of derogation from paragraph 1, the information referred to in that paragraph may be given to the consumer periodically where all of the following conditions are fulfilled: (a) the parties have"
+   },
+   {
+    "norm": "Art24(2).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "By way of derogation from the first subparagraph, the information referred to in that subparagraph may be given periodically in the manner provided for in paragraph 1 where the following conditions ar"
+   },
+   {
+    "norm": "Art24(4).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Such a repayment shall be made in 12 equal monthly instalments unless the consumer chooses to repay earlier, at the borrowing rate applicable to the overdraft facility."
+   },
+   {
+    "norm": "Art25(1).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "In the case of an agreement to open a current account, where there is a possibility that the consumer is allowed an overrun, Member States shall require that the creditor includes information on that "
+   },
+   {
+    "norm": "Art25(3).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "This Article shall be without prejudice to any rule of national law requiring the creditor to offer another kind of credit product when the duration of the overrunning is significant."
+   },
+   {
+    "norm": "Art25(5).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Such a repayment shall be made in 12 equal monthly instalments unless the consumer chooses to repay earlier, at the borrowing rate applicable to the overrunning."
+   },
+   {
+    "norm": "Art26(1).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall ensure that the consumer may withdraw from the credit agreement without giving any reason within a period of 14 calendar days."
+   },
+   {
+    "norm": "Art26(1).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The withdrawal period referred to in the first subparagraph shall begin either: (a) from the day of the conclusion of the credit agreement; or (b) from the day on which the consumer receives the contr"
+   },
+   {
+    "norm": "Art26(1).N3",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The deadline referred to in the first subparagraph shall be deemed to have been met if the notification referred to in paragraph 5, first subparagraph, point (a), is dispatched by the consumer to the "
+   },
+   {
+    "norm": "Art26(1).N3",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The deadline referred to in the first subparagraph shall be deemed to have been met if the notification referred to in paragraph 5, first subparagraph, point (a), is dispatched by the consumer to the "
+   },
+   {
+    "norm": "Art26(2).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "If the consumer has not received the contractual terms and conditions and the information in accordance with Articles 20 and 21, the withdrawal period shall in any event expire 12 months and 14 days a"
+   },
+   {
+    "norm": "Art26(2).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "This shall not apply if the consumer has not been informed about his or her right of withdrawal in accordance with Article 21(1), first subparagraph, point (p)."
+   },
+   {
+    "norm": "Art26(2).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "This shall not apply if the consumer has not been informed about his or her right of withdrawal in accordance with Article 21(1), first subparagraph, point (p)."
+   },
+   {
+    "norm": "Art26(3).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "In the case of a linked credit agreement for the purchase of a good with a return policy that ensures a full refund for a certain period of time exceeding 14 calendar days, the right of withdrawal sha"
+   },
+   {
+    "norm": "Art26(5).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "If the consumer exercises the right of withdrawal, he or she shall take the following measures: (a) notify the creditor in accordance with the information given by the creditor pursuant to Article 21("
+   },
+   {
+    "norm": "Art26(5).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "If the consumer exercises the right of withdrawal, he or she shall take the following measures: (a) notify the creditor in accordance with the information given by the creditor pursuant to Article 21("
+   },
+   {
+    "norm": "Art26(5).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "If the consumer exercises the right of withdrawal, he or she shall take the following measures: (a) notify the creditor in accordance with the information given by the creditor pursuant to Article 21("
+   },
+   {
+    "norm": "Art26(6).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Where an ancillary service relating to the credit agreement is provided by the creditor, or by a third party on the basis of an agreement between that third party and the creditor, the consumer shall "
+   },
+   {
+    "norm": "Art26(6).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Where an ancillary service relating to the credit agreement is provided by the creditor, or by a third party on the basis of an agreement between that third party and the creditor, the consumer shall "
+   },
+   {
+    "norm": "Art26(7).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "If the consumer has a right of withdrawal under paragraphs 1, 5 and 6 of this Article, Articles 6 and 7 of Directive 2002/65/EC shall not apply."
+   },
+   {
+    "norm": "Art26(7).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "If the consumer has a right of withdrawal under paragraphs 1, 5 and 6 of this Article, Articles 6 and 7 of Directive 2002/65/EC shall not apply."
+   },
+   {
+    "norm": "Art26(8).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States may provide that paragraphs 1 to 6 of this Article shall not apply to credit agreements which are required under national law to be concluded through the services of a notary, provided t"
+   },
+   {
+    "norm": "Art26(9).N1",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "This Article shall be without prejudice to any rule of national law establishing a period of time during which the performance of the contract may not begin."
+   },
+   {
+    "norm": "Art26(9).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "This Article shall be without prejudice to any rule of national law establishing a period of time during which the performance of the contract may not begin."
+   },
+   {
+    "norm": "Art27(1).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall ensure that a consumer who has exercised the right of withdrawal, based on Union law, concerning a contract for the supply of goods or the provision of services, is no longer bound"
+   },
+   {
+    "norm": "Art27(2).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Where the goods or services covered by a linked credit agreement are not supplied or provided, or are supplied or provided only in part, or are not in conformity with the contract for the supply or pr"
+   },
+   {
+    "norm": "Art27(3).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "This Article shall be without prejudice to national law rendering the creditor jointly and severally liable in respect of any claim which the consumer may have against the supplier or provider where t"
+   },
+   {
+    "norm": "Art27(3).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "This Article shall be without prejudice to national law rendering the creditor jointly and severally liable in respect of any claim which the consumer may have against the supplier or provider where t"
+   },
+   {
+    "norm": "Art27(3).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "This Article shall be without prejudice to national law rendering the creditor jointly and severally liable in respect of any claim which the consumer may have against the supplier or provider where t"
+   },
+   {
+    "norm": "Art28(1).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall ensure that the consumer may effect standard termination of an open-end credit agreement free of charge at any time, unless the parties have agreed on a period of notice."
+   },
+   {
+    "norm": "Art28(1).N3",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall ensure that the creditor may, where agreed in the credit agreement, effect standard termination of an open-end credit agreement by giving the consumer at least two months’ notice o"
+   },
+   {
+    "norm": "Art28(2).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall ensure that the creditor may, where agreed in the credit agreement, for objectively justified reasons, terminate the consumer’s right to draw down on an open-end credit agreement."
+   },
+   {
+    "norm": "Art28(2).N2",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "The creditor shall inform the consumer of the termination and the reasons for it on paper or another durable medium specified in the credit agreement, where possible before the termination and at the "
+   },
+   {
+    "norm": "Art29(1).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "In such cases, the consumer shall be entitled to a reduction in the total cost of the credit to the consumer for the remaining duration of the contract."
+   },
+   {
+    "norm": "Art29(1).N3",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "When calculating that reduction, all the costs imposed on the consumer by the creditor shall be taken into consideration."
+   },
+   {
+    "norm": "Art29(1).N3",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "When calculating that reduction, all the costs imposed on the consumer by the creditor shall be taken into consideration."
+   },
+   {
+    "norm": "Art29(2).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that the creditor, in the event of early repayment, is entitled to fair and objectively justified compensation for possible costs directly linked to the early repayment, pro"
+   },
+   {
+    "norm": "Art29(4).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "By way of derogation from paragraph 2, Member States may provide that: (a) the creditor is only entitled to the compensation referred to in paragraph 2 on the condition that the amount of the early re"
+   },
+   {
+    "norm": "Art29(4).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "By way of derogation from paragraph 2, Member States may provide that: (a) the creditor is only entitled to the compensation referred to in paragraph 2 on the condition that the amount of the early re"
+   },
+   {
+    "norm": "Art29(4).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Where the compensation claimed by the creditor exceeds the loss actually suffered due to the early repayment, the consumer shall be entitled to a corresponding reduction."
+   },
+   {
+    "norm": "Art29(4).N3",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "In that case, the loss shall consist of the difference between the initially agreed borrowing rate and the interest rate at which the creditor can lend out the amount subject to early repayment on the"
+   },
+   {
+    "norm": "Art29(5).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The compensation referred to in paragraph 2 and paragraph 4, point (b), shall not in any case exceed the amount of interest that the consumer would have paid during the period of time between the earl"
+   },
+   {
+    "norm": "Art30(1).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "It shall equate, on an annual basis, to the present value of all commitments (drawdowns, repayments and charges), future or existing, agreed by the creditor and the consumer."
+   },
+   {
+    "norm": "Art30(1).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "It shall equate, on an annual basis, to the present value of all commitments (drawdowns, repayments and charges), future or existing, agreed by the creditor and the consumer."
+   },
+   {
+    "norm": "Art30(2).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "For the purpose of calculating the annual percentage rate of charge, the total cost of the credit to the consumer shall be determined, with the exception of any charges payable by the consumer for non"
+   },
+   {
+    "norm": "Art30(2).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The costs of maintaining an account recording both payment transactions and drawdowns, the costs of using a means of payment for both payment transactions and drawdowns, and other costs relating to pa"
+   },
+   {
+    "norm": "Art30(3).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The calculation of the annual percentage rate of charge shall be based on the assumption that the credit agreement is to remain valid for the period agreed and that the creditor and the consumer will "
+   },
+   {
+    "norm": "Art30(3).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The calculation of the annual percentage rate of charge shall be based on the assumption that the credit agreement is to remain valid for the period agreed and that the creditor and the consumer will "
+   },
+   {
+    "norm": "Art31(4).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "That report shall include an assessment of the measures put in place in Member States, including methodologies to establish caps where relevant, and of their effectiveness in limiting the excessively "
+   },
+   {
+    "norm": "Art31(4).N2",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "That report shall include an assessment of the measures put in place in Member States, including methodologies to establish caps where relevant, and of their effectiveness in limiting the excessively "
+   },
+   {
+    "norm": "Art32(1).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The activities referred to in the first subparagraph, points (c) and (d), shall be based on information about the consumer’s circumstances and any specific requirement communicated by a consumer and o"
+   },
+   {
+    "norm": "Art32(2).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that the manner in which creditors remunerate their staff and credit intermediaries and the manner in which credit intermediaries remunerate their staff do not impede compli"
+   },
+   {
+    "norm": "Art32(3).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that, when establishing and applying remuneration policies for staff responsible for the assessment of creditworthiness, creditors comply with the following principles in a "
+   },
+   {
+    "norm": "Art32(4).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Member States shall ensure that where creditors or credit intermediaries provide advisory services, the remuneration structure of the staff involved does not prejudice their ability to act in the cons"
+   },
+   {
+    "norm": "Art32(4).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that where creditors or credit intermediaries provide advisory services, the remuneration structure of the staff involved does not prejudice their ability to act in the cons"
+   },
+   {
+    "norm": "Art33(3).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that compliance with the requirements set out in paragraph 1 is supervised by the competent authorities, and that the competent authorities have powers to require creditors "
+   },
+   {
+    "norm": "Art34(1).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Clear and general information on the credit granting process shall be provided to consumers in order to guide them, in particular those who take out, particularly by means of digital tools, consumer c"
+   },
+   {
+    "norm": "Art34(1).N4",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall also ensure that information regarding the guidance that consumer organisations and national authorities may provide to consumers is disseminated."
+   },
+   {
+    "norm": "Art35(1).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Such forbearance measures shall take into account, among other elements, the consumer’s individual circumstances."
+   },
+   {
+    "norm": "Art35(1).N4",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Creditors shall not be required to perform a creditworthiness assessment in accordance with Article 18 when modifying the existing terms and conditions of a credit agreement in accordance with the thi"
+   },
+   {
+    "norm": "Art35(1).N5",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The forbearance measures referred to in the first subparagraph: (a) may include, among other possibilities a total or partial refinancing of a credit agreement; (b) shall include modification of the e"
+   },
+   {
+    "norm": "Art35(2).N1",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "The list of potential measures in paragraph 1, third subparagraph, point (b), shall be without prejudice to national law and shall not require Member States to provide for all of those measures in nat"
+   },
+   {
+    "norm": "Art35(2).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "The list of potential measures in paragraph 1, third subparagraph, point (b), shall be without prejudice to national law and shall not require Member States to provide for all of those measures in nat"
+   },
+   {
+    "norm": "Art35(3).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Where Member States allow creditors to define and impose charges on the consumer arising from a default, those Member States may require that those charges are no greater than is necessary to compensa"
+   },
+   {
+    "norm": "Art35(4).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Where Member States allow creditors to impose additional charges on the consumer in the event of default, those Member States shall place a cap on those charges."
+   },
+   {
+    "norm": "Art36(1).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Member States shall ensure that independent debt advisory services are made available to consumers who experience or might experience difficulties in meeting their financial commitments, with only lim"
+   },
+   {
+    "norm": "Art37(2).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "The requirement of an adequate admission process and of registration shall not apply to creditors that are: (a) credit institutions as defined in Article 4(1), point (1), of Regulation (EU) No 575/201"
+   },
+   {
+    "norm": "Art39(1).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Member States shall ensure that the consumer, in the event of assignment to a third party of the creditor’s rights under a credit agreement or of the credit agreement itself, is entitled to plead agai"
+   },
+   {
+    "norm": "Art41(1).N3",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "They shall not be creditors or credit intermediaries."
+   },
+   {
+    "norm": "Art41(2).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "No confidential information which they may receive in the course of their duties may be divulged to any person or authority whatsoever, save in summary or aggregate form, without prejudice to cases co"
+   },
+   {
+    "norm": "Art41(7).N1",
+    "change": "bearer to another party",
+    "to": "competent authority",
+    "quote": "Where there is more than one competent authority on their territory, Member States shall ensure that their respective duties are clearly defined and that those authorities collaborate closely so that "
+   },
+   {
+    "norm": "Art42(1).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Insofar as this Directive contains harmonised provisions, Member States may not maintain or introduce in their national law provisions diverging from those laid down in this Directive unless provided "
+   },
+   {
+    "norm": "Art42(2).N1",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "Pending further harmonisation, where a Member State makes use of the regulatory choices provided for in Article 2(5) to (8), Article 8(8), Article 14(2) and (3), Article 16(4) and (6), Article 18(11),"
+   },
+   {
+    "norm": "Art43(1).N1",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "Member States shall ensure that consumers may not waive the rights conferred on them by the national measures transposing this Directive."
+   },
+   {
+    "norm": "Art43(1).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall ensure that consumers may not waive the rights conferred on them by the national measures transposing this Directive."
+   },
+   {
+    "norm": "Art44(3).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall provide that the competent authorities may disclose to the public any administrative penalty that is imposed for infringement of the measures adopted pursuant to this Directive, un"
+   },
+   {
+    "norm": "Art45(2).N1",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "The power to adopt delegated acts referred to in Article 30(5) shall be conferred on the Commission for a period of five years from 19 November 2023."
+   },
+   {
+    "norm": "Art45(6).N1",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "A delegated act adopted pursuant to Article 30(5) shall enter into force only if no objection has been expressed either by the European Parliament or by the Council within a period of three months of "
+   },
+   {
+    "norm": "Art46(1).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The evaluation shall include: (a) an assessment of whether the scope of this Directive remains appropriate in relation to credit agreements which are secured by non-residential immovable property; (b)"
+   },
+   {
+    "norm": "Art48(1).N2",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "They shall immediately communicate the text of those provisions to the Commission."
+   },
+   {
+    "norm": "Art48(1).N4",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "When Member States adopt those measures, they shall contain a reference to this Directive or be accompanied by such a reference on the occasion of their official publication."
+   }
+  ]
+ },
+ "32011L0083.fmx4.zip": {
+  "drafted": 136,
+  "refused as drafted": 0,
+  "norms": 136,
+  "changes": {
+   "content: modality to prohibition": {
+    "refused": 111,
+    "silent": 2
+   },
+   "content: modality to right": {
+    "refused": 93,
+    "silent": 18
+   },
+   "content: bearer to another party": {
+    "silent": 53,
+    "put to the reviewer": 334,
+    "refused": 305
+   },
+   "content: condition left out": {
+    "refused": 30
+   },
+   "content: modality to obligation": {
+    "refused": 28
+   },
+   "content: bearer left out": {
+    "put to the reviewer": 64
+   },
+   "order or period: modality to prohibition": {
+    "refused": 9
+   },
+   "order or period: modality to right": {
+    "refused": 9,
+    "silent": 1
+   },
+   "order or period: bearer to another party": {
+    "silent": 4,
+    "refused": 37,
+    "put to the reviewer": 11
+   },
+   "order or period: bearer left out": {
+    "put to the reviewer": 8
+   },
+   "order or period: condition left out": {
+    "refused": 4
+   },
+   "order or period: events in the wrong order": {
+    "refused": 10
+   },
+   "order or period: a thing in place of the act": {
+    "refused": 10
+   },
+   "order or period: an event of another clause": {
+    "refused": 10
+   },
+   "content: another number of days": {
+    "refused": 5
+   },
+   "content: period left out": {
+    "refused": 5
+   },
+   "order or period: another number of days": {
+    "refused": 4
+   },
+   "order or period: period left out": {
+    "refused": 4
+   },
+   "order or period: modality to obligation": {
+    "refused": 1
+   }
+  },
+  "silent": [
+   {
+    "norm": "Art2.N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "For the purpose of this Directive, the following definitions shall apply: (1) ‘consumer’ means any natural person who, in contracts covered by this Directive, is acting for purposes which are outside "
+   },
+   {
+    "norm": "Art2.N1",
+    "change": "bearer to another party",
+    "to": "trader",
+    "quote": "For the purpose of this Directive, the following definitions shall apply: (1) ‘consumer’ means any natural person who, in contracts covered by this Directive, is acting for purposes which are outside "
+   },
+   {
+    "norm": "Art2.N1",
+    "change": "bearer to another party",
+    "to": "commercial guarantee",
+    "quote": "For the purpose of this Directive, the following definitions shall apply: (1) ‘consumer’ means any natural person who, in contracts covered by this Directive, is acting for purposes which are outside "
+   },
+   {
+    "norm": "Art3(1).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "This Directive shall apply, under the conditions and to the extent set out in its provisions, to any contract concluded between a trader and a consumer."
+   },
+   {
+    "norm": "Art3(1).N1",
+    "change": "bearer to another party",
+    "to": "trader",
+    "quote": "This Directive shall apply, under the conditions and to the extent set out in its provisions, to any contract concluded between a trader and a consumer."
+   },
+   {
+    "norm": "Art3(3).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "This Directive shall not apply to contracts: (a) for social services, including social housing, childcare and support of families and persons permanently or temporarily in need, including long-term ca"
+   },
+   {
+    "norm": "Art3(3).N1",
+    "change": "bearer to another party",
+    "to": "trader",
+    "quote": "This Directive shall not apply to contracts: (a) for social services, including social housing, childcare and support of families and persons permanently or temporarily in need, including long-term ca"
+   },
+   {
+    "norm": "Art3(3).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "This Directive shall not apply to contracts: (a) for social services, including social housing, childcare and support of families and persons permanently or temporarily in need, including long-term ca"
+   },
+   {
+    "norm": "Art3(6).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "This Directive shall not prevent traders from offering consumers contractual arrangements which go beyond the protection provided for in this Directive."
+   },
+   {
+    "norm": "Art3(6).N1",
+    "change": "bearer to another party",
+    "to": "trader",
+    "quote": "This Directive shall not prevent traders from offering consumers contractual arrangements which go beyond the protection provided for in this Directive."
+   },
+   {
+    "norm": "Art5(1).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Before the consumer is bound by a contract other than a distance or an off-premises contract, or any corresponding offer, the trader shall provide the consumer with the following information in a clea"
+   },
+   {
+    "norm": "Art6(1).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Before the consumer is bound by a distance or off-premises contract, or any corresponding offer, the trader shall provide the consumer with the following information in a clear and comprehensible mann"
+   },
+   {
+    "norm": "Art6(1).N4",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Where the total costs cannot be reasonably calculated in advance, the manner in which the price is to be calculated shall be provided; (f) the cost of using the means of distance communication for the"
+   },
+   {
+    "norm": "Art6(1).N4",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Where the total costs cannot be reasonably calculated in advance, the manner in which the price is to be calculated shall be provided; (f) the cost of using the means of distance communication for the"
+   },
+   {
+    "norm": "Art6(1).N4",
+    "change": "bearer to another party",
+    "to": "trader",
+    "quote": "Where the total costs cannot be reasonably calculated in advance, the manner in which the price is to be calculated shall be provided; (f) the cost of using the means of distance communication for the"
+   },
+   {
+    "norm": "Art6(1).N4",
+    "change": "bearer to another party",
+    "to": "commercial guarantee",
+    "quote": "Where the total costs cannot be reasonably calculated in advance, the manner in which the price is to be calculated shall be provided; (f) the cost of using the means of distance communication for the"
+   },
+   {
+    "norm": "Art6(5).N1",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "The information referred to in paragraph 1 shall form an integral part of the distance or off-premises contract and shall not be altered unless the contracting parties expressly agree otherwise."
+   },
+   {
+    "norm": "Art6(9).N1",
+    "change": "bearer to another party",
+    "to": "trader",
+    "quote": "As regards compliance with the information requirements laid down in this Chapter, the burden of proof shall be on the trader."
+   },
+   {
+    "norm": "Art7(4).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "With respect to off-premises contracts where the consumer has explicitly requested the services of the trader for the purpose of carrying out repairs or maintenance for which the trader and the consum"
+   },
+   {
+    "norm": "Art7(4).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The trader shall provide the information referred to in points (a), (h) and (k) of Article 6(1), but may choose not to provide it on paper or another durable medium if the consumer expressly agrees; ("
+   },
+   {
+    "norm": "Art8(2).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "If a distance contract to be concluded by electronic means places the consumer under an obligation to pay, the trader shall make the consumer aware in a clear and prominent manner, and directly before"
+   },
+   {
+    "norm": "Art8(2).N3",
+    "change": "bearer to another party",
+    "to": "trader",
+    "quote": "If placing an order entails activating a button or a similar function, the button or similar function shall be labelled in an easily legible manner only with the words ‘order with obligation to pay’ o"
+   },
+   {
+    "norm": "Art8(2).N4",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "If the trader has not complied with this subparagraph, the consumer shall not be bound by the contract or order."
+   },
+   {
+    "norm": "Art8(4).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The other information referred to in Article 6(1) shall be provided by the trader to the consumer in an appropriate way in accordance with paragraph 1 of this Article."
+   },
+   {
+    "norm": "Art8(4).N2",
+    "change": "bearer to another party",
+    "to": "trader",
+    "quote": "The other information referred to in Article 6(1) shall be provided by the trader to the consumer in an appropriate way in accordance with paragraph 1 of this Article."
+   },
+   {
+    "norm": "Art8(5).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Without prejudice to paragraph 4, if the trader makes a telephone call to the consumer with a view to concluding a distance contract, he shall, at the beginning of the conversation with the consumer, "
+   },
+   {
+    "norm": "Art8(5).N1",
+    "change": "bearer to another party",
+    "to": "trader",
+    "quote": "Without prejudice to paragraph 4, if the trader makes a telephone call to the consumer with a view to concluding a distance contract, he shall, at the beginning of the conversation with the consumer, "
+   },
+   {
+    "norm": "Art8(7).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "That confirmation shall include: (a) all the information referred to in Article 6(1) unless the trader has already provided that information to the consumer on a durable medium prior to the conclusion"
+   },
+   {
+    "norm": "Art8(7).N2",
+    "change": "bearer to another party",
+    "to": "trader",
+    "quote": "That confirmation shall include: (a) all the information referred to in Article 6(1) unless the trader has already provided that information to the consumer on a durable medium prior to the conclusion"
+   },
+   {
+    "norm": "Art9(2).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Without prejudice to Article 10, the withdrawal period referred to in paragraph 1 of this Article shall expire after 14 days from: (a) in the case of service contracts, the day of the conclusion of th"
+   },
+   {
+    "norm": "Art10(1).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "If the trader has not provided the consumer with the information on the right of withdrawal as required by point (h) of Article 6(1), the withdrawal period shall expire 12 months from the end of the i"
+   },
+   {
+    "norm": "Art10(1).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "If the trader has not provided the consumer with the information on the right of withdrawal as required by point (h) of Article 6(1), the withdrawal period shall expire 12 months from the end of the i"
+   },
+   {
+    "norm": "Art10(2).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "If the trader has provided the consumer with the information provided for in paragraph 1 of this Article within 12 months from the day referred to in Article 9(2), the withdrawal period shall expire 1"
+   },
+   {
+    "norm": "Art11(2).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The consumer shall have exercised his right of withdrawal within the withdrawal period referred to in Article 9(2) and Article 10 if the communication concerning the exercise of the right of withdrawa"
+   },
+   {
+    "norm": "Art11(4).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The burden of proof of exercising the right of withdrawal in accordance with this Article shall be on the consumer."
+   },
+   {
+    "norm": "Art11(4).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The burden of proof of exercising the right of withdrawal in accordance with this Article shall be on the consumer."
+   },
+   {
+    "norm": "Art12.N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The exercise of the right of withdrawal shall terminate the obligations of the parties: (a) to perform the distance or off-premises contract; or (b) to conclude the distance or off-premises contract, "
+   },
+   {
+    "norm": "Art12.N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The exercise of the right of withdrawal shall terminate the obligations of the parties: (a) to perform the distance or off-premises contract; or (b) to conclude the distance or off-premises contract, "
+   },
+   {
+    "norm": "Art13(2).N1",
+    "change": "bearer to another party",
+    "to": "trader",
+    "quote": "Notwithstanding paragraph 1, the trader shall not be required to reimburse the supplementary costs, if the consumer has expressly opted for a type of delivery other than the least expensive type of st"
+   },
+   {
+    "norm": "Art14(1).N1",
+    "change": "bearer to another party",
+    "to": "trader",
+    "quote": "Unless the trader has offered to collect the goods himself, the consumer shall send back the goods or hand them over to the trader or to a person authorised by the trader to receive the goods, without"
+   },
+   {
+    "norm": "Art14(2).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The consumer shall in any event not be liable for diminished value of the goods where the trader has failed to provide notice of the right of withdrawal in accordance with point (h) of Article 6(1)."
+   },
+   {
+    "norm": "Art14(3).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Where a consumer exercises the right of withdrawal after having made a request in accordance with Article 7(3) or Article 8(8), the consumer shall pay to the trader an amount which is in proportion to"
+   },
+   {
+    "norm": "Art14(3).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The proportionate amount to be paid by the consumer to the trader shall be calculated on the basis of the total price agreed in the contract."
+   },
+   {
+    "norm": "Art14(3).N2",
+    "change": "bearer to another party",
+    "to": "trader",
+    "quote": "The proportionate amount to be paid by the consumer to the trader shall be calculated on the basis of the total price agreed in the contract."
+   },
+   {
+    "norm": "Art14(4).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The consumer shall bear no cost for: (a) the performance of services or the supply of water, gas or electricity, where they are not put up for sale in a limited volume or set quantity, or of district "
+   },
+   {
+    "norm": "Art14(5).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Except as provided for in Article 13(2) and in this Article, the consumer shall not incur any liability as a consequence of the exercise of the right of withdrawal."
+   },
+   {
+    "norm": "Art15(1).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Without prejudice to Article 15 of Directive 2008/48/EC of the European Parliament and of the Council of 23 April 2008 on credit agreements for consumers, if the consumer exercises his right of withdr"
+   },
+   {
+    "norm": "Art15(1).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Without prejudice to Article 15 of Directive 2008/48/EC of the European Parliament and of the Council of 23 April 2008 on credit agreements for consumers, if the consumer exercises his right of withdr"
+   },
+   {
+    "norm": "Art16.N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall not provide for the right of withdrawal set out in Articles 9 to 15 in respect of distance and off-premises contracts as regards the following: (a) service contracts after the serv"
+   },
+   {
+    "norm": "Art16.N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "If, on the occasion of such visit, the trader provides services in addition to those specifically requested by the consumer or goods other than replacement parts necessarily used in carrying out the m"
+   },
+   {
+    "norm": "Art16.N2",
+    "change": "bearer to another party",
+    "to": "trader",
+    "quote": "If, on the occasion of such visit, the trader provides services in addition to those specifically requested by the consumer or goods other than replacement parts necessarily used in carrying out the m"
+   },
+   {
+    "norm": "Art18(2).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "If the trader fails to deliver the goods within that additional period of time, the consumer shall be entitled to terminate the contract."
+   },
+   {
+    "norm": "Art18(2).N3",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The first subparagraph shall not be applicable to sales contracts where the trader has refused to deliver the goods or where delivery within the agreed delivery period is essential taking into account"
+   },
+   {
+    "norm": "Art18(2).N3",
+    "change": "bearer to another party",
+    "to": "trader",
+    "quote": "The first subparagraph shall not be applicable to sales contracts where the trader has refused to deliver the goods or where delivery within the agreed delivery period is essential taking into account"
+   },
+   {
+    "norm": "Art18(2).N4",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "In those cases, if the trader fails to deliver the goods at the time agreed upon with the consumer or within the time limit set out in paragraph 1, the consumer shall be entitled to terminate the cont"
+   },
+   {
+    "norm": "Art20.N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "In contracts where the trader dispatches the goods to the consumer, the risk of loss of or damage to the goods shall pass to the consumer when he or a third party indicated by the consumer and other t"
+   },
+   {
+    "norm": "Art20.N1",
+    "change": "bearer to another party",
+    "to": "trader",
+    "quote": "In contracts where the trader dispatches the goods to the consumer, the risk of loss of or damage to the goods shall pass to the consumer when he or a third party indicated by the consumer and other t"
+   },
+   {
+    "norm": "Art20.N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "However, the risk shall pass to the consumer upon delivery to the carrier if the carrier was commissioned by the consumer to carry the goods and that choice was not offered by the trader, without prej"
+   },
+   {
+    "norm": "Art20.N2",
+    "change": "bearer to another party",
+    "to": "trader",
+    "quote": "However, the risk shall pass to the consumer upon delivery to the carrier if the carrier was commissioned by the consumer to carry the goods and that choice was not offered by the trader, without prej"
+   },
+   {
+    "norm": "Art21.N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Member States shall ensure that where the trader operates a telephone line for the purpose of contacting him by telephone in relation to the contract concluded, the consumer, when contacting the trade"
+   },
+   {
+    "norm": "Art21.N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The first subparagraph shall be without prejudice to the right of telecommunication services providers to charge for such calls."
+   },
+   {
+    "norm": "Art23(2).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The means referred to in paragraph 1 shall include provisions whereby one or more of the following bodies, as determined by national law, may take action under national law before the courts or before"
+   },
+   {
+    "norm": "Art23(2).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The means referred to in paragraph 1 shall include provisions whereby one or more of the following bodies, as determined by national law, may take action under national law before the courts or before"
+   },
+   {
+    "norm": "Art25.N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "If the law applicable to the contract is the law of a Member State, consumers may not waive the rights conferred on them by the national measures transposing this Directive."
+   },
+   {
+    "norm": "Art25.N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Any contractual terms which directly or indirectly waive or restrict the rights resulting from this Directive shall not be binding on the consumer."
+   },
+   {
+    "norm": "Art27.N1",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "The consumer shall be exempted from the obligation to provide any consideration in cases of unsolicited supply of goods, water, gas, electricity, district heating or digital content or unsolicited pro"
+   },
+   {
+    "norm": "Art27.N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The consumer shall be exempted from the obligation to provide any consideration in cases of unsolicited supply of goods, water, gas, electricity, district heating or digital content or unsolicited pro"
+   },
+   {
+    "norm": "Art27.N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "In such cases, the absence of a response from the consumer following such an unsolicited supply or provision shall not constitute consent."
+   },
+   {
+    "norm": "Art28(1).N2",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "They shall forthwith communicate to the Commission the text of these measures in the form of documents."
+   },
+   {
+    "norm": "Art28(1).N5",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "When Member States adopt those measures, they shall contain a reference to this Directive or be accompanied by such a reference on the occasion of their official publication."
+   },
+   {
+    "norm": "Art29(1).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Where a Member State makes use of any of the regulatory choices referred to in Article 3(4), Article 6(7), Article 6(8), Article 7(4), Article 8(6) and Article 9(3), it shall inform the Commission the"
+   },
+   {
+    "norm": "Art29(1).N1",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "Where a Member State makes use of any of the regulatory choices referred to in Article 3(4), Article 6(7), Article 6(8), Article 7(4), Article 8(6) and Article 9(3), it shall inform the Commission the"
+   },
+   {
+    "norm": "Art30.N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "That report shall include in particular an evaluation of the provisions of this Directive regarding digital content including the right of withdrawal."
+   },
+   {
+    "norm": "Art30.N3",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The report shall be accompanied, where necessary, by legislative proposals to adapt this Directive to developments in the field of consumer rights."
+   },
+   {
+    "norm": "Art32.N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Where a Member State adopts provisions in accordance with Article 8, it shall inform the Commission thereof, as well as of any subsequent changes, in particular where those provisions: extend the unfa"
+   },
+   {
+    "norm": "Art32.N1",
+    "change": "bearer to another party",
+    "to": "Commission",
+    "quote": "Where a Member State adopts provisions in accordance with Article 8, it shall inform the Commission thereof, as well as of any subsequent changes, in particular where those provisions: extend the unfa"
+   },
+   {
+    "norm": "Art33.N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Where, in accordance with Article 8(2), a Member State adopts more stringent consumer protection provisions than those provided for in Article 5(1) to (3) and in Article 7(1), it shall inform the Comm"
+   },
+   {
+    "norm": "Art33.N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "Where, in accordance with Article 8(2), a Member State adopts more stringent consumer protection provisions than those provided for in Article 5(1) to (3) and in Article 7(1), it shall inform the Comm"
+   }
+  ]
+ },
+ "the six clauses drafted by a model": {
+  "norms": 16,
+  "changes": {
+   "order or period: modality to prohibition": {
+    "refused": 5
+   },
+   "order or period: modality to right": {
+    "refused": 5
+   },
+   "order or period: bearer to another party": {
+    "silent": 2,
+    "refused": 11,
+    "put to the reviewer": 3
+   },
+   "order or period: bearer left out": {
+    "put to the reviewer": 4
+   },
+   "order or period: events in the wrong order": {
+    "refused": 5
+   },
+   "order or period: a thing in place of the act": {
+    "refused": 5
+   },
+   "order or period: an event of another clause": {
+    "refused": 5
+   },
+   "content: modality to prohibition": {
+    "refused": 9
+   },
+   "content: modality to right": {
+    "refused": 4,
+    "silent": 3
+   },
+   "content: bearer to another party": {
+    "put to the reviewer": 21,
+    "silent": 8,
+    "refused": 6
+   },
+   "content: bearer left out": {
+    "put to the reviewer": 9
+   },
+   "order or period: condition left out": {
+    "refused": 3
+   },
+   "order or period: period left out": {
+    "silent": 1
+   },
+   "content: modality to obligation": {
+    "refused": 2
+   },
+   "content: condition left out": {
+    "put to the reviewer": 1,
+    "silent": 1
+   }
+  },
+  "silent": [
+   {
+    "norm": "Art5(1).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "In good time before the consumer is bound by any credit agreement or offer, the creditor and, where applicable, the credit intermediary shall, on the basis of the credit terms and conditions offered b"
+   },
+   {
+    "norm": "Art5(1).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Such information, on paper or on another durable medium, shall be provided by means of the Standard European Consumer Credit Information form set out in Annex II."
+   },
+   {
+    "norm": "Art5(1).N4",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The information in question shall specify: (a) the type of credit; (b) the identity and the geographical address of the creditor as well as, if applicable, the identity and geographical address of the"
+   },
+   {
+    "norm": "Art5(1).N4",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "The information in question shall specify: (a) the type of credit; (b) the identity and the geographical address of the creditor as well as, if applicable, the identity and geographical address of the"
+   },
+   {
+    "norm": "Art5(1).N4",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The information in question shall specify: (a) the type of credit; (b) the identity and the geographical address of the creditor as well as, if applicable, the identity and geographical address of the"
+   },
+   {
+    "norm": "Art5(1).N5",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Any additional information which the creditor may provide to the consumer shall be given in a separate document which may be annexed to the Standard European Consumer Credit Information form."
+   },
+   {
+    "norm": "Art6(1).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "In good time before the consumer becomes bound by any credit agreement or offer concerning a credit agreement as referred to in Article 2(3), (5) or (6), the creditor and, where applicable, the credit"
+   },
+   {
+    "norm": "Art6(1).N1",
+    "change": "period left out",
+    "to": "",
+    "quote": "In good time before the consumer becomes bound by any credit agreement or offer concerning a credit agreement as referred to in Article 2(3), (5) or (6), the creditor and, where applicable, the credit"
+   },
+   {
+    "norm": "Art6(1).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The information in question shall specify: (a) the type of credit; (b) the identity and geographical address of the creditor as well as, if applicable, the identity and geographical address of the cre"
+   },
+   {
+    "norm": "Art6(1).N2",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "The information in question shall specify: (a) the type of credit; (b) the identity and geographical address of the creditor as well as, if applicable, the identity and geographical address of the cre"
+   },
+   {
+    "norm": "Art6(1).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "The information in question shall specify: (a) the type of credit; (b) the identity and geographical address of the creditor as well as, if applicable, the identity and geographical address of the cre"
+   },
+   {
+    "norm": "Art6(1).N4",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "It may be provided by means of the European Consumer Credit Information form set out in Annex III."
+   },
+   {
+    "norm": "Art8(1).N2",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States whose legislation requires creditors to assess the creditworthiness of consumers on the basis of a consultation of the relevant database may retain this requirement."
+   },
+   {
+    "norm": "Art8(1).N2",
+    "change": "condition left out",
+    "to": "",
+    "quote": "Member States whose legislation requires creditors to assess the creditworthiness of consumers on the basis of a consultation of the relevant database may retain this requirement."
+   },
+   {
+    "norm": "Art14(1).N2",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "That period of withdrawal shall begin (a) either from the day of the conclusion of the credit agreement, or (b) from the day on which the consumer receives the contractual terms and conditions and inf"
+   }
+  ]
+ }
+}

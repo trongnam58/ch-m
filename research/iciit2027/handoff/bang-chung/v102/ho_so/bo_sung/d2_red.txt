@@ -1,0 +1,185 @@
+..............FFFFFF                                                     [100%]
+================================== FAILURES ===================================
+___ test_every_check_leads_to_a_rule_its_version_its_object_and_its_reason ____
+
+d = Desk(policy=Policy(roles={'VT1': frozenset({'O_Returned', 'W_Call after offers', 'A_Concept', 'A_Pending', 'O_Sent (ma...'auditor', 'audit', 'Accepted', 'use')}), approved='b36e7157646df2edff6e8e9447d2a3b43d6cec358a5f2bb18b1abcc6b3feb29e'))
+
+    def test_every_check_leads_to_a_rule_its_version_its_object_and_its_reason(d):  # noqa: F811
+>       found = every(d, loan())
+                ^^^^^^^^^^^^^^^^
+
+v10\tests\test_explain.py:132: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+v10\tests\test_explain.py:128: in every
+    return explain.trace(d._replace(choices=[ONLY]), rows, access, list(codes), more.get("answers", {}))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+v10\explain.py:192: in trace
+    return [
+v10\explain.py:193: in <listcomp>
+    _record(d, view, c, (answers, held, scope_), named)
+v10\explain.py:150: in _record
+    check = min(mine, key=lambda c: WORST.index(_order(view, code, c, answers, held)))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+v10\explain.py:150: in <lambda>
+    check = min(mine, key=lambda c: WORST.index(_order(view, code, c, answers, held)))
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+v10\explain.py:127: in _order
+    return said if level == CONCLUDED else actions.searched(view, code, held) or UNK
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+view = Look(rows=[{'case:concept:name': 'Application_1', 'EventID': 'E1', 'concept:name': 'A_Create Application', 'time:times...e(status='HOLDS', questions=()), 'R16': Note(status='HOLDS', questions=()), 'R20': Note(status='HOLDS', questions=())})
+code = 'R06', held = ()
+
+    def searched(view: Look, code: str, held: Container[str]) -> str | None:
+        """The plain verdict, once somebody has looked at the source for every record of this check that is
+        missing and found none. Then nothing was lost, and what v9.0 could not rule out is ruled out. None
+        while a record is in doubt, may still be found, or is withheld from this person."""
+>       if view.levels[code][0] == CONCLUDED or _withheld(view, code) or _faulty(view, code):
+           ^^^^^^^^^^^^^^^^^
+E       KeyError: 'R06'
+
+v10\actions.py:220: KeyError
+_ test_a_check_without_its_own_reader_lists_what_it_read_and_says_that_is_not_all _
+
+d = Desk(policy=Policy(roles={'VT1': frozenset({'O_Returned', 'W_Call after offers', 'A_Concept', 'A_Pending', 'O_Sent (ma...'auditor', 'audit', 'Accepted', 'use')}), approved='b36e7157646df2edff6e8e9447d2a3b43d6cec358a5f2bb18b1abcc6b3feb29e'))
+
+    def test_a_check_without_its_own_reader_lists_what_it_read_and_says_that_is_not_all(d):  # noqa: F811
+        x = one(d, loan(), "R14")
+        ids = {r["EventID"]: r["concept:name"] for r in loan()}
+        assert {ids[e] for g in x.grounds for e in g.events} <= {CREATE, "O_Accepted", "A_Pending"}
+>       assert x.grounds and all(g.verdict is None for g in x.grounds)
+E       AssertionError: assert (())
+E        +  where () = Record(code='R14', clause='Art10(2)', rule='', version='b72123ddd729', applies='có áp dụng', order='UNKNOWN', blocked=('bản ghi thiếu dữ liệu hoặc mâu thuẫn',), basis='', score=None, grounds=(), named=True).grounds
+
+v10\tests\test_explain.py:150: AssertionError
+_____________ test_the_grounds_follow_the_reading_that_was_taken ______________
+
+d = Desk(policy=Policy(roles={'VT1': frozenset({'O_Returned', 'W_Call after offers', 'A_Concept', 'A_Pending', 'O_Sent (ma...'auditor', 'audit', 'Accepted', 'use')}), approved='b36e7157646df2edff6e8e9447d2a3b43d6cec358a5f2bb18b1abcc6b3feb29e'))
+
+    def test_the_grounds_follow_the_reading_that_was_taken(d):  # noqa: F811
+        without_online = RULE._replace(needed=(("O_Sent (mail and online)",),))
+        read = CHECK._replace(readings={"q": assume.Variant(assume.CHANNEL, ONLINE, without_online, [])})
+        rows = [made("a"), sent("a"), sent("a", 8, EventID="web", **{ACT: ONLINE}), accepted("a")]
+        open_, taken = (one(d._replace(checks=[read]), rows, answers=said) for said in ({}, {"q": "có"}))
+>       assert "web" in open_.grounds[0].events and "web" not in taken.grounds[0].events
+E       AssertionError: assert ('web' in ('E39', 'a', 'E27', 'web') and 'web' not in ('E39', 'a', 'E27', 'web'))
+E        +  where ('E39', 'a', 'E27', 'web') = Ground(offer='a', verdict='SATISFIED', events=('E39', 'a', 'E27', 'web')).events
+E        +  and   ('E39', 'a', 'E27', 'web') = Ground(offer='a', verdict='SATISFIED', events=('E39', 'a', 'E27', 'web')).events
+
+v10\tests\test_explain.py:160: AssertionError
+____________________ test_every_rule_of_a_control_is_named ____________________
+
+d = Desk(policy=Policy(roles={'VT1': frozenset({'O_Returned', 'W_Call after offers', 'A_Concept', 'A_Pending', 'O_Sent (ma...'auditor', 'audit', 'Accepted', 'use')}), approved='b36e7157646df2edff6e8e9447d2a3b43d6cec358a5f2bb18b1abcc6b3feb29e'))
+
+    def test_every_rule_of_a_control_is_named(d):  # noqa: F811
+        other = CHECK._replace(rule=RULE._replace(id="M"))
+        line = one(d._replace(checks=[CHECK, other]), loan()).line()
+>       assert "quy tắc L bản" in line and "quy tắc M bản" in line
+E       AssertionError: assert ('quy tắc L bản' in 'R07 · Art5(1) · có áp dụng; đúng thứ tự; còn vướng: nhật ký không cho thấy nội dung; điểm v9.0 0.33, điểm này không bù cho phần còn vướng; E4: E10, E4, E6 (đúng thứ tự). Chưa kết luận.')
+
+v10\tests\test_explain.py:167: AssertionError
+_____ test_no_explanation_changes_with_what_the_viewer_may_not_see[None] ______
+
+d = Desk(policy=Policy(roles={'VT1': frozenset({'O_Returned', 'W_Call after offers', 'A_Concept', 'A_Pending', 'O_Sent (ma...'auditor', 'audit', 'Accepted', 'use')}), approved='b36e7157646df2edff6e8e9447d2a3b43d6cec358a5f2bb18b1abcc6b3feb29e'))
+policy = Policy(roles={'VT1': frozenset({'A_Concept', 'O_Sent (mail and online)', 'A_Accepted', 'O_Create Offer', 'O_Created'})...9'}), revoked=frozenset(), external=False, approved='a64d71d679df70edbe5f1843ba925d59b329d701e0cff254e74d70970bc41a74')
+grants = None
+
+    @pytest.mark.parametrize("grants", [None, masked_table()])
+    def test_no_explanation_changes_with_what_the_viewer_may_not_see(d, policy, grants):  # noqa: F811
+        shut = d._replace(policy=policy, grants=grants)
+        rows = loan()
+        access = rights.decide(policy, "User_2", rights.HANDLE, rows)
+        unseen = [r for r in rows if not access.sees(r)]
+        assert unseen
+>       text = [x.line() for x in every(shut, rows, access)]
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+v10\tests\test_explain.py:181: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+v10\tests\test_explain.py:128: in every
+    return explain.trace(d._replace(choices=[ONLY]), rows, access, list(codes), more.get("answers", {}))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+v10\explain.py:192: in trace
+    return [
+v10\explain.py:193: in <listcomp>
+    _record(d, view, c, (answers, held, scope_), named)
+v10\explain.py:150: in _record
+    check = min(mine, key=lambda c: WORST.index(_order(view, code, c, answers, held)))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+v10\explain.py:150: in <lambda>
+    check = min(mine, key=lambda c: WORST.index(_order(view, code, c, answers, held)))
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+v10\explain.py:127: in _order
+    return said if level == CONCLUDED else actions.searched(view, code, held) or UNK
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+view = Look(rows=[{'case:concept:name': 'Application_1', 'EventID': 'E2', 'concept:name': 'A_Concept', 'time:timestamp': '201...OPEN', 'UNKNOWN', None)}, notes={'R05': Note(status='HOLDS', questions=()), 'R09': Note(status='HOLDS', questions=())})
+code = 'R06', held = ()
+
+    def searched(view: Look, code: str, held: Container[str]) -> str | None:
+        """The plain verdict, once somebody has looked at the source for every record of this check that is
+        missing and found none. Then nothing was lost, and what v9.0 could not rule out is ruled out. None
+        while a record is in doubt, may still be found, or is withheld from this person."""
+>       if view.levels[code][0] == CONCLUDED or _withheld(view, code) or _faulty(view, code):
+           ^^^^^^^^^^^^^^^^^
+E       KeyError: 'R06'
+
+v10\actions.py:220: KeyError
+____ test_no_explanation_changes_with_what_the_viewer_may_not_see[grants1] ____
+
+d = Desk(policy=Policy(roles={'VT1': frozenset({'O_Returned', 'W_Call after offers', 'A_Concept', 'A_Pending', 'O_Sent (ma...'auditor', 'audit', 'Accepted', 'use')}), approved='b36e7157646df2edff6e8e9447d2a3b43d6cec358a5f2bb18b1abcc6b3feb29e'))
+policy = Policy(roles={'VT1': frozenset({'A_Concept', 'O_Sent (mail and online)', 'A_Accepted', 'O_Create Offer', 'O_Created'})...9'}), revoked=frozenset(), external=False, approved='a64d71d679df70edbe5f1843ba925d59b329d701e0cff254e74d70970bc41a74')
+grants = Grants(rows=frozenset({('VT2', 'handle', 'OfferedAmount', 'use'), ('auditor', 'audit', 'EventID', 'use'), ('VT1', 'han...('auditor', 'audit', 'Accepted', 'use')}), approved='3d9d7108a9262efca23a4e034c71c07184ceae2c6b7f7cbfc382d165e1972e1c')
+
+    @pytest.mark.parametrize("grants", [None, masked_table()])
+    def test_no_explanation_changes_with_what_the_viewer_may_not_see(d, policy, grants):  # noqa: F811
+        shut = d._replace(policy=policy, grants=grants)
+        rows = loan()
+        access = rights.decide(policy, "User_2", rights.HANDLE, rows)
+        unseen = [r for r in rows if not access.sees(r)]
+        assert unseen
+>       text = [x.line() for x in every(shut, rows, access)]
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+v10\tests\test_explain.py:181: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+v10\tests\test_explain.py:128: in every
+    return explain.trace(d._replace(choices=[ONLY]), rows, access, list(codes), more.get("answers", {}))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+v10\explain.py:192: in trace
+    return [
+v10\explain.py:193: in <listcomp>
+    _record(d, view, c, (answers, held, scope_), named)
+v10\explain.py:150: in _record
+    check = min(mine, key=lambda c: WORST.index(_order(view, code, c, answers, held)))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+v10\explain.py:150: in <lambda>
+    check = min(mine, key=lambda c: WORST.index(_order(view, code, c, answers, held)))
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+v10\explain.py:127: in _order
+    return said if level == CONCLUDED else actions.searched(view, code, held) or UNK
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+view = Look(rows=[{'case:concept:name': 'Application_1', 'EventID': 'E2', 'concept:name': 'A_Concept', 'time:timestamp': '201...OPEN', 'UNKNOWN', None)}, notes={'R05': Note(status='HOLDS', questions=()), 'R09': Note(status='HOLDS', questions=())})
+code = 'R06', held = ()
+
+    def searched(view: Look, code: str, held: Container[str]) -> str | None:
+        """The plain verdict, once somebody has looked at the source for every record of this check that is
+        missing and found none. Then nothing was lost, and what v9.0 could not rule out is ruled out. None
+        while a record is in doubt, may still be found, or is withheld from this person."""
+>       if view.levels[code][0] == CONCLUDED or _withheld(view, code) or _faulty(view, code):
+           ^^^^^^^^^^^^^^^^^
+E       KeyError: 'R06'
+
+v10\actions.py:220: KeyError
+=========================== short test summary info ===========================
+FAILED v10/tests/test_explain.py::test_every_check_leads_to_a_rule_its_version_its_object_and_its_reason
+FAILED v10/tests/test_explain.py::test_a_check_without_its_own_reader_lists_what_it_read_and_says_that_is_not_all
+FAILED v10/tests/test_explain.py::test_the_grounds_follow_the_reading_that_was_taken
+FAILED v10/tests/test_explain.py::test_every_rule_of_a_control_is_named - Ass...
+FAILED v10/tests/test_explain.py::test_no_explanation_changes_with_what_the_viewer_may_not_see[None]
+FAILED v10/tests/test_explain.py::test_no_explanation_changes_with_what_the_viewer_may_not_see[grants1]
+6 failed, 14 passed in 5.70s

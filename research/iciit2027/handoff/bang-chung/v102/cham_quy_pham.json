@@ -1,0 +1,141 @@
+{
+ "mẫu 4, 2011/83/EU, trước khi sửa": {
+  "số quy phạm": 50,
+  "nhãn chắc": 28,
+  "nguồn nhãn": "một mô hình, một lượt, gán mù",
+  "bearer": {
+   "đúng, mọi câu": "42/50",
+   "đúng, nhãn chắc": "25/28",
+   "lệch, nhãn → máy": {
+    "Member State → unstated": 3,
+    "trader → unstated": 2,
+    "consumer → unstated": 2,
+    "unstated → consumer": 1
+   }
+  },
+  "modality": {
+   "đúng, mọi câu": "31/50",
+   "đúng, nhãn chắc": "19/28",
+   "lệch, nhãn → máy": {
+    "deeming → obligation": 10,
+    "right → obligation": 6,
+    "right → prohibition": 2,
+    "deeming → prohibition": 1
+   }
+  },
+  "kind": {
+   "đúng, mọi câu": "45/50",
+   "đúng, nhãn chắc": "27/28",
+   "lệch, nhãn → máy": {
+    "content → order": 3,
+    "order → content": 1,
+    "window → order": 1
+   }
+  },
+  "tìm ra loại order": {
+   "right": 3,
+   "given": 7,
+   "wanted": 4,
+   "precision": 0.42857142857142855,
+   "recall": 0.75,
+   "f1": 0.5454545454545454
+  },
+  "tìm ra loại window": {
+   "right": 3,
+   "given": 3,
+   "wanted": 4,
+   "precision": 1.0,
+   "recall": 0.75,
+   "f1": 0.8571428571428571
+  },
+  "thời hạn đúng số ngày": "4/4",
+  "điều kiện": {
+   "câu có điều kiện": 29,
+   "máy ghi thành điều kiện": 16,
+   "máy ghi hoặc nêu cho người duyệt": 26,
+   "bỏ qua im lặng": [
+    "Art3(1).N2",
+    "Art11(3).N2",
+    "Art8(1).N2"
+   ]
+  },
+  "sai ít nhất một trường": "24/50",
+  "sai mà không có cảnh báo nào": [
+   "Art22.N2",
+   "Art8(7).N1",
+   "Art14(5).N1",
+   "Art6(6).N1"
+  ],
+  "bản nháp có điểm cần người duyệt": "34/50"
+ },
+ "mẫu 5, (EU) 2023/2225, sau khi sửa": {
+  "số quy phạm": 50,
+  "nhãn chắc": 29,
+  "nguồn nhãn": "một mô hình, một lượt, gán mù",
+  "bearer": {
+   "đúng, mọi câu": "34/50",
+   "đúng, nhãn chắc": "20/29",
+   "lệch, nhãn → máy": {
+    "creditor → Member State": 4,
+    "unstated → Member State": 3,
+    "creditor → unstated": 3,
+    "consumer → unstated": 2,
+    "Member State → unstated": 1,
+    "Member State → consumer": 1,
+    "unstated → consumer": 1,
+    "creditor → credit intermediary": 1
+   }
+  },
+  "modality": {
+   "đúng, mọi câu": "41/50",
+   "đúng, nhãn chắc": "25/29",
+   "lệch, nhãn → máy": {
+    "deeming → obligation": 4,
+    "deeming → right": 2,
+    "prohibition → obligation": 2,
+    "right → obligation": 1
+   }
+  },
+  "kind": {
+   "đúng, mọi câu": "45/50",
+   "đúng, nhãn chắc": "26/29",
+   "lệch, nhãn → máy": {
+    "order → content": 3,
+    "window → content": 2
+   }
+  },
+  "tìm ra loại order": {
+   "right": 1,
+   "given": 1,
+   "wanted": 4,
+   "precision": 1.0,
+   "recall": 0.25,
+   "f1": 0.4
+  },
+  "tìm ra loại window": {
+   "right": 0,
+   "given": 0,
+   "wanted": 2,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "thời hạn đúng số ngày": "2/2",
+  "điều kiện": {
+   "câu có điều kiện": 26,
+   "máy ghi thành điều kiện": 11,
+   "máy ghi hoặc nêu cho người duyệt": 26,
+   "bỏ qua im lặng": []
+  },
+  "sai ít nhất một trường": "25/50",
+  "sai mà không có cảnh báo nào": [
+   "Art18(4).N2",
+   "Art18(10).N1",
+   "Art20(1).N1",
+   "Art25(5).N1",
+   "Art8(7).N1",
+   "Art27(1).N1"
+  ],
+  "bản nháp có điểm cần người duyệt": "35/50"
+ }
+}

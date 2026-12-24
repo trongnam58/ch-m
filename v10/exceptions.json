@@ -1,0 +1,11 @@
+{
+ "how": "Đọc tay toàn văn chỉ thị ngày 24-12-2026: khoản nào có thể đưa một hợp đồng ra khỏi khoản đang xét. Người đọc là Claude, đã từng thấy kết quả của máy, nên đây không phải nhãn độc lập. Art14(2) chỉ rút ngắn thời hạn nên không tính.",
+ "answers": {
+  "Art5(1)": ["Art2(2)", "Art2(3)", "Art2(4)", "Art2(5)", "Art2(6)", "Art7", "Art30(1)"],
+  "Art6(1)": ["Art2(2)", "Art2(4)", "Art2(5)", "Art7", "Art30(1)"],
+  "Art8(1)": ["Art2(2)", "Art2(4)", "Art2(5)", "Art2(6)", "Art30(1)"],
+  "Art8(2)": ["Art2(2)", "Art2(4)", "Art2(5)", "Art2(6)", "Art30(1)"],
+  "Art11(1)": ["Art2(2)", "Art2(3)", "Art2(4)", "Art2(5)", "Art30(1)"],
+  "Art14(1)": ["Art2(2)", "Art2(3)", "Art2(4)", "Art2(5)", "Art2(6)", "Art14(6)", "Art30(1)"]
+ }
+}

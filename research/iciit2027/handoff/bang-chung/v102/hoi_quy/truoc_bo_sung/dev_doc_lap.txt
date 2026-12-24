@@ -1,0 +1,7 @@
+v10 ba01e96e7b5b5555eaaf9f7c5d88dc97808d78197ec92867dc3cc1ac49858059
+Dev / Q1 125 10
+Online direct Counter({(): 10})
+Online uncertain Counter({('PROOF',): 10})
+Online partial Counter({('PROOF',): 10})
+CreditScore Counter({(): 61, ('PROOF',): 50, ('CONFIRM',): 14})
+Rehearsal 12 Counter({'all marked useful': 8, 'open': 6, 'already correct in full damaged log': 2, 'unchanged and visible': 0, 'tasks affected': 0})

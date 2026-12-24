@@ -1,0 +1,43 @@
+E       AssertionError: assert {'bearer': 'c...ier': [], ...} == {'bearer': 'c...nsumer'], ...}
+E         
+E         Omitting 4 identical items, use -vv to show
+E         Differing items:
+E         {'kind': 'content'} != {'kind': 'order'}
+E         {'earlier': []} != {'earlier': ['informs the consumer']}
+E         {'later': ''} != {'later': 'the signature of the contract'}
+E         Use -v to get more diff
+E       AssertionError: assert {'bearer': 'u...ier': [], ...} == {'bearer': 'c...nsumer'], ...}
+E         
+E         Omitting 3 identical items, use -vv to show
+E         Differing items:
+E         {'kind': 'content'} != {'kind': 'order'}
+E         {'bearer': 'unstated'} != {'bearer': 'creditor'}
+E         {'earlier': []} != {'earlier': ['informs the consumer']}
+E         {'later': ''} != {'later': 'the signature of the contract'}
+E         Use -v to get more diff
+E       AssertionError: assert {'bearer': 'c...ier': [], ...} == {'bearer': 'c...nsumer'], ...}
+E         
+E         Omitting 4 identical items, use -vv to show
+E         Differing items:
+E         {'kind': 'content'} != {'kind': 'order'}
+E         {'earlier': []} != {'earlier': ['inform the consumer']}
+E         {'later': ''} != {'later': 'the signature of the contract'}
+E         Use -v to get more diff
+E       AssertionError: assert ('content', '...'14 days', []) == ('window', 'c...'14 days', [])
+E         
+E         At index 0 diff: 'content' != 'window'
+E         Use -v to get more diff
+E       AssertionError: assert {'bearer': 'c...ier': [], ...} == {'bearer': 'c... a fee'], ...}
+E         
+E         Omitting 4 identical items, use -vv to show
+E         Differing items:
+E         {'kind': 'content'} != {'kind': 'order'}
+E         {'earlier': []} != {'earlier': ['charge a fee']}
+E         {'later': ''} != {'later': 'the signature of the contract'}
+E         Use -v to get more diff
+FAILED lawkg/tests/test_stated_duties.py::test_an_order_without_shall_before_its_verb[sentence0-informs the consumer]
+FAILED lawkg/tests/test_stated_duties.py::test_an_order_without_shall_before_its_verb[sentence2-informs the consumer]
+FAILED lawkg/tests/test_stated_duties.py::test_an_order_without_shall_before_its_verb[The creditor shall, before the signature of the contract, inform the consumer.-inform the consumer]
+FAILED lawkg/tests/test_stated_duties.py::test_a_period_in_a_required_clause
+FAILED lawkg/tests/test_stated_duties.py::test_a_required_ban_on_doing_something_early_stays_a_ban
+5 failed, 4 passed in 0.87s

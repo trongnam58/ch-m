@@ -1,0 +1,400 @@
+{
+"2014/17#Art11(5)@3-157": [
+ {"act": "", "target": "Art11(2)", "points": [], "effect": "relies on", "sure": true},
+ {"act": "", "target": "Art11(4)", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art14(10)@4-372": [
+ {"act": "2002/65", "target": "Art3(3)", "points": [], "effect": "condition", "sure": true},
+ {"act": "2002/65", "target": "Art3(3)", "points": ["(b)"], "effect": "relies on", "sure": true},
+ {"act": "", "target": "AnnexII", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art14(2)@3-162": [
+ {"act": "", "target": "Art14(1)", "points": [], "effect": "relies on", "sure": true},
+ {"act": "", "target": "AnnexII", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art14(4)@128-275": [
+ {"act": "", "target": "Art14(3)", "points": ["(b)"], "effect": "condition", "sure": true}
+],
+"2014/17#Art14(5)@3-234": [
+ {"act": "", "target": "AnnexII", "points": [], "effect": "relies on", "sure": false}
+],
+"2014/17#Art14(7)@3-502": [
+ {"act": "2002/65", "target": "Art3(1)", "points": [], "effect": "relies on", "sure": true},
+ {"act": "2002/65", "target": "Art5(1)", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art16(2)@3-307": [
+ {"act": "", "target": "Art16(1)", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art17(7)@3-105": [
+ {"act": "", "target": "AnnexI", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art20(1)@3-247": [
+ {"act": "", "target": "Art18", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art20(4)@3-306": [
+ {"act": "", "target": "Art20(3)", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art20(5)@3-98": [
+ {"act": "95/46", "target": "Art6", "points": [], "effect": "without prejudice", "sure": true}
+],
+"2014/17#Art22(2)@817-979": [
+ {"act": "", "target": "Art22(2)", "points": ["(a)", "(b)"], "effect": "relies on", "sure": true}
+],
+"2014/17#Art22(6)@137-1185": [
+ {"act": "", "target": "Art4", "points": ["(5)"], "effect": "condition", "sure": false}
+],
+"2014/17#Art23(2)@3-474": [
+ {"act": "", "target": "Art23(1)", "points": ["(a)"], "effect": "relies on", "sure": true}
+],
+"2014/17#Art23(3)@3-362": [
+ {"act": "", "target": "Art23(1)", "points": ["(a)"], "effect": "condition", "sure": false}
+],
+"2014/17#Art25(2)@3-120": [
+ {"act": "", "target": "Art25(1)", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art27(2)@3-537": [
+ {"act": "", "target": "Art27(1)", "points": [], "effect": "relies on", "sure": false}
+],
+"2014/17#Art29(1)@3-229": [
+ {"act": "", "target": "Art4", "points": ["(5)"], "effect": "relies on", "sure": true}
+],
+"2014/17#Art29(2)@897-1020": [
+ {"act": "1093/2010", "target": "Art10", "points": [], "effect": "relies on", "sure": true},
+ {"act": "1093/2010", "target": "Art11", "points": [], "effect": "relies on", "sure": true},
+ {"act": "1093/2010", "target": "Art12", "points": [], "effect": "relies on", "sure": true},
+ {"act": "1093/2010", "target": "Art13", "points": [], "effect": "relies on", "sure": true},
+ {"act": "1093/2010", "target": "Art14", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art29(2)@2607-2750": [
+ {"act": "", "target": "AnnexIII", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art29(4)@1036-1226": [
+ {"act": "", "target": "Art30", "points": [], "effect": "condition", "sure": true}
+],
+"2014/17#Art3(3)@3-1490": [
+ {"act": "", "target": "Art11", "points": [], "effect": "disapplies", "sure": true},
+ {"act": "", "target": "Art14", "points": [], "effect": "disapplies", "sure": true},
+ {"act": "", "target": "AnnexII", "points": [], "effect": "disapplies", "sure": true},
+ {"act": "2008/48", "target": "Art4", "points": [], "effect": "relies on", "sure": false},
+ {"act": "2008/48", "target": "Art5", "points": [], "effect": "relies on", "sure": false},
+ {"act": "2008/48", "target": "AnnexII", "points": [], "effect": "relies on", "sure": false},
+ {"act": "2008/48", "target": "AnnexIII", "points": [], "effect": "relies on", "sure": false},
+ {"act": "2008/48", "target": "Art2(5)", "points": [], "effect": "condition", "sure": true}
+],
+"2014/17#Art30(1)@495-660": [
+ {"act": "", "target": "Art29(2)", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art32(2)@3-336": [
+ {"act": "", "target": "Art31", "points": [], "effect": "condition", "sure": true},
+ {"act": "", "target": "Art4", "points": ["(5)"], "effect": "relies on", "sure": true}
+],
+"2014/17#Art34(2)@1648-1882": [
+ {"act": "1093/2010", "target": "Art19", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art34(3)@3-447": [
+ {"act": "", "target": "Art34(2)", "points": [], "effect": "relies on", "sure": true},
+ {"act": "", "target": "Art7(2)", "points": [], "effect": "relies on", "sure": true},
+ {"act": "", "target": "Art7(3)", "points": [], "effect": "relies on", "sure": true},
+ {"act": "", "target": "Art7(4)", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art34(4)@1370-1568": [
+ {"act": "1093/2010", "target": "Art19", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art36(3)@3-398": [
+ {"act": "", "target": "Art36(1)", "points": [], "effect": "relies on", "sure": false},
+ {"act": "", "target": "Art5", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art37@0-295": [
+ {"act": "1093/2010", "target": "Art19", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art4@0-3381": [
+ {"act": "2008/48", "target": "Art3", "points": ["(a)"], "effect": "definition", "sure": true},
+ {"act": "", "target": "Art3", "points": [], "effect": "condition", "sure": true},
+ {"act": "", "target": "Art4", "points": ["(5)(a)"], "effect": "except", "sure": true},
+ {"act": "", "target": "Art4", "points": ["(5)"], "effect": "condition", "sure": false},
+ {"act": "575/2013", "target": "Art4(1)", "points": ["(1)"], "effect": "definition", "sure": true},
+ {"act": "", "target": "Art4", "points": ["(11)(a)", "(11)(b)"], "effect": "condition", "sure": false},
+ {"act": "2008/48", "target": "Art3", "points": ["(l)"], "effect": "definition", "sure": true},
+ {"act": "2008/48", "target": "Art3", "points": ["(g)"], "effect": "definition", "sure": true}
+],
+"2014/17#Art4@3382-7003": [
+ {"act": "2008/48", "target": "Art3", "points": ["(h)"], "effect": "definition", "sure": true},
+ {"act": "", "target": "Art17(2)", "points": [], "effect": "relies on", "sure": true},
+ {"act": "2008/48", "target": "Art3", "points": ["(j)"], "effect": "definition", "sure": true},
+ {"act": "2008/48", "target": "Art3", "points": ["(m)"], "effect": "definition", "sure": true},
+ {"act": "", "target": "Art4", "points": ["(5)"], "effect": "relies on", "sure": false},
+ {"act": "", "target": "Art5", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art40(2)@3-169": [
+ {"act": "", "target": "Art14(9)", "points": [], "effect": "relies on", "sure": true},
+ {"act": "", "target": "Art17(8)", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art40(3)@3-139": [
+ {"act": "", "target": "Art14(9)", "points": [], "effect": "relies on", "sure": true},
+ {"act": "", "target": "Art17(8)", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art42(2)@3-84": [
+ {"act": "", "target": "Art42(1)", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art43(3)@3-210": [
+ {"act": "", "target": "Art9", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art46@0-79": [
+ {"act": "2008/48", "target": "Art2", "points": [], "effect": "amends", "sure": true}
+],
+"2014/17#Art47@0-217": [
+ {"act": "2013/36", "target": "Art53", "points": [], "effect": "without prejudice", "sure": false},
+ {"act": "2013/36", "target": "Art54", "points": [], "effect": "without prejudice", "sure": false},
+ {"act": "TFEU", "target": "Art226", "points": [], "effect": "without prejudice", "sure": true}
+],
+"2014/17#Art48@400-964": [
+ {"act": "1093/2010", "target": "Art17(2)", "points": [], "effect": "amends", "sure": true},
+ {"act": "1093/2010", "target": "Art35", "points": [], "effect": "without prejudice", "sure": true},
+ {"act": "1093/2010", "target": "Art1(2)", "points": [], "effect": "relies on", "sure": true}
+],
+"2014/17#Art5(3)@3-767": [
+ {"act": "", "target": "Art9", "points": [], "effect": "condition", "sure": false},
+ {"act": "", "target": "Art29", "points": [], "effect": "condition", "sure": false},
+ {"act": "", "target": "Art32", "points": [], "effect": "condition", "sure": false},
+ {"act": "", "target": "Art33", "points": [], "effect": "condition", "sure": false},
+ {"act": "", "target": "Art34", "points": [], "effect": "condition", "sure": false},
+ {"act": "", "target": "Art35", "points": [], "effect": "condition", "sure": false},
+ {"act": "1093/2010", "target": "Art4", "points": ["(2)"], "effect": "definition", "sure": true},
+ {"act": "", "target": "Art5(3)", "points": ["(a)"], "effect": "except", "sure": true},
+ {"act": "", "target": "Art5(3)", "points": ["(a)"], "effect": "relies on", "sure": true}
+],
+"2014/17#Art5(5)@3-431": [
+ {"act": "", "target": "Art9", "points": [], "effect": "except", "sure": true},
+ {"act": "", "target": "Art29", "points": [], "effect": "except", "sure": true},
+ {"act": "", "target": "Art32", "points": [], "effect": "except", "sure": true},
+ {"act": "", "target": "Art33", "points": [], "effect": "except", "sure": true},
+ {"act": "", "target": "Art34", "points": [], "effect": "except", "sure": true},
+ {"act": "", "target": "Art35", "points": [], "effect": "except", "sure": true}
+],
+"2023/2225#Art10(1)@457-716": [
+ {"act": "2002/65", "target": "Art2", "points": ["(e)"], "effect": "definition", "sure": true}
+],
+"2023/2225#Art10(2)@3-227": [
+ {"act": "", "target": "Art10(1)", "points": [], "effect": "relies on", "sure": true},
+ {"act": "", "target": "AnnexI", "points": [], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art10(3)@3-1738": [
+ {"act": "", "target": "Art10(1)", "points": [], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art10(4)@239-369": [
+ {"act": "", "target": "Art10(3)", "points": ["(a)", "(b)", "(c)", "(d)", "(e)", "(f)", "(g)"], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art10(5)@3-3752": [
+ {"act": "", "target": "Art10(1)", "points": [], "effect": "relies on", "sure": true},
+ {"act": "", "target": "Art10(3)", "points": [], "effect": "relies on", "sure": true},
+ {"act": "", "target": "AnnexIII", "points": ["(b)"], "effect": "condition", "sure": false},
+ {"act": "", "target": "Art19(6)", "points": [], "effect": "relies on", "sure": true},
+ {"act": "", "target": "Art10(8)", "points": [], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art10(7)@3-394": [
+ {"act": "", "target": "Art10(5)", "points": [], "effect": "overrides", "sure": true},
+ {"act": "2002/65", "target": "Art3(3)", "points": [], "effect": "condition", "sure": true},
+ {"act": "2002/65", "target": "Art3(3)", "points": ["(b)"], "effect": "relies on", "sure": true},
+ {"act": "", "target": "Art10(3)", "points": [], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art10(9)@3-656": [
+ {"act": "", "target": "Art10(1)", "points": [], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art11(1)@3-321": [
+ {"act": "", "target": "Art2(6)", "points": [], "effect": "condition", "sure": true},
+ {"act": "", "target": "Art2(7)", "points": [], "effect": "condition", "sure": true},
+ {"act": "", "target": "Art10(1)", "points": [], "effect": "relies on", "sure": true},
+ {"act": "", "target": "Art10(2)", "points": [], "effect": "overrides", "sure": true},
+ {"act": "", "target": "AnnexII", "points": [], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art11(3)@3-229": [
+ {"act": "", "target": "Art11(2)", "points": [], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art11(3)@230-360": [
+ {"act": "", "target": "Art11(2)", "points": ["(a)", "(b)", "(c)", "(d)", "(e)", "(f)", "(g)"], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art12(2)@3-374": [
+ {"act": "", "target": "Art12(1)", "points": [], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art14(5)@3-381": [
+ {"act": "", "target": "Art14(3)", "points": [], "effect": "relies on", "sure": false}
+],
+"2023/2225#Art16(2)@3-743": [
+ {"act": "", "target": "Art16(3)", "points": ["(c)"], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art16(6)@133-1105": [
+ {"act": "", "target": "Art36", "points": [], "effect": "condition", "sure": false}
+],
+"2023/2225#Art18(3)@479-597": [
+ {"act": "2016/679", "target": "Art9(1)", "points": [], "effect": "relies on", "sure": false}
+],
+"2023/2225#Art18(3)@598-810": [
+ {"act": "", "target": "Art19", "points": [], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art18(4)@160-274": [
+ {"act": "", "target": "Art18(3)", "points": [], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art19(3)@3-64": [
+ {"act": "", "target": "Art19(1)", "points": [], "effect": "cites", "sure": false}
+],
+"2023/2225#Art19(4)@3-235": [
+ {"act": "", "target": "Art19(1)", "points": [], "effect": "condition", "sure": false}
+],
+"2023/2225#Art2(2)@3-2176": [
+ {"act": "2014/65", "target": "Art4(1)", "points": ["(1)"], "effect": "definition", "sure": true},
+ {"act": "575/2013", "target": "Art4(1)", "points": ["(1)"], "effect": "definition", "sure": true},
+ {"act": "2014/65", "target": "AnnexI", "points": [], "effect": "condition", "sure": false}
+],
+"2023/2225#Art2(2)@2177-4037": [
+ {"act": "2015/1535", "target": "Art1(1)", "points": ["(b)"], "effect": "definition", "sure": true},
+ {"act": "2011/83", "target": "Art2", "points": ["(7)"], "effect": "definition", "sure": true},
+ {"act": "", "target": "Art23", "points": [], "effect": "applies only", "sure": false},
+ {"act": "", "target": "Art24", "points": [], "effect": "applies only", "sure": false},
+ {"act": "", "target": "Art25(1)", "points": [], "effect": "applies only", "sure": false},
+ {"act": "", "target": "Art25(2)", "points": [], "effect": "applies only", "sure": false},
+ {"act": "", "target": "Art28", "points": [], "effect": "applies only", "sure": false},
+ {"act": "", "target": "Art39", "points": [], "effect": "applies only", "sure": false}
+],
+"2023/2225#Art2(3)@3-423": [
+ {"act": "", "target": "Art2(2)", "points": ["(c)"], "effect": "restores", "sure": true}
+],
+"2023/2225#Art2(6)@3-1066": [
+ {"act": "", "target": "Art1", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art2", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art3", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art7", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art8", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art11", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art19", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art20", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art21(1)", "points": ["(a)", "(b)", "(c)", "(d)", "(e)", "(f)", "(g)", "(h)", "(l)"], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art21(3)", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art23", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art25", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art28", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art29", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art30", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art31", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art32", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art33", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art34", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art35", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art36", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art37", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art38", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art39", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art40", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art41", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art42", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art43", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art44", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art45", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art46", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art47", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art48", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art49", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art50", "points": [], "effect": "applies only", "sure": true}
+],
+"2023/2225#Art2(7)@3-745": [
+ {"act": "", "target": "Art1", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art2", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art3", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art7", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art8", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art11", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art19", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art20", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art21(1)", "points": ["(a)", "(b)", "(c)", "(d)", "(e)", "(f)", "(g)", "(h)", "(l)", "(r)"], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art21(3)", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art23", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art25", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art28", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art29", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art30", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art31", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art32", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art33", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art34", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art35", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art36", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art37", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art38", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art40", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art41", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art42", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art43", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art44", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art45", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art46", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art47", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art48", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art49", "points": [], "effect": "applies only", "sure": true},
+ {"act": "", "target": "Art50", "points": [], "effect": "applies only", "sure": true}
+],
+"2023/2225#Art21(1)@3-4796": [
+ {"act": "", "target": "Art26(5)", "points": ["(a)"], "effect": "relies on", "sure": true},
+ {"act": "", "target": "Art26(5)", "points": ["(b)"], "effect": "relies on", "sure": true},
+ {"act": "", "target": "Art10(1)", "points": [], "effect": "relies on", "sure": true},
+ {"act": "", "target": "Art22", "points": [], "effect": "relies on", "sure": true},
+ {"act": "", "target": "Art23(1)", "points": [], "effect": "relies on", "sure": true},
+ {"act": "", "target": "Art24(1)", "points": [], "effect": "relies on", "sure": true},
+ {"act": "", "target": "Art24(2)", "points": [], "effect": "relies on", "sure": true},
+ {"act": "", "target": "Art28(1)", "points": [], "effect": "relies on", "sure": true},
+ {"act": "", "target": "Art28(2)", "points": [], "effect": "relies on", "sure": true},
+ {"act": "", "target": "Art27", "points": [], "effect": "relies on", "sure": true},
+ {"act": "", "target": "Art29", "points": [], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art22@0-812": [
+ {"act": "", "target": "Art22", "points": ["(a)"], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art24(2)@335-1037": [
+ {"act": "", "target": "Art24(1)", "points": [], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art29(5)@3-274": [
+ {"act": "", "target": "Art29(2)", "points": [], "effect": "relies on", "sure": true},
+ {"act": "", "target": "Art29(4)", "points": ["(b)"], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art32(1)@846-990": [
+ {"act": "", "target": "Art32(1)", "points": ["(d)"], "effect": "condition", "sure": false},
+ {"act": "", "target": "Art16(3)", "points": ["(a)"], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art33(3)@3-325": [
+ {"act": "", "target": "Art33(1)", "points": [], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art36(2)@3-201": [
+ {"act": "", "target": "Art36(1)", "points": [], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art37(2)@3-569": [
+ {"act": "575/2013", "target": "Art4(1)", "points": ["(1)"], "effect": "definition", "sure": true},
+ {"act": "2015/2366", "target": "Art4", "points": ["(4)"], "effect": "definition", "sure": true},
+ {"act": "2015/2366", "target": "AnnexI", "points": ["(4)"], "effect": "condition", "sure": true},
+ {"act": "2009/110", "target": "Art2", "points": ["(1)"], "effect": "definition", "sure": true},
+ {"act": "2009/110", "target": "Art6(1)", "points": ["(b)"], "effect": "condition", "sure": true}
+],
+"2023/2225#Art39(2)@3-247": [
+ {"act": "", "target": "Art39(1)", "points": [], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art4(2)@3-156": [
+ {"act": "", "target": "Art4(1)", "points": [], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art41(3)@3-554": [
+ {"act": "1093/2010", "target": "Art4", "points": ["(2)"], "effect": "definition", "sure": true},
+ {"act": "", "target": "Art41(3)", "points": ["(a)"], "effect": "except", "sure": true},
+ {"act": "", "target": "Art41(3)", "points": ["(a)"], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art41(4)@3-131": [
+ {"act": "2017/2394", "target": "Art5", "points": [], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art45(3)@3-128": [
+ {"act": "", "target": "Art30(5)", "points": [], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art45(6)@3-412": [
+ {"act": "", "target": "Art30(5)", "points": [], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art46(3)@3-187": [
+ {"act": "", "target": "Art42", "points": [], "effect": "relies on", "sure": true}
+],
+"2023/2225#Art6@0-400": [
+ {"act": "Charter", "target": "Art21", "points": [], "effect": "relies on", "sure": true}
+]
+}

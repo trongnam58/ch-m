@@ -1,0 +1,17 @@
+..F............                                                          [100%]
+================================== FAILURES ===================================
+__________________ test_provisions_are_those_of_the_old_file __________________
+
+law = Law(graph={'document': {'celex': '32008L0048', 'edition': '2008-05-22', 'language': 'en', 'media': 'pdf', 'sha256': 'f...rt10; a person has to say"}]}, folder=WindowsPath('<home>/AppData/Local/Temp/pytest/pytest-811/law0'))
+
+>       assert unlike == {"Art2(2)", "Art4(4)", "Art9(4)", "Art14(5)", "Art20"}
+E       AssertionError: assert {'AnnexI', 'A...)', 'Art9(4)'} == {'Art14(5)', ...)', 'Art9(4)'}
+E         
+E         Extra items in the left set:
+E         'AnnexI'
+E         Use -v to get more diff
+
+research\iciit2027\handoff\bang-chung\v102\legal_kg\kiem_ban_thu_tren_san_pham.py:63: AssertionError
+=========================== short test summary info ===========================
+FAILED research/iciit2027/handoff/bang-chung/v102/legal_kg/kiem_ban_thu_tren_san_pham.py::test_provisions_are_those_of_the_old_file
+1 failed, 14 passed in 1.94s

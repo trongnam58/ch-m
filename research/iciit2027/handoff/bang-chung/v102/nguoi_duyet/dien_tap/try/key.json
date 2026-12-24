@@ -1,0 +1,458 @@
+{
+ "kind": "rehearsal, invented people",
+ "audit": {
+  "v10": "1fbeba19226701bbedb4398ae8adc803e074e880b0ddfe6ac2b399884042b8c4",
+  "v90": "d7ac7623a9dc7bf54ca6bfe5cf094f67224f4a3c0fd1ec9e404a72d70a044194",
+  "openlaw": "7b1d433c246e2602e9a931161620101c35b6726b854e4f42e99884ac2ea561bb",
+  "version": "10.2"
+ },
+ "hints from": "v10/choose.py, 10.2",
+ "tasks": [
+  {
+   "rule": "R05",
+   "rows": [
+    [
+     "O_Create Offer",
+     "0",
+     "A",
+     "complete",
+     ""
+    ],
+    [
+     "O_Created",
+     "0",
+     "A",
+     "complete",
+     ""
+    ],
+    [
+     "O_Sent (mail and online)",
+     "0",
+     "A",
+     "complete",
+     ""
+    ]
+   ],
+   "withheld": [],
+   "hint": "Không còn việc nào cần làm thêm trong phần bạn được xem.",
+   "answer": "đạt",
+   "useful": [],
+   "confirms": [],
+   "task": "T01",
+   "hint for": "Y"
+  },
+  {
+   "rule": "R17",
+   "rows": [
+    [
+     "O_Create Offer",
+     "0",
+     "A",
+     "complete",
+     "1099.0"
+    ],
+    [
+     "O_Create Offer",
+     "0",
+     "B",
+     "complete",
+     "0.0"
+    ],
+    [
+     "O_Accepted",
+     "6",
+     "A",
+     "complete",
+     ""
+    ],
+    [
+     "A_Pending",
+     "6",
+     "",
+     "complete",
+     ""
+    ]
+   ],
+   "withheld": [],
+   "hint": "Không còn việc nào cần làm thêm trong phần bạn được xem.",
+   "answer": "đạt",
+   "useful": [],
+   "confirms": [],
+   "task": "T02",
+   "hint for": "X"
+  },
+  {
+   "rule": "R09",
+   "rows": [
+    [
+     "O_Create Offer",
+     "1",
+     "A",
+     "complete",
+     ""
+    ],
+    [
+     "O_Create Offer",
+     "1",
+     "B",
+     "complete",
+     ""
+    ],
+    [
+     "O_Sent (mail and online)",
+     "1",
+     "B",
+     "complete",
+     ""
+    ],
+    [
+     "O_Sent (mail and online)",
+     "1",
+     "A",
+     "complete",
+     ""
+    ]
+   ],
+   "withheld": [],
+   "hint": "Không còn việc nào cần làm thêm trong phần bạn được xem.",
+   "answer": "đạt",
+   "useful": [],
+   "confirms": [],
+   "task": "T03",
+   "hint for": "Y"
+  },
+  {
+   "rule": "R17",
+   "rows": [
+    [
+     "O_Create Offer",
+     "0",
+     "A",
+     "complete",
+     "0.0"
+    ]
+   ],
+   "withheld": [
+    "A_Pending",
+    "O_Accepted"
+   ],
+   "hint": "[R17] Chuyển cho vai trò VT3. Phần cần xem nằm ngoài quyền của bạn.",
+   "answer": "chưa đủ",
+   "useful": [
+    "A_Pending",
+    "O_Accepted"
+   ],
+   "confirms": [],
+   "task": "T04",
+   "hint for": "X"
+  },
+  {
+   "rule": "R09",
+   "rows": [
+    [
+     "O_Create Offer",
+     "0",
+     "A",
+     "complete",
+     ""
+    ]
+   ],
+   "withheld": [
+    "O_Sent (mail and online)"
+   ],
+   "hint": "[R09] Chuyển cho vai trò VT2. Phần cần xem nằm ngoài quyền của bạn.",
+   "answer": "chưa đủ",
+   "useful": [
+    "O_Sent (mail and online)"
+   ],
+   "confirms": [],
+   "task": "T05",
+   "hint for": "Y"
+  },
+  {
+   "rule": "R17",
+   "rows": [
+    [
+     "O_Create Offer",
+     "0",
+     "A",
+     "complete",
+     "0.0"
+    ],
+    [
+     "O_Create Offer",
+     "0",
+     "B",
+     "complete",
+     "914.0"
+    ],
+    [
+     "O_Accepted",
+     "8",
+     "B",
+     "complete",
+     ""
+    ],
+    [
+     "A_Pending",
+     "8",
+     "",
+     "complete",
+     ""
+    ]
+   ],
+   "withheld": [],
+   "hint": "Không còn việc nào cần làm thêm trong phần bạn được xem.",
+   "answer": "đạt",
+   "useful": [],
+   "confirms": [],
+   "task": "T06",
+   "hint for": "X"
+  },
+  {
+   "rule": "R07",
+   "rows": [
+    [
+     "O_Create Offer",
+     "0",
+     "A",
+     "complete",
+     ""
+    ]
+   ],
+   "withheld": [
+    "O_Sent (mail and online)"
+   ],
+   "hint": "[R07] Chuyển cho vai trò auditor. Phần cần xem nằm ngoài quyền của bạn.",
+   "answer": "chưa đủ",
+   "useful": [
+    "O_Sent (mail and online)"
+   ],
+   "confirms": [],
+   "task": "T07",
+   "hint for": "Y"
+  },
+  {
+   "rule": "R09",
+   "rows": [
+    [
+     "O_Create Offer",
+     "0",
+     "A",
+     "complete",
+     ""
+    ],
+    [
+     "O_Create Offer",
+     "0",
+     "B",
+     "complete",
+     ""
+    ],
+    [
+     "O_Sent (mail and online)",
+     "0",
+     "B",
+     "complete",
+     ""
+    ],
+    [
+     "O_Sent (mail and online)",
+     "0",
+     "A",
+     "complete",
+     ""
+    ],
+    [
+     "O_Create Offer",
+     "8",
+     "C",
+     "complete",
+     ""
+    ],
+    [
+     "O_Create Offer",
+     "8",
+     "D",
+     "complete",
+     ""
+    ],
+    [
+     "O_Sent (mail and online)",
+     "8",
+     "D",
+     "complete",
+     ""
+    ],
+    [
+     "O_Sent (mail and online)",
+     "8",
+     "C",
+     "complete",
+     ""
+    ],
+    [
+     "O_Create Offer",
+     "28",
+     "E",
+     "complete",
+     ""
+    ],
+    [
+     "O_Sent (mail and online)",
+     "28",
+     "E",
+     "complete",
+     ""
+    ]
+   ],
+   "withheld": [],
+   "hint": "Không còn việc nào cần làm thêm trong phần bạn được xem.",
+   "answer": "đạt",
+   "useful": [],
+   "confirms": [],
+   "task": "T08",
+   "hint for": "X"
+  },
+  {
+   "rule": "R17",
+   "rows": [
+    [
+     "O_Create Offer",
+     "8",
+     "A",
+     "complete",
+     "0.0"
+    ],
+    [
+     "O_Create Offer",
+     "61",
+     "B",
+     "complete",
+     "781.0"
+    ]
+   ],
+   "withheld": [
+    "A_Pending",
+    "O_Accepted"
+   ],
+   "hint": "[R17] Chuyển cho vai trò VT3. Phần cần xem nằm ngoài quyền của bạn.",
+   "answer": "chưa đủ",
+   "useful": [
+    "A_Pending",
+    "O_Accepted"
+   ],
+   "confirms": [],
+   "task": "T09",
+   "hint for": "Y"
+  },
+  {
+   "rule": "R09",
+   "rows": [
+    [
+     "O_Create Offer",
+     "0",
+     "A",
+     "complete",
+     ""
+    ],
+    [
+     "O_Sent (mail and online)",
+     "0",
+     "A",
+     "complete",
+     ""
+    ],
+    [
+     "O_Create Offer",
+     "4",
+     "B",
+     "complete",
+     ""
+    ]
+   ],
+   "withheld": [],
+   "hint": "[R09] Hỏi người phụ trách chính sách, một lần cho mọi hồ sơ: Offer chỉ gửi bằng kênh online có tính là đã gửi không?",
+   "answer": "không đạt",
+   "useful": [],
+   "confirms": [],
+   "task": "T10",
+   "hint for": "X"
+  },
+  {
+   "rule": "R05",
+   "rows": [
+    [
+     "O_Create Offer",
+     "1",
+     "A",
+     "complete",
+     ""
+    ],
+    [
+     "O_Created",
+     "1",
+     "A",
+     "complete",
+     ""
+    ],
+    [
+     "O_Create Offer",
+     "1",
+     "B",
+     "complete",
+     ""
+    ],
+    [
+     "O_Created",
+     "1",
+     "B",
+     "complete",
+     ""
+    ]
+   ],
+   "withheld": [],
+   "hint": "[R05] Tìm bản ghi O_Sent (mail and online) của 2 offer. Cả dấu vết thường đi kèm cũng không có. Có thể chưa làm, có thể mất cả cụm.",
+   "answer": "chưa đủ",
+   "useful": [
+    "O_Sent (mail and online)"
+   ],
+   "confirms": [],
+   "task": "T11",
+   "hint for": "Y"
+  },
+  {
+   "rule": "R05",
+   "rows": [
+    [
+     "O_Create Offer",
+     "0",
+     "A",
+     "complete",
+     ""
+    ],
+    [
+     "O_Created",
+     "0",
+     "A",
+     "complete",
+     ""
+    ],
+    [
+     "O_Sent (mail and online)",
+     "0",
+     "A",
+     "complete",
+     ""
+    ]
+   ],
+   "withheld": [],
+   "hint": "Không còn việc nào cần làm thêm trong phần bạn được xem.",
+   "answer": "đạt",
+   "useful": [],
+   "confirms": [],
+   "task": "T12",
+   "hint for": "X"
+  }
+ ]
+}

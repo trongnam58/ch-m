@@ -42,7 +42,7 @@ def drafted(earlier=(SENT, ONLINE), later=(YES,)):
 def test_the_generated_question_is_the_change_the_handwritten_one_makes():
     (found,) = join.questions_for(drafted())
     assert found.rule == "R07" and found.norm == "Art5(1).N1"
-    made, hand = questions.parse({found.name: found.data})[found.name], questions.load()["Q1"]
+    made, hand = (questions.parse({found.name: found.data})[found.name], questions.load()["Q1"])
     assert (made.change, made.reads, made.now) == (hand.change, hand.reads, hand.now)
     assert made.evidence == "bản thông tin đã gửi"
     assert join.handwritten(found) == "Q1"

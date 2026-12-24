@@ -38,12 +38,7 @@ class KGEdge:
         return (self.source, self.target, self.type)
 
     def to_dict(self) -> dict[str, Any]:
-        return {
-            "source": self.source,
-            "target": self.target,
-            "type": self.type,
-            "props": dict(self.props),
-        }
+        return {"source": self.source, "target": self.target, "type": self.type, "props": dict(self.props)}
 
 
 @dataclass(frozen=True)
@@ -63,11 +58,7 @@ class KnowledgeGraph:
         return [e for e in self.edges if e.type == edge_type]
 
     def out_edges(self, node_id: str, edge_type: str = "") -> list[KGEdge]:
-        return [
-            e
-            for e in self.edges
-            if e.source == node_id and (not edge_type or e.type == edge_type)
-        ]
+        return [e for e in self.edges if e.source == node_id and (not edge_type or e.type == edge_type)]
 
     def merge(self, nodes: Iterable[KGNode], edges: Iterable[KGEdge]) -> "KnowledgeGraph":
         """Trả về đồ thị mới; node/cạnh trùng khoá thì bản mới ghi đè bản cũ."""
@@ -87,17 +78,13 @@ class KnowledgeGraph:
         ]
 
     def to_dict(self) -> dict[str, Any]:
-        return {
-            "nodes": [n.to_dict() for n in self.nodes],
-            "edges": [e.to_dict() for e in self.edges],
-        }
+        return {"nodes": [n.to_dict() for n in self.nodes], "edges": [e.to_dict() for e in self.edges]}
 
     @staticmethod
     def from_dict(data: dict[str, Any]) -> "KnowledgeGraph":
         return KnowledgeGraph(
             nodes=tuple(KGNode(n["id"], n["label"], dict(n.get("props", {}))) for n in data["nodes"]),
             edges=tuple(
-                KGEdge(e["source"], e["target"], e["type"], dict(e.get("props", {})))
-                for e in data["edges"]
+                KGEdge(e["source"], e["target"], e["type"], dict(e.get("props", {}))) for e in data["edges"]
             ),
         )

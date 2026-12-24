@@ -1,0 +1,111 @@
+{
+ "mã": {
+  "v10": "f399c612672a94afa4732bf2dfcbde151fd2322d3d4ea51d3ce9ba465ee9f408",
+  "v90": "d7ac7623a9dc7bf54ca6bfe5cf094f67224f4a3c0fd1ec9e404a72d70a044194",
+  "openlaw": "7b1d433c246e2602e9a931161620101c35b6726b854e4f42e99884ac2ea561bb",
+  "version": "10.2"
+ },
+ "số khoản mỗi câu": 5,
+ "kết quả": {
+  "heading": {
+   "BM25": {
+    "đủ đáp án trên 32": 24,
+    "32 câu": {
+     "precision": 0.507,
+     "recall": 0.839,
+     "f1": 0.632
+    },
+    "47 câu": {
+     "precision": 0.336,
+     "recall": 0.839,
+     "f1": 0.48
+    },
+    "trả lời khi khóa rỗng": "15/15",
+    "ký tự gói căn cứ mỗi câu": 5321,
+    "bảng SQL cho cùng gói": true
+   },
+   "KG": {
+    "đủ đáp án trên 32": 24,
+    "32 câu": {
+     "precision": 0.45,
+     "recall": 0.828,
+     "f1": 0.583
+    },
+    "47 câu": {
+     "precision": 0.306,
+     "recall": 0.828,
+     "f1": 0.447
+    },
+    "trả lời khi khóa rỗng": "15/15",
+    "ký tự gói căn cứ mỗi câu": 5371,
+    "bảng SQL cho cùng gói": true
+   },
+   "KG nối mọi khoản con": {
+    "đủ đáp án trên 32": 24,
+    "32 câu": {
+     "precision": 0.45,
+     "recall": 0.828,
+     "f1": 0.583
+    },
+    "47 câu": {
+     "precision": 0.306,
+     "recall": 0.828,
+     "f1": 0.447
+    },
+    "trả lời khi khóa rỗng": "15/15",
+    "ký tự gói căn cứ mỗi câu": 5144,
+    "bảng SQL cho cùng gói": true
+   }
+  },
+  "heading and first paragraph": {
+   "BM25": {
+    "đủ đáp án trên 32": 18,
+    "32 câu": {
+     "precision": 0.344,
+     "recall": 0.632,
+     "f1": 0.445
+    },
+    "47 câu": {
+     "precision": 0.234,
+     "recall": 0.632,
+     "f1": 0.342
+    },
+    "trả lời khi khóa rỗng": "15/15",
+    "ký tự gói căn cứ mỗi câu": 5017,
+    "bảng SQL cho cùng gói": true
+   },
+   "KG": {
+    "đủ đáp án trên 32": 21,
+    "32 câu": {
+     "precision": 0.412,
+     "recall": 0.759,
+     "f1": 0.534
+    },
+    "47 câu": {
+     "precision": 0.281,
+     "recall": 0.759,
+     "f1": 0.41
+    },
+    "trả lời khi khóa rỗng": "15/15",
+    "ký tự gói căn cứ mỗi câu": 4892,
+    "bảng SQL cho cùng gói": true
+   },
+   "KG nối mọi khoản con": {
+    "đủ đáp án trên 32": 21,
+    "32 câu": {
+     "precision": 0.388,
+     "recall": 0.713,
+     "f1": 0.502
+    },
+    "47 câu": {
+     "precision": 0.264,
+     "recall": 0.713,
+     "f1": 0.385
+    },
+    "trả lời khi khóa rỗng": "15/15",
+    "ký tự gói căn cứ mỗi câu": 4865,
+    "bảng SQL cho cùng gói": true
+   }
+  }
+ }
+}

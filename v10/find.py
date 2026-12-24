@@ -1,6 +1,6 @@
 """From a question in ordinary words to the provisions that answer it.
 
-rank     BM25 over the 92 units that hold text, offline, English only
+rank     BM25 over every unit that holds text, offline, English only
 spread   the same scores shared with the rest of the article and with cited units
 choose   the model turns any language into search words, then picks units and quotes them, or says
          that the directive has no answer. Code refuses a quote that is not in the unit.
@@ -11,11 +11,10 @@ import math
 import re
 from collections import Counter
 from collections.abc import Mapping, Sequence
-from functools import cache
 
 from lawkg import source
 
-from . import model, references
+from . import model, passages, references
 
 K1, B = 1.5, 0.75
 SHARE = 0.3  # of a neighbour's score. Fixed before the first measurement, never tuned
@@ -39,7 +38,7 @@ def tokens(text: str) -> list[str]:
     ]
 
 
-@cache
+@source.per_law
 def _index() -> tuple[dict[str, Counter], Counter, float]:
     nodes = {n["id"]: n["props"] for n in source.policy()["policy"]["nodes"]}
     docs = {
@@ -64,10 +63,10 @@ def scores(question: str) -> dict[str, float]:
     return out
 
 
-@cache
+@source.per_law
 def _neighbours() -> dict[str, frozenset]:
     docs, out = _index()[0], {}
-    cited = {(c.source, references.node(c.target)) for c in references.all_citations() if not c.act}
+    cited = references.pairs()
     for unit in docs:
         near = {b for a, b in cited if a == unit} | {a for a, b in cited if b == unit}
         near |= {u for u in docs if references.article(u) == references.article(unit)}
@@ -88,42 +87,60 @@ def rank(question: str) -> list[str]:
     return order(scores(question))
 
 
-def _pick_faults(shown: Mapping[str, str]):
+CUT = """ […] marks words left out for length; "not shown" lists them. Quote only words that are shown, and
+never across a mark."""
+
+
+def _pick_faults(shown: Mapping[str, passages.Shown]):
     def faults(reply: dict) -> list[str]:
         out = [] if len(reply["picks"]) <= 5 else ["at most 5 picks"]
         units = [p["unit"] for p in reply["picks"]]
         if len(set(units)) < len(units):
             out.append("every unit at most once")
         for p in reply["picks"]:
-            if not p["quote"].strip() or references.flat(p["quote"]) not in shown[p["unit"]]:
+            if not passages.holds(p["unit"], shown[p["unit"]], p["quote"]):
                 out.append(f"{p['unit']}: the quote is not in the text of this provision")
         return out
 
     return faults
 
 
-def choose(client: model.Client, question: str) -> list[dict] | None:
-    """[{unit, role, quote}], [] for "no provision", None when no reply passed the checks."""
+def _named(prompt: str) -> str:
+    """The prompt about the act that is open."""
+    out = prompt.replace("Directive 2008/48/EC", source.title())
+    return out if source.act()[1:] == source.OLD_ACT[1:] else out.replace(" on consumer credit", "")
+
+
+def reworded(client: model.Client, question: str) -> str | None:
+    """The question with search words the model adds. None when no reply passed the checks."""
     words = model.ask(
         client,
         "terms",
-        WORDS,
+        _named(WORDS),
         {"question": question},
         model.form(terms=model.many(model.TEXT)),
         lambda r: [] if any(t.strip() for t in r["terms"]) else ["give at least one term"],
     )
+    return None if words is None else " ".join([question, *words["terms"]])
+
+
+def choose(client: model.Client, question: str) -> list[dict] | None:
+    """[{unit, role, quote}], [] for "no provision", None when no reply passed the checks."""
+    words = reworded(client, question)
     if words is None:
         return None
-    units = rank(" ".join([question, *words["terms"]]))[:SHOWN]
+    units = rank(words)[:SHOWN]
     if not units:
         return []
-    shown = {u: references.flat(references.texts()[u]) for u in units}
+    shown = {u: passages.shown(u, tokens(words)) for u in units}
+    cut = {u: list(s.left_out) for u, s in shown.items() if s.left_out}
     pick = model.form(unit=model.choice(*units), role=model.choice(*ROLES), quote=model.TEXT)
     reply = model.ask(
         client,
         "picks",
-        PICK,
-        {"question": question, "provisions": {u: t[:2500] for u, t in shown.items()}},
+        _named(PICK) + (CUT if cut else ""),
+        {"question": question, "provisions": {u: s.text for u, s in shown.items()}}
+        | ({"not shown": cut} if cut else {}),
         model.form(picks=model.many(pick)),
         _pick_faults(shown),
     )

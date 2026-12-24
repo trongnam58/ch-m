@@ -1,0 +1,68 @@
+v10 f399c612672a94afa4732bf2dfcbde151fd2322d3d4ea51d3ce9ba465ee9f408 policy {'Q1': 'không', 'Q2': 'có', 'Q3': 'có', 'Q4': 'có', 'Q5': 'không', 'Q6': 'không'}
+dien tap 12 Counter({'R17': 4, 'R09': 4, 'R05': 3, 'R07': 1}) different hints [('T10', 'R09', '[R09] Hỏi người phụ trách chính sách, một lần cho mọi hồ sơ: Offer chỉ gửi bằng kênh onlin', '[R09] Đối chiếu chứng từ. Nhật ký cho thấy không đạt. Đối chiếu chứng từ trước khi kết luậ')]
+Matches archived rehearsal: True
+v10 usertest 12 Counter({'R09': 6, 'R05': 4, 'R17': 2}) different hints []
+Label changes: {('R12', 'VIOLATION', 'SATISFIED'): 85}
+Sensitivity, by fold and rule: {(2, 'R05', 'UNKNOWN', 'VIOLATION'): 5, (2, 'R07', 'UNKNOWN', 'VIOLATION'): 3, (2, 'R09', 'UNKNOWN', 'VIOLATION'): 5, (2, 'R15', 'UNKNOWN', 'VIOLATION'): 2, (2, 'R16', 'UNKNOWN', 'VIOLATION'): 1}
+{
+  "legacy_unanswered": {
+    "n": 1708,
+    "answered": 1459,
+    "errors": 0,
+    "violations": 251,
+    "flagged": 2,
+    "hits": 2,
+    "f1": 0.015810276679841896,
+    "recall": 0.00796812749003984
+  },
+  "legacy_settled": {
+    "n": 1708,
+    "answered": 1675,
+    "errors": 0,
+    "violations": 251,
+    "flagged": 218,
+    "hits": 218,
+    "f1": 0.929637526652452,
+    "recall": 0.8685258964143426
+  },
+  "legacy_same_fold_sensitivity": {
+    "n": 1708,
+    "answered": 1691,
+    "errors": 0,
+    "violations": 251,
+    "flagged": 234,
+    "hits": 234,
+    "f1": 0.9649484536082474,
+    "recall": 0.9322709163346613
+  },
+  "legacy_aligned_upstream": {
+    "n": 1708,
+    "answered": 1708,
+    "errors": 13,
+    "violations": 251,
+    "flagged": 238,
+    "hits": 238,
+    "f1": 0.9734151329243353,
+    "recall": 0.9482071713147411
+  },
+  "adopted_settled": {
+    "n": 1708,
+    "answered": 1675,
+    "errors": 0,
+    "violations": 166,
+    "flagged": 133,
+    "hits": 133,
+    "f1": 0.8896321070234113,
+    "recall": 0.8012048192771084
+  },
+  "adopted_upstream": {
+    "n": 1708,
+    "answered": 1708,
+    "errors": 13,
+    "violations": 166,
+    "flagged": 153,
+    "hits": 153,
+    "f1": 0.9592476489028213,
+    "recall": 0.9216867469879518
+  }
+}

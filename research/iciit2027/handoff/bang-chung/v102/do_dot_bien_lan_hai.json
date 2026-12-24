@@ -1,0 +1,702 @@
+{
+ "32008L0048.fmx4.zip": {
+  "drafted": 143,
+  "refused as drafted": 0,
+  "norms": 143,
+  "changes": {
+   "content: modality to prohibition": {
+    "refused": 122,
+    "put to the reviewer": 3,
+    "silent": 1
+   },
+   "content: modality to right": {
+    "refused": 86,
+    "put to the reviewer": 24,
+    "silent": 6
+   },
+   "content: bearer to another party": {
+    "put to the reviewer": 533,
+    "refused": 249
+   },
+   "content: period left out": {
+    "refused": 12
+   },
+   "content: condition left out": {
+    "refused": 39
+   },
+   "content: bearer left out": {
+    "put to the reviewer": 46
+   },
+   "content: modality to obligation": {
+    "refused": 26
+   },
+   "order or period: modality to prohibition": {
+    "refused": 5
+   },
+   "order or period: modality to right": {
+    "refused": 5
+   },
+   "order or period: bearer to another party": {
+    "refused": 11,
+    "silent": 1,
+    "put to the reviewer": 16
+   },
+   "order or period: bearer left out": {
+    "put to the reviewer": 2
+   },
+   "order or period: events in the wrong order": {
+    "refused": 5
+   },
+   "order or period: a thing in place of the act": {
+    "refused": 5
+   },
+   "order or period: an event of another clause": {
+    "refused": 5
+   },
+   "order or period: condition left out": {
+    "refused": 2
+   },
+   "content: another number of days": {
+    "refused": 3
+   },
+   "order or period: another number of days": {
+    "refused": 1
+   },
+   "order or period: period left out": {
+    "refused": 1
+   }
+  },
+  "silent": [
+   {
+    "norm": "Art2(5).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States may determine that only Articles 1 to 4, 6, 7 and 9, Article 10(1), points (a) to (h) and (l) of Article 10(2), Article 10(4) and Articles 11, 13 and 16 to 32 shall apply to credit agree"
+   },
+   {
+    "norm": "Art2(6).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States may determine that only Articles 1 to 4, 6, 7, 9, Article 10(1), points (a) to (i), (l) and (r) of Article 10(2), Article 10(4), Articles 11, 13, 16 and Articles 18 to 32 shall apply to "
+   },
+   {
+    "norm": "Art5(1).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "In good time before the consumer is bound by any credit agreement or offer, the creditor and, where applicable, the credit intermediary shall, on the basis of the credit terms and conditions offered b"
+   },
+   {
+    "norm": "Art5(1).N6",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Any additional information which the creditor may provide to the consumer shall be given in a separate document which may be annexed to the Standard European Consumer Credit Information form."
+   },
+   {
+    "norm": "Art5(6).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall ensure that creditors and, where applicable, credit intermediaries provide adequate explanations to the consumer, in order to place the consumer in a position enabling him to asses"
+   },
+   {
+    "norm": "Art14(6).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States may provide that paragraphs 1 to 4 of this Article shall not apply to credit agreements which by law are required to be concluded through the services of a notary, provided that the nota"
+   },
+   {
+    "norm": "Art22(2).N1",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "Member States shall ensure that consumers may not waive the rights conferred on them by the provisions of national law implementing or corresponding to this Directive."
+   },
+   {
+    "norm": "Art27(1).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Before 12 May 2010 Member States shall adopt and publish the provisions necessary to comply with this Directive."
+   }
+  ]
+ },
+ "32014L0017.xhtml": {
+  "drafted": 305,
+  "refused as drafted": 0,
+  "norms": 305,
+  "changes": {
+   "content: modality to obligation": {
+    "refused": 65
+   },
+   "content: modality to right": {
+    "refused": 216,
+    "put to the reviewer": 22,
+    "silent": 12
+   },
+   "content: bearer to another party": {
+    "put to the reviewer": 948,
+    "refused": 730,
+    "silent": 6
+   },
+   "content: bearer left out": {
+    "put to the reviewer": 116
+   },
+   "content: condition left out": {
+    "refused": 53
+   },
+   "content: modality to prohibition": {
+    "refused": 277,
+    "put to the reviewer": 4,
+    "silent": 2
+   },
+   "content: period left out": {
+    "refused": 16
+   },
+   "order or period: modality to prohibition": {
+    "refused": 4
+   },
+   "order or period: modality to right": {
+    "put to the reviewer": 1,
+    "refused": 4
+   },
+   "order or period: bearer to another party": {
+    "put to the reviewer": 5,
+    "refused": 20
+   },
+   "order or period: bearer left out": {
+    "put to the reviewer": 5
+   },
+   "order or period: events in the wrong order": {
+    "refused": 5
+   },
+   "order or period: a thing in place of the act": {
+    "refused": 4,
+    "silent": 1
+   },
+   "order or period: an event of another clause": {
+    "refused": 5
+   },
+   "content: another number of days": {
+    "refused": 4
+   },
+   "order or period: modality to obligation": {
+    "refused": 1
+   },
+   "order or period: condition left out": {
+    "refused": 1
+   }
+  },
+  "silent": [
+   {
+    "norm": "Art5(2).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "No confidential information which they may receive in the course of their duties may be divulged to any person or authority whatsoever, save in summary or aggregate form, without prejudice to cases co"
+   },
+   {
+    "norm": "Art9(1).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that creditors, credit intermediaries and appointed representatives require their staff to possess and to keep up-to-date an appropriate level of knowledge and competence in"
+   },
+   {
+    "norm": "Art10.N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "In particular, wording that may create false expectations for a consumer regarding the availability or the cost of a credit shall be prohibited."
+   },
+   {
+    "norm": "Art11(1).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States may provide that the first subparagraph shall not apply where national law requires the indication of the APRC in advertising concerning credit agreements which does not indicate an inte"
+   },
+   {
+    "norm": "Art14(8).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Any additional information which the creditor or, where applicable, the credit intermediary or appointed representative, may provide to the consumer or is required to provide to the consumer by nation"
+   },
+   {
+    "norm": "Art15(1).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "Member States shall ensure that in good time before the carrying out of any of the credit intermediation activities set out in point 5 of Article 4, the credit intermediary or appointed representative"
+   },
+   {
+    "norm": "Art18(4).N1",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "Member States shall ensure that where a creditor concludes a credit agreement with a consumer the creditor shall not subsequently cancel or alter the credit agreement to the detriment of the consumer "
+   },
+   {
+    "norm": "Art22(1).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that the creditor, credit intermediary or appointed representative explicitly informs the consumer, in the context of a given transaction, whether advisory services are bein"
+   },
+   {
+    "norm": "Art23(4).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that where a consumer has a foreign currency loan, the creditor warns the consumer on a regular basis on paper or on another durable medium at least where the value of the t"
+   },
+   {
+    "norm": "Art25(3).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States may provide that the creditor is entitled to fair and objective compensation, where justified, for possible costs directly linked to the early repayment but shall not impose a sanction o"
+   },
+   {
+    "norm": "Art25(3).N3",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Subject to those conditions Member States may provide that the compensation may not exceed a certain level or be allowed only for a certain period of time."
+   },
+   {
+    "norm": "Art27(4).N1",
+    "change": "a thing in place of the act",
+    "to": [
+     "be affected"
+    ],
+    "quote": "Where changes in the borrowing rate are determined by way of auction on the capital markets and it is therefore impossible for the creditor to inform the consumer of any change before the change takes"
+   },
+   {
+    "norm": "Art31(4).N1",
+    "change": "bearer to another party",
+    "to": "appointed representative",
+    "quote": "Member States that decide to allow a credit intermediary to appoint appointed representatives shall establish a public register containing at least the information referred to in Article 29(4)."
+   },
+   {
+    "norm": "Art33(1).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "The competent authority of the home Member State may withdraw the admission granted to a credit intermediary in accordance with Article 29 where such a credit intermediary: (a) expressly renounces the"
+   },
+   {
+    "norm": "Art34(5).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall provide that, where a credit intermediary admitted in another Member State has established a branch within its territory, the competent authorities of the home Member State, in the"
+   },
+   {
+    "norm": "Art36(3).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Competent authorities exchanging information with other competent authorities under this Directive may indicate at the time of communication that such information must not be disclosed without their e"
+   },
+   {
+    "norm": "Art36(3).N3",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The competent authority having been designated as the contact point may transmit the information received to the other competent authorities, however it shall not transmit the information to other bod"
+   },
+   {
+    "norm": "Art37.N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "In such cases, EBA may act in accordance with the powers conferred on it by that Article and any binding decision made by EBA in accordance with that Article shall be binding on the competent authorit"
+   },
+   {
+    "norm": "Art38(2).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall provide that the competent authority may disclose to the public any administrative sanction that will be imposed for infringement of the measures adopted in the transposition of th"
+   },
+   {
+    "norm": "Art41.N1",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "Member States shall ensure that: (a) consumers may not waive the rights conferred on them by national law transposing this Directive; (b) the measures they adopt in transposing this Directive cannot b"
+   },
+   {
+    "norm": "Art48.N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Regulation (EU) No 1093/2010 is amended as follows: (1) The second subparagraph of Article 13(1) is replaced by the following: ‘Where the Commission adopts a regulatory technical standard which is the"
+   }
+  ]
+ },
+ "32023L2225.fmx4.zip": {
+  "drafted": 291,
+  "refused as drafted": 0,
+  "norms": 291,
+  "changes": {
+   "content: modality to prohibition": {
+    "refused": 253,
+    "put to the reviewer": 5,
+    "silent": 2
+   },
+   "content: modality to right": {
+    "refused": 203,
+    "silent": 18,
+    "put to the reviewer": 24
+   },
+   "content: bearer to another party": {
+    "put to the reviewer": 833,
+    "refused": 704,
+    "silent": 2
+   },
+   "content: condition left out": {
+    "refused": 45
+   },
+   "content: another number of days": {
+    "refused": 9
+   },
+   "content: period left out": {
+    "refused": 22
+   },
+   "content: modality to obligation": {
+    "refused": 43
+   },
+   "content: bearer left out": {
+    "put to the reviewer": 129
+   },
+   "order or period: modality to prohibition": {
+    "refused": 13
+   },
+   "order or period: modality to right": {
+    "refused": 13
+   },
+   "order or period: bearer to another party": {
+    "put to the reviewer": 20,
+    "refused": 47
+   },
+   "order or period: events in the wrong order": {
+    "refused": 13
+   },
+   "order or period: a thing in place of the act": {
+    "refused": 11,
+    "silent": 2
+   },
+   "order or period: an event of another clause": {
+    "refused": 13
+   },
+   "order or period: bearer left out": {
+    "put to the reviewer": 11
+   },
+   "order or period: condition left out": {
+    "refused": 5
+   },
+   "order or period: period left out": {
+    "refused": 4
+   },
+   "order or period: another number of days": {
+    "refused": 2
+   }
+  },
+  "silent": [
+   {
+    "norm": "Art2(7).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States may determine that only Articles 1, 2, 3, 7, 8, 11, 19 and 20, Article 21(1), first subparagraph, points (a) to (h), (l) and (r), Article 21(3) and Articles 23, 25, 28 to 38 and 40 to 50"
+   },
+   {
+    "norm": "Art7.N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Wording in such advertising and marketing communications that may create false expectations for a consumer regarding the availability or the cost of credit or the total amount payable by the consumer "
+   },
+   {
+    "norm": "Art10(6).N4",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Any additional information which the creditor may provide to the consumer shall be clearly legible and given in a separate document, which may be annexed to the Standard European Consumer Credit Infor"
+   },
+   {
+    "norm": "Art14(5).N1",
+    "change": "a thing in place of the act",
+    "to": [
+     "informed thereof"
+    ],
+    "quote": "In order for consumers to have additional time to compare insurance offers related to credit agreements before purchasing an insurance policy as referred to in paragraph 3, Member States shall require"
+   },
+   {
+    "norm": "Art16(5).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall require that creditors and, where applicable, credit intermediaries warn a consumer when a credit agreement may induce a specific risk for the consumer considering the consumer’s f"
+   },
+   {
+    "norm": "Art16(6).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall ensure that advisory services may only be provided by creditors and, where applicable, credit intermediaries."
+   },
+   {
+    "norm": "Art18(1).N1",
+    "change": "a thing in place of the act",
+    "to": [
+     "require that"
+    ],
+    "quote": "Member States shall require that, before concluding a credit agreement"
+   },
+   {
+    "norm": "Art18(7).N1",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "Member States shall ensure that, where a creditor concludes a credit agreement with a consumer, the creditor shall not subsequently cancel or modify the credit agreement to the detriment of the consum"
+   },
+   {
+    "norm": "Art21(1).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall require that the credit agreement specify in a clear and concise manner all of the following elements: (a) the type of credit; (b) the identities, geographical addresses, telephone"
+   },
+   {
+    "norm": "Art21(2).N4",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Where the borrowing rate is not fixed or the additional costs may be changed under the credit agreement, the amortisation table shall indicate, clearly and concisely, that the data contained in the ta"
+   },
+   {
+    "norm": "Art22.N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Without prejudice to other obligations provided for in this Directive, Member States shall ensure that prior to modifying the terms and conditions of the credit agreement, the creditor communicates on"
+   },
+   {
+    "norm": "Art25(1).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "In the case of an agreement to open a current account, where there is a possibility that the consumer is allowed an overrun, Member States shall require that the creditor includes information on that "
+   },
+   {
+    "norm": "Art26(1).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall ensure that the consumer may withdraw from the credit agreement without giving any reason within a period of 14 calendar days."
+   },
+   {
+    "norm": "Art26(8).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States may provide that paragraphs 1 to 6 of this Article shall not apply to credit agreements which are required under national law to be concluded through the services of a notary, provided t"
+   },
+   {
+    "norm": "Art28(1).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall ensure that the consumer may effect standard termination of an open-end credit agreement free of charge at any time, unless the parties have agreed on a period of notice."
+   },
+   {
+    "norm": "Art28(1).N3",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall ensure that the creditor may, where agreed in the credit agreement, effect standard termination of an open-end credit agreement by giving the consumer at least two months’ notice o"
+   },
+   {
+    "norm": "Art28(2).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall ensure that the creditor may, where agreed in the credit agreement, for objectively justified reasons, terminate the consumer’s right to draw down on an open-end credit agreement."
+   },
+   {
+    "norm": "Art29(2).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that the creditor, in the event of early repayment, is entitled to fair and objectively justified compensation for possible costs directly linked to the early repayment, pro"
+   },
+   {
+    "norm": "Art29(4).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "By way of derogation from paragraph 2, Member States may provide that: (a) the creditor is only entitled to the compensation referred to in paragraph 2 on the condition that the amount of the early re"
+   },
+   {
+    "norm": "Art35(1).N5",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "The forbearance measures referred to in the first subparagraph: (a) may include, among other possibilities a total or partial refinancing of a credit agreement; (b) shall include modification of the e"
+   },
+   {
+    "norm": "Art39(1).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Member States shall ensure that the consumer, in the event of assignment to a third party of the creditor’s rights under a credit agreement or of the credit agreement itself, is entitled to plead agai"
+   },
+   {
+    "norm": "Art41(2).N2",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "No confidential information which they may receive in the course of their duties may be divulged to any person or authority whatsoever, save in summary or aggregate form, without prejudice to cases co"
+   },
+   {
+    "norm": "Art43(1).N1",
+    "change": "modality to prohibition",
+    "to": "prohibition",
+    "quote": "Member States shall ensure that consumers may not waive the rights conferred on them by the national measures transposing this Directive."
+   },
+   {
+    "norm": "Art44(3).N1",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Member States shall provide that the competent authorities may disclose to the public any administrative penalty that is imposed for infringement of the measures adopted pursuant to this Directive, un"
+   }
+  ]
+ },
+ "32011L0083.fmx4.zip": {
+  "drafted": 136,
+  "refused as drafted": 0,
+  "norms": 136,
+  "changes": {
+   "content: modality to prohibition": {
+    "refused": 111,
+    "put to the reviewer": 2
+   },
+   "content: modality to right": {
+    "refused": 93,
+    "put to the reviewer": 18
+   },
+   "content: bearer to another party": {
+    "put to the reviewer": 386,
+    "refused": 305,
+    "silent": 1
+   },
+   "content: condition left out": {
+    "refused": 30
+   },
+   "content: modality to obligation": {
+    "refused": 28
+   },
+   "content: bearer left out": {
+    "put to the reviewer": 64
+   },
+   "order or period: modality to prohibition": {
+    "refused": 9
+   },
+   "order or period: modality to right": {
+    "refused": 9,
+    "put to the reviewer": 1
+   },
+   "order or period: bearer to another party": {
+    "put to the reviewer": 15,
+    "refused": 37
+   },
+   "order or period: bearer left out": {
+    "put to the reviewer": 8
+   },
+   "order or period: condition left out": {
+    "refused": 4
+   },
+   "order or period: events in the wrong order": {
+    "refused": 10
+   },
+   "order or period: a thing in place of the act": {
+    "refused": 10
+   },
+   "order or period: an event of another clause": {
+    "refused": 10
+   },
+   "content: another number of days": {
+    "refused": 5
+   },
+   "content: period left out": {
+    "refused": 5
+   },
+   "order or period: another number of days": {
+    "refused": 4
+   },
+   "order or period: period left out": {
+    "refused": 4
+   },
+   "order or period: modality to obligation": {
+    "refused": 1
+   }
+  },
+  "silent": [
+   {
+    "norm": "Art21.N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Member States shall ensure that where the trader operates a telephone line for the purpose of contacting him by telephone in relation to the contract concluded, the consumer, when contacting the trade"
+   }
+  ]
+ },
+ "the six clauses drafted by a model": {
+  "norms": 16,
+  "changes": {
+   "order or period: modality to prohibition": {
+    "refused": 5
+   },
+   "order or period: modality to right": {
+    "refused": 5
+   },
+   "order or period: bearer to another party": {
+    "silent": 2,
+    "refused": 11,
+    "put to the reviewer": 3
+   },
+   "order or period: bearer left out": {
+    "put to the reviewer": 4
+   },
+   "order or period: events in the wrong order": {
+    "refused": 5
+   },
+   "order or period: a thing in place of the act": {
+    "refused": 5
+   },
+   "order or period: an event of another clause": {
+    "refused": 5
+   },
+   "content: modality to prohibition": {
+    "refused": 9
+   },
+   "content: modality to right": {
+    "refused": 4,
+    "put to the reviewer": 2,
+    "silent": 1
+   },
+   "content: bearer to another party": {
+    "put to the reviewer": 29,
+    "refused": 6
+   },
+   "content: bearer left out": {
+    "put to the reviewer": 9
+   },
+   "order or period: condition left out": {
+    "refused": 3
+   },
+   "order or period: period left out": {
+    "silent": 1
+   },
+   "content: modality to obligation": {
+    "refused": 2
+   },
+   "content: condition left out": {
+    "put to the reviewer": 1,
+    "silent": 1
+   }
+  },
+  "silent": [
+   {
+    "norm": "Art5(1).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "In good time before the consumer is bound by any credit agreement or offer, the creditor and, where applicable, the credit intermediary shall, on the basis of the credit terms and conditions offered b"
+   },
+   {
+    "norm": "Art5(1).N5",
+    "change": "modality to right",
+    "to": "right",
+    "quote": "Any additional information which the creditor may provide to the consumer shall be given in a separate document which may be annexed to the Standard European Consumer Credit Information form."
+   },
+   {
+    "norm": "Art6(1).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "In good time before the consumer becomes bound by any credit agreement or offer concerning a credit agreement as referred to in Article 2(3), (5) or (6), the creditor and, where applicable, the credit"
+   },
+   {
+    "norm": "Art6(1).N1",
+    "change": "period left out",
+    "to": "",
+    "quote": "In good time before the consumer becomes bound by any credit agreement or offer concerning a credit agreement as referred to in Article 2(3), (5) or (6), the creditor and, where applicable, the credit"
+   },
+   {
+    "norm": "Art8(1).N2",
+    "change": "condition left out",
+    "to": "",
+    "quote": "Member States whose legislation requires creditors to assess the creditworthiness of consumers on the basis of a consultation of the relevant database may retain this requirement."
+   }
+  ]
+ }
+}

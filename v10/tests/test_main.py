@@ -8,7 +8,7 @@ import pytest
 
 from lawkg import review, source
 from v10 import __main__ as cli
-from v10 import assume, cases, proofs, store, trial
+from v10 import assume, cases, fields, proofs, store, trial
 from v10.tests.test_find import GOOD, TERMS, Model
 from v10.tests.test_study import CLAUSES
 from v90 import __main__ as v90
@@ -22,7 +22,7 @@ from v90.tests.conftest import flat_gate
 @pytest.fixture
 def home(tmp_path, monkeypatch):
     monkeypatch.setattr(cli, "RESULTS", tmp_path)
-    for name in ("DRAFT", "FORM", "GRAPH", "ANSWERS"):
+    for name in ("DRAFT", "FORM", "GRAPH", "ANSWERS", "FIELDS"):
         monkeypatch.setattr(cli, name, tmp_path / getattr(cli, name).name)
     monkeypatch.setattr(review, "RESULTS", tmp_path / "lawkg")
     return tmp_path
@@ -104,6 +104,7 @@ def test_next_answer_and_questions(draft, world, monkeypatch, capsys):
     monkeypatch.setattr(cases, "release", lambda: flat_gate(2.0))
     monkeypatch.setattr(v90, "_policy", lambda path: world.base.policy)
     monkeypatch.setattr(v90, "LEDGER", draft / "access.jsonl")
+    cli._write(cli.FIELDS, fields.dump(fields.approve(fields.propose(world.base.policy))))
     case, rows = next(iter(world.base.clean.items()))
     who = next(
         p for p in world.base.policy.people if rights.decide(world.base.policy, p, rights.HANDLE, rows)

@@ -1,0 +1,148 @@
+{
+  "v10": "ba01e96e7b5b5555eaaf9f7c5d88dc97808d78197ec92867dc3cc1ac49858059",
+  "structure": {
+    "nodes": {
+      "Article": 32,
+      "Paragraph": 79,
+      "Point": 127,
+      "Subpoint": 5,
+      "Annex": 3,
+      "AnnexPart": 2,
+      "AnnexPoint": 15,
+      "AnnexSubpoint": 2,
+      "ExternalLocator": 15,
+      "Term": 14,
+      "ScopeList": 6
+    },
+    "edges": {
+      "HAS_PARAGRAPH": 79,
+      "HAS_POINT": 142,
+      "HAS_SUBPOINT": 7,
+      "HAS_PART": 2,
+      "CITES_EXTERNAL": 18,
+      "CITES": 186,
+      "CITES_POINT": 16,
+      "DEFINES": 14,
+      "HAS_SCOPE_LIST": 6,
+      "LISTS": 105
+    },
+    "matching nonempty texts": 92,
+    "matching article titles": 32,
+    "matching markers": 127,
+    "explicitly unresolved": [
+      [
+        "Art2(5)",
+        85,
+        "subdivision needs review"
+      ],
+      [
+        "Art2(6)",
+        82,
+        "subdivision needs review"
+      ],
+      [
+        "Art5(1)",
+        2330,
+        "subdivision needs review"
+      ],
+      [
+        "Art5(2)",
+        314,
+        "subdivision needs review"
+      ],
+      [
+        "Art6(4)",
+        276,
+        "subdivision needs review"
+      ],
+      [
+        "Art6(5)",
+        125,
+        "subdivision needs review"
+      ],
+      [
+        "Art14(1)",
+        420,
+        "subdivision needs review"
+      ],
+      [
+        "Art19(1)",
+        284,
+        "subdivision needs review"
+      ],
+      [
+        "Art19(5)",
+        181,
+        "subdivision needs review"
+      ],
+      [
+        "Art30(2)",
+        72,
+        "subdivision needs review"
+      ]
+    ]
+  },
+  "discrepancies": {
+    "units with text": 92,
+    "default study": 13,
+    "original edges": 189,
+    "candidate graph edges": 198,
+    "parsed internal pairs": 198,
+    "parsed but absent": [],
+    "units longer than 2500": [
+      "Art2(2)",
+      "Art3",
+      "Art5(1)",
+      "Art6(1)",
+      "Art10(2)",
+      "AnnexI",
+      "AnnexII",
+      "AnnexIII"
+    ],
+    "top level point starts at 2500+": 29
+  },
+  "retrieval": {
+    "parent pairs": 64,
+    "no child visible": 59,
+    "heading": {
+      "bm25": {
+        "complete": 24,
+        "f1_positive": 0.632035,
+        "f1_all": 0.480263,
+        "responses_to_empty": 15
+      },
+      "kg": {
+        "complete": 24,
+        "f1_positive": 0.582996,
+        "f1_all": 0.447205,
+        "responses_to_empty": 15
+      },
+      "kg_expand_all": {
+        "complete": 24,
+        "f1_positive": 0.582996,
+        "f1_all": 0.447205,
+        "responses_to_empty": 15
+      }
+    },
+    "heading and first paragraph": {
+      "bm25": {
+        "complete": 18,
+        "f1_positive": 0.445344,
+        "f1_all": 0.341615,
+        "responses_to_empty": 15
+      },
+      "kg": {
+        "complete": 21,
+        "f1_positive": 0.534413,
+        "f1_all": 0.409938,
+        "responses_to_empty": 15
+      },
+      "kg_expand_all": {
+        "complete": 21,
+        "f1_positive": 0.502024,
+        "f1_all": 0.385093,
+        "responses_to_empty": 15
+      }
+    }
+  }
+}

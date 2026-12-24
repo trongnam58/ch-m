@@ -156,7 +156,7 @@ def _views(s: Setting, situation: str, cases: Sequence[str]) -> Iterator[tuple]:
             continue
         yield case, "whole", rows, None
         if people := facts89.team(rows, base.policy):
-            yield case, "limited", rows, rights.decide(base.policy, rng.choice(people), rights.HANDLE, rows)
+            yield (case, "limited", rows, rights.decide(base.policy, rng.choice(people), rights.HANDLE, rows))
 
 
 def _shard(job: tuple) -> dict[tuple[str, str, str], Counter]:
@@ -178,7 +178,7 @@ def rates(c: Mapping[str, float]) -> dict[str, float | None]:
         out[f"{w} settled"] = share(f"{w} settled", "open")
         out[f"{w} per view"] = share(f"{w} merged", "views")
     for w in ("fixed", "habit"):
-        more, fewer = c["chosen settled"] - c[f"{w} settled"], c[f"{w} merged"] - c["chosen merged"]
+        more, fewer = (c["chosen settled"] - c[f"{w} settled"], c[f"{w} merged"] - c["chosen merged"])
         out[f"settled more than {w}"] = float(more / c["open"]) if c["open"] else None
         out[f"requests fewer than {w}"] = float(fewer / c["views"]) if c["views"] else None
     return out

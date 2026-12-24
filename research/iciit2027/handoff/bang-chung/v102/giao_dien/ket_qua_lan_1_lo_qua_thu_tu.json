@@ -1,0 +1,42 @@
+{
+ "code": "7efc29faaed34294032f9f4a2a45ccc6ebde0fcd214ae0c70e44eb07d3f82649",
+ "found": {
+  "trường bị che, ba giá trị khác nhau: mọi thứ nhận được giống nhau": false,
+  "trường được xem: hai giá trị cho hai kết quả": true,
+  "việc của phép kiểm bị che": [
+   "[R17] Chuyển cho vai trò người quản trị quyền. Phần cần xem nằm ngoài quyền của bạn."
+  ],
+  "người không làm hồ sơ này": "Không có hồ sơ này hoặc không có quyền xem.",
+  "sai mục đích, cùng câu từ chối": true,
+  "mã hồ sơ không có, cùng câu từ chối": true,
+  "thu hồi bảng quyền trường giữa phiên: kết quả cũ không còn hiện": true,
+  "cấp lại: như lúc đầu": true,
+  "thu hồi chính sách giữa phiên": " thuat mat ma\\Desktop\\NCKH\\neuron_symbolic_MDE-main\\neuron_symbolic_MDE-main\\v90\\base\\rights.py\", line 71, in load\n    raise ValueError(\"Unexpected policy fields\")\nValueError: Unexpected policy fields",
+  "nhập tệp thiếu cột": [
+   1,
+   "Không nhập được: Thiếu cột bắt buộc: OfferID"
+  ],
+  "nhập tệp sai loại tệp": [
+   1,
+   "Không nhập được: x2.xlsx: chỉ nhận .csv hoặc .jsonl"
+  ],
+  "nhập tệp ô lệch cột": [
+   1,
+   "Không nhập được: x3.csv: bản ghi ở dòng 12 có số ô khác số cột"
+  ],
+  "nhập đè thư mục đã có": [
+   1,
+   "Không nhập được: ...\\o1\\cases.json đã có. Dùng thư mục khác cho lần nhập khác."
+  ],
+  "chưa có chính sách": [
+   1,
+   "...\\bare\\policy.json chưa có chính sách. Chạy `python -m v10 policy --data ...`, đọc, rồi `policy approve`."
+  ],
+  "màn hình mẫu của plan": [
+   "15 nghĩa vụ còn mở trong phần bạn được xem, 5 việc có thể làm ngay.",
+   "[R02, R03, R04, R10, R11, R12, R13, R14, R17, R19, R22] Chuyển cho vai trò auditor. Phần cần xem nằm ngoài quyền của bạn. Nếu được đáp ứng đủ: chưa khép được nghĩa vụ nào, làm rõ 11 điều kiện, chi phí giả định 3.",
+   "[R01] Chuyển cho vai trò auditor. Phần cần xem nằm ngoài quyền của bạn. Nếu được đáp ứng đủ: chưa khép được nghĩa vụ nào, làm rõ 1 điều kiện, chi phí giả định 3.",
+   "[R15] Chuyển cho vai trò auditor. Phần cần xem nằm ngoài quyền của bạn. Nếu được đáp ứng đủ: chưa khép được nghĩa vụ nào, làm rõ 1 điều kiện, chi phí giả định 3."
+  ]
+ }
+}

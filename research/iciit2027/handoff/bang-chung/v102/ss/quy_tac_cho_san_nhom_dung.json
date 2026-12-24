@@ -1,0 +1,6657 @@
+{
+ "mode": "given-rules",
+ "code": "f399c612672a94afa4732bf2dfcbde151fd2322d3d4ea51d3ce9ba465ee9f408",
+ "upstream": {
+  "constraint_ast.py": "9e5779971a7509b2373fba180624a16939d48ad994f64e1cae52eb5017145082",
+  "justification_tree.py": "142a2c4c1d650547f87ef3078e317b0ce74e251f07c52b8e29acfe199869186e",
+  "trace_safety_classifier.py": "1ee8860ce600c4241dcb8758e47f2472b3ccc991adb88769b3df8cd0095ac5d5",
+  "benchmark_rules_30.json": "66387c53fab9229372c83dd900fb24f2b657466965d4dcf5ff277c65a8730393"
+ },
+ "seeds": 3,
+ "scopes": {
+  "clean": {
+   "hồ sơ gốc": 125,
+   "log": 125,
+   "bản ghi": 4800,
+   "quy tắc": 21,
+   "lượt không có nhãn đạt hoặc vi phạm": 917,
+   "mili giây mỗi log": {
+    "kienquang 1310a41": 118.23955199994816,
+    "v10.2": 27.29945360004058
+   },
+   "cách": {
+    "kienquang 1310a41": {
+     "đếm": {
+      "pairs": 1708,
+      "concluded": 1708,
+      "wrong": 98,
+      "violations": 251,
+      "claimed": 153,
+      "claimed right": 153,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 1.0,
+      "sai trong kết luận": 0.05737704918032787,
+      "sai trên mọi lượt": 0.05737704918032787,
+      "precision vi phạm": 1.0,
+      "recall vi phạm": 0.6095617529880478,
+      "F1 vi phạm": 0.7574257425742574,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       1.0,
+       1.0
+      ],
+      "sai trong kết luận": [
+       0.04970205218016076,
+       0.06524249422632794
+      ],
+      "sai trên mọi lượt": [
+       0.04970205218016076,
+       0.06524249422632794
+      ],
+      "precision vi phạm": [
+       1.0,
+       1.0
+      ],
+      "recall vi phạm": [
+       0.5311166599346381,
+       0.6768120015978458
+      ],
+      "F1 vi phạm": [
+       0.69376380469007,
+       0.8072604447811607
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "kienquang 1310a41, cùng quy ước R12": {
+     "đếm": {
+      "pairs": 1708,
+      "concluded": 1708,
+      "wrong": 13,
+      "violations": 251,
+      "claimed": 238,
+      "claimed right": 238,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 1.0,
+      "sai trong kết luận": 0.007611241217798595,
+      "sai trên mọi lượt": 0.007611241217798595,
+      "precision vi phạm": 1.0,
+      "recall vi phạm": 0.9482071713147411,
+      "F1 vi phạm": 0.9734151329243353,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       1.0,
+       1.0
+      ],
+      "sai trong kết luận": [
+       0.0029992206226618235,
+       0.013348810214741729
+      ],
+      "sai trên mọi lượt": [
+       0.0029992206226618235,
+       0.013348810214741729
+      ],
+      "precision vi phạm": [
+       1.0,
+       1.0
+      ],
+      "recall vi phạm": [
+       0.9118745774171738,
+       0.9777826725403818
+      ],
+      "F1 vi phạm": [
+       0.9539062740866348,
+       0.9887665473836991
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "v10.2": {
+     "đếm": {
+      "pairs": 1708,
+      "concluded": 1457,
+      "wrong": 0,
+      "violations": 251,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 529,
+      "grounds right": 529
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.8530444964871194,
+      "sai trong kết luận": 0.0,
+      "sai trên mọi lượt": 0.0,
+      "precision vi phạm": null,
+      "recall vi phạm": 0.0,
+      "F1 vi phạm": 0.0,
+      "đúng căn cứ trong kết luận có căn cứ": 1.0
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.8363199244751665,
+       0.8696966545798708
+      ],
+      "sai trong kết luận": [
+       0.0,
+       0.0
+      ],
+      "sai trên mọi lượt": [
+       0.0,
+       0.0
+      ],
+      "precision vi phạm": null,
+      "recall vi phạm": [
+       0.0,
+       0.0
+      ],
+      "F1 vi phạm": [
+       0.0,
+       0.0
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+     "đếm": {
+      "pairs": 1708,
+      "concluded": 1688,
+      "wrong": 0,
+      "violations": 251,
+      "claimed": 231,
+      "claimed right": 231,
+      "with grounds": 641,
+      "grounds right": 641
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.9882903981264637,
+      "sai trong kết luận": 0.0,
+      "sai trên mọi lượt": 0.0,
+      "precision vi phạm": 1.0,
+      "recall vi phạm": 0.9203187250996016,
+      "F1 vi phạm": 0.9585062240663901,
+      "đúng căn cứ trong kết luận có căn cứ": 1.0
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.9792132761694109,
+       0.9953757225433526
+      ],
+      "sai trong kết luận": [
+       0.0,
+       0.0
+      ],
+      "sai trên mọi lượt": [
+       0.0,
+       0.0
+      ],
+      "precision vi phạm": [
+       1.0,
+       1.0
+      ],
+      "recall vi phạm": [
+       0.8636321704126132,
+       0.968385646748818
+      ],
+      "F1 vi phạm": [
+       0.9268268534170491,
+       0.9839389430230884
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+     "đếm": {
+      "pairs": 1708,
+      "concluded": 1708,
+      "wrong": 0,
+      "violations": 251,
+      "claimed": 251,
+      "claimed right": 251,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 1.0,
+      "sai trong kết luận": 0.0,
+      "sai trên mọi lượt": 0.0,
+      "precision vi phạm": 1.0,
+      "recall vi phạm": 1.0,
+      "F1 vi phạm": 1.0,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       1.0,
+       1.0
+      ],
+      "sai trong kết luận": [
+       0.0,
+       0.0
+      ],
+      "sai trên mọi lượt": [
+       0.0,
+       0.0
+      ],
+      "precision vi phạm": [
+       1.0,
+       1.0
+      ],
+      "recall vi phạm": [
+       1.0,
+       1.0
+      ],
+      "F1 vi phạm": [
+       1.0,
+       1.0
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "v9.0": {
+     "đếm": {
+      "pairs": 1708,
+      "concluded": 1688,
+      "wrong": 0,
+      "violations": 251,
+      "claimed": 231,
+      "claimed right": 231,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.9882903981264637,
+      "sai trong kết luận": 0.0,
+      "sai trên mọi lượt": 0.0,
+      "precision vi phạm": 1.0,
+      "recall vi phạm": 0.9203187250996016,
+      "F1 vi phạm": 0.9585062240663901,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.9792132761694109,
+       0.9953757225433526
+      ],
+      "sai trong kết luận": [
+       0.0,
+       0.0
+      ],
+      "sai trên mọi lượt": [
+       0.0,
+       0.0
+      ],
+      "precision vi phạm": [
+       1.0,
+       1.0
+      ],
+      "recall vi phạm": [
+       0.8636321704126132,
+       0.968385646748818
+      ],
+      "F1 vi phạm": [
+       0.9268268534170491,
+       0.9839389430230884
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "SQL trên log có lỗi": {
+     "đếm": {
+      "pairs": 1708,
+      "concluded": 1708,
+      "wrong": 0,
+      "violations": 251,
+      "claimed": 251,
+      "claimed right": 251,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 1.0,
+      "sai trong kết luận": 0.0,
+      "sai trên mọi lượt": 0.0,
+      "precision vi phạm": 1.0,
+      "recall vi phạm": 1.0,
+      "F1 vi phạm": 1.0,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       1.0,
+       1.0
+      ],
+      "sai trong kết luận": [
+       0.0,
+       0.0
+      ],
+      "sai trên mọi lượt": [
+       0.0,
+       0.0
+      ],
+      "precision vi phạm": [
+       1.0,
+       1.0
+      ],
+      "recall vi phạm": [
+       1.0,
+       1.0
+      ],
+      "F1 vi phạm": [
+       1.0,
+       1.0
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    }
+   },
+   "từng quy tắc": {
+    "R01": {
+     "kienquang 1310a41": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 125,
+      "grounds right": 125
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 125,
+      "grounds right": 125
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R02": {
+     "kienquang 1310a41": {
+      "pairs": 20,
+      "concluded": 20,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 20,
+      "concluded": 20,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 20,
+      "concluded": 20,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 20,
+      "concluded": 20,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 20,
+      "concluded": 20,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 20,
+      "concluded": 20,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 20,
+      "concluded": 20,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R04": {
+     "kienquang 1310a41": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R05": {
+     "kienquang 1310a41": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 3,
+      "violations": 25,
+      "claimed": 22,
+      "claimed right": 22,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 3,
+      "violations": 25,
+      "claimed": 22,
+      "claimed right": 22,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 125,
+      "concluded": 100,
+      "wrong": 0,
+      "violations": 25,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 100,
+      "grounds right": 100
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 125,
+      "concluded": 117,
+      "wrong": 0,
+      "violations": 25,
+      "claimed": 17,
+      "claimed right": 17,
+      "with grounds": 117,
+      "grounds right": 117
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 25,
+      "claimed": 25,
+      "claimed right": 25,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 125,
+      "concluded": 117,
+      "wrong": 0,
+      "violations": 25,
+      "claimed": 17,
+      "claimed right": 17,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 25,
+      "claimed": 25,
+      "claimed right": 25,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R08": {
+     "kienquang 1310a41": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 125,
+      "grounds right": 125
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 125,
+      "grounds right": 125
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R09": {
+     "kienquang 1310a41": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 3,
+      "violations": 25,
+      "claimed": 22,
+      "claimed right": 22,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 3,
+      "violations": 25,
+      "claimed": 22,
+      "claimed right": 22,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 125,
+      "concluded": 100,
+      "wrong": 0,
+      "violations": 25,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 100,
+      "grounds right": 100
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 125,
+      "concluded": 117,
+      "wrong": 0,
+      "violations": 25,
+      "claimed": 17,
+      "claimed right": 17,
+      "with grounds": 117,
+      "grounds right": 117
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 25,
+      "claimed": 25,
+      "claimed right": 25,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 125,
+      "concluded": 117,
+      "wrong": 0,
+      "violations": 25,
+      "claimed": 17,
+      "claimed right": 17,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 25,
+      "claimed": 25,
+      "claimed right": 25,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R12": {
+     "kienquang 1310a41": {
+      "pairs": 91,
+      "concluded": 91,
+      "wrong": 85,
+      "violations": 85,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 91,
+      "concluded": 91,
+      "wrong": 0,
+      "violations": 85,
+      "claimed": 85,
+      "claimed right": 85,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 91,
+      "concluded": 6,
+      "wrong": 0,
+      "violations": 85,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 91,
+      "concluded": 91,
+      "wrong": 0,
+      "violations": 85,
+      "claimed": 85,
+      "claimed right": 85,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 91,
+      "concluded": 91,
+      "wrong": 0,
+      "violations": 85,
+      "claimed": 85,
+      "claimed right": 85,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 91,
+      "concluded": 91,
+      "wrong": 0,
+      "violations": 85,
+      "claimed": 85,
+      "claimed right": 85,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 91,
+      "concluded": 91,
+      "wrong": 0,
+      "violations": 85,
+      "claimed": 85,
+      "claimed right": 85,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R18": {
+     "kienquang 1310a41": {
+      "pairs": 107,
+      "concluded": 107,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 107,
+      "concluded": 107,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 107,
+      "concluded": 107,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 107,
+      "concluded": 107,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 107,
+      "concluded": 107,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 107,
+      "concluded": 107,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 107,
+      "concluded": 107,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R20": {
+     "kienquang 1310a41": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 20,
+      "claimed": 20,
+      "claimed right": 20,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 20,
+      "claimed": 20,
+      "claimed right": 20,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 125,
+      "concluded": 105,
+      "wrong": 0,
+      "violations": 20,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 20,
+      "claimed": 20,
+      "claimed right": 20,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 20,
+      "claimed": 20,
+      "claimed right": 20,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 20,
+      "claimed": 20,
+      "claimed right": 20,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 20,
+      "claimed": 20,
+      "claimed right": 20,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R21": {
+     "kienquang 1310a41": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 125,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R10": {
+     "kienquang 1310a41": {
+      "pairs": 105,
+      "concluded": 105,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 105,
+      "concluded": 105,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 105,
+      "concluded": 105,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 105,
+      "concluded": 105,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 105,
+      "concluded": 105,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 105,
+      "concluded": 105,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 105,
+      "concluded": 105,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R11": {
+     "kienquang 1310a41": {
+      "pairs": 36,
+      "concluded": 36,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 36,
+      "concluded": 36,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 36,
+      "concluded": 36,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 36,
+      "concluded": 36,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 36,
+      "concluded": 36,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 36,
+      "concluded": 36,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 36,
+      "concluded": 36,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R13": {
+     "kienquang 1310a41": {
+      "pairs": 21,
+      "concluded": 21,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 21,
+      "concluded": 21,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 21,
+      "concluded": 21,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 21,
+      "concluded": 21,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 21,
+      "concluded": 21,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 21,
+      "concluded": 21,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 21,
+      "concluded": 21,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R15": {
+     "kienquang 1310a41": {
+      "pairs": 41,
+      "concluded": 41,
+      "wrong": 0,
+      "violations": 34,
+      "claimed": 34,
+      "claimed right": 34,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 41,
+      "concluded": 41,
+      "wrong": 0,
+      "violations": 34,
+      "claimed": 34,
+      "claimed right": 34,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 41,
+      "concluded": 7,
+      "wrong": 0,
+      "violations": 34,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 7,
+      "grounds right": 7
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 41,
+      "concluded": 40,
+      "wrong": 0,
+      "violations": 34,
+      "claimed": 33,
+      "claimed right": 33,
+      "with grounds": 40,
+      "grounds right": 40
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 41,
+      "concluded": 41,
+      "wrong": 0,
+      "violations": 34,
+      "claimed": 34,
+      "claimed right": 34,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 41,
+      "concluded": 40,
+      "wrong": 0,
+      "violations": 34,
+      "claimed": 33,
+      "claimed right": 33,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 41,
+      "concluded": 41,
+      "wrong": 0,
+      "violations": 34,
+      "claimed": 34,
+      "claimed right": 34,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R16": {
+     "kienquang 1310a41": {
+      "pairs": 56,
+      "concluded": 56,
+      "wrong": 4,
+      "violations": 38,
+      "claimed": 34,
+      "claimed right": 34,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 56,
+      "concluded": 56,
+      "wrong": 4,
+      "violations": 38,
+      "claimed": 34,
+      "claimed right": 34,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 56,
+      "concluded": 18,
+      "wrong": 0,
+      "violations": 38,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 18,
+      "grounds right": 18
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 56,
+      "concluded": 53,
+      "wrong": 0,
+      "violations": 38,
+      "claimed": 35,
+      "claimed right": 35,
+      "with grounds": 53,
+      "grounds right": 53
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 56,
+      "concluded": 56,
+      "wrong": 0,
+      "violations": 38,
+      "claimed": 38,
+      "claimed right": 38,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 56,
+      "concluded": 53,
+      "wrong": 0,
+      "violations": 38,
+      "claimed": 35,
+      "claimed right": 35,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 56,
+      "concluded": 56,
+      "wrong": 0,
+      "violations": 38,
+      "claimed": 38,
+      "claimed right": 38,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R22": {
+     "kienquang 1310a41": {
+      "pairs": 36,
+      "concluded": 36,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 36,
+      "concluded": 36,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 36,
+      "concluded": 36,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 36,
+      "concluded": 36,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 36,
+      "concluded": 36,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 36,
+      "concluded": 36,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 36,
+      "concluded": 36,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R03": {
+     "kienquang 1310a41": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R07": {
+     "kienquang 1310a41": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 3,
+      "violations": 10,
+      "claimed": 7,
+      "claimed right": 7,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 3,
+      "violations": 10,
+      "claimed": 7,
+      "claimed right": 7,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 64,
+      "concluded": 54,
+      "wrong": 0,
+      "violations": 10,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 54,
+      "grounds right": 54
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 10,
+      "claimed": 10,
+      "claimed right": 10,
+      "with grounds": 64,
+      "grounds right": 64
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 10,
+      "claimed": 10,
+      "claimed right": 10,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 10,
+      "claimed": 10,
+      "claimed right": 10,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 10,
+      "claimed": 10,
+      "claimed right": 10,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R14": {
+     "kienquang 1310a41": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R17": {
+     "kienquang 1310a41": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 14,
+      "claimed": 14,
+      "claimed right": 14,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 14,
+      "claimed": 14,
+      "claimed right": 14,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 64,
+      "concluded": 50,
+      "wrong": 0,
+      "violations": 14,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 14,
+      "claimed": 14,
+      "claimed right": 14,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 14,
+      "claimed": 14,
+      "claimed right": 14,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 14,
+      "claimed": 14,
+      "claimed right": 14,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 14,
+      "claimed": 14,
+      "claimed right": 14,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R19": {
+     "kienquang 1310a41": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 64,
+      "concluded": 64,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    }
+   },
+   "trên đúng các lượt v10.2 kết luận khi chính sách đã trả lời": {
+    "kienquang 1310a41": {
+     "đếm": {
+      "pairs": 1688,
+      "concluded": 1688,
+      "wrong": 94,
+      "violations": 231,
+      "claimed": 137,
+      "claimed right": 137,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 1.0,
+      "sai trong kết luận": 0.05568720379146919,
+      "sai trên mọi lượt": 0.05568720379146919,
+      "precision vi phạm": 1.0,
+      "recall vi phạm": 0.5930735930735931,
+      "F1 vi phạm": 0.7445652173913043,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       1.0,
+       1.0
+      ],
+      "sai trong kết luận": [
+       0.048679960319186893,
+       0.06290810965538454
+      ],
+      "sai trên mọi lượt": [
+       0.048679960319186893,
+       0.06290810965538454
+      ],
+      "precision vi phạm": [
+       1.0,
+       1.0
+      ],
+      "recall vi phạm": [
+       0.5156739777116726,
+       0.660001976284585
+      ],
+      "F1 vi phạm": [
+       0.6804550025138261,
+       0.7951821572002294
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "kienquang 1310a41, cùng quy ước R12": {
+     "đếm": {
+      "pairs": 1688,
+      "concluded": 1688,
+      "wrong": 9,
+      "violations": 231,
+      "claimed": 222,
+      "claimed right": 222,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 1.0,
+      "sai trong kết luận": 0.00533175355450237,
+      "sai trên mọi lượt": 0.00533175355450237,
+      "precision vi phạm": 1.0,
+      "recall vi phạm": 0.961038961038961,
+      "F1 vi phạm": 0.9801324503311258,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       1.0,
+       1.0
+      ],
+      "sai trong kết luận": [
+       0.0017761464150927542,
+       0.00988429690464574
+      ],
+      "sai trên mọi lượt": [
+       0.0017761464150927542,
+       0.00988429690464574
+      ],
+      "precision vi phạm": [
+       1.0,
+       1.0
+      ],
+      "recall vi phạm": [
+       0.9310344827586207,
+       0.9866666666666667
+      ],
+      "F1 vi phạm": [
+       0.9642857142857143,
+       0.9932885906040269
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "v10.2": {
+     "đếm": {
+      "pairs": 1688,
+      "concluded": 1457,
+      "wrong": 0,
+      "violations": 231,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 529,
+      "grounds right": 529
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.8631516587677726,
+      "sai trong kết luận": 0.0,
+      "sai trên mọi lượt": 0.0,
+      "precision vi phạm": null,
+      "recall vi phạm": 0.0,
+      "F1 vi phạm": 0.0,
+      "đúng căn cứ trong kết luận có căn cứ": 1.0
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.8475856405345551,
+       0.8786816402273998
+      ],
+      "sai trong kết luận": [
+       0.0,
+       0.0
+      ],
+      "sai trên mọi lượt": [
+       0.0,
+       0.0
+      ],
+      "precision vi phạm": null,
+      "recall vi phạm": [
+       0.0,
+       0.0
+      ],
+      "F1 vi phạm": [
+       0.0,
+       0.0
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+     "đếm": {
+      "pairs": 1688,
+      "concluded": 1688,
+      "wrong": 0,
+      "violations": 231,
+      "claimed": 231,
+      "claimed right": 231,
+      "with grounds": 641,
+      "grounds right": 641
+     },
+     "tỷ lệ": {
+      "độ phủ": 1.0,
+      "sai trong kết luận": 0.0,
+      "sai trên mọi lượt": 0.0,
+      "precision vi phạm": 1.0,
+      "recall vi phạm": 1.0,
+      "F1 vi phạm": 1.0,
+      "đúng căn cứ trong kết luận có căn cứ": 1.0
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       1.0,
+       1.0
+      ],
+      "sai trong kết luận": [
+       0.0,
+       0.0
+      ],
+      "sai trên mọi lượt": [
+       0.0,
+       0.0
+      ],
+      "precision vi phạm": [
+       1.0,
+       1.0
+      ],
+      "recall vi phạm": [
+       1.0,
+       1.0
+      ],
+      "F1 vi phạm": [
+       1.0,
+       1.0
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+     "đếm": {
+      "pairs": 1688,
+      "concluded": 1688,
+      "wrong": 0,
+      "violations": 231,
+      "claimed": 231,
+      "claimed right": 231,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 1.0,
+      "sai trong kết luận": 0.0,
+      "sai trên mọi lượt": 0.0,
+      "precision vi phạm": 1.0,
+      "recall vi phạm": 1.0,
+      "F1 vi phạm": 1.0,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       1.0,
+       1.0
+      ],
+      "sai trong kết luận": [
+       0.0,
+       0.0
+      ],
+      "sai trên mọi lượt": [
+       0.0,
+       0.0
+      ],
+      "precision vi phạm": [
+       1.0,
+       1.0
+      ],
+      "recall vi phạm": [
+       1.0,
+       1.0
+      ],
+      "F1 vi phạm": [
+       1.0,
+       1.0
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "v9.0": {
+     "đếm": {
+      "pairs": 1688,
+      "concluded": 1688,
+      "wrong": 0,
+      "violations": 231,
+      "claimed": 231,
+      "claimed right": 231,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 1.0,
+      "sai trong kết luận": 0.0,
+      "sai trên mọi lượt": 0.0,
+      "precision vi phạm": 1.0,
+      "recall vi phạm": 1.0,
+      "F1 vi phạm": 1.0,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       1.0,
+       1.0
+      ],
+      "sai trong kết luận": [
+       0.0,
+       0.0
+      ],
+      "sai trên mọi lượt": [
+       0.0,
+       0.0
+      ],
+      "precision vi phạm": [
+       1.0,
+       1.0
+      ],
+      "recall vi phạm": [
+       1.0,
+       1.0
+      ],
+      "F1 vi phạm": [
+       1.0,
+       1.0
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "SQL trên log có lỗi": {
+     "đếm": {
+      "pairs": 1688,
+      "concluded": 1688,
+      "wrong": 0,
+      "violations": 231,
+      "claimed": 231,
+      "claimed right": 231,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 1.0,
+      "sai trong kết luận": 0.0,
+      "sai trên mọi lượt": 0.0,
+      "precision vi phạm": 1.0,
+      "recall vi phạm": 1.0,
+      "F1 vi phạm": 1.0,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       1.0,
+       1.0
+      ],
+      "sai trong kết luận": [
+       0.0,
+       0.0
+      ],
+      "sai trên mọi lượt": [
+       0.0,
+       0.0
+      ],
+      "precision vi phạm": [
+       1.0,
+       1.0
+      ],
+      "recall vi phạm": [
+       1.0,
+       1.0
+      ],
+      "F1 vi phạm": [
+       1.0,
+       1.0
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    }
+   }
+  },
+  "edits": {
+   "hồ sơ gốc": 125,
+   "log": 375,
+   "bản ghi": 13540,
+   "quy tắc": 21,
+   "lượt không có nhãn đạt hoặc vi phạm": 2751,
+   "mili giây mỗi log": {
+    "kienquang 1310a41": 103.90164853336562,
+    "v10.2": 59.63225253332106
+   },
+   "cách": {
+    "kienquang 1310a41": {
+     "đếm": {
+      "pairs": 5124,
+      "concluded": 5033,
+      "wrong": 887,
+      "violations": 753,
+      "claimed": 930,
+      "claimed right": 384,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.98224043715847,
+      "sai trong kết luận": 0.17623683687661434,
+      "sai trên mọi lượt": 0.17310694769711163,
+      "precision vi phạm": 0.4129032258064516,
+      "recall vi phạm": 0.5099601593625498,
+      "F1 vi phạm": 0.4563279857397504,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.9761897896413467,
+       0.9870852047126213
+      ],
+      "sai trong kết luận": [
+       0.15852156352335775,
+       0.19581806595568135
+      ],
+      "sai trên mọi lượt": [
+       0.15550250193574017,
+       0.1923975997028502
+      ],
+      "precision vi phạm": [
+       0.34200974473956536,
+       0.4798012001743269
+      ],
+      "recall vi phạm": [
+       0.44057084327034796,
+       0.5704670746663751
+      ],
+      "F1 vi phạm": [
+       0.3872095881783782,
+       0.5162091433874418
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "kienquang 1310a41, cùng quy ước R12": {
+     "đếm": {
+      "pairs": 5124,
+      "concluded": 5050,
+      "wrong": 664,
+      "violations": 753,
+      "claimed": 1170,
+      "claimed right": 624,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.9855581576893052,
+      "sai trong kết luận": 0.1314851485148515,
+      "sai trên mọi lượt": 0.12958626073380172,
+      "precision vi phạm": 0.5333333333333333,
+      "recall vi phạm": 0.8286852589641435,
+      "F1 vi phạm": 0.6489859594383776,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.9793128478539808,
+       0.9904048482909972
+      ],
+      "sai trong kết luận": [
+       0.1143308341629968,
+       0.1503654757768566
+      ],
+      "sai trên mọi lượt": [
+       0.11249903549382716,
+       0.1483706514476452
+      ],
+      "precision vi phạm": [
+       0.4820361243279065,
+       0.5845251790175697
+      ],
+      "recall vi phạm": [
+       0.7869664356970858,
+       0.8706240487062404
+      ],
+      "F1 vi phạm": [
+       0.6069805485220454,
+       0.6876305636656888
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "v10.2": {
+     "đếm": {
+      "pairs": 5124,
+      "concluded": 3303,
+      "wrong": 18,
+      "violations": 753,
+      "claimed": 16,
+      "claimed right": 6,
+      "with grounds": 1171,
+      "grounds right": 1026
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.6446135831381733,
+      "sai trong kết luận": 0.005449591280653951,
+      "sai trên mọi lượt": 0.00351288056206089,
+      "precision vi phạm": 0.375,
+      "recall vi phạm": 0.00796812749003984,
+      "F1 vi phạm": 0.015604681404421327,
+      "đúng căn cứ trong kết luận có căn cứ": 0.8761742100768574
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.6131130250950428,
+       0.6736539022874234
+      ],
+      "sai trong kết luận": [
+       0.0028620492272467086,
+       0.008472369082782672
+      ],
+      "sai trên mọi lượt": [
+       0.0019133179158524133,
+       0.005439164103108093
+      ],
+      "precision vi phạm": [
+       0.16644736842105262,
+       0.625
+      ],
+      "recall vi phạm": [
+       0.002544529262086514,
+       0.014967519794803158
+      ],
+      "F1 vi phạm": [
+       0.0050311308917875995,
+       0.029113722446804803
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": [
+       0.8452544773929456,
+       0.9041229606269264
+      ]
+     }
+    },
+    "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+     "đếm": {
+      "pairs": 5124,
+      "concluded": 3858,
+      "wrong": 24,
+      "violations": 753,
+      "claimed": 571,
+      "claimed right": 555,
+      "with grounds": 1396,
+      "grounds right": 1218
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.752927400468384,
+      "sai trong kết luận": 0.006220839813374806,
+      "sai trên mọi lượt": 0.00468384074941452,
+      "precision vi phạm": 0.9719789842381786,
+      "recall vi phạm": 0.7370517928286853,
+      "F1 vi phạm": 0.8383685800604229,
+      "đúng căn cứ trong kết luận có căn cứ": 0.8724928366762178
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.7194304207141645,
+       0.7832703854348247
+      ],
+      "sai trong kết luận": [
+       0.0036380413989306913,
+       0.009151034565093924
+      ],
+      "sai trên mọi lượt": [
+       0.0027434439270188063,
+       0.0069407185164110366
+      ],
+      "precision vi phạm": [
+       0.9564371895073756,
+       0.9855855855855856
+      ],
+      "recall vi phạm": [
+       0.6813304232804233,
+       0.7941252051481384
+      ],
+      "F1 vi phạm": [
+       0.8011725488684819,
+       0.8735976664173523
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": [
+       0.8431087821349451,
+       0.8985821204683665
+      ]
+     }
+    },
+    "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+     "đếm": {
+      "pairs": 5124,
+      "concluded": 4174,
+      "wrong": 243,
+      "violations": 753,
+      "claimed": 882,
+      "claimed right": 648,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.8145979703356753,
+      "sai trong kết luận": 0.058217537134643026,
+      "sai trên mọi lượt": 0.04742388758782201,
+      "precision vi phạm": 0.7346938775510204,
+      "recall vi phạm": 0.8605577689243028,
+      "F1 vi phạm": 0.7926605504587156,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.7843569939627539,
+       0.8416118370643604
+      ],
+      "sai trong kết luận": [
+       0.049083557951482476,
+       0.06879994913340261
+      ],
+      "sai trên mọi lượt": [
+       0.04059819897084048,
+       0.05549123671350248
+      ],
+      "precision vi phạm": [
+       0.6903263528273011,
+       0.7740519191614509
+      ],
+      "recall vi phạm": [
+       0.8222222222222222,
+       0.8994560348496047
+      ],
+      "F1 vi phạm": [
+       0.75743531309509,
+       0.8233804430863255
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "v9.0": {
+     "đếm": {
+      "pairs": 5124,
+      "concluded": 3858,
+      "wrong": 24,
+      "violations": 753,
+      "claimed": 571,
+      "claimed right": 555,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.752927400468384,
+      "sai trong kết luận": 0.006220839813374806,
+      "sai trên mọi lượt": 0.00468384074941452,
+      "precision vi phạm": 0.9719789842381786,
+      "recall vi phạm": 0.7370517928286853,
+      "F1 vi phạm": 0.8383685800604229,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.7194304207141645,
+       0.7832703854348247
+      ],
+      "sai trong kết luận": [
+       0.0036380413989306913,
+       0.009151034565093924
+      ],
+      "sai trên mọi lượt": [
+       0.0027434439270188063,
+       0.0069407185164110366
+      ],
+      "precision vi phạm": [
+       0.9564371895073756,
+       0.9855855855855856
+      ],
+      "recall vi phạm": [
+       0.6813304232804233,
+       0.7941252051481384
+      ],
+      "F1 vi phạm": [
+       0.8011725488684819,
+       0.8735976664173523
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "SQL trên log có lỗi": {
+     "đếm": {
+      "pairs": 5124,
+      "concluded": 3931,
+      "wrong": 305,
+      "violations": 753,
+      "claimed": 905,
+      "claimed right": 611,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.7671740827478533,
+      "sai trong kết luận": 0.07758839989824472,
+      "sai trên mọi lượt": 0.05952380952380952,
+      "precision vi phạm": 0.6751381215469613,
+      "recall vi phạm": 0.8114209827357237,
+      "F1 vi phạm": 0.7370325693606755,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.7373086173992592,
+       0.7942667495061603
+      ],
+      "sai trong kết luận": [
+       0.06585941652394732,
+       0.09100456094666319
+      ],
+      "sai trên mọi lượt": [
+       0.05126644751474084,
+       0.06904824269638006
+      ],
+      "precision vi phạm": [
+       0.6273580933077801,
+       0.7169043497809494
+      ],
+      "recall vi phạm": [
+       0.7728382464096749,
+       0.8502824858757062
+      ],
+      "F1 vi phạm": [
+       0.7003909071833011,
+       0.7696247123047255
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    }
+   },
+   "từng quy tắc": {
+    "R01": {
+     "kienquang 1310a41": {
+      "pairs": 375,
+      "concluded": 371,
+      "wrong": 21,
+      "violations": 0,
+      "claimed": 21,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 375,
+      "concluded": 371,
+      "wrong": 21,
+      "violations": 0,
+      "claimed": 21,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 375,
+      "concluded": 353,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 345,
+      "grounds right": 335
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 375,
+      "concluded": 353,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 345,
+      "grounds right": 335
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 375,
+      "concluded": 374,
+      "wrong": 21,
+      "violations": 0,
+      "claimed": 21,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 375,
+      "concluded": 353,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 375,
+      "concluded": 356,
+      "wrong": 21,
+      "violations": 0,
+      "claimed": 21,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R02": {
+     "kienquang 1310a41": {
+      "pairs": 60,
+      "concluded": 60,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 60,
+      "concluded": 60,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 60,
+      "concluded": 58,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 60,
+      "concluded": 58,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 60,
+      "concluded": 58,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 60,
+      "concluded": 58,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 60,
+      "concluded": 58,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R04": {
+     "kienquang 1310a41": {
+      "pairs": 375,
+      "concluded": 371,
+      "wrong": 26,
+      "violations": 0,
+      "claimed": 26,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 375,
+      "concluded": 371,
+      "wrong": 26,
+      "violations": 0,
+      "claimed": 26,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 375,
+      "concluded": 252,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 375,
+      "concluded": 252,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 375,
+      "concluded": 258,
+      "wrong": 6,
+      "violations": 0,
+      "claimed": 6,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 375,
+      "concluded": 252,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 375,
+      "concluded": 230,
+      "wrong": 8,
+      "violations": 0,
+      "claimed": 8,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R05": {
+     "kienquang 1310a41": {
+      "pairs": 375,
+      "concluded": 373,
+      "wrong": 43,
+      "violations": 75,
+      "claimed": 57,
+      "claimed right": 44,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 375,
+      "concluded": 373,
+      "wrong": 43,
+      "violations": 75,
+      "claimed": 57,
+      "claimed right": 44,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 375,
+      "concluded": 203,
+      "wrong": 4,
+      "violations": 75,
+      "claimed": 2,
+      "claimed right": 0,
+      "with grounds": 199,
+      "grounds right": 147
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 375,
+      "concluded": 232,
+      "wrong": 4,
+      "violations": 75,
+      "claimed": 31,
+      "claimed right": 29,
+      "with grounds": 227,
+      "grounds right": 168
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 375,
+      "concluded": 266,
+      "wrong": 17,
+      "violations": 75,
+      "claimed": 65,
+      "claimed right": 50,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 375,
+      "concluded": 232,
+      "wrong": 4,
+      "violations": 75,
+      "claimed": 31,
+      "claimed right": 29,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 375,
+      "concluded": 228,
+      "wrong": 28,
+      "violations": 75,
+      "claimed": 71,
+      "claimed right": 45,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R08": {
+     "kienquang 1310a41": {
+      "pairs": 375,
+      "concluded": 370,
+      "wrong": 99,
+      "violations": 0,
+      "claimed": 99,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 375,
+      "concluded": 370,
+      "wrong": 99,
+      "violations": 0,
+      "claimed": 99,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 375,
+      "concluded": 261,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 261,
+      "grounds right": 234
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 375,
+      "concluded": 261,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 261,
+      "grounds right": 234
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 375,
+      "concluded": 359,
+      "wrong": 98,
+      "violations": 0,
+      "claimed": 98,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 375,
+      "concluded": 261,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 375,
+      "concluded": 350,
+      "wrong": 98,
+      "violations": 0,
+      "claimed": 98,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R09": {
+     "kienquang 1310a41": {
+      "pairs": 375,
+      "concluded": 371,
+      "wrong": 39,
+      "violations": 75,
+      "claimed": 61,
+      "claimed right": 48,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 375,
+      "concluded": 371,
+      "wrong": 39,
+      "violations": 75,
+      "claimed": 61,
+      "claimed right": 48,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 375,
+      "concluded": 209,
+      "wrong": 6,
+      "violations": 75,
+      "claimed": 3,
+      "claimed right": 0,
+      "with grounds": 201,
+      "grounds right": 169
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 375,
+      "concluded": 237,
+      "wrong": 6,
+      "violations": 75,
+      "claimed": 31,
+      "claimed right": 28,
+      "with grounds": 229,
+      "grounds right": 194
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 375,
+      "concluded": 279,
+      "wrong": 21,
+      "violations": 75,
+      "claimed": 73,
+      "claimed right": 55,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 375,
+      "concluded": 237,
+      "wrong": 6,
+      "violations": 75,
+      "claimed": 31,
+      "claimed right": 28,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 375,
+      "concluded": 264,
+      "wrong": 34,
+      "violations": 75,
+      "claimed": 84,
+      "claimed right": 53,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R12": {
+     "kienquang 1310a41": {
+      "pairs": 273,
+      "concluded": 251,
+      "wrong": 234,
+      "violations": 255,
+      "claimed": 1,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 273,
+      "concluded": 268,
+      "wrong": 11,
+      "violations": 255,
+      "claimed": 241,
+      "claimed right": 240,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 273,
+      "concluded": 24,
+      "wrong": 1,
+      "violations": 255,
+      "claimed": 7,
+      "claimed right": 6,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 273,
+      "concluded": 268,
+      "wrong": 1,
+      "violations": 255,
+      "claimed": 251,
+      "claimed right": 250,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 273,
+      "concluded": 271,
+      "wrong": 1,
+      "violations": 255,
+      "claimed": 254,
+      "claimed right": 253,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 273,
+      "concluded": 268,
+      "wrong": 1,
+      "violations": 255,
+      "claimed": 251,
+      "claimed right": 250,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 273,
+      "concluded": 260,
+      "wrong": 4,
+      "violations": 255,
+      "claimed": 240,
+      "claimed right": 239,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R18": {
+     "kienquang 1310a41": {
+      "pairs": 321,
+      "concluded": 313,
+      "wrong": 25,
+      "violations": 0,
+      "claimed": 25,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 321,
+      "concluded": 313,
+      "wrong": 25,
+      "violations": 0,
+      "claimed": 25,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 321,
+      "concluded": 210,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 321,
+      "concluded": 210,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 321,
+      "concluded": 215,
+      "wrong": 5,
+      "violations": 0,
+      "claimed": 5,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 321,
+      "concluded": 210,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 321,
+      "concluded": 194,
+      "wrong": 5,
+      "violations": 0,
+      "claimed": 5,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R20": {
+     "kienquang 1310a41": {
+      "pairs": 375,
+      "concluded": 368,
+      "wrong": 22,
+      "violations": 60,
+      "claimed": 77,
+      "claimed right": 57,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 375,
+      "concluded": 368,
+      "wrong": 22,
+      "violations": 60,
+      "claimed": 77,
+      "claimed right": 57,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 375,
+      "concluded": 309,
+      "wrong": 5,
+      "violations": 60,
+      "claimed": 3,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 375,
+      "concluded": 366,
+      "wrong": 7,
+      "violations": 60,
+      "claimed": 60,
+      "claimed right": 55,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 375,
+      "concluded": 370,
+      "wrong": 8,
+      "violations": 60,
+      "claimed": 64,
+      "claimed right": 58,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 375,
+      "concluded": 366,
+      "wrong": 7,
+      "violations": 60,
+      "claimed": 60,
+      "claimed right": 55,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 375,
+      "concluded": 367,
+      "wrong": 21,
+      "violations": 60,
+      "claimed": 77,
+      "claimed right": 57,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R21": {
+     "kienquang 1310a41": {
+      "pairs": 375,
+      "concluded": 366,
+      "wrong": 105,
+      "violations": 0,
+      "claimed": 105,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 375,
+      "concluded": 366,
+      "wrong": 105,
+      "violations": 0,
+      "claimed": 105,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 375,
+      "concluded": 261,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 375,
+      "concluded": 261,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 375,
+      "concluded": 268,
+      "wrong": 7,
+      "violations": 0,
+      "claimed": 7,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 375,
+      "concluded": 261,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 375,
+      "concluded": 266,
+      "wrong": 7,
+      "violations": 0,
+      "claimed": 7,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R10": {
+     "kienquang 1310a41": {
+      "pairs": 315,
+      "concluded": 314,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 315,
+      "concluded": 314,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 315,
+      "concluded": 306,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 315,
+      "concluded": 306,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 315,
+      "concluded": 306,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 315,
+      "concluded": 306,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 315,
+      "concluded": 303,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R11": {
+     "kienquang 1310a41": {
+      "pairs": 108,
+      "concluded": 106,
+      "wrong": 25,
+      "violations": 0,
+      "claimed": 25,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 108,
+      "concluded": 106,
+      "wrong": 25,
+      "violations": 0,
+      "claimed": 25,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 108,
+      "concluded": 74,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 108,
+      "concluded": 74,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 108,
+      "concluded": 85,
+      "wrong": 11,
+      "violations": 0,
+      "claimed": 11,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 108,
+      "concluded": 74,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 108,
+      "concluded": 79,
+      "wrong": 17,
+      "violations": 0,
+      "claimed": 17,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R13": {
+     "kienquang 1310a41": {
+      "pairs": 63,
+      "concluded": 59,
+      "wrong": 1,
+      "violations": 0,
+      "claimed": 1,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 63,
+      "concluded": 59,
+      "wrong": 1,
+      "violations": 0,
+      "claimed": 1,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 63,
+      "concluded": 61,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 63,
+      "concluded": 61,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 63,
+      "concluded": 62,
+      "wrong": 1,
+      "violations": 0,
+      "claimed": 1,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 63,
+      "concluded": 61,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 63,
+      "concluded": 57,
+      "wrong": 1,
+      "violations": 0,
+      "claimed": 1,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R15": {
+     "kienquang 1310a41": {
+      "pairs": 123,
+      "concluded": 123,
+      "wrong": 7,
+      "violations": 102,
+      "claimed": 103,
+      "claimed right": 99,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 123,
+      "concluded": 123,
+      "wrong": 7,
+      "violations": 102,
+      "claimed": 103,
+      "claimed right": 99,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 123,
+      "concluded": 17,
+      "wrong": 0,
+      "violations": 102,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 17,
+      "grounds right": 14
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 123,
+      "concluded": 93,
+      "wrong": 3,
+      "violations": 102,
+      "claimed": 76,
+      "claimed right": 73,
+      "with grounds": 92,
+      "grounds right": 85
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 123,
+      "concluded": 121,
+      "wrong": 4,
+      "violations": 102,
+      "claimed": 104,
+      "claimed right": 100,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 123,
+      "concluded": 93,
+      "wrong": 3,
+      "violations": 102,
+      "claimed": 76,
+      "claimed right": 73,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 123,
+      "concluded": 118,
+      "wrong": 4,
+      "violations": 102,
+      "claimed": 102,
+      "claimed right": 98,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R16": {
+     "kienquang 1310a41": {
+      "pairs": 168,
+      "concluded": 166,
+      "wrong": 30,
+      "violations": 114,
+      "claimed": 84,
+      "claimed right": 83,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 168,
+      "concluded": 166,
+      "wrong": 30,
+      "violations": 114,
+      "claimed": 84,
+      "claimed right": 83,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 168,
+      "concluded": 40,
+      "wrong": 1,
+      "violations": 114,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 38,
+      "grounds right": 33
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 168,
+      "concluded": 116,
+      "wrong": 1,
+      "violations": 114,
+      "claimed": 76,
+      "claimed right": 76,
+      "with grounds": 114,
+      "grounds right": 92
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 168,
+      "concluded": 131,
+      "wrong": 4,
+      "violations": 114,
+      "claimed": 90,
+      "claimed right": 87,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 168,
+      "concluded": 116,
+      "wrong": 1,
+      "violations": 114,
+      "claimed": 76,
+      "claimed right": 76,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 168,
+      "concluded": 117,
+      "wrong": 5,
+      "violations": 114,
+      "claimed": 82,
+      "claimed right": 78,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R22": {
+     "kienquang 1310a41": {
+      "pairs": 108,
+      "concluded": 106,
+      "wrong": 25,
+      "violations": 0,
+      "claimed": 25,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 108,
+      "concluded": 106,
+      "wrong": 25,
+      "violations": 0,
+      "claimed": 25,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 108,
+      "concluded": 74,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 108,
+      "concluded": 74,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 108,
+      "concluded": 85,
+      "wrong": 11,
+      "violations": 0,
+      "claimed": 11,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 108,
+      "concluded": 74,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 108,
+      "concluded": 79,
+      "wrong": 17,
+      "violations": 0,
+      "claimed": 17,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R03": {
+     "kienquang 1310a41": {
+      "pairs": 192,
+      "concluded": 191,
+      "wrong": 5,
+      "violations": 0,
+      "claimed": 5,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 192,
+      "concluded": 191,
+      "wrong": 5,
+      "violations": 0,
+      "claimed": 5,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 192,
+      "concluded": 126,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 192,
+      "concluded": 126,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 192,
+      "concluded": 132,
+      "wrong": 4,
+      "violations": 0,
+      "claimed": 4,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 192,
+      "concluded": 126,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 192,
+      "concluded": 130,
+      "wrong": 5,
+      "violations": 0,
+      "claimed": 5,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R07": {
+     "kienquang 1310a41": {
+      "pairs": 192,
+      "concluded": 192,
+      "wrong": 22,
+      "violations": 30,
+      "claimed": 16,
+      "claimed right": 12,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 192,
+      "concluded": 192,
+      "wrong": 22,
+      "violations": 30,
+      "claimed": 16,
+      "claimed right": 12,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 192,
+      "concluded": 114,
+      "wrong": 1,
+      "violations": 30,
+      "claimed": 1,
+      "claimed right": 0,
+      "with grounds": 110,
+      "grounds right": 94
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 192,
+      "concluded": 132,
+      "wrong": 1,
+      "violations": 30,
+      "claimed": 19,
+      "claimed right": 18,
+      "with grounds": 128,
+      "grounds right": 110
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 192,
+      "concluded": 136,
+      "wrong": 4,
+      "violations": 30,
+      "claimed": 22,
+      "claimed right": 19,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 192,
+      "concluded": 132,
+      "wrong": 1,
+      "violations": 30,
+      "claimed": 19,
+      "claimed right": 18,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 192,
+      "concluded": 122,
+      "wrong": 10,
+      "violations": 30,
+      "claimed": 26,
+      "claimed right": 17,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R14": {
+     "kienquang 1310a41": {
+      "pairs": 192,
+      "concluded": 186,
+      "wrong": 56,
+      "violations": 0,
+      "claimed": 56,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 192,
+      "concluded": 186,
+      "wrong": 56,
+      "violations": 0,
+      "claimed": 56,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 192,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 192,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 192,
+      "concluded": 131,
+      "wrong": 6,
+      "violations": 0,
+      "claimed": 6,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 192,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 192,
+      "concluded": 116,
+      "wrong": 6,
+      "violations": 0,
+      "claimed": 6,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R17": {
+     "kienquang 1310a41": {
+      "pairs": 192,
+      "concluded": 186,
+      "wrong": 42,
+      "violations": 42,
+      "claimed": 83,
+      "claimed right": 41,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 192,
+      "concluded": 186,
+      "wrong": 42,
+      "violations": 42,
+      "claimed": 83,
+      "claimed right": 41,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 192,
+      "concluded": 100,
+      "wrong": 0,
+      "violations": 42,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 192,
+      "concluded": 127,
+      "wrong": 1,
+      "violations": 42,
+      "claimed": 27,
+      "claimed right": 26,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 192,
+      "concluded": 132,
+      "wrong": 5,
+      "violations": 42,
+      "claimed": 31,
+      "claimed right": 26,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 192,
+      "concluded": 127,
+      "wrong": 1,
+      "violations": 42,
+      "claimed": 27,
+      "claimed right": 26,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 192,
+      "concluded": 117,
+      "wrong": 5,
+      "violations": 42,
+      "claimed": 29,
+      "claimed right": 24,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R19": {
+     "kienquang 1310a41": {
+      "pairs": 192,
+      "concluded": 190,
+      "wrong": 60,
+      "violations": 0,
+      "claimed": 60,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 192,
+      "concluded": 190,
+      "wrong": 60,
+      "violations": 0,
+      "claimed": 60,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 192,
+      "concluded": 126,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 192,
+      "concluded": 126,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 192,
+      "concluded": 135,
+      "wrong": 9,
+      "violations": 0,
+      "claimed": 9,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 192,
+      "concluded": 126,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 192,
+      "concluded": 120,
+      "wrong": 9,
+      "violations": 0,
+      "claimed": 9,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    }
+   },
+   "trên đúng các lượt v10.2 kết luận khi chính sách đã trả lời": {
+    "kienquang 1310a41": {
+     "đếm": {
+      "pairs": 3858,
+      "concluded": 3798,
+      "wrong": 291,
+      "violations": 563,
+      "claimed": 312,
+      "claimed right": 279,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.9844479004665629,
+      "sai trong kết luận": 0.07661927330173776,
+      "sai trên mọi lượt": 0.07542768273716952,
+      "precision vi phạm": 0.8942307692307693,
+      "recall vi phạm": 0.4955595026642984,
+      "F1 vi phạm": 0.6377142857142857,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.9777040540078462,
+       0.9899342065522131
+      ],
+      "sai trong kết luận": [
+       0.06744128450934969,
+       0.08612609580765644
+      ],
+      "sai trên mọi lượt": [
+       0.06632735944966257,
+       0.08464683672441559
+      ],
+      "precision vi phạm": [
+       0.8484817436661699,
+       0.9292128879471518
+      ],
+      "recall vi phạm": [
+       0.41987770208657405,
+       0.5630938421386318
+      ],
+      "F1 vi phạm": [
+       0.5659886290516518,
+       0.6969083562957877
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "kienquang 1310a41, cùng quy ước R12": {
+     "đếm": {
+      "pairs": 3858,
+      "concluded": 3813,
+      "wrong": 69,
+      "violations": 563,
+      "claimed": 549,
+      "claimed right": 516,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.9883359253499222,
+      "sai trong kết luận": 0.01809598741148702,
+      "sai trên mọi lượt": 0.017884914463452566,
+      "precision vi phạm": 0.9398907103825137,
+      "recall vi phạm": 0.91651865008881,
+      "F1 vi phạm": 0.9280575539568345,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.9816930834118544,
+       0.9937653746886516
+      ],
+      "sai trong kết luận": [
+       0.012694784083544892,
+       0.024172460648576023
+      ],
+      "sai trên mọi lượt": [
+       0.012557282705083,
+       0.023847413919682838
+      ],
+      "precision vi phạm": [
+       0.917423102438393,
+       0.9597703776082708
+      ],
+      "recall vi phạm": [
+       0.8804338798208869,
+       0.9479584286531313
+      ],
+      "F1 vi phạm": [
+       0.9072121388122549,
+       0.9459750286673507
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "v10.2": {
+     "đếm": {
+      "pairs": 3858,
+      "concluded": 3303,
+      "wrong": 18,
+      "violations": 563,
+      "claimed": 16,
+      "claimed right": 6,
+      "with grounds": 1171,
+      "grounds right": 1026
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.8561430793157077,
+      "sai trong kết luận": 0.005449591280653951,
+      "sai trên mọi lượt": 0.004665629860031105,
+      "precision vi phạm": 0.375,
+      "recall vi phạm": 0.010657193605683837,
+      "F1 vi phạm": 0.02072538860103627,
+      "đúng căn cứ trong kết luận có căn cứ": 0.8761742100768574
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.8414627013764289,
+       0.8696500418247973
+      ],
+      "sai trong kết luận": [
+       0.0028620492272467086,
+       0.008472369082782672
+      ],
+      "sai trên mọi lượt": [
+       0.0024794210446322175,
+       0.007196077618376317
+      ],
+      "precision vi phạm": [
+       0.16644736842105262,
+       0.625
+      ],
+      "recall vi phạm": [
+       0.0033954418577882652,
+       0.020003663003662984
+      ],
+      "F1 vi phạm": [
+       0.00667779632721202,
+       0.03873811048106819
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": [
+       0.8452544773929456,
+       0.9041229606269264
+      ]
+     }
+    },
+    "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+     "đếm": {
+      "pairs": 3858,
+      "concluded": 3858,
+      "wrong": 24,
+      "violations": 563,
+      "claimed": 571,
+      "claimed right": 555,
+      "with grounds": 1396,
+      "grounds right": 1218
+     },
+     "tỷ lệ": {
+      "độ phủ": 1.0,
+      "sai trong kết luận": 0.006220839813374806,
+      "sai trên mọi lượt": 0.006220839813374806,
+      "precision vi phạm": 0.9719789842381786,
+      "recall vi phạm": 0.9857904085257548,
+      "F1 vi phạm": 0.9788359788359788,
+      "đúng căn cứ trong kết luận có căn cứ": 0.8724928366762178
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       1.0,
+       1.0
+      ],
+      "sai trong kết luận": [
+       0.0036380413989306913,
+       0.009151034565093924
+      ],
+      "sai trên mọi lượt": [
+       0.0036380413989306913,
+       0.009151034565093924
+      ],
+      "precision vi phạm": [
+       0.9564371895073756,
+       0.9855855855855856
+      ],
+      "recall vi phạm": [
+       0.9738486468967752,
+       0.9961685823754789
+      ],
+      "F1 vi phạm": [
+       0.9691780821917808,
+       0.9873214781608283
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": [
+       0.8431087821349451,
+       0.8985821204683665
+      ]
+     }
+    },
+    "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+     "đếm": {
+      "pairs": 3858,
+      "concluded": 3858,
+      "wrong": 24,
+      "violations": 563,
+      "claimed": 571,
+      "claimed right": 555,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 1.0,
+      "sai trong kết luận": 0.006220839813374806,
+      "sai trên mọi lượt": 0.006220839813374806,
+      "precision vi phạm": 0.9719789842381786,
+      "recall vi phạm": 0.9857904085257548,
+      "F1 vi phạm": 0.9788359788359788,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       1.0,
+       1.0
+      ],
+      "sai trong kết luận": [
+       0.0036380413989306913,
+       0.009151034565093924
+      ],
+      "sai trên mọi lượt": [
+       0.0036380413989306913,
+       0.009151034565093924
+      ],
+      "precision vi phạm": [
+       0.9564371895073756,
+       0.9855855855855856
+      ],
+      "recall vi phạm": [
+       0.9738486468967752,
+       0.9961685823754789
+      ],
+      "F1 vi phạm": [
+       0.9691780821917808,
+       0.9873214781608283
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "v9.0": {
+     "đếm": {
+      "pairs": 3858,
+      "concluded": 3858,
+      "wrong": 24,
+      "violations": 563,
+      "claimed": 571,
+      "claimed right": 555,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 1.0,
+      "sai trong kết luận": 0.006220839813374806,
+      "sai trên mọi lượt": 0.006220839813374806,
+      "precision vi phạm": 0.9719789842381786,
+      "recall vi phạm": 0.9857904085257548,
+      "F1 vi phạm": 0.9788359788359788,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       1.0,
+       1.0
+      ],
+      "sai trong kết luận": [
+       0.0036380413989306913,
+       0.009151034565093924
+      ],
+      "sai trên mọi lượt": [
+       0.0036380413989306913,
+       0.009151034565093924
+      ],
+      "precision vi phạm": [
+       0.9564371895073756,
+       0.9855855855855856
+      ],
+      "recall vi phạm": [
+       0.9738486468967752,
+       0.9961685823754789
+      ],
+      "F1 vi phạm": [
+       0.9691780821917808,
+       0.9873214781608283
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "SQL trên log có lỗi": {
+     "đếm": {
+      "pairs": 3858,
+      "concluded": 3615,
+      "wrong": 86,
+      "violations": 563,
+      "claimed": 594,
+      "claimed right": 518,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.9370139968895801,
+      "sai trong kết luận": 0.02378976486860304,
+      "sai trên mọi lượt": 0.022291342664593053,
+      "precision vi phạm": 0.8720538720538721,
+      "recall vi phạm": 0.9200710479573713,
+      "F1 vi phạm": 0.8954191875540191,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.921466288539034,
+       0.9506114249334001
+      ],
+      "sai trong kết luận": [
+       0.017500464700017926,
+       0.030694261062651638
+      ],
+      "sai trên mọi lượt": [
+       0.016435203200820755,
+       0.02865029413801809
+      ],
+      "precision vi phạm": [
+       0.8341892843481586,
+       0.9062598182226211
+      ],
+      "recall vi phạm": [
+       0.8942144529376921,
+       0.9439446635026537
+      ],
+      "F1 vi phạm": [
+       0.8711653891855229,
+       0.9170027551260949
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    }
+   }
+  },
+  "outage": {
+   "hồ sơ gốc": 125,
+   "log": 375,
+   "bản ghi": 12030,
+   "quy tắc": 21,
+   "lượt không có nhãn đạt hoặc vi phạm": 2751,
+   "mili giây mỗi log": {
+    "kienquang 1310a41": 103.47595306667547,
+    "v10.2": 33.249082133312186
+   },
+   "cách": {
+    "kienquang 1310a41": {
+     "đếm": {
+      "pairs": 5124,
+      "concluded": 5091,
+      "wrong": 704,
+      "violations": 753,
+      "claimed": 712,
+      "claimed right": 378,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.9935597189695551,
+      "sai trong kết luận": 0.1382832449420546,
+      "sai trên mọi lượt": 0.13739266198282593,
+      "precision vi phạm": 0.5308988764044944,
+      "recall vi phạm": 0.50199203187251,
+      "F1 vi phạm": 0.5160409556313993,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.9893635710967524,
+       0.9967954455051711
+      ],
+      "sai trong kết luận": [
+       0.1252397390404873,
+       0.1514192823856968
+      ],
+      "sai trên mọi lượt": [
+       0.12438911078114104,
+       0.15055764868845287
+      ],
+      "precision vi phạm": [
+       0.45091758801946286,
+       0.6019121643222506
+      ],
+      "recall vi phạm": [
+       0.43119530592619304,
+       0.5607767241233199
+      ],
+      "F1 vi phạm": [
+       0.4449642760801475,
+       0.57313253081905
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "kienquang 1310a41, cùng quy ước R12": {
+     "đếm": {
+      "pairs": 5124,
+      "concluded": 5093,
+      "wrong": 490,
+      "violations": 753,
+      "claimed": 934,
+      "claimed right": 597,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.9939500390320063,
+      "sai trong kết luận": 0.09621048497938346,
+      "sai trên mọi lượt": 0.09562841530054644,
+      "precision vi phạm": 0.639186295503212,
+      "recall vi phạm": 0.7928286852589641,
+      "F1 vi phạm": 0.7077652637818613,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.9897100877288134,
+       0.9970948387666481
+      ],
+      "sai trong kết luận": [
+       0.08263747733310842,
+       0.10973647025657436
+      ],
+      "sai trên mọi lượt": [
+       0.08224920334295335,
+       0.10921576974888605
+      ],
+      "precision vi phạm": [
+       0.5851575243281762,
+       0.6915060051730706
+      ],
+      "recall vi phạm": [
+       0.7557981492192019,
+       0.8325599385078336
+      ],
+      "F1 vi phạm": [
+       0.6703495700069272,
+       0.7451234952857176
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "v10.2": {
+     "đếm": {
+      "pairs": 5124,
+      "concluded": 3334,
+      "wrong": 5,
+      "violations": 753,
+      "claimed": 16,
+      "claimed right": 13,
+      "with grounds": 1152,
+      "grounds right": 1116
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.650663544106167,
+      "sai trong kết luận": 0.0014997000599880025,
+      "sai trên mọi lượt": 0.000975800156128025,
+      "precision vi phạm": 0.8125,
+      "recall vi phạm": 0.017264276228419653,
+      "F1 vi phạm": 0.033810143042912875,
+      "đúng căn cứ trong kết luận có căn cứ": 0.96875
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.6221890497374561,
+       0.6784453063946809
+      ],
+      "sai trong kết luận": [
+       0.0,
+       0.0035768845785973257
+      ],
+      "sai trên mọi lượt": [
+       0.0,
+       0.002313812454347035
+      ],
+      "precision vi phạm": [
+       0.5555555555555556,
+       1.0
+      ],
+      "recall vi phạm": [
+       0.007904360275123711,
+       0.028457261712694935
+      ],
+      "F1 vi phạm": [
+       0.015604174758921183,
+       0.05519053876478318
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": [
+       0.9530199854824123,
+       0.9821296768079848
+      ]
+     }
+    },
+    "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+     "đếm": {
+      "pairs": 5124,
+      "concluded": 3759,
+      "wrong": 5,
+      "violations": 753,
+      "claimed": 441,
+      "claimed right": 438,
+      "with grounds": 1290,
+      "grounds right": 1242
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.7336065573770492,
+      "sai trong kết luận": 0.0013301409949454642,
+      "sai trên mọi lượt": 0.000975800156128025,
+      "precision vi phạm": 0.9931972789115646,
+      "recall vi phạm": 0.5816733067729084,
+      "F1 vi phạm": 0.7336683417085427,
+      "đúng căn cứ trong kết luận có căn cứ": 0.9627906976744186
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.7048600756072699,
+       0.7611656242644339
+      ],
+      "sai trong kết luận": [
+       0.0,
+       0.0031439953069522944
+      ],
+      "sai trên mọi lượt": [
+       0.0,
+       0.002313812454347035
+      ],
+      "precision vi phạm": [
+       0.9829424307036247,
+       1.0
+      ],
+      "recall vi phạm": [
+       0.5183587467524434,
+       0.6479944668623134
+      ],
+      "F1 vi phạm": [
+       0.6814665311970743,
+       0.7846697509285872
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": [
+       0.9464976710759521,
+       0.9769199305431816
+      ]
+     }
+    },
+    "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+     "đếm": {
+      "pairs": 5124,
+      "concluded": 4194,
+      "wrong": 227,
+      "violations": 753,
+      "claimed": 841,
+      "claimed right": 619,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.8185011709601874,
+      "sai trong kết luận": 0.05412494039103481,
+      "sai trên mọi lượt": 0.044301327088212335,
+      "precision vi phạm": 0.7360285374554102,
+      "recall vi phạm": 0.8220451527224436,
+      "F1 vi phạm": 0.7766624843161857,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.7952036914247558,
+       0.8406233506454112
+      ],
+      "sai trong kết luận": [
+       0.04386385426653883,
+       0.06543214723183635
+      ],
+      "sai trên mọi lượt": [
+       0.03614693239546698,
+       0.053057764675411734
+      ],
+      "precision vi phạm": [
+       0.6867301716566422,
+       0.7825084798026519
+      ],
+      "recall vi phạm": [
+       0.7847434162114547,
+       0.8573283235581622
+      ],
+      "F1 vi phạm": [
+       0.7416479383689322,
+       0.8084921561622221
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "v9.0": {
+     "đếm": {
+      "pairs": 5124,
+      "concluded": 3759,
+      "wrong": 5,
+      "violations": 753,
+      "claimed": 441,
+      "claimed right": 438,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.7336065573770492,
+      "sai trong kết luận": 0.0013301409949454642,
+      "sai trên mọi lượt": 0.000975800156128025,
+      "precision vi phạm": 0.9931972789115646,
+      "recall vi phạm": 0.5816733067729084,
+      "F1 vi phạm": 0.7336683417085427,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.7048600756072699,
+       0.7611656242644339
+      ],
+      "sai trong kết luận": [
+       0.0,
+       0.0031439953069522944
+      ],
+      "sai trên mọi lượt": [
+       0.0,
+       0.002313812454347035
+      ],
+      "precision vi phạm": [
+       0.9829424307036247,
+       1.0
+      ],
+      "recall vi phạm": [
+       0.5183587467524434,
+       0.6479944668623134
+      ],
+      "F1 vi phạm": [
+       0.6814665311970743,
+       0.7846697509285872
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "SQL trên log có lỗi": {
+     "đếm": {
+      "pairs": 5124,
+      "concluded": 4103,
+      "wrong": 275,
+      "violations": 753,
+      "claimed": 864,
+      "claimed right": 595,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.8007416081186572,
+      "sai trong kết luận": 0.06702412868632708,
+      "sai trên mọi lượt": 0.05366900858704137,
+      "precision vi phạm": 0.6886574074074074,
+      "recall vi phạm": 0.7901726427622842,
+      "F1 vi phạm": 0.7359307359307359,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.7773231129088195,
+       0.824260890624527
+      ],
+      "sai trong kết luận": [
+       0.05540464163855003,
+       0.07962562590402317
+      ],
+      "sai trên mọi lượt": [
+       0.04488382304885355,
+       0.0629372705679119
+      ],
+      "precision vi phạm": [
+       0.6388475579564538,
+       0.7377442213621104
+      ],
+      "recall vi phạm": [
+       0.7529868760253106,
+       0.8259138883064234
+      ],
+      "F1 vi phạm": [
+       0.6987455064820919,
+       0.7697963547778959
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    }
+   },
+   "từng quy tắc": {
+    "R01": {
+     "kienquang 1310a41": {
+      "pairs": 375,
+      "concluded": 375,
+      "wrong": 19,
+      "violations": 0,
+      "claimed": 19,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 375,
+      "concluded": 375,
+      "wrong": 19,
+      "violations": 0,
+      "claimed": 19,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 375,
+      "concluded": 303,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 297,
+      "grounds right": 296
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 375,
+      "concluded": 303,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 297,
+      "grounds right": 296
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 375,
+      "concluded": 322,
+      "wrong": 19,
+      "violations": 0,
+      "claimed": 19,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 375,
+      "concluded": 303,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 375,
+      "concluded": 315,
+      "wrong": 19,
+      "violations": 0,
+      "claimed": 19,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R02": {
+     "kienquang 1310a41": {
+      "pairs": 60,
+      "concluded": 60,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 60,
+      "concluded": 60,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 60,
+      "concluded": 40,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 60,
+      "concluded": 40,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 60,
+      "concluded": 40,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 60,
+      "concluded": 40,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 60,
+      "concluded": 40,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R04": {
+     "kienquang 1310a41": {
+      "pairs": 375,
+      "concluded": 372,
+      "wrong": 1,
+      "violations": 0,
+      "claimed": 1,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 375,
+      "concluded": 372,
+      "wrong": 1,
+      "violations": 0,
+      "claimed": 1,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 375,
+      "concluded": 310,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 375,
+      "concluded": 310,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 375,
+      "concluded": 310,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 375,
+      "concluded": 310,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 375,
+      "concluded": 305,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R05": {
+     "kienquang 1310a41": {
+      "pairs": 375,
+      "concluded": 373,
+      "wrong": 56,
+      "violations": 75,
+      "claimed": 82,
+      "claimed right": 50,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 375,
+      "concluded": 373,
+      "wrong": 56,
+      "violations": 75,
+      "claimed": 82,
+      "claimed right": 50,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 375,
+      "concluded": 206,
+      "wrong": 1,
+      "violations": 75,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 205,
+      "grounds right": 199
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 375,
+      "concluded": 226,
+      "wrong": 1,
+      "violations": 75,
+      "claimed": 20,
+      "claimed right": 20,
+      "with grounds": 222,
+      "grounds right": 215
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 375,
+      "concluded": 311,
+      "wrong": 38,
+      "violations": 75,
+      "claimed": 94,
+      "claimed right": 59,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 375,
+      "concluded": 226,
+      "wrong": 1,
+      "violations": 75,
+      "claimed": 20,
+      "claimed right": 20,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 375,
+      "concluded": 305,
+      "wrong": 41,
+      "violations": 75,
+      "claimed": 93,
+      "claimed right": 55,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R08": {
+     "kienquang 1310a41": {
+      "pairs": 375,
+      "concluded": 374,
+      "wrong": 33,
+      "violations": 0,
+      "claimed": 33,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 375,
+      "concluded": 374,
+      "wrong": 33,
+      "violations": 0,
+      "claimed": 33,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 375,
+      "concluded": 304,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 304,
+      "grounds right": 288
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 375,
+      "concluded": 304,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 304,
+      "grounds right": 288
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 375,
+      "concluded": 337,
+      "wrong": 33,
+      "violations": 0,
+      "claimed": 33,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 375,
+      "concluded": 304,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 375,
+      "concluded": 337,
+      "wrong": 33,
+      "violations": 0,
+      "claimed": 33,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R09": {
+     "kienquang 1310a41": {
+      "pairs": 375,
+      "concluded": 374,
+      "wrong": 59,
+      "violations": 75,
+      "claimed": 88,
+      "claimed right": 52,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 375,
+      "concluded": 374,
+      "wrong": 59,
+      "violations": 75,
+      "claimed": 88,
+      "claimed right": 52,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 375,
+      "concluded": 210,
+      "wrong": 1,
+      "violations": 75,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 210,
+      "grounds right": 201
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 375,
+      "concluded": 228,
+      "wrong": 1,
+      "violations": 75,
+      "claimed": 18,
+      "claimed right": 18,
+      "with grounds": 225,
+      "grounds right": 215
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 375,
+      "concluded": 320,
+      "wrong": 43,
+      "violations": 75,
+      "claimed": 103,
+      "claimed right": 62,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 375,
+      "concluded": 228,
+      "wrong": 1,
+      "violations": 75,
+      "claimed": 18,
+      "claimed right": 18,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 375,
+      "concluded": 316,
+      "wrong": 47,
+      "violations": 75,
+      "claimed": 102,
+      "claimed right": 58,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R12": {
+     "kienquang 1310a41": {
+      "pairs": 273,
+      "concluded": 271,
+      "wrong": 250,
+      "violations": 255,
+      "claimed": 3,
+      "claimed right": 3,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 273,
+      "concluded": 273,
+      "wrong": 36,
+      "violations": 255,
+      "claimed": 225,
+      "claimed right": 222,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 273,
+      "concluded": 25,
+      "wrong": 3,
+      "violations": 255,
+      "claimed": 16,
+      "claimed right": 13,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 273,
+      "concluded": 236,
+      "wrong": 3,
+      "violations": 255,
+      "claimed": 227,
+      "claimed right": 224,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 273,
+      "concluded": 240,
+      "wrong": 3,
+      "violations": 255,
+      "claimed": 231,
+      "claimed right": 228,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 273,
+      "concluded": 236,
+      "wrong": 3,
+      "violations": 255,
+      "claimed": 227,
+      "claimed right": 224,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 273,
+      "concluded": 234,
+      "wrong": 3,
+      "violations": 255,
+      "claimed": 225,
+      "claimed right": 222,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R18": {
+     "kienquang 1310a41": {
+      "pairs": 321,
+      "concluded": 319,
+      "wrong": 12,
+      "violations": 0,
+      "claimed": 12,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 321,
+      "concluded": 319,
+      "wrong": 12,
+      "violations": 0,
+      "claimed": 12,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 321,
+      "concluded": 232,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 321,
+      "concluded": 232,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 321,
+      "concluded": 232,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 321,
+      "concluded": 232,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 321,
+      "concluded": 228,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R20": {
+     "kienquang 1310a41": {
+      "pairs": 375,
+      "concluded": 375,
+      "wrong": 39,
+      "violations": 60,
+      "claimed": 99,
+      "claimed right": 60,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 375,
+      "concluded": 375,
+      "wrong": 39,
+      "violations": 60,
+      "claimed": 99,
+      "claimed right": 60,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 375,
+      "concluded": 315,
+      "wrong": 0,
+      "violations": 60,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 375,
+      "concluded": 364,
+      "wrong": 0,
+      "violations": 60,
+      "claimed": 49,
+      "claimed right": 49,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 375,
+      "concluded": 375,
+      "wrong": 0,
+      "violations": 60,
+      "claimed": 60,
+      "claimed right": 60,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 375,
+      "concluded": 364,
+      "wrong": 0,
+      "violations": 60,
+      "claimed": 49,
+      "claimed right": 49,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 375,
+      "concluded": 374,
+      "wrong": 39,
+      "violations": 60,
+      "claimed": 99,
+      "claimed right": 60,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R21": {
+     "kienquang 1310a41": {
+      "pairs": 375,
+      "concluded": 372,
+      "wrong": 58,
+      "violations": 0,
+      "claimed": 58,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 375,
+      "concluded": 372,
+      "wrong": 58,
+      "violations": 0,
+      "claimed": 58,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 375,
+      "concluded": 301,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 375,
+      "concluded": 301,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 375,
+      "concluded": 315,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 375,
+      "concluded": 301,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 375,
+      "concluded": 315,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R10": {
+     "kienquang 1310a41": {
+      "pairs": 315,
+      "concluded": 315,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 315,
+      "concluded": 315,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 315,
+      "concluded": 247,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 315,
+      "concluded": 247,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 315,
+      "concluded": 249,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 315,
+      "concluded": 247,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 315,
+      "concluded": 247,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R11": {
+     "kienquang 1310a41": {
+      "pairs": 108,
+      "concluded": 108,
+      "wrong": 1,
+      "violations": 0,
+      "claimed": 1,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 108,
+      "concluded": 108,
+      "wrong": 1,
+      "violations": 0,
+      "claimed": 1,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 108,
+      "concluded": 73,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 108,
+      "concluded": 73,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 108,
+      "concluded": 76,
+      "wrong": 3,
+      "violations": 0,
+      "claimed": 3,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 108,
+      "concluded": 73,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 108,
+      "concluded": 68,
+      "wrong": 3,
+      "violations": 0,
+      "claimed": 3,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R13": {
+     "kienquang 1310a41": {
+      "pairs": 63,
+      "concluded": 49,
+      "wrong": 4,
+      "violations": 0,
+      "claimed": 4,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 63,
+      "concluded": 49,
+      "wrong": 4,
+      "violations": 0,
+      "claimed": 4,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 63,
+      "concluded": 55,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 63,
+      "concluded": 55,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 63,
+      "concluded": 59,
+      "wrong": 4,
+      "violations": 0,
+      "claimed": 4,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 63,
+      "concluded": 55,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 63,
+      "concluded": 49,
+      "wrong": 4,
+      "violations": 0,
+      "claimed": 4,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R15": {
+     "kienquang 1310a41": {
+      "pairs": 123,
+      "concluded": 123,
+      "wrong": 21,
+      "violations": 102,
+      "claimed": 91,
+      "claimed right": 86,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 123,
+      "concluded": 123,
+      "wrong": 21,
+      "violations": 102,
+      "claimed": 91,
+      "claimed right": 86,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 123,
+      "concluded": 13,
+      "wrong": 0,
+      "violations": 102,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 13,
+      "grounds right": 11
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 123,
+      "concluded": 59,
+      "wrong": 0,
+      "violations": 102,
+      "claimed": 46,
+      "claimed right": 46,
+      "with grounds": 58,
+      "grounds right": 55
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 123,
+      "concluded": 105,
+      "wrong": 5,
+      "violations": 102,
+      "claimed": 92,
+      "claimed right": 87,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 123,
+      "concluded": 59,
+      "wrong": 0,
+      "violations": 102,
+      "claimed": 46,
+      "claimed right": 46,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 123,
+      "concluded": 103,
+      "wrong": 5,
+      "violations": 102,
+      "claimed": 90,
+      "claimed right": 85,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R16": {
+     "kienquang 1310a41": {
+      "pairs": 168,
+      "concluded": 168,
+      "wrong": 35,
+      "violations": 114,
+      "claimed": 93,
+      "claimed right": 86,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 168,
+      "concluded": 168,
+      "wrong": 35,
+      "violations": 114,
+      "claimed": 93,
+      "claimed right": 86,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 168,
+      "concluded": 26,
+      "wrong": 0,
+      "violations": 114,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 24,
+      "grounds right": 24
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 168,
+      "concluded": 73,
+      "wrong": 0,
+      "violations": 114,
+      "claimed": 47,
+      "claimed right": 47,
+      "with grounds": 71,
+      "grounds right": 65
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 168,
+      "concluded": 113,
+      "wrong": 10,
+      "violations": 114,
+      "claimed": 87,
+      "claimed right": 77,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 168,
+      "concluded": 73,
+      "wrong": 0,
+      "violations": 114,
+      "claimed": 47,
+      "claimed right": 47,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 168,
+      "concluded": 107,
+      "wrong": 10,
+      "violations": 114,
+      "claimed": 83,
+      "claimed right": 73,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R22": {
+     "kienquang 1310a41": {
+      "pairs": 108,
+      "concluded": 108,
+      "wrong": 1,
+      "violations": 0,
+      "claimed": 1,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 108,
+      "concluded": 108,
+      "wrong": 1,
+      "violations": 0,
+      "claimed": 1,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 108,
+      "concluded": 73,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 108,
+      "concluded": 73,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 108,
+      "concluded": 76,
+      "wrong": 3,
+      "violations": 0,
+      "claimed": 3,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 108,
+      "concluded": 73,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 108,
+      "concluded": 68,
+      "wrong": 3,
+      "violations": 0,
+      "claimed": 3,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R03": {
+     "kienquang 1310a41": {
+      "pairs": 192,
+      "concluded": 192,
+      "wrong": 5,
+      "violations": 0,
+      "claimed": 5,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 192,
+      "concluded": 192,
+      "wrong": 5,
+      "violations": 0,
+      "claimed": 5,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 192,
+      "concluded": 140,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 192,
+      "concluded": 140,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 192,
+      "concluded": 146,
+      "wrong": 5,
+      "violations": 0,
+      "claimed": 5,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 192,
+      "concluded": 140,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 192,
+      "concluded": 145,
+      "wrong": 5,
+      "violations": 0,
+      "claimed": 5,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R07": {
+     "kienquang 1310a41": {
+      "pairs": 192,
+      "concluded": 192,
+      "wrong": 41,
+      "violations": 30,
+      "claimed": 39,
+      "claimed right": 14,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 192,
+      "concluded": 192,
+      "wrong": 41,
+      "violations": 30,
+      "claimed": 39,
+      "claimed right": 14,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 192,
+      "concluded": 99,
+      "wrong": 0,
+      "violations": 30,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 99,
+      "grounds right": 97
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 192,
+      "concluded": 113,
+      "wrong": 0,
+      "violations": 30,
+      "claimed": 14,
+      "claimed right": 14,
+      "with grounds": 113,
+      "grounds right": 108
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 192,
+      "concluded": 132,
+      "wrong": 13,
+      "violations": 30,
+      "claimed": 33,
+      "claimed right": 20,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 192,
+      "concluded": 113,
+      "wrong": 0,
+      "violations": 30,
+      "claimed": 14,
+      "claimed right": 14,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 192,
+      "concluded": 129,
+      "wrong": 15,
+      "violations": 30,
+      "claimed": 32,
+      "claimed right": 17,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R14": {
+     "kienquang 1310a41": {
+      "pairs": 192,
+      "concluded": 191,
+      "wrong": 19,
+      "violations": 0,
+      "claimed": 19,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 192,
+      "concluded": 191,
+      "wrong": 19,
+      "violations": 0,
+      "claimed": 19,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 192,
+      "concluded": 129,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 192,
+      "concluded": 129,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 192,
+      "concluded": 146,
+      "wrong": 17,
+      "violations": 0,
+      "claimed": 17,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 192,
+      "concluded": 129,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 192,
+      "concluded": 140,
+      "wrong": 17,
+      "violations": 0,
+      "claimed": 17,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R17": {
+     "kienquang 1310a41": {
+      "pairs": 192,
+      "concluded": 189,
+      "wrong": 28,
+      "violations": 42,
+      "claimed": 42,
+      "claimed right": 27,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 192,
+      "concluded": 189,
+      "wrong": 28,
+      "violations": 42,
+      "claimed": 42,
+      "claimed right": 27,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 192,
+      "concluded": 105,
+      "wrong": 0,
+      "violations": 42,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 192,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 42,
+      "claimed": 20,
+      "claimed right": 20,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 192,
+      "concluded": 144,
+      "wrong": 13,
+      "violations": 42,
+      "claimed": 39,
+      "claimed right": 26,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 192,
+      "concluded": 125,
+      "wrong": 0,
+      "violations": 42,
+      "claimed": 20,
+      "claimed right": 20,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 192,
+      "concluded": 138,
+      "wrong": 13,
+      "violations": 42,
+      "claimed": 38,
+      "claimed right": 25,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    },
+    "R19": {
+     "kienquang 1310a41": {
+      "pairs": 192,
+      "concluded": 191,
+      "wrong": 22,
+      "violations": 0,
+      "claimed": 22,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "kienquang 1310a41, cùng quy ước R12": {
+      "pairs": 192,
+      "concluded": 191,
+      "wrong": 22,
+      "violations": 0,
+      "claimed": 22,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2": {
+      "pairs": 192,
+      "concluded": 128,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+      "pairs": 192,
+      "concluded": 128,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+      "pairs": 192,
+      "concluded": 146,
+      "wrong": 18,
+      "violations": 0,
+      "claimed": 18,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "v9.0": {
+      "pairs": 192,
+      "concluded": 128,
+      "wrong": 0,
+      "violations": 0,
+      "claimed": 0,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "SQL trên log có lỗi": {
+      "pairs": 192,
+      "concluded": 140,
+      "wrong": 18,
+      "violations": 0,
+      "claimed": 18,
+      "claimed right": 0,
+      "with grounds": 0,
+      "grounds right": 0
+     }
+    }
+   },
+   "trên đúng các lượt v10.2 kết luận khi chính sách đã trả lời": {
+    "kienquang 1310a41": {
+     "đếm": {
+      "pairs": 3759,
+      "concluded": 3737,
+      "wrong": 286,
+      "violations": 440,
+      "claimed": 230,
+      "claimed right": 191,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.99414737962224,
+      "sai trong kết luận": 0.07653197752207654,
+      "sai trên mọi lượt": 0.07608406491088056,
+      "precision vi phạm": 0.8304347826086956,
+      "recall vi phạm": 0.4340909090909091,
+      "F1 vi phạm": 0.5701492537313433,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.9888078639856418,
+       0.9978820427418099
+      ],
+      "sai trong kết luận": [
+       0.06822627218123095,
+       0.08521414634341892
+      ],
+      "sai trên mọi lượt": [
+       0.06790170410028727,
+       0.08467428067352262
+      ],
+      "precision vi phạm": [
+       0.7653049247868161,
+       0.8819296722378989
+      ],
+      "recall vi phạm": [
+       0.3516788179255371,
+       0.507437530622244
+      ],
+      "F1 vi phạm": [
+       0.4856561677105222,
+       0.6389722307734811
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "kienquang 1310a41, cùng quy ước R12": {
+     "đếm": {
+      "pairs": 3759,
+      "concluded": 3739,
+      "wrong": 74,
+      "violations": 440,
+      "claimed": 450,
+      "claimed right": 408,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.9946794360202181,
+      "sai trong kết luận": 0.019791388071676918,
+      "sai trên mọi lượt": 0.01968608672519287,
+      "precision vi phạm": 0.9066666666666666,
+      "recall vi phạm": 0.9272727272727272,
+      "F1 vi phạm": 0.9168539325842696,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.9894073943904081,
+       0.9982305221732983
+      ],
+      "sai trong kết luận": [
+       0.014794366966126729,
+       0.0254349729437825
+      ],
+      "sai trên mọi lượt": [
+       0.014724830140804465,
+       0.025297425265809016
+      ],
+      "precision vi phạm": [
+       0.8781998910675382,
+       0.9328657074340526
+      ],
+      "recall vi phạm": [
+       0.8930919751380467,
+       0.9596035543403963
+      ],
+      "F1 vi phạm": [
+       0.8961398625025707,
+       0.9357174462705437
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "v10.2": {
+     "đếm": {
+      "pairs": 3759,
+      "concluded": 3334,
+      "wrong": 5,
+      "violations": 440,
+      "claimed": 16,
+      "claimed right": 13,
+      "with grounds": 1152,
+      "grounds right": 1116
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.8869380154296356,
+      "sai trong kết luận": 0.0014997000599880025,
+      "sai trên mọi lượt": 0.0013301409949454642,
+      "precision vi phạm": 0.8125,
+      "recall vi phạm": 0.029545454545454545,
+      "F1 vi phạm": 0.05701754385964912,
+      "đúng căn cứ trong kết luận có căn cứ": 0.96875
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.8734311023056823,
+       0.8998091471557689
+      ],
+      "sai trong kết luận": [
+       0.0,
+       0.0035768845785973257
+      ],
+      "sai trên mọi lượt": [
+       0.0,
+       0.0031439953069522944
+      ],
+      "precision vi phạm": [
+       0.5555555555555556,
+       1.0
+      ],
+      "recall vi phạm": [
+       0.013635590599876313,
+       0.04783834819678313
+      ],
+      "F1 vi phạm": [
+       0.02666666666666667,
+       0.09091379634857893
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": [
+       0.9530199854824123,
+       0.9821296768079848
+      ]
+     }
+    },
+    "v10.2, chính sách đã trả lời như cách hiểu hiện tại": {
+     "đếm": {
+      "pairs": 3759,
+      "concluded": 3759,
+      "wrong": 5,
+      "violations": 440,
+      "claimed": 441,
+      "claimed right": 438,
+      "with grounds": 1290,
+      "grounds right": 1242
+     },
+     "tỷ lệ": {
+      "độ phủ": 1.0,
+      "sai trong kết luận": 0.0013301409949454642,
+      "sai trên mọi lượt": 0.0013301409949454642,
+      "precision vi phạm": 0.9931972789115646,
+      "recall vi phạm": 0.9954545454545455,
+      "F1 vi phạm": 0.9943246311010215,
+      "đúng căn cứ trong kết luận có căn cứ": 0.9627906976744186
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       1.0,
+       1.0
+      ],
+      "sai trong kết luận": [
+       0.0,
+       0.0031439953069522944
+      ],
+      "sai trên mọi lượt": [
+       0.0,
+       0.0031439953069522944
+      ],
+      "precision vi phạm": [
+       0.9829424307036247,
+       1.0
+      ],
+      "recall vi phạm": [
+       0.9841552538487381,
+       1.0
+      ],
+      "F1 vi phạm": [
+       0.9871451255096075,
+       1.0
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": [
+       0.9464976710759521,
+       0.9769199305431816
+      ]
+     }
+    },
+    "v10.2, chính sách đã trả lời, phần bỏ ngỏ lấy SQL": {
+     "đếm": {
+      "pairs": 3759,
+      "concluded": 3759,
+      "wrong": 5,
+      "violations": 440,
+      "claimed": 441,
+      "claimed right": 438,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 1.0,
+      "sai trong kết luận": 0.0013301409949454642,
+      "sai trên mọi lượt": 0.0013301409949454642,
+      "precision vi phạm": 0.9931972789115646,
+      "recall vi phạm": 0.9954545454545455,
+      "F1 vi phạm": 0.9943246311010215,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       1.0,
+       1.0
+      ],
+      "sai trong kết luận": [
+       0.0,
+       0.0031439953069522944
+      ],
+      "sai trên mọi lượt": [
+       0.0,
+       0.0031439953069522944
+      ],
+      "precision vi phạm": [
+       0.9829424307036247,
+       1.0
+      ],
+      "recall vi phạm": [
+       0.9841552538487381,
+       1.0
+      ],
+      "F1 vi phạm": [
+       0.9871451255096075,
+       1.0
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "v9.0": {
+     "đếm": {
+      "pairs": 3759,
+      "concluded": 3759,
+      "wrong": 5,
+      "violations": 440,
+      "claimed": 441,
+      "claimed right": 438,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 1.0,
+      "sai trong kết luận": 0.0013301409949454642,
+      "sai trên mọi lượt": 0.0013301409949454642,
+      "precision vi phạm": 0.9931972789115646,
+      "recall vi phạm": 0.9954545454545455,
+      "F1 vi phạm": 0.9943246311010215,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       1.0,
+       1.0
+      ],
+      "sai trong kết luận": [
+       0.0,
+       0.0031439953069522944
+      ],
+      "sai trên mọi lượt": [
+       0.0,
+       0.0031439953069522944
+      ],
+      "precision vi phạm": [
+       0.9829424307036247,
+       1.0
+      ],
+      "recall vi phạm": [
+       0.9841552538487381,
+       1.0
+      ],
+      "F1 vi phạm": [
+       0.9871451255096075,
+       1.0
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    },
+    "SQL trên log có lỗi": {
+     "đếm": {
+      "pairs": 3759,
+      "concluded": 3668,
+      "wrong": 53,
+      "violations": 440,
+      "claimed": 464,
+      "claimed right": 414,
+      "with grounds": 0,
+      "grounds right": 0
+     },
+     "tỷ lệ": {
+      "độ phủ": 0.9757914338919925,
+      "sai trong kết luận": 0.014449291166848418,
+      "sai trên mọi lượt": 0.01409949454642192,
+      "precision vi phạm": 0.8922413793103449,
+      "recall vi phạm": 0.9409090909090909,
+      "F1 vi phạm": 0.915929203539823,
+      "đúng căn cứ trong kết luận có căn cứ": null
+     },
+     "khoảng 95% theo hồ sơ gốc": {
+      "độ phủ": [
+       0.9659527327573141,
+       0.9843087758640873
+      ],
+      "sai trong kết luận": [
+       0.010330854493670629,
+       0.019123781588394725
+      ],
+      "sai trên mọi lượt": [
+       0.0101113580447818,
+       0.01864891810058341
+      ],
+      "precision vi phạm": [
+       0.8600404551133225,
+       0.9228862379750071
+      ],
+      "recall vi phạm": [
+       0.9009101915855948,
+       0.9722222222222222
+      ],
+      "F1 vi phạm": [
+       0.8917425328322939,
+       0.9378410932234196
+      ],
+      "đúng căn cứ trong kết luận có căn cứ": null
+     }
+    }
+   }
+  }
+ },
+ "notes": [
+  "Nhãn là SQL của dự án trên log sạch. Vì vậy nhãn theo cách hiểu quy tắc của phía ta, có lợi cho phía ta.",
+  "`clean` là log công khai như nó vốn có. Ở đó SQL trùng với nhãn vì chính nó là nhãn, nên hàng SQL và hàng lấy SQL cho phần bỏ ngỏ không nói lên điều gì.",
+  "`edits` và `outage`: lỗi được cài thêm vào log công khai. Đây không phải lỗi gặp thật.",
+  "Quyền: cả hai bên thấy toàn bộ log có lỗi. Chi phí gọi mô hình: 0 ở chế độ này.",
+  "R06 không có nhãn tham chiếu nên đứng ngoài mẫu số của mọi cách; các lượt kiểm chỉ gồm 21 quy tắc.",
+  "Phía kia trả nhãn và lời giải thích, không trả mã bản ghi, nên cột căn cứ chỉ có ở v10.2. Đúng căn cứ nghĩa là kết luận đúng và dựa trên đúng các bản ghi của log sạch.",
+  "Câu trả lời chính sách trong hai cách \"đã trả lời\" là giả lập: cách hiểu hiện tại, cũng là cách nhãn dùng.",
+  "Mỗi hồ sơ được phán bằng mô hình và bộ gác không học từ nhóm của nó.",
+  "Dev đã được xem nhiều lần. Các số chỉ mô tả."
+ ]
+}

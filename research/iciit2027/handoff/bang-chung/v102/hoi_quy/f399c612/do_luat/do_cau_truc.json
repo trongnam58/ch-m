@@ -1,0 +1,115 @@
+{
+ "mã": {
+  "v10": "f399c612672a94afa4732bf2dfcbde151fd2322d3d4ea51d3ce9ba465ee9f408",
+  "v90": "d7ac7623a9dc7bf54ca6bfe5cf094f67224f4a3c0fd1ec9e404a72d70a044194",
+  "openlaw": "7b1d433c246e2602e9a931161620101c35b6726b854e4f42e99884ac2ea561bb",
+  "version": "10.2"
+ },
+ "kết quả": {
+  "32008L0048.fmx4.zip": {
+   "khoản hoặc điều có chữ": "89/89",
+   "thừa khoản": [],
+   "thiếu khoản": [],
+   "điểm": "132/132",
+   "thừa điểm": [],
+   "thiếu điểm": []
+  },
+  "32008L0048.xhtml": {
+   "khoản hoặc điều có chữ": "89/89",
+   "thừa khoản": [],
+   "thiếu khoản": [],
+   "điểm": "132/132",
+   "thừa điểm": [],
+   "thiếu điểm": []
+  },
+  "32008L0048.pdf": {
+   "khoản hoặc điều có chữ": "89/89",
+   "thừa khoản": [],
+   "thiếu khoản": [],
+   "điểm": "132/132",
+   "thừa điểm": [],
+   "thiếu điểm": []
+  },
+  "02008L0048-20190726.fmx4.zip": {
+   "khoản hoặc điều có chữ": "94/96",
+   "thừa khoản": [],
+   "thiếu khoản": [
+    "Art25(1)",
+    "Art25(2)"
+   ],
+   "điểm": "132/132",
+   "thừa điểm": [],
+   "thiếu điểm": []
+  },
+  "02008L0048-20190726.xhtml": {
+   "khoản hoặc điều có chữ": "94/96",
+   "thừa khoản": [],
+   "thiếu khoản": [
+    "Art25(1)",
+    "Art25(2)"
+   ],
+   "điểm": "132/132",
+   "thừa điểm": [],
+   "thiếu điểm": []
+  },
+  "32011L0083.fmx4.zip": {
+   "khoản hoặc điều có chữ": "86/86",
+   "thừa khoản": [],
+   "thiếu khoản": [],
+   "điểm": "99/99",
+   "thừa điểm": [],
+   "thiếu điểm": []
+  },
+  "32011L0083.xhtml": {
+   "khoản hoặc điều có chữ": "86/86",
+   "thừa khoản": [],
+   "thiếu khoản": [],
+   "điểm": "99/99",
+   "thừa điểm": [],
+   "thiếu điểm": []
+  },
+  "32014L0017.fmx4.zip": {
+   "khoản hoặc điều có chữ": "173/173",
+   "thừa khoản": [],
+   "thiếu khoản": [],
+   "điểm": "167/167",
+   "thừa điểm": [],
+   "thiếu điểm": []
+  },
+  "32014L0017.xhtml": {
+   "khoản hoặc điều có chữ": "173/173",
+   "thừa khoản": [],
+   "thiếu khoản": [],
+   "điểm": "167/167",
+   "thừa điểm": [],
+   "thiếu điểm": []
+  },
+  "32014L0017.pdf": {
+   "khoản hoặc điều có chữ": "173/173",
+   "thừa khoản": [],
+   "thiếu khoản": [],
+   "điểm": "167/167",
+   "thừa điểm": [],
+   "thiếu điểm": []
+  },
+  "32023L2225.fmx4.zip": {
+   "khoản hoặc điều có chữ": "184/184",
+   "thừa khoản": [],
+   "thiếu khoản": [],
+   "điểm": "270/270",
+   "thừa điểm": [],
+   "thiếu điểm": []
+  },
+  "32023L2225.xhtml": {
+   "khoản hoặc điều có chữ": "184/184",
+   "thừa khoản": [],
+   "thiếu khoản": [],
+   "điểm": "270/270",
+   "thừa điểm": [],
+   "thiếu điểm": []
+  },
+  "32023L2225.pdf": {
+   "không đọc": "Chỉ đọc được FORMEX (zip hoặc XML), XHTML của Văn phòng Xuất bản EU và PDF của Công báo EU."
+  }
+ }
+}

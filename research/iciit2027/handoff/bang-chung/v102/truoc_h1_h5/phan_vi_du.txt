@@ -1,0 +1,53 @@
+F...FFFFFFFFF.                                                           [100%]
+================================== FAILURES ===================================
+E   AssertionError: assert 'SATISFIED' == 'VIOLATION'
+      
+      - VIOLATION
+      + SATISFIED
+<repo>\research\iciit2027\handoff\bang-chung\kiem_ho_so\phan_vi_du.py:40: AssertionError: assert 'SATISFIED' == 'VIOLATION'
+E   AssertionError: assert 'does not apply' == 'open'
+      
+      - open
+      + does not apply
+<repo>\research\iciit2027\handoff\bang-chung\kiem_ho_so\phan_vi_du.py:96: AssertionError: assert 'does not apply' == 'open'
+E   AssertionError: assert 'does not apply' == 'open'
+      
+      - open
+      + does not apply
+<repo>\research\iciit2027\handoff\bang-chung\kiem_ho_so\phan_vi_du.py:96: AssertionError: assert 'does not apply' == 'open'
+E   AssertionError: assert 'does not apply' == 'open'
+      
+      - open
+      + does not apply
+<repo>\research\iciit2027\handoff\bang-chung\kiem_ho_so\phan_vi_du.py:96: AssertionError: assert 'does not apply' == 'open'
+E   AssertionError: assert 'applies' == 'open'
+      
+      - open
+      + applies
+<repo>\research\iciit2027\handoff\bang-chung\kiem_ho_so\phan_vi_du.py:96: AssertionError: assert 'applies' == 'open'
+E   AssertionError: assert 'SATISFIED' == 'UNKNOWN'
+      
+      - UNKNOWN
+      + SATISFIED
+<repo>\research\iciit2027\handoff\bang-chung\kiem_ho_so\phan_vi_du.py:104: AssertionError: assert 'SATISFIED' == 'UNKNOWN'
+E   AssertionError: assert 'SATISFIED' == 'UNKNOWN'
+      
+      - UNKNOWN
+      + SATISFIED
+<repo>\research\iciit2027\handoff\bang-chung\kiem_ho_so\phan_vi_du.py:104: AssertionError: assert 'SATISFIED' == 'UNKNOWN'
+E   AssertionError: assert 'SATISFIED' == 'UNKNOWN'
+      
+      - UNKNOWN
+      + SATISFIED
+<repo>\research\iciit2027\handoff\bang-chung\kiem_ho_so\phan_vi_du.py:104: AssertionError: assert 'SATISFIED' == 'UNKNOWN'
+E   assert False
+     +  where False = all(<generator object test_keep_both_document_requirements.<locals>.<genexpr> at 0x000001674376E190>)
+---------------------------- Captured stdout call -----------------------------
+['[rA, rB] Xem tài liệu: bản thông tin đã gửi Thứ tự đã đúng. Cần thấy trong tài liệu: Alpha.', '[rA, rB] Xem tài liệu: bản thông tin đã gửi Thứ tự đã đúng. Cần thấy trong tài liệu: Beta.']
+<repo>\research\iciit2027\handoff\bang-chung\kiem_ho_so\phan_vi_du.py:122: assert False
+E   assert not True
+     +  where True = any(<generator object test_cross_case_input_at_desk_boundary.<locals>.<genexpr> at 0x000001674376EB50>)
+---------------------------- Captured stdout call -----------------------------
+[Step(kind='PROOF', what=('bản thông tin đã gửi',), offers=(), rules=('R07',), why='Thứ tự đã đúng. Cần thấy trong tài liệu: nội dung.')]
+<repo>\research\iciit2027\handoff\bang-chung\kiem_ho_so\phan_vi_du.py:135: assert not True
+10 failed, 4 passed in 1.97s

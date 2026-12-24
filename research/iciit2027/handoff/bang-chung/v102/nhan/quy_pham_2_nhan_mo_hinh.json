@@ -1,0 +1,511 @@
+{
+ "labels": [
+  {
+   "id": "Art18(4).N2",
+   "bearer": "creditor",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  },
+  {
+   "id": "Art29(2).N2",
+   "bearer": "unstated",
+   "modality": "prohibition",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "where the period of time between the early repayment and the agreed date of termination of the credit agreement exceeds one year"
+   ],
+   "unsure": true
+  },
+  {
+   "id": "Art31(4).N2",
+   "bearer": "unstated",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "where relevant"
+   ],
+   "unsure": true
+  },
+  {
+   "id": "Art25(6).N1",
+   "bearer": "Member State",
+   "modality": "right",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  },
+  {
+   "id": "Art41(3).N1",
+   "bearer": "Member State",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  },
+  {
+   "id": "Art40(1).N1",
+   "bearer": "Member State",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "where appropriate"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art18(10).N1",
+   "bearer": "creditor",
+   "modality": "obligation",
+   "kind": "order",
+   "days": "",
+   "conditions": [
+    "Where the parties agree to change the total amount of credit after the conclusion of the credit agreement"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art20(1).N1",
+   "bearer": "unstated",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": true
+  },
+  {
+   "id": "Art42(2).N2",
+   "bearer": "Commission",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  },
+  {
+   "id": "Art26(2).N1",
+   "bearer": "unstated",
+   "modality": "deeming",
+   "kind": "window",
+   "days": "12 months and 14 days",
+   "conditions": [
+    "If the consumer has not received the contractual terms and conditions and the information in accordance with Articles 20 and 21"
+   ],
+   "unsure": true
+  },
+  {
+   "id": "Art34(2).N1",
+   "bearer": "Commission",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  },
+  {
+   "id": "Art10(5).N2",
+   "bearer": "unstated",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "Where the credit agreement references a benchmark as defined in Article 3(1), point (3), of Regulation (EU) 2016/1011 of the European Parliament and of the Council"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art18(3).N2",
+   "bearer": "unstated",
+   "modality": "deeming",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": true
+  },
+  {
+   "id": "Art18(9).N2",
+   "bearer": "creditor",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "Where applicable"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art35(1).N5",
+   "bearer": "unstated",
+   "modality": "deeming",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": true
+  },
+  {
+   "id": "Art10(1).N4",
+   "bearer": "unstated",
+   "modality": "obligation",
+   "kind": "window",
+   "days": "between one and seven days",
+   "conditions": [
+    "where applicable"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art25(5).N1",
+   "bearer": "creditor",
+   "modality": "obligation",
+   "kind": "order",
+   "days": "",
+   "conditions": [
+    "Where the overrunning is reduced or cancelled"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art18(11).N1",
+   "bearer": "Member State",
+   "modality": "right",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": true
+  },
+  {
+   "id": "Art32(1).N1",
+   "bearer": "creditor",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "when carrying out any of the following activities"
+   ],
+   "unsure": true
+  },
+  {
+   "id": "Art8(6).N1",
+   "bearer": "consumer",
+   "modality": "right",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "in specific and justified cases where the electronic medium used to communicate the standard information referred to in paragraph 3 of this Article does not allow that information to be visually displayed in a prominent and clear manner"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art35(5).N1",
+   "bearer": "Member State",
+   "modality": "prohibition",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  },
+  {
+   "id": "Art37(1).N1",
+   "bearer": "creditor",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": true
+  },
+  {
+   "id": "Art21(2).N2",
+   "bearer": "unstated",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  },
+  {
+   "id": "Art36(4).N2",
+   "bearer": "Member State",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": true
+  },
+  {
+   "id": "Art26(1).N2",
+   "bearer": "unstated",
+   "modality": "deeming",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "if that day is later than the date referred to in point (a) of this subparagraph"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art13.N1",
+   "bearer": "creditor",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "when they are presented with a personalised offer that is based on automated processing of personal data"
+   ],
+   "unsure": true
+  },
+  {
+   "id": "Art29(4).N2",
+   "bearer": "consumer",
+   "modality": "right",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "Where the compensation claimed by the creditor exceeds the loss actually suffered due to the early repayment"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art19(7).N1",
+   "bearer": "unstated",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": true
+  },
+  {
+   "id": "Art33(1).N1",
+   "bearer": "creditor",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": true
+  },
+  {
+   "id": "Art2(7).N1",
+   "bearer": "Member State",
+   "modality": "right",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "where the consumer is already in default or is likely to default on the initial credit agreement",
+    "where the following conditions are fulfilled"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art11(1).N2",
+   "bearer": "unstated",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  },
+  {
+   "id": "Art5.N1",
+   "bearer": "unstated",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "when information is provided to consumers in accordance with this Directive"
+   ],
+   "unsure": true
+  },
+  {
+   "id": "Art14(5).N2",
+   "bearer": "consumer",
+   "modality": "right",
+   "kind": "order",
+   "days": "",
+   "conditions": [
+    "if they explicitly so request"
+   ],
+   "unsure": true
+  },
+  {
+   "id": "Art22.N1",
+   "bearer": "creditor",
+   "modality": "obligation",
+   "kind": "order",
+   "days": "",
+   "conditions": [
+    "where applicable"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art45(3).N2",
+   "bearer": "unstated",
+   "modality": "deeming",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  },
+  {
+   "id": "Art46(2).N1",
+   "bearer": "Commission",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "where those platforms do not act as creditors or credit intermediaries, but facilitate the granting of credit between consumers"
+   ],
+   "unsure": true
+  },
+  {
+   "id": "Art32(3).N1",
+   "bearer": "creditor",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "when establishing and applying remuneration policies for staff responsible for the assessment of creditworthiness"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art2(4).N1",
+   "bearer": "unstated",
+   "modality": "deeming",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "In the case of credit agreements in the form of overrunning",
+    "unless otherwise determined by Member States"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art21(2).N3",
+   "bearer": "unstated",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "where applicable"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art8(7).N1",
+   "bearer": "unstated",
+   "modality": "prohibition",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": true
+  },
+  {
+   "id": "Art27(1).N1",
+   "bearer": "unstated",
+   "modality": "deeming",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": true
+  },
+  {
+   "id": "Art27(2).N1",
+   "bearer": "consumer",
+   "modality": "right",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "Where the goods or services covered by a linked credit agreement are not supplied or provided, or are supplied or provided only in part, or are not in conformity with the contract for the supply or provision thereof",
+    "if the consumer has pursued remedies against the supplier or provider but has failed to obtain the satisfaction to which he is entitled according to the law or the contract for the supply of those goods or the provision of those services"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art26(7).N1",
+   "bearer": "unstated",
+   "modality": "deeming",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "If the consumer has a right of withdrawal under paragraphs 1, 5 and 6 of this Article"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art25(3).N1",
+   "bearer": "unstated",
+   "modality": "deeming",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  },
+  {
+   "id": "Art19(1).N1",
+   "bearer": "Member State",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "in the case of cross-border credit"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art19(5).N1",
+   "bearer": "creditor",
+   "modality": "prohibition",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": true
+  },
+  {
+   "id": "Art41(8).N1",
+   "bearer": "Commission",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  },
+  {
+   "id": "Art43(1).N1",
+   "bearer": "consumer",
+   "modality": "prohibition",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  },
+  {
+   "id": "Art10(8).N1",
+   "bearer": "creditor",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "Upon request from the consumer",
+    "where applicable",
+    "provided that the creditor, at the time of the request, is willing to proceed to the conclusion of the credit agreement with the consumer"
+   ],
+   "unsure": true
+  },
+  {
+   "id": "Art31(3).N2",
+   "bearer": "Member State",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": true
+  }
+ ]
+}

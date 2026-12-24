@@ -6,11 +6,12 @@ import pytest
 
 from lawkg.tests.test_join import QUOTE, drafted
 from openlaw import questions
-from v10 import desk, proofs, store, study
+from v10 import desk, lawcheck, proofs, store, study
 from v10.tests.test_actions import MODEL, ONLINE, ONLINE_ONLY, SENT, changed
 from v10.tests.test_find import Model
 from v90.base import rights, service
 from v90.base.tests.conftest import loan
+from v90.core.graph import CREATE
 from v90.tests.conftest import flat_gate
 
 
@@ -37,10 +38,45 @@ def test_a_norm_becomes_a_rule_its_readings_and_its_exceptions():
     assert all("status" not in x for x in found.values())
 
 
-def test_the_document_of_a_norm_reaches_the_control_that_checks_the_same_order():
-    assert study.documents(CLAUSES, [RULE]) == {"R07": "bản thông tin đã gửi"}
-    assert study.documents(CLAUSES, []) == {}  # nobody confirmed the rule
-    assert study.documents(drafted(), [RULE]) == {}  # the draft says the activities prove the event fully
+def test_a_confirmed_rule_becomes_a_check_with_the_readings_nobody_refused():
+    (one,) = study.checks(CLAUSES, {}, [RULE], [])
+    assert (one.control, one.document) == ("R07", "bản thông tin đã gửi")
+    assert {v.choice for v in one.readings.values()} >= {ONLINE}
+    refused = [n for n, v in one.readings.items() if v.choice == ONLINE]
+    (less,) = study.checks(CLAUSES, {}, [RULE], refused)
+    # Refused, and still known to be: an answer to Q1 that goes against the form has to be noticed.
+    assert less.readings.keys() - less.refused == one.readings.keys() - set(refused)
+    assert less.refused == {f"{RULE}.Q1"} and one.refused == frozenset()
+    assert study.checks(CLAUSES, {}, [], []) == []  # nobody confirmed the rule
+    (proven,) = study.checks(drafted(), {}, [RULE], [])
+    assert proven.document == ""  # the draft says the activities prove the event fully
+
+
+def _claimed(links, unseen):
+    reply = {"claims": ["đã gửi", "đủ nội dung"], "unseen": unseen}
+    reply["links"] = [{"activity": a, "support": s} for a, s in links]
+    clauses = _with_gap()
+    clauses["Art5(1)"]["claims"] = {"Art5(1).N1.E1": reply}
+    return clauses
+
+
+def test_the_claims_say_what_the_document_must_show_and_where_two_readings_of_the_log_differ():
+    partial = _claimed([(SENT, "partial"), (ONLINE, "partial")], ["đủ nội dung"])
+    assert study.checks(partial, {}, [RULE], [])[0].claims == ("đủ nội dung",)
+    assert study.candidates(partial)[RULE]["disputed"] == []
+    assert study.candidates(_claimed([(SENT, "partial")], ["đủ nội dung"]))[RULE]["disputed"] == [ONLINE]
+    direct = _claimed([(SENT, "direct"), (ONLINE, "direct")], [])
+    assert study.checks(direct, {}, [RULE], [])[0].document == ""
+
+
+def test_a_draft_also_asks_what_the_linked_activities_leave_unproven(monkeypatch):
+    monkeypatch.setattr(study.extract, "draft", lambda client, name: CLAUSES[name])
+    asked = {}
+    monkeypatch.setattr(
+        study.proofs, "claims", lambda client, text, events: asked.update(events) or {"x": None}
+    )
+    out = study.draft(None, ["Art5(1)"])
+    assert set(asked) == {"Art5(1).N1.E1", "Art5(1).N1.E2"} and out["Art5(1)"]["claims"] == {"x": None}
 
 
 def test_nothing_is_verified_until_a_named_person_says_so():
@@ -57,9 +93,25 @@ def test_nothing_is_verified_until_a_named_person_says_so():
     assert store.form(found, form)["items"][one]["decision"] == "có"
     assert store.form(changed_words, form)["items"][one]["decision"] == ""
     assert store.form({}, form)["items"][one]["decision"] == "có"  # a shorter draft takes nothing back
+    edited = {**form, "items": {**form["items"], one: {**form["items"][one], "question": "khác"}}}
+    with pytest.raises(ValueError, match="câu chữ"):  # approved words that were never the candidate's
+        store.verified(found, edited)
+    assert store.form(found, edited)["items"][one]["decision"] == ""
     form["items"][one]["decision"] = "yes"
     with pytest.raises(ValueError, match="decision"):
         store.verified(found, form)
+
+
+def test_a_reading_waits_for_its_rule():
+    found = study.candidates(CLAUSES)
+    form = store.form(found) | {"reviewer": "người duyệt"}
+    reading = next(n for n, x in found.items() if x["type"] == "reading")
+    form["items"][reading]["decision"] = "có"
+    assert store.verified(found, form) == {}
+    form["items"][RULE]["decision"] = "có"
+    assert set(store.verified(found, form)) == {RULE, reading}
+    form["items"][RULE]["decision"] = "không"
+    assert store.verified(found, form) == {} and set(store.decided(found, form, "không")) == {RULE}
 
 
 def test_the_trusted_graph_holds_the_law_and_the_confirmed_part_only():
@@ -96,12 +148,18 @@ def test_a_question_is_put_once_and_its_answer_lapses_with_the_law(tmp_path):
 
 @pytest.fixture
 def ask(policy, known, tmp_path):
-    ledger, answers = service.Ledger(tmp_path / "log.jsonl"), store.Answers(tmp_path / "a.json", BOOK, "law")
+    found = study.candidates(CLAUSES)
+    online = [n for n, x in found.items() if x.get("choice") == ONLINE]
+    others = [n for n, x in found.items() if x["type"] == "reading" and n not in online]
+    checks = study.checks(CLAUSES, {}, [RULE, *online], others)
+    book = BOOK | lawcheck.book(checks)
+    ledger, answers = (
+        service.Ledger(tmp_path / "log.jsonl"),
+        store.Answers(tmp_path / "a.json", book, "law"),
+    )
 
-    def run(rows, person="User_3", rule="R07", cut=0.3, held=(), exceptions=None):
-        d = desk.Desk(
-            policy, MODEL, known, flat_gate(cut), BOOK, study.documents(CLAUSES, [RULE]), exceptions or {}
-        )
+    def run(rows, person="User_3", rule="R07", cut=0.3, held=(), exceptions=None, checks=checks):
+        d = desk.Desk(policy, MODEL, known, flat_gate(cut), BOOK, checks, exceptions or {})
         return desk.ask(d, {"C1": rows}, ledger, answers, person, rights.HANDLE, "C1", rule, held)
 
     run.ledger, run.answers = ledger, answers
@@ -133,23 +191,59 @@ def test_every_question_leaves_a_lawful_trail(ask, policy):
 
 
 def test_a_policy_question_waits_and_then_stays_settled(ask, monkeypatch):
-    monkeypatch.setattr(desk, "work", _work_of_an_auditor)
+    monkeypatch.setattr(desk, "_look", _look_of_an_auditor)
     rows = changed(**ONLINE_ONLY)
     assert "Hỏi người phụ trách chính sách" in ask(rows)[0]
     assert "đang chờ trả lời" in ask(rows)[0]
+    assert ask.answers.waiting() == ["Q1"]
     ask.answers.settle("Q1", "có", "người phụ trách")
-    assert ask(rows)[0].startswith("[R07] Xem tài liệu") or ask(rows) == [desk.DONE]
+    assert ask(rows)[0].startswith("[R07] Xem tài liệu") and ask(rows, held=["R07"]) == [desk.DONE]
 
 
-def _work_of_an_auditor(d, rows, access, codes, answers, held, _work=desk.work):
-    return _work(
-        d, rows, rights.Access(access.person, rights.AUDITOR, access.purpose, None), codes, answers, held
-    )
+def _look_of_an_auditor(d, rows, access, _look=desk._look):
+    return _look(d, rows, rights.Access(access.person, rights.AUDITOR, access.purpose, None))
 
 
-def test_a_confirmed_exception_is_read_first(ask):
-    known = {"Art5(1)": [{"quote": "This Directive shall not apply to"}]}
-    assert ask(loan(), exceptions=known)[-1].endswith("This Directive shall not apply to")
+LISTED = "This Directive shall not apply to the following: "
+MORTGAGE = {"source": "Art2(2)", "point": "(a)", "quote": LISTED + "(a) credit secured by a mortgage"}
+AMOUNT = {
+    "source": "Art2(2)",
+    "point": "(c)",
+    "quote": LISTED + "(c) a total amount of credit less than EUR 200 or more than EUR 75 000",
+}
+
+
+@pytest.mark.parametrize(
+    ("amount", "kind", "reminded"),
+    [(90000.0, "SCOPE", False), (10000.0, "PROOF", False), (None, "PROOF", True), (0.0, "PROOF", True)],
+)
+def test_a_confirmed_exception_changes_what_is_asked(ask, monkeypatch, amount, kind, reminded):
+    """It applies, it does not, or the record does not say: three different answers."""
+    monkeypatch.setattr(desk, "_look", _look_of_an_auditor)
+    rows, only = changed(**{CREATE: {"OfferedAmount": amount}}), {"Art5(1)": [AMOUNT]}
+    said = ask(rows, exceptions=only)
+    assert said[0].startswith("[R07] " + desk.SAY[kind].split("{")[0])
+    assert any("có áp dụng không: Art2(2)" in x for x in said) is reminded
+    whole = ask(rows, exceptions=only, rule=None)  # the whole case says the same as one rule
+    assert any("Có thể nằm ngoài phạm vi" in x and "R07" in x for x in whole) is (kind == "SCOPE")
+    assert ask(rows) == [x for x in ask(rows) if "ngoài phạm vi" not in x]  # nobody confirmed it
+
+
+def test_an_exception_no_log_can_settle_stays_a_reminder(ask, monkeypatch):
+    monkeypatch.setattr(desk, "_look", _look_of_an_auditor)
+    said = ask(loan(), exceptions={"Art5(1)": [MORTGAGE]})
+    assert said[0].startswith("[R07] Xem tài liệu") and said[-1].endswith(MORTGAGE["quote"])
+    assert said[-1] in ask(loan(), exceptions={"Art5(1)": [MORTGAGE]}, rule=None)
+
+
+def test_without_a_confirmed_rule_a_right_order_is_not_called_finished(ask, monkeypatch):
+    monkeypatch.setattr(desk, "_look", _look_of_an_auditor)
+    assert ask(loan(), checks=[]) == [desk.UNKNOWN_PROOF.format(rules="R07")]
+    rows = changed(**ONLINE_ONLY)
+    assert "Hỏi người phụ trách" in ask(rows, checks=[])[0]
+    ask.answers.settle("Q1", "có", "người phụ trách")  # right only because policy says so
+    assert ask(rows, checks=[]) == [desk.UNKNOWN_PROOF.format(rules="R07")]
+    assert ask(changed(O_Accepted=None, A_Pending=None), checks=[]) == [desk.DONE]  # nothing calls for it
 
 
 # --- how strongly an activity shows an event ----------------------------------------------

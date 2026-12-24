@@ -1,0 +1,857 @@
+{
+ "văn bản": "32023L2225",
+ "mã": {
+  "v10": "8970ccb5c3ee5a5809b80768acb1ca1862aae69bfa050aa6e743f66fca733cb4",
+  "v90": "d7ac7623a9dc7bf54ca6bfe5cf094f67224f4a3c0fd1ec9e404a72d70a044194",
+  "openlaw": "7b1d433c246e2602e9a931161620101c35b6726b854e4f42e99884ac2ea561bb",
+  "version": "10.2"
+ },
+ "lawkg": "c5ee05550d6d631e15880f4068db07cb20c15a486ea20744949a5d35b11ab348",
+ "seed": [
+  2031
+ ],
+ "cách lấy": "50 quy phạm ngẫu nhiên trong 280 quy phạm có câu trích dưới 900 ký tự",
+ "tổng": 291,
+ "đầu ra": [
+  {
+   "id": "Art18(4).N2",
+   "quote": "Member States shall also require the creditor to document and maintain the information referred to in paragraph 3.",
+   "may": {
+    "bearer": "creditor",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art29(2).N2",
+   "quote": "The compensation referred to in the first subparagraph shall not exceed 1 % of the amount of credit subject to early repayment where the period of time between the early repayment and the agreed date of termination of the credit agreement exceeds one year.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "prohibition",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "one year",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm.",
+     "Chữ giới hạn chưa ghi thành điều kiện: subject to early repayment where the period of time between the early repayment and the agreed date of termination of the credit agreement exceeds one year; where the period of time between the early repayment and the agreed date of termination of the credit agreement exceeds one year"
+    ]
+   }
+  },
+  {
+   "id": "Art31(4).N2",
+   "quote": "That report shall include an assessment of the measures put in place in Member States, including methodologies to establish caps where relevant, and of their effectiveness in limiting the excessively high borrowing rates, annual percentage rates of charge or total costs of credit to the consumer, and shall include a best practice approach for establishing such measures.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm.",
+     "Chữ giới hạn chưa ghi thành điều kiện: where relevant"
+    ]
+   }
+  },
+  {
+   "id": "Art25(6).N1",
+   "quote": "Member States may maintain or adopt more stringent provisions on matters related to the protection of consumers holding an overrunning other than those referred to in this Article, in accordance with Union law.",
+   "may": {
+    "bearer": "Member State",
+    "modality": "right",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Chữ giới hạn chưa ghi thành điều kiện: in accordance with Union law"
+    ]
+   }
+  },
+  {
+   "id": "Art41(3).N1",
+   "quote": "Member States shall ensure that the competent authorities are either of the following: (a) competent authorities as defined in Article 4, point (2), of Regulation (EU) No 1093/2010 of the European Parliament and of the Council; or (b) authorities other than the competent authorities referred to in point (a), provided that national laws, regulations or administrative provisions require those authorities to cooperate with the competent authorities referred to in point (a) whenever necessary in order to carry out their duties under this Directive.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm.",
+     "Chữ giới hạn chưa ghi thành điều kiện: provided that national laws"
+    ]
+   }
+  },
+  {
+   "id": "Art40(1).N1",
+   "quote": "Member States shall ensure that consumers have access to adequate, prompt and effective out-of-court dispute resolution procedures for the settlement of disputes between consumers and creditors or credit intermediaries concerning rights and obligations relating to credit agreements established under this Directive, using existing entities performing out-of-court dispute resolution where appropriate.",
+   "may": {
+    "bearer": "consumer",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Chữ giới hạn chưa ghi thành điều kiện: where appropriate"
+    ]
+   }
+  },
+  {
+   "id": "Art18(10).N1",
+   "quote": "Where the parties agree to change the total amount of credit after the conclusion of the credit agreement, Member States shall ensure that the creditor is required to reassess the consumer’s creditworthiness on the basis of updated information before any significant increase in the total amount of credit is granted.",
+   "may": {
+    "bearer": "creditor",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "Where the parties agree to change the total amount of credit after the conclusion of the credit agreement",
+    "problems": [],
+    "doubts": [
+     "Câu trích có 'after' nhưng bản nháp không ghi thứ tự hay thời hạn. Xem có bỏ sót không."
+    ]
+   }
+  },
+  {
+   "id": "Art20(1).N1",
+   "quote": "Member States shall require that credit agreements and any modifications of such agreements are drawn up on paper or another durable medium and that all the contracting parties are provided with a copy of the credit agreement.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art42(2).N2",
+   "quote": "The Commission shall make that information public on a website or in another easily accessible way.",
+   "may": {
+    "bearer": "Commission",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art26(2).N1",
+   "quote": "If the consumer has not received the contractual terms and conditions and the information in accordance with Articles 20 and 21, the withdrawal period shall in any event expire 12 months and 14 days after the conclusion of the credit agreement.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "12 months and 14 days",
+    "condition": "If the consumer has not received the contractual terms and conditions and the information in accordance with Articles 20 and 21",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm.",
+     "Câu trích có 'after' nhưng bản nháp không ghi thứ tự hay thời hạn. Xem có bỏ sót không."
+    ]
+   }
+  },
+  {
+   "id": "Art34(2).N1",
+   "quote": "The Commission shall assess and publish a report on the financial education available to consumers in the Member States and identify examples of best practices which could be further developed in order to increase the financial awareness of consumers.",
+   "may": {
+    "bearer": "Commission",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art10(5).N2",
+   "quote": "Where the credit agreement references a benchmark as defined in Article 3(1), point (3), of Regulation (EU) 2016/1011 of the European Parliament and of the Council, the name of that benchmark and of its administrator and potential implications of that benchmark for the consumer shall be specified in a separate document which may be annexed to the Standard European Consumer Credit Information form.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "Where the credit agreement references a benchmark as defined in Article 3(1)",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art18(3).N2",
+   "quote": "That information may include evidence of income or other sources of repayment, information on financial assets and liabilities, or information on other financial commitments.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "right",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art18(9).N2",
+   "quote": "Where applicable, the creditor shall be required to inform the consumer of the fact that the assessment of creditworthiness is based on automated processing of data and about the consumer’s right to human assessment and the procedure for contesting the decision.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "Where applicable",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art35(1).N5",
+   "quote": "The forbearance measures referred to in the first subparagraph: (a) may include, among other possibilities a total or partial refinancing of a credit agreement; (b) shall include modification of the existing terms and conditions of a credit agreement, which may, among other possibilities include: (i) extending the term of the credit agreement; (ii) changing the type of the credit agreement; (iii) deferring payment of all or part of the repayment of instalments for a period; (iv) reducing the borrowing rate; (v) offering a payment holiday; (vi) partial repayments; (vii) currency conversions; (viii) partial forgiveness and debt consolidation.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "right",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art10(1).N4",
+   "quote": "That reminder shall be provided to the consumer, on paper or on another durable medium chosen by the consumer and specified in the credit agreement, between one and seven days after the conclusion of the credit agreement or, where applicable, the submission of the binding credit offer by the consumer.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "seven days",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm.",
+     "Câu trích có 'after' nhưng bản nháp không ghi thứ tự hay thời hạn. Xem có bỏ sót không.",
+     "Chữ giới hạn chưa ghi thành điều kiện: where applicable"
+    ]
+   }
+  },
+  {
+   "id": "Art25(5).N1",
+   "quote": "Where the overrunning is reduced or cancelled, Member States shall require that the creditor offer the consumer, before the enforcement proceedings have been initiated",
+   "may": {
+    "bearer": "creditor",
+    "modality": "obligation",
+    "kind": "order",
+    "earlier": [
+     "offer the consumer"
+    ],
+    "later": "the enforcement proceedings have been initiated",
+    "limit": "",
+    "condition": "Where the overrunning is reduced or cancelled",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art18(11).N1",
+   "quote": "Member States may require creditors to assess the creditworthiness of consumers on the basis of a consultation of the relevant database.",
+   "may": {
+    "bearer": "Member State",
+    "modality": "right",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art32(1).N1",
+   "quote": "Member States shall require that the creditor and the credit intermediary act honestly, fairly, transparently and professionally and take account of the rights and interests of the consumers when carrying out any of the following activities: (a) manufacturing credit products; (b) advertising credit products in accordance with Articles 7 and 8; (c) granting, intermediating or facilitating the granting of credit; (d) providing advisory services; (e) providing ancillary services to consumers; (f) executing a credit agreement.",
+   "may": {
+    "bearer": "creditor",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Chữ giới hạn chưa ghi thành điều kiện: when carrying out any of the following activities: (a) manufacturing credit products; in accordance with Articles 7 and 8"
+    ]
+   }
+  },
+  {
+   "id": "Art8(6).N1",
+   "quote": "Without prejudice to Directive 2005/29/EC, in specific and justified cases where the electronic medium used to communicate the standard information referred to in paragraph 3 of this Article does not allow that information to be visually displayed in a prominent and clear manner, the consumer shall be able to access the information referred to in points (e) and (f) of the first subparagraph of that paragraph by means of clicking, scrolling or swiping.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm.",
+     "Chữ giới hạn chưa ghi thành điều kiện: where the electronic medium used to communicate the standard information referred to in paragraph 3 of this Article does not allow that information to be visually displayed in a prominent and clear manner"
+    ]
+   }
+  },
+  {
+   "id": "Art35(5).N1",
+   "quote": "Member States shall not prevent the parties to a credit agreement from expressly agreeing that the return or transfer to the creditor of goods covered by a linked credit agreement or proceeds from the sale of such goods is sufficient to repay the credit.",
+   "may": {
+    "bearer": "Member State",
+    "modality": "prohibition",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art37(1).N1",
+   "quote": "Member States shall ensure that creditors and credit intermediaries are subject to an adequate admission process, to registration and to supervision arrangements set up by an independent competent authority.",
+   "may": {
+    "bearer": "creditor",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Chữ giới hạn chưa ghi thành điều kiện: subject to an adequate admission process"
+    ]
+   }
+  },
+  {
+   "id": "Art21(2).N2",
+   "quote": "The amortisation table referred to in the first subparagraph shall indicate the payments owing and the periods and conditions relating to the payment of such amounts.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art36(4).N2",
+   "quote": "Member States shall, by 20 November 2026, and every year thereafter, report to the Commission on available debt advisory services.",
+   "may": {
+    "bearer": "Member State",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art26(1).N2",
+   "quote": "The withdrawal period referred to in the first subparagraph shall begin either: (a) from the day of the conclusion of the credit agreement; or (b) from the day on which the consumer receives the contractual terms and conditions and the information in accordance with Articles 20 and 21, if that day is later than the date referred to in point (a) of this subparagraph.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm.",
+     "Chữ giới hạn chưa ghi thành điều kiện: in accordance with Articles 20 and 21; if that day is later than the date referred to in point (a) of this subparagraph"
+    ]
+   }
+  },
+  {
+   "id": "Art13.N1",
+   "quote": "Without prejudice to Regulation (EU) 2016/679, Member States shall require that creditors and credit intermediaries inform consumers in a clear and comprehensible manner when they are presented with a personalised offer that is based on automated processing of personal data.",
+   "may": {
+    "bearer": "creditor",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Chữ giới hạn chưa ghi thành điều kiện: when they are presented with a personalised offer that is based on automated processing of personal data"
+    ]
+   }
+  },
+  {
+   "id": "Art29(4).N2",
+   "quote": "Where the compensation claimed by the creditor exceeds the loss actually suffered due to the early repayment, the consumer shall be entitled to a corresponding reduction.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "right",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "Where the compensation claimed by the creditor exceeds the loss actually suffered due to the early repayment",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art19(7).N1",
+   "quote": "For the purpose of credit agreements, database providers shall have processes in place to ensure that information contained in their databases is up-to-date and accurate.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art33(1).N1",
+   "quote": "Member States shall ensure that creditors and credit intermediaries require their staff to possess and keep up-to-date an appropriate level of knowledge and competence in relation to the manufacturing, the offering and the granting of credit agreements, the carrying out of credit intermediation activities and the provision of advisory services, as well as in relation to consumer rights in the area of their trade.",
+   "may": {
+    "bearer": "creditor",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art2(7).N1",
+   "quote": "Member States may determine that only Articles 1, 2, 3, 7, 8, 11, 19 and 20, Article 21(1), first subparagraph, points (a) to (h), (l) and (r), Article 21(3) and Articles 23, 25, 28 to 38 and 40 to 50 shall apply to credit agreements between the creditor and the consumer in respect of deferred payment or of repayment methods, where the consumer is already in default or is likely to default on the initial credit agreement and where the following conditions are fulfilled: (a) the arrangement is likely to avert the possibility of legal proceedings concerning the default of the consumer; (b) the consumer would not, by entering into the arrangement, be subject to terms less favourable than those laid down in the initial credit agreement.",
+   "may": {
+    "bearer": "Member State",
+    "modality": "right",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Chữ giới hạn chưa ghi thành điều kiện: where the consumer is already in default or is likely to default on the initial credit agreement and where the following conditions are fulfilled: (a) the arrangement is likely to avert the possibility of legal proceedings concerning the default of the consumer; where the following conditions are fulfilled: (a) the arrangement is likely to avert the possibility of legal proceedings concerning the default of the consumer; subject to terms less favourable than those laid down in the initial credit agreement"
+    ]
+   }
+  },
+  {
+   "id": "Art11(1).N2",
+   "quote": "That information shall be clear and comprehensible.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art5.N1",
+   "quote": "Member States shall require that, when information is provided to consumers in accordance with this Directive, such information is provided without charge to the consumer regardless of the media used to provide it.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "when information is provided to consumers in accordance with this Directive",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art14(5).N2",
+   "quote": "Consumers may conclude an insurance policy prior to the expiry of that three-day period if they explicitly so request.",
+   "may": {
+    "bearer": "consumer",
+    "modality": "right",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Câu trích có 'prior to' nhưng bản nháp không ghi thứ tự hay thời hạn. Xem có bỏ sót không.",
+     "Chữ giới hạn chưa ghi thành điều kiện: if they explicitly so request"
+    ]
+   }
+  },
+  {
+   "id": "Art22.N1",
+   "quote": "Without prejudice to other obligations provided for in this Directive, Member States shall ensure that prior to modifying the terms and conditions of the credit agreement, the creditor communicates on paper or another durable medium specified in the credit agreement the following information to the consumer: (a) a clear description of the proposed changes and, where applicable, the need for consumer consent or an explanation of the changes introduced by operation of law; (b) the timescale for the implementation of the changes referred to in point (a); (c) the means for complaint available to the consumer regarding the changes referred to in point (a); (d) the time period available for lodging any such complaint; (e) the name and address of the competent authority where that complaint may be submitted.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm.",
+     "Câu trích có 'prior to' nhưng bản nháp không ghi thứ tự hay thời hạn. Xem có bỏ sót không.",
+     "Chữ giới hạn chưa ghi thành điều kiện: where applicable; where that complaint may be submitted"
+    ]
+   }
+  },
+  {
+   "id": "Art45(3).N2",
+   "quote": "A decision to revoke shall put an end to the delegation of the power specified in that decision.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art46(2).N1",
+   "quote": "By 20 November 2025, the Commission shall assess the necessity of protecting consumers borrowing and investing via crowdfunding platforms, as defined in Article 2(1), point (d) of Regulation (EU) 2020/1503, where those platforms do not act as creditors or credit intermediaries, but facilitate the granting of credit between consumers.",
+   "may": {
+    "bearer": "Commission",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Chữ giới hạn chưa ghi thành điều kiện: where those platforms do not act as creditors or credit intermediaries"
+    ]
+   }
+  },
+  {
+   "id": "Art32(3).N1",
+   "quote": "Member States shall ensure that, when establishing and applying remuneration policies for staff responsible for the assessment of creditworthiness, creditors comply with the following principles in a way and to the extent that is appropriate to their size, internal organisation and the nature, scope and complexity of their activities: (a) the remuneration policy is consistent with and promotes sound and effective risk management and does not encourage risk-taking that exceeds the level of tolerated risk of the creditor; (b) the remuneration policy is in line with the business strategy, objectives, values and long-term interests of the creditor, and incorporates measures to avoid conflicts of interest, in particular by providing that remuneration is not contingent on the number or proportion of accepted applications for credit.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "when establishing and applying remuneration policies for staff responsible for the assessment of creditworthiness",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art2(4).N1",
+   "quote": "In the case of credit agreements in the form of overrunning, only the following Articles shall apply: (a) Articles 1, 2, 3, 17, 19, 25, 31, 35, 36 and 39 to 50; and (b) Article 18, unless otherwise determined by Member States.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "deeming",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "In the case of credit agreements in the form of overrunning",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm.",
+     "Chữ giới hạn chưa ghi thành điều kiện: unless otherwise determined by Member States"
+    ]
+   }
+  },
+  {
+   "id": "Art21(2).N3",
+   "quote": "The amortisation table shall also contain a breakdown of each repayment specifying the capital amortisation, the interest calculated on the basis of the borrowing rate and, where applicable, any additional costs.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm.",
+     "Chữ giới hạn chưa ghi thành điều kiện: where applicable"
+    ]
+   }
+  },
+  {
+   "id": "Art8(7).N1",
+   "quote": "Member States shall prohibit advertising for credit products which: (a) encourages consumers to seek credit by suggesting that credit would improve the financial situation of those consumers; (b) specifies that outstanding credit agreements or registered credit in databases have little or no influence on the assessment of a credit application; (c) falsely suggests that credit leads to an increase in financial resources, constitutes a substitute for savings or can raise a consumer’s living standards.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "prohibition",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art27(1).N1",
+   "quote": "Member States shall ensure that a consumer who has exercised the right of withdrawal, based on Union law, concerning a contract for the supply of goods or the provision of services, is no longer bound by a linked credit agreement.",
+   "may": {
+    "bearer": "consumer",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art27(2).N1",
+   "quote": "Where the goods or services covered by a linked credit agreement are not supplied or provided, or are supplied or provided only in part, or are not in conformity with the contract for the supply or provision thereof, the consumer shall have the right to pursue remedies against the creditor if the consumer has pursued remedies against the supplier or provider but has failed to obtain the satisfaction to which he is entitled according to the law or the contract for the supply of those goods or the provision of those services.",
+   "may": {
+    "bearer": "consumer",
+    "modality": "right",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "Where the goods or services covered by a linked credit agreement are not supplied or provided",
+    "problems": [],
+    "doubts": [
+     "Chữ giới hạn chưa ghi thành điều kiện: if the consumer has pursued remedies against the supplier or provider but has failed to obtain the satisfaction to which he is entitled according to the law or the contract for the supply of those goods or the provision of those services"
+    ]
+   }
+  },
+  {
+   "id": "Art26(7).N1",
+   "quote": "If the consumer has a right of withdrawal under paragraphs 1, 5 and 6 of this Article, Articles 6 and 7 of Directive 2002/65/EC shall not apply.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "deeming",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "If the consumer has a right of withdrawal under paragraphs 1",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art25(3).N1",
+   "quote": "This Article shall be without prejudice to any rule of national law requiring the creditor to offer another kind of credit product when the duration of the overrunning is significant.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "deeming",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm.",
+     "Chữ giới hạn chưa ghi thành điều kiện: when the duration of the overrunning is significant"
+    ]
+   }
+  },
+  {
+   "id": "Art19(1).N1",
+   "quote": "Each Member State shall, in the case of cross-border credit, ensure access for creditors from other Member States to databases used in that Member State for assessing the creditworthiness of consumers.",
+   "may": {
+    "bearer": "Member State",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Chữ giới hạn chưa ghi thành điều kiện: in the case of cross-border credit"
+    ]
+   }
+  },
+  {
+   "id": "Art19(5).N1",
+   "quote": "Creditors and credit intermediaries shall not process special categories of data as referred to in Article 9(1) of Regulation (EU) 2016/679 and personal data processed from social networks that may be contained in databases referred to in paragraph 1 of this Article.",
+   "may": {
+    "bearer": "creditor",
+    "modality": "prohibition",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art41(8).N1",
+   "quote": "The Commission shall publish a list of the competent authorities in the Official Journal of the European Union at least once a year, and shall update that list continuously on its website.",
+   "may": {
+    "bearer": "Commission",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art43(1).N1",
+   "quote": "Member States shall ensure that consumers may not waive the rights conferred on them by the national measures transposing this Directive.",
+   "may": {
+    "bearer": "consumer",
+    "modality": "prohibition",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art10(8).N1",
+   "quote": "Upon request from the consumer, the creditor and, where applicable, the credit intermediary shall, in addition to the Standard European Consumer Credit Information form, provide the consumer free of charge with a copy of the draft credit agreement on paper or on another durable medium, provided that the creditor, at the time of the request, is willing to proceed to the conclusion of the credit agreement with the consumer.",
+   "may": {
+    "bearer": "credit intermediary",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "Upon request from the consumer",
+    "problems": [],
+    "doubts": [
+     "Chữ giới hạn chưa ghi thành điều kiện: where applicable; provided that the creditor"
+    ]
+   }
+  },
+  {
+   "id": "Art31(3).N2",
+   "quote": "Member States shall report to the Commission on those measures by 20 November 2026.",
+   "may": {
+    "bearer": "Member State",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": []
+   }
+  }
+ ]
+}

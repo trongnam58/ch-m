@@ -1,0 +1,36 @@
+{
+ "kind": "rehearsal, invented people",
+ "people": 4,
+ "stopped early": 0,
+ "answers missing": 0,
+ "có gợi ý": {
+  "answers": 24,
+  "median minutes": 2.25,
+  "redundant": 25,
+  "confirm only": 0,
+  "missed": 4,
+  "needless route": 0,
+  "unsupported": 5,
+  "wrong": 1,
+  "no right": 4,
+  "open": 10,
+  "can settle": 10,
+  "concluded": 14,
+  "could route": 8
+ },
+ "không gợi ý": {
+  "answers": 24,
+  "median minutes": 2.25,
+  "redundant": 25,
+  "confirm only": 0,
+  "missed": 4,
+  "needless route": 0,
+  "unsupported": 5,
+  "wrong": 1,
+  "no right": 4,
+  "open": 10,
+  "can settle": 10,
+  "concluded": 14,
+  "could route": 8
+ }
+}

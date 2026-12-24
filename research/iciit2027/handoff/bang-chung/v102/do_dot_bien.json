@@ -1,0 +1,427 @@
+{
+ "32008L0048.fmx4.zip": {
+  "drafted": 143,
+  "refused as drafted": 0,
+  "norms": 143,
+  "changes": {
+   "content: bearer to another party": {
+    "put to the reviewer": 532,
+    "refused": 245
+   },
+   "content: period left out": {
+    "refused": 12
+   },
+   "content: condition left out": {
+    "refused": 38
+   },
+   "content: modality to obligation": {
+    "put to the reviewer": 10,
+    "refused": 26
+   },
+   "content: modality to prohibition": {
+    "refused": 99,
+    "put to the reviewer": 2
+   },
+   "content: bearer left out": {
+    "put to the reviewer": 45
+   },
+   "content: modality to right": {
+    "refused": 64,
+    "put to the reviewer": 19
+   },
+   "order or period: modality to prohibition": {
+    "refused": 6
+   },
+   "order or period: modality to right": {
+    "refused": 6
+   },
+   "order or period: bearer to another party": {
+    "refused": 16,
+    "silent": 1,
+    "put to the reviewer": 16
+   },
+   "order or period: bearer left out": {
+    "put to the reviewer": 3
+   },
+   "order or period: events in the wrong order": {
+    "refused": 6
+   },
+   "order or period: a thing in place of the act": {
+    "refused": 6
+   },
+   "order or period: an event of another clause": {
+    "refused": 6
+   },
+   "order or period: condition left out": {
+    "refused": 3
+   },
+   "content: another number of days": {
+    "refused": 3
+   },
+   "order or period: another number of days": {
+    "refused": 1
+   },
+   "order or period: period left out": {
+    "refused": 1
+   }
+  },
+  "silent": [
+   {
+    "norm": "Art5(1).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "In good time before the consumer is bound by any credit agreement or offer, the creditor and, where applicable, the credit intermediary shall, on the basis of the credit terms and conditions offered b"
+   }
+  ]
+ },
+ "32014L0017.xhtml": {
+  "drafted": 305,
+  "refused as drafted": 0,
+  "norms": 305,
+  "changes": {
+   "content: modality to obligation": {
+    "refused": 65,
+    "put to the reviewer": 10
+   },
+   "content: modality to right": {
+    "refused": 196,
+    "put to the reviewer": 18
+   },
+   "content: bearer to another party": {
+    "put to the reviewer": 950,
+    "refused": 727,
+    "silent": 6
+   },
+   "content: bearer left out": {
+    "put to the reviewer": 111
+   },
+   "content: condition left out": {
+    "refused": 55
+   },
+   "content: period left out": {
+    "refused": 16
+   },
+   "content: modality to prohibition": {
+    "refused": 253,
+    "put to the reviewer": 10
+   },
+   "order or period: modality to prohibition": {
+    "refused": 5
+   },
+   "order or period: modality to right": {
+    "put to the reviewer": 1,
+    "refused": 5
+   },
+   "order or period: bearer to another party": {
+    "put to the reviewer": 5,
+    "refused": 25
+   },
+   "order or period: bearer left out": {
+    "put to the reviewer": 6
+   },
+   "order or period: events in the wrong order": {
+    "refused": 6
+   },
+   "order or period: a thing in place of the act": {
+    "refused": 5,
+    "silent": 1
+   },
+   "order or period: an event of another clause": {
+    "refused": 6
+   },
+   "content: another number of days": {
+    "refused": 4
+   },
+   "order or period: modality to obligation": {
+    "refused": 1
+   },
+   "order or period: condition left out": {
+    "refused": 1
+   }
+  },
+  "silent": [
+   {
+    "norm": "Art9(1).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that creditors, credit intermediaries and appointed representatives require their staff to possess and to keep up-to-date an appropriate level of knowledge and competence in"
+   },
+   {
+    "norm": "Art15(1).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "Member States shall ensure that in good time before the carrying out of any of the credit intermediation activities set out in point 5 of Article 4, the credit intermediary or appointed representative"
+   },
+   {
+    "norm": "Art22(1).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that the creditor, credit intermediary or appointed representative explicitly informs the consumer, in the context of a given transaction, whether advisory services are bein"
+   },
+   {
+    "norm": "Art23(4).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that where a consumer has a foreign currency loan, the creditor warns the consumer on a regular basis on paper or on another durable medium at least where the value of the t"
+   },
+   {
+    "norm": "Art27(4).N1",
+    "change": "a thing in place of the act",
+    "to": [
+     "be affected"
+    ],
+    "quote": "Where changes in the borrowing rate are determined by way of auction on the capital markets and it is therefore impossible for the creditor to inform the consumer of any change before the change takes"
+   },
+   {
+    "norm": "Art31(4).N1",
+    "change": "bearer to another party",
+    "to": "appointed representative",
+    "quote": "Member States that decide to allow a credit intermediary to appoint appointed representatives shall establish a public register containing at least the information referred to in Article 29(4)."
+   },
+   {
+    "norm": "Art33(1).N1",
+    "change": "bearer to another party",
+    "to": "Member State",
+    "quote": "The competent authority of the home Member State may withdraw the admission granted to a credit intermediary in accordance with Article 29 where such a credit intermediary: (a) expressly renounces the"
+   }
+  ]
+ },
+ "32023L2225.fmx4.zip": {
+  "drafted": 291,
+  "refused as drafted": 0,
+  "norms": 291,
+  "changes": {
+   "content: bearer to another party": {
+    "put to the reviewer": 849,
+    "refused": 727,
+    "silent": 3
+   },
+   "content: condition left out": {
+    "refused": 47
+   },
+   "content: another number of days": {
+    "refused": 11
+   },
+   "content: period left out": {
+    "refused": 26
+   },
+   "content: modality to obligation": {
+    "refused": 45,
+    "put to the reviewer": 18
+   },
+   "content: modality to prohibition": {
+    "refused": 237,
+    "put to the reviewer": 6
+   },
+   "content: bearer left out": {
+    "put to the reviewer": 119
+   },
+   "content: modality to right": {
+    "refused": 188,
+    "put to the reviewer": 24
+   },
+   "order or period: modality to prohibition": {
+    "refused": 8
+   },
+   "order or period: modality to right": {
+    "refused": 8
+   },
+   "order or period: bearer to another party": {
+    "put to the reviewer": 13,
+    "refused": 29
+   },
+   "order or period: events in the wrong order": {
+    "refused": 8
+   },
+   "order or period: a thing in place of the act": {
+    "refused": 8
+   },
+   "order or period: an event of another clause": {
+    "refused": 8
+   },
+   "order or period: bearer left out": {
+    "put to the reviewer": 6
+   },
+   "order or period: condition left out": {
+    "refused": 4
+   }
+  },
+  "silent": [
+   {
+    "norm": "Art24(1).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Where a credit has been granted in the form of an overdraft facility, Member States shall require that the creditor, throughout the duration of the credit agreement, keeps the consumer regularly, at l"
+   },
+   {
+    "norm": "Art29(2).N1",
+    "change": "bearer to another party",
+    "to": "creditor",
+    "quote": "Member States shall ensure that the creditor, in the event of early repayment, is entitled to fair and objectively justified compensation for possible costs directly linked to the early repayment, pro"
+   },
+   {
+    "norm": "Art39(1).N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Member States shall ensure that the consumer, in the event of assignment to a third party of the creditor’s rights under a credit agreement or of the credit agreement itself, is entitled to plead agai"
+   }
+  ]
+ },
+ "32011L0083.fmx4.zip": {
+  "drafted": 136,
+  "refused as drafted": 0,
+  "norms": 136,
+  "changes": {
+   "content: bearer to another party": {
+    "put to the reviewer": 392,
+    "refused": 305,
+    "silent": 1
+   },
+   "content: condition left out": {
+    "refused": 30
+   },
+   "content: modality to obligation": {
+    "refused": 26,
+    "put to the reviewer": 8
+   },
+   "content: modality to prohibition": {
+    "refused": 93,
+    "put to the reviewer": 1
+   },
+   "content: bearer left out": {
+    "put to the reviewer": 64
+   },
+   "content: modality to right": {
+    "refused": 69,
+    "put to the reviewer": 13
+   },
+   "order or period: modality to prohibition": {
+    "refused": 9
+   },
+   "order or period: modality to right": {
+    "refused": 8,
+    "put to the reviewer": 1
+   },
+   "order or period: bearer to another party": {
+    "put to the reviewer": 9,
+    "refused": 37
+   },
+   "order or period: bearer left out": {
+    "put to the reviewer": 8
+   },
+   "order or period: condition left out": {
+    "refused": 4
+   },
+   "order or period: events in the wrong order": {
+    "refused": 9
+   },
+   "order or period: a thing in place of the act": {
+    "refused": 9
+   },
+   "order or period: an event of another clause": {
+    "refused": 9
+   },
+   "content: another number of days": {
+    "refused": 5
+   },
+   "content: period left out": {
+    "refused": 5
+   },
+   "order or period: another number of days": {
+    "refused": 4
+   },
+   "order or period: period left out": {
+    "refused": 4
+   }
+  },
+  "silent": [
+   {
+    "norm": "Art21.N1",
+    "change": "bearer to another party",
+    "to": "consumer",
+    "quote": "Member States shall ensure that where the trader operates a telephone line for the purpose of contacting him by telephone in relation to the contract concluded, the consumer, when contacting the trade"
+   }
+  ]
+ },
+ "the six clauses drafted by a model": {
+  "norms": 16,
+  "changes": {
+   "order or period: modality to prohibition": {
+    "refused": 5
+   },
+   "order or period: modality to right": {
+    "refused": 5
+   },
+   "order or period: bearer to another party": {
+    "silent": 2,
+    "refused": 11,
+    "put to the reviewer": 3
+   },
+   "order or period: bearer left out": {
+    "put to the reviewer": 4
+   },
+   "order or period: events in the wrong order": {
+    "refused": 5
+   },
+   "order or period: a thing in place of the act": {
+    "refused": 5
+   },
+   "order or period: an event of another clause": {
+    "refused": 5
+   },
+   "content: modality to prohibition": {
+    "refused": 9
+   },
+   "content: modality to right": {
+    "refused": 4,
+    "put to the reviewer": 3
+   },
+   "content: bearer to another party": {
+    "put to the reviewer": 29,
+    "refused": 6
+   },
+   "content: bearer left out": {
+    "put to the reviewer": 9
+   },
+   "order or period: condition left out": {
+    "refused": 3
+   },
+   "order or period: period left out": {
+    "silent": 1
+   },
+   "content: modality to obligation": {
+    "refused": 2
+   },
+   "content: condition left out": {
+    "put to the reviewer": 1,
+    "silent": 1
+   }
+  },
+  "silent": [
+   {
+    "norm": "Art5(1).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "In good time before the consumer is bound by any credit agreement or offer, the creditor and, where applicable, the credit intermediary shall, on the basis of the credit terms and conditions offered b"
+   },
+   {
+    "norm": "Art6(1).N1",
+    "change": "bearer to another party",
+    "to": "credit intermediary",
+    "quote": "In good time before the consumer becomes bound by any credit agreement or offer concerning a credit agreement as referred to in Article 2(3), (5) or (6), the creditor and, where applicable, the credit"
+   },
+   {
+    "norm": "Art6(1).N1",
+    "change": "period left out",
+    "to": "",
+    "quote": "In good time before the consumer becomes bound by any credit agreement or offer concerning a credit agreement as referred to in Article 2(3), (5) or (6), the creditor and, where applicable, the credit"
+   },
+   {
+    "norm": "Art8(1).N2",
+    "change": "condition left out",
+    "to": "",
+    "quote": "Member States whose legislation requires creditors to assess the creditworthiness of consumers on the basis of a consultation of the relevant database may retain this requirement."
+   }
+  ]
+ }
+}

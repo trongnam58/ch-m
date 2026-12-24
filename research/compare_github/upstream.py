@@ -71,8 +71,24 @@ def checker() -> Callable[[list], dict]:
     for code in CODES:
         x, r = theirs[code], catalog()[code]
         clause = x["article_id"].replace("Article ", "Art")
-        same = (x["template"], x["act_a"], x["act_b"], x["time_max"], clause, x["attr"], x["op"], x["val"])
-        if same != (r.template, r.a, r.b, r.days, r.clause, *(r.guard or (None, None, None))):
+        same = (
+            x["template"],
+            x["act_a"],
+            x["act_b"],
+            x["time_max"],
+            clause,
+            x["attr"],
+            x["op"],
+            x["val"],
+        )
+        if same != (
+            r.template,
+            r.a,
+            r.b,
+            r.days,
+            r.clause,
+            *(r.guard or (None, None, None)),
+        ):
             raise ValueError("Upstream rule mismatch " + code)
         rules[code] = modules["constraint_ast"].DeclareConstraintAST(
             article_id=x["article_id"],
@@ -92,6 +108,8 @@ def checker() -> Callable[[list], dict]:
         frame = pd.DataFrame(rows)
         if not frame.empty:
             frame[TIME] = pd.to_datetime(frame[TIME], utc=True, errors="coerce")
-        return {k: LABELS[classify(frame, a, True, "")["label"]] for k, a in rules.items()}
+        return {
+            k: LABELS[classify(frame, a, True, "")["label"]] for k, a in rules.items()
+        }
 
     return evaluate

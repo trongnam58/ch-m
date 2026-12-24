@@ -1,0 +1,11 @@
+{'v10': '1fbeba19226701bbedb4398ae8adc803e074e880b0ddfe6ac2b399884042b8c4', 'v90': 'd7ac7623a9dc7bf54ca6bfe5cf094f67224f4a3c0fd1ec9e404a72d70a044194', 'openlaw': '7b1d433c246e2602e9a931161620101c35b6726b854e4f42e99884ac2ea561bb', 'version': '10.2'}
+dev 125 4800
+creation 168 nonfinite amount/score 0
+simultaneous acceptances 0
+simulated policy, auditor can see all, no recorded policy answers or documents
+as configured 0 0 21
+{'steps': 283, 'case_specific_steps': 80, 'notes': 125, 'with_step': 121, 'with_note': 125, 'no_follow_up': 0, 'no_step_other_than_policy': 45} {'ASK_POLICY': 119, 'FIND_RECORD': 80} {'R05': 25, 'R07': 10, 'R09': 25, 'R12': 85, 'R15': 34, 'R16': 107, 'R17': 14, 'R18': 18, 'R20': 20}
+different policy prompts 6 [('Q1',), ('Q2',), ('Q3',), ('Q4',), ('Q5',), ('Q6',)]
+hypothetical draft activation, no exceptions 7 0 27
+{'steps': 769, 'case_specific_steps': 566, 'notes': 125, 'with_step': 125, 'with_note': 125, 'no_follow_up': 0, 'no_step_other_than_policy': 0} {'ASK_POLICY': 119, 'CHECK_RECORD': 40, 'CONFIRM': 91, 'FIND_RECORD': 125, 'PROOF': 64} {'Art6(1).N1.Q1': 64, 'Art8(1).N1.Q1': 64, 'Art8(1).N1.Q2': 125, 'Art8(1).N1.Q3': 64, 'Art8(1).N1.Q4': 125, 'Art8(1).N1.Q5': 64, 'R05': 25, 'R07': 64, 'R09': 25, 'R12': 85, 'R15': 34, 'R16': 107, 'R17': 14, 'R18': 18, 'R20': 20}
+different policy prompts 6 [('Q1',), ('Q2',), ('Q3',), ('Q4',), ('Q5',), ('Q6',)]

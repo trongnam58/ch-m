@@ -7,12 +7,13 @@ Requests hold public law and public activity names. No case data is ever sent.
 """
 
 import json
-from collections.abc import Mapping
+import re
+from collections.abc import Mapping, Sequence
 from typing import Protocol
 
 from v90.base.llm import MODEL
 
-from . import readings, source, verify
+from . import capability, readings, source, verify
 
 TRIES = 3  # one draft and two repairs
 TOKENS = 3000
@@ -126,9 +127,60 @@ def _repeat(talk: list[dict], reply: object, faults: list[str]) -> list[dict]:
     return [*talk, said, {"role": "user", "content": told}]
 
 
-def norms(client: Client, clause: source.Clause) -> dict:
+def local_repair(norm: dict, text: str, parties: Sequence[str]) -> tuple[dict, str] | None:
+    """Repair a mechanical transcription error only. Never invent words or an activity."""
+    q = norm["quote"]
+    if not q.strip() or text.count(q) != 1:
+        return None
+    errors = verify.problems(norm, text, parties)
+    periods = list(verify.DURATION.finditer(q))
+    if not errors:
+        return None
+    if (
+        len(periods) == 1
+        and not norm["limit"]
+        and norm["modality"] == "right"
+        and not verify.BOUNDED.search(q)
+        and re.search(r"\bperiod of\s+$", q[: periods[0].start()], re.IGNORECASE)
+        and all(e.startswith("limit:") for e in errors)
+    ):
+        fixed, field = norm | {"limit": periods[0].group()}, "limit"
+    elif (
+        norm["kind"] == readings.ORDER
+        and norm["modality"] == "obligation"
+        and len(norm["earlier"]) == 1
+        and norm["later"]
+        and not periods
+        and len(errors) == 2
+        and all(e.startswith("direction:") for e in errors)
+        and len(list(verify.BEFORE.finditer(q))) == 1
+        and len(list(verify.DUTY.finditer(q))) == 1
+        and not re.search(
+            r"[.;]\s+\S|\b(?:not|unless|except|after|until|without|neither|nor)\b",
+            q,
+            re.IGNORECASE,
+        )
+    ):
+        # Only a single fronted "before Y, ... X" with both exact, unique spans.
+        y, x = norm["earlier"][0], norm["later"]
+        cue = verify.BEFORE.search(q)
+        end = q.find(",", cue.end())
+        if q.count(x) != 1 or q.count(y) != 1 or end < 0 or q.index(x) <= end:
+            return None
+        if q[cue.end() : end].strip() not in (y, "the " + y):
+            return None
+        fixed, field = norm | {"earlier": [x], "later": y}, "order"
+    else:
+        return None
+    if verify.problems(fixed, text, parties):
+        return None
+    return fixed, field
+
+
+def norms(client: Client, clause: source.Clause, parties: Sequence[str] = verify.BEARERS) -> dict:
     """{norms, first_try, tries}. Each norm carries the problems that are still open."""
-    schema = _object(norms=_list(NORM))
+    form = NORM | {"properties": NORM["properties"] | {"bearer": _enum(*parties)}}
+    schema = _object(norms=_list(form))
     user = {"clause": clause.id, "text": clause.text, "definitions": clause.definitions}
     talk: list[dict] = []
     first_try = None
@@ -136,7 +188,7 @@ def norms(client: Client, clause: source.Clause) -> dict:
         reply = client.ask(_body("norms", NORMS, user, schema, talk))["content"]
         found = []
         if _conforms(reply, schema) and reply["norms"]:
-            found = [n | {"problems": verify.problems(n, clause.text)} for n in reply["norms"]]
+            found = [n | {"problems": verify.problems(n, clause.text, parties)} for n in reply["norms"]]
         faults = [f"norm {i}: {p}" for i, n in enumerate(found, 1) for p in n["problems"]]
         if not found:
             faults = ["the reply is empty, cut off or not in the required form"]
@@ -144,6 +196,25 @@ def norms(client: Client, clause: source.Clause) -> dict:
             first_try = not faults
         if not faults:
             break
+        # Keep the original feedback and retry cache key if any error remains.
+        repairs = []
+        corrected = list(found)
+        for i, n in enumerate(found):
+            if n["problems"]:
+                result = local_repair(n, clause.text, parties)
+                if result is None:
+                    break
+                fixed, field = result
+                corrected[i] = fixed | {"problems": []}
+                repairs.append({"norm": i + 1, "field": field, "original": n})
+        else:
+            if repairs:
+                return {
+                    "norms": corrected,
+                    "first_try": first_try,
+                    "tries": tries,
+                    "repairs": repairs,
+                }
         talk = _repeat(talk, _in_order(reply, schema) if found else reply, faults)
     return {"norms": found, "first_try": first_try, "tries": tries}
 
@@ -154,6 +225,11 @@ def _link_faults(reply: object, schema: dict, events: Mapping[str, str]) -> list
     names = [e["event"] for e in reply["events"]]
     out = [] if sorted(names) == sorted(events) else ["every event must appear exactly once"]
     for e in reply["events"]:
+        sets = [frozenset(o["activities"]) for o in e["options"]]
+        if len(sets) != len(set(sets)) or any(
+            len(o["activities"]) != len(set(o["activities"])) for o in e["options"]
+        ):
+            out.append(f"{e['event']}: do not repeat an activity within an option or repeat an option")
         if len(e["options"]) > 3 or any(not o["activities"] for o in e["options"]):
             out.append(f"{e['event']}: at most 3 options, none of them empty")
         if not e["options"] and not e["missing"].strip():
@@ -177,12 +253,17 @@ def link(client: Client, clause: source.Clause, events: Mapping[str, str]) -> di
     return None
 
 
+def _parties() -> tuple[str, ...]:
+    """Of an imported act, those it defines."""
+    return source.parties() if source.imported() else verify.BEARERS
+
+
 def draft(client: Client, name: str) -> dict:
     """Everything the model and the checks say about one clause."""
     clause = source.clause(name)
-    out = norms(client, clause)
+    out = norms(client, clause, _parties())
     named = {f"{name}.N{i}": n for i, n in enumerate(out["norms"], 1)}
-    usable = {k: n for k, n in named.items() if not n["problems"] and not readings.unsupported(n)}
+    usable = {k: n for k, n in named.items() if not n["problems"] and capability.linkable(n)}
     events = {e: t for k, n in usable.items() for e, t in readings.event_ids(k, n).items()}
     links = link(client, clause, events) if events else {}
     return out | {"norms": named, "links": links}
@@ -190,7 +271,7 @@ def draft(client: Client, name: str) -> dict:
 
 def _recheck(name: str, key: str, norm: Mapping, links: Mapping | None) -> dict:
     norm = {"condition": "", **norm}  # drafts of version 0.0 had no such field
-    found = verify.problems(norm, source.clause(name).text)
+    found = verify.problems(norm, source.clause(name).text, _parties())
     linked = (
         links is None or readings.unsupported(norm) or readings.event_ids(key, norm).keys() <= links.keys()
     )

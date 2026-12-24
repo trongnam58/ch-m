@@ -1,0 +1,38 @@
+V01, V02 · chỉ duyệt quy tắc, cách hiểu để trống (chưa trả lời; Q1 có; Q1 có và đã xem tài liệu; Q1 không):
+    61 ((), (), (), ())
+    52 (('PROOF', 'DECIDE'), ('PROOF', 'DECIDE'), ('DECIDE',), ('PROOF',))
+    7 (('ASK_POLICY',), ('PROOF',), (), ('CONFIRM',))
+    3 (('ASK_POLICY', 'DECIDE'), ('PROOF',), (), ('CONFIRM', 'DECIDE'))
+    2 (('PROOF', 'DECIDE', 'DECIDE'), ('PROOF', 'DECIDE', 'DECIDE'), ('DECIDE', 'DECIDE'), ('PROOF',))
+V01, V02 · duyệt cách hiểu 'không tính gửi online', bác các cách khác (chưa trả lời; Q1 có; Q1 có và đã xem tài liệu; Q1 không):
+    61 ((), (), (), ())
+    54 (('PROOF',), ('PROOF',), (), ('PROOF',))
+    10 (('ASK_POLICY',), ('PROOF',), (), ('CONFIRM',))
+V01, V02 · bác mọi cách hiểu (chưa trả lời; Q1 có; Q1 có và đã xem tài liệu; Q1 không):
+    61 ((), (), (), ())
+    54 (('PROOF',), ('PROOF',), (), ('PROOF',))
+    10 (('PROOF',), ('PROOF',), (), ('CONFIRM',))
+G01 · chưa có chính sách:
+    dừng: Chưa có chính sách. Chạy `python -m v90 policy`, đọc file, rồi `approve`.
+G01 · chính sách chưa duyệt:
+    dừng: Chưa có quyền theo trường. Chạy `python -m v10 fields`, đọc, sửa, rồi `fields approve`.
+G01 · chính sách thử đã duyệt, phiếu còn trống:
+    dừng: Chưa có quyền theo trường. Chạy `python -m v10 fields`, đọc, sửa, rồi `fields approve`.
+G01 · lập phiếu:
+    105 chỗ có thể loại trừ, 7 quy tắc, 21 cách hiểu khác.
+    Trong đó 1 quy tắc nối bằng tay, không phải máy soạn.
+    Đã duyệt 0/133. Điền <tạm>\review.json: tên người duyệt, rồi có hoặc không cho từng mục.
+G01 · đã duyệt quy tắc:
+    dừng: Chưa có quyền theo trường. Chạy `python -m v10 fields`, đọc, sửa, rồi `fields approve`.
+G01 · trả lời câu hỏi:
+    Đã ghi. Câu Q1 không được hỏi lại, trừ khi câu hỏi hoặc văn bản luật đổi.
+G01 · sau câu trả lời:
+    dừng: Chưa có quyền theo trường. Chạy `python -m v10 fields`, đọc, sửa, rồi `fields approve`.
+G01 · đã xem tài liệu:
+    dừng: Chưa có quyền theo trường. Chạy `python -m v10 fields`, đọc, sửa, rồi `fields approve`.
+G01 · --have gõ sai:
+    dừng: Chưa có quyền theo trường. Chạy `python -m v10 fields`, đọc, sửa, rồi `fields approve`.
+G01 · cả hồ sơ:
+    dừng: Chưa có quyền theo trường. Chạy `python -m v10 fields`, đọc, sửa, rồi `fields approve`.
+G01 · người lạ:
+    dừng: Chưa có quyền theo trường. Chạy `python -m v10 fields`, đọc, sửa, rồi `fields approve`.

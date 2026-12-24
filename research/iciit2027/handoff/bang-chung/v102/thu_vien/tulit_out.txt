@@ -1,0 +1,74 @@
+No preface found
+Body element not found. Using eli-container as fallback
+Body element not found. Using root as fallback
+
+#### FORMEX 02008L0048-20190726.fmx4.zip
+  SOURCE articles 33 PARAG 86 ITEM 132 ITEM depth1 127 depth2+ 5 NOTE in body 5 REF.DOC.OJ body 7 LIST types {'alpha': 17, 'roman': 2}
+  articles 33 | children 96 | par_ 84 | unp_ 12
+  separate nodes for point/subpoint: 0 | nested keys {'eId': 33, 'num': 33, 'heading': 33, 'children': 33, 'parent': 33, 'child.eId': 96, 'child.text': 96, 'child.amendment': 96}
+  recitals 0 citations 0 chapters 8 annexes 3 [('anx_1', 'ANNEX I', 14), ('anx_2', 'ANNEX II', 13), ('anx_3', 'ANNEX III', 16)]
+  body words (notes and titles removed) 9421, missing 0, extra 0
+  footnotes kept in article text: 0 of 5
+  JSON valid: True
+
+SKIP, not a zip: 02014L0017-20210930.fmx4.zip 63
+
+#### FORMEX 32008L0048.fmx4.zip
+  SOURCE articles 32 PARAG 79 ITEM 132 ITEM depth1 127 depth2+ 5 NOTE in body 3 REF.DOC.OJ body 5 LIST types {'alpha': 17, 'roman': 2}
+  articles 32 | children 89 | par_ 79 | unp_ 10
+  separate nodes for point/subpoint: 0 | nested keys {'eId': 32, 'num': 32, 'heading': 32, 'children': 32, 'parent': 32, 'child.eId': 89, 'child.text': 89, 'child.amendment': 89}
+  recitals 51 citations 4 chapters 8 annexes 3 [('anx_1', 'ANNEX I', 23), ('anx_2', 'ANNEX II', 13), ('anx_3', 'ANNEX III', 16)]
+  body words (notes and titles removed) 8932, missing 0, extra 0
+  footnotes kept in article text: 0 of 3
+  JSON valid: True
+
+#### FORMEX 32014L0017.fmx4.zip
+  SOURCE articles 50 PARAG 158 ITEM 167 ITEM depth1 148 depth2+ 19 NOTE in body 1 REF.DOC.OJ body 1 LIST types {'alpha': 35, 'roman': 4, 'ARAB': 2}
+  articles 50 | children 180 | par_ 151 | unp_ 29
+  separate nodes for point/subpoint: 0 | nested keys {'eId': 50, 'num': 50, 'heading': 50, 'children': 50, 'parent': 50, 'child.eId': 180, 'child.text': 180, 'child.amendment': 180}
+  recitals 85 citations 6 chapters 14 annexes 3 [('anx_1', 'ANNEX I', 35), ('anx_2', 'ANNEX II', 193), ('anx_3', 'ANNEX III', 4)]
+  body words (notes and titles removed) 15233, missing 7, extra 2
+  footnotes kept in article text: 0 of 1
+  JSON valid: True
+
+#### FORMEX 32023L2225.fmx4.zip
+  SOURCE articles 50 PARAG 172 ITEM 270 ITEM depth1 240 depth2+ 30 NOTE in body 5 REF.DOC.OJ body 5 LIST types {'alpha': 44, 'roman': 6, 'ARAB': 1}
+  articles 50 | children 195 | par_ 158 | unp_ 37
+  separate nodes for point/subpoint: 0 | nested keys {'eId': 50, 'num': 50, 'heading': 50, 'children': 50, 'parent': 50, 'child.eId': 195, 'child.text': 195, 'child.amendment': 195}
+  recitals 98 citations 5 chapters 15 annexes 4 [('anx_1', 'ANNEX I', 16), ('anx_2', 'ANNEX II', 18), ('anx_3', 'ANNEX III', 21), ('anx_4', 'ANNEX IV', 2)]
+  body words (notes and titles removed) 17121, missing 14, extra 0
+  footnotes kept in article text: 0 of 5
+  JSON valid: True
+
+#### XHTML 02008L0048-20190726.xhtml
+  articles 33 | children 113 | par_ 0 | unp_ 113
+  separate nodes for point/subpoint: 0 | nested keys {'eId': 33, 'num': 33, 'heading': 33, 'parent': 33, 'children': 33, 'child.eId': 113, 'child.text': 113}
+  recitals 0 citations 0 chapters 8 annexes 5 [('anx_I', None, 25), ('anx_II', None, 17), ('anx_III', None, 18), ('att_1', None, 1), ('att_2', None, 12)]
+  against FORMEX result: words 9421, missing 1039, extra 70
+  articles whose child count differs: [('enacting_terms', None, 19)]
+
+#### XHTML 02014L0017-20210930.xhtml
+  articles 0 | children 0 | par_ 0 | unp_ 0
+  separate nodes for point/subpoint: 0 | nested keys {}
+  recitals 0 citations 0 chapters 0 annexes 0 []
+
+#### XHTML 32008L0048.xhtml
+  articles 32 | children 106 | par_ 79 | unp_ 27
+  separate nodes for point/subpoint: 0 | nested keys {'eId': 32, 'num': 32, 'heading': 32, 'parent': 32, 'children': 32, 'child.eId': 106, 'child.text': 106}
+  recitals 51 citations 4 chapters 8 annexes 3 [('anx_I', 'ANNEX\xa0I', 22), ('anx_II', 'ANNEX\xa0II', 15), ('anx_III', 'ANNEX\xa0III', 22)]
+  against FORMEX result: words 8932, missing 2, extra 7
+  articles whose child count differs: [('3', 1, 15), ('21', 1, 4)]
+
+#### XHTML 32014L0017.xhtml
+  articles 50 | children 222 | par_ 158 | unp_ 64
+  separate nodes for point/subpoint: 0 | nested keys {'eId': 50, 'num': 50, 'heading': 50, 'parent': 50, 'children': 50, 'child.eId': 222, 'child.text': 222}
+  recitals 85 citations 6 chapters 14 annexes 3 [('anx_I', 'ANNEX I', 25), ('anx_II', 'ANNEX II', 90), ('anx_III', 'ANNEX III', 4)]
+  against FORMEX result: words 15228, missing 3, extra 10
+  articles whose child count differs: [('4', 1, 29), ('22', 13, 7), ('24', 1, 3), ('41', 1, 3), ('44', 2, 14), ('46', 1, 2), ('47', 1, 2), ('48', 1, 3)]
+
+#### XHTML 32023L2225.xhtml
+  articles 50 | children 219 | par_ 172 | unp_ 47
+  separate nodes for point/subpoint: 0 | nested keys {'eId': 50, 'num': 50, 'heading': 50, 'parent': 50, 'children': 50, 'child.eId': 219, 'child.text': 219}
+  recitals 98 citations 5 chapters 15 annexes 4 [('anx_I', 'ANNEX I', 22), ('anx_II', 'ANNEX II', 24), ('anx_III', 'ANNEX III', 21), ('anx_IV', 'ANNEX IV', 2)]
+  against FORMEX result: words 17107, missing 3, extra 25
+  articles whose child count differs: [('3', 1, 23), ('8', 10, 8), ('16', 11, 6), ('22', 1, 6), ('38', 1, 5)]

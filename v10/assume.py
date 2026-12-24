@@ -7,7 +7,7 @@ None found within the bounds below means "not told apart", never "the same".
 """
 
 from collections.abc import Iterator, Sequence
-from itertools import combinations_with_replacement
+from itertools import combinations_with_replacement, product
 from typing import NamedTuple
 
 from v90.core.sql import UNK
@@ -15,13 +15,15 @@ from v90.core.sql import UNK
 from . import model, references, rules
 from .rules import CREATE, Rule
 
-CHANNEL, OFFER, STATE, REPEAT, INSTANT, DAYS = "activity", "offer", "state", "repeat", "instant", "days"
+CHANNEL, OFFER, STATE, REPEAT, INSTANT = ("activity", "offer", "state", "repeat", "instant")
+DAYS, ZERO = "days", "zero"
 SAY = {
     CHANNEL: 'Không tính "{}" là đã làm bước này',
     OFFER: "Không cần đúng offer: làm ở offer khác của cùng hồ sơ cũng được",
     STATE: "Việc đã bắt đầu là được tính, không cần ghi hoàn tất",
     REPEAT: "Chỉ xét lần đầu tiên, không xét mọi lần",
     INSTANT: "Hai việc ghi cùng một thời điểm vẫn được coi là đúng thứ tự",
+    ZERO: "Giá trị 0 nghĩa là chưa ghi, không phải là đã làm và ra 0",
     DAYS: "Tính thời hạn theo từng 24 giờ, không theo ngày trên lịch",
 }
 LENGTH = 3  # events beside the two created offers
@@ -50,7 +52,7 @@ def _flips(rule: Rule) -> Iterator[tuple[str, str, Rule]]:
     for i, group in enumerate(rule.needed):
         for a in group if len(group) > 1 else ():
             left = tuple(x for x in group if x != a)
-            yield CHANNEL, a, rule._replace(needed=(*rule.needed[:i], left, *rule.needed[i + 1 :]))
+            yield (CHANNEL, a, rule._replace(needed=(*rule.needed[:i], left, *rule.needed[i + 1 :])))
     if any(map(rules.is_offer, rule.trigger)) and any(rules.is_offer(a) for g in rule.needed for a in g):
         yield OFFER, "", rule._replace(same_offer=not rule.same_offer)
     if any(a.startswith("W_") for a in rule.activities):
@@ -61,6 +63,8 @@ def _flips(rule: Rule) -> Iterator[tuple[str, str, Rule]]:
         )
     yield REPEAT, "", rule._replace(every=not rule.every)
     yield INSTANT, "", rule._replace(ties=not rule.ties)
+    if rule.field:
+        yield ZERO, "", rule._replace(blank=not rule.blank)
     if rule.within and rule.within[1] == "day":  # a month has no fixed number of hours
         yield DAYS, "", rule._replace(calendar=not rule.calendar)
 
@@ -74,13 +78,16 @@ def _logs(a: Rule, b: Rule) -> Iterator[list]:
         (act, d, o, *state)
         for d in days
         for act in dict.fromkeys((*a.activities, *b.activities))
+        if not (a.field and act == CREATE)
         for o in (("a", "b") if rules.is_offer(act) else (None,))
         for state in (((), ("start",)) if act.startswith("W_") else ((),))
     ]
+    values = product((500, 0, None), repeat=2) if a.field else [(None, None)]
+    made = [[rules._made(o, v) for o, v in zip("ab", pair, strict=True)] for pair in values]
     for n in range(1, LENGTH + 1):
         for chosen in combinations_with_replacement(steps, n):
             if len(set(chosen)) == n:
-                yield rules.trace([(CREATE, -1, "a"), (CREATE, -1, "b"), *chosen])
+                yield from (rules.trace([*offers, *chosen], a.field) for offers in made)
 
 
 def separate(a: Rule, b: Rule) -> list | None:
@@ -102,7 +109,12 @@ def variants(rule: Rule) -> list[Variant]:
 
 def propose(client: model.Client, clause: str, rule: Rule) -> list[Variant] | None:
     """The variants the words of the clause leave open, each with those words. None: no usable reply."""
-    known, clause = {(v.axis, v.choice): v for v in variants(rule)}, references.flat(clause)
+    known, clause = (
+        {(v.axis, v.choice): v for v in variants(rule)},
+        references.flat(clause),
+    )
+    if not known:
+        return []
 
     def faults(reply: dict) -> list[str]:
         out = []
@@ -114,7 +126,12 @@ def propose(client: model.Client, clause: str, rule: Rule) -> list[Variant] | No
         return out
 
     listed = [{"axis": v.axis, "choice": v.choice, "the other reading": v.text} for v in known.values()]
-    drafted = {"operator": rule.op, "trigger": rule.trigger, "needed": rule.needed, "within": rule.within}
+    drafted = {
+        "operator": rule.op,
+        "trigger": rule.trigger,
+        "needed": rule.needed,
+        "within": rule.within,
+    }
     one = model.form(axis=model.choice(*SAY), choice=model.TEXT, words=model.TEXT, why=model.TEXT)
     user = {"clause": clause, "rule": drafted, "assumptions": listed}
     reply = model.ask(client, "assumptions", SYSTEM, user, model.form(open=model.many(one)), faults)

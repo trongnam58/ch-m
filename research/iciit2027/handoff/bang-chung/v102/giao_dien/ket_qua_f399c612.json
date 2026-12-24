@@ -1,0 +1,52 @@
+{
+ "code": "f399c612672a94afa4732bf2dfcbde151fd2322d3d4ea51d3ce9ba465ee9f408",
+ "found": {
+  "người xử lý, trường bị che, ba giá trị khác nhau: mọi thứ nhận được giống nhau": true,
+  "người thấy mọi sự kiện, trường bị che, ba giá trị khác nhau: mọi thứ nhận được giống nhau": true,
+  "người thấy mọi sự kiện, trường được xem: hai giá trị cho hai kết quả": true,
+  "R17 ở m1": [
+   "[R17] Chuyển cho vai trò người quản trị quyền. Phần cần xem nằm ngoài quyền của bạn.",
+   "R17 · Art8(1) · chưa rõ có áp dụng; chưa nói được thứ tự; quy tắc R17 bản d8d03186a2cb: điểm tín dụng dương; còn vướng: ngoài quyền người hỏi; không liệt kê căn cứ vì phép kiểm này ngoài quyền của bạn. Chưa kết luận."
+  ],
+  "R17 ở o1": [
+   "[R03, R14, R17, R19] Đối chiếu bản ghi A_Pending với nguồn. Các bản ghi có nhưng chưa đủ chắc.",
+   "R17 · Art8(1) · có áp dụng; chưa nói được thứ tự; quy tắc R17 bản d8d03186a2cb: điểm tín dụng dương; còn vướng: bản ghi thiếu dữ liệu hoặc mâu thuẫn; đối tượng 1: 2 bản ghi; đối tượng 2: 1 bản ghi; căn cứ liệt kê chưa đầy đủ: đây là các bản ghi phép kiểm đọc, chưa tách được bản ghi nào quyết định. Chưa kết luận."
+  ],
+  "R17 ở o2": [
+   "[R03, R14, R17, R19] Đối chiếu bản ghi A_Pending với nguồn. Các bản ghi có nhưng chưa đủ chắc.",
+   "R17 · Art8(1) · có áp dụng; chưa nói được thứ tự; quy tắc R17 bản d8d03186a2cb: điểm tín dụng dương; còn vướng: bản ghi thiếu dữ liệu hoặc mâu thuẫn; điểm v9.0 0.91, điểm này không bù cho phần còn vướng; đối tượng 1: 2 bản ghi; đối tượng 2: 1 bản ghi; căn cứ liệt kê chưa đầy đủ: đây là các bản ghi phép kiểm đọc, chưa tách được bản ghi nào quyết định. Chưa kết luận."
+  ],
+  "người không làm hồ sơ này": "Không có hồ sơ này hoặc không có quyền xem.",
+  "sai mục đích, cùng câu từ chối": true,
+  "mã hồ sơ không có, cùng câu từ chối": true,
+  "thu hồi bảng quyền trường giữa phiên: kết quả cũ không còn hiện": true,
+  "cấp lại: như lúc đầu": true,
+  "thu hồi chính sách giữa phiên": "Không có hồ sơ này hoặc không có quyền xem.",
+  "nhập tệp thiếu cột": [
+   1,
+   "Không nhập được <home>\\AppData\\Local\\Temp\\tmpghr9ljpb\\x1.csv: Thiếu cột bắt buộc: OfferID"
+  ],
+  "nhập tệp sai loại tệp": [
+   1,
+   "Không nhập được <home>\\AppData\\Local\\Temp\\tmpghr9ljpb\\x2.xlsx: x2.xlsx: chỉ nhận .csv hoặc .jsonl"
+  ],
+  "nhập tệp ô lệch cột": [
+   1,
+   "Không nhập được <home>\\AppData\\Local\\Temp\\tmpghr9ljpb\\x3.csv: x3.csv: bản ghi ở dòng 12 có số ô khác số cột"
+  ],
+  "nhập đè thư mục đã có": [
+   1,
+   "Không nhập được ...\\o1.csv: ...\\o1\\cases.json đã có. Dùng thư mục khác cho lần nhập khác."
+  ],
+  "chưa có chính sách": [
+   1,
+   "...\\bare\\policy.json chưa có chính sách. Chạy `python -m v10 policy --data ...`, đọc, rồi `policy approve`."
+  ],
+  "màn hình mẫu của plan": [
+   "15 nghĩa vụ còn mở trong phần bạn được xem, 5 việc có thể làm ngay.",
+   "[R02, R03, R04, R10, R11, R12, R13, R14, R17, R19, R22] Chuyển cho vai trò auditor. Phần cần xem nằm ngoài quyền của bạn. Nếu được đáp ứng đủ: chưa khép được nghĩa vụ nào, làm rõ 11 điều kiện, chi phí giả định 3.",
+   "[R01] Chuyển cho vai trò auditor. Phần cần xem nằm ngoài quyền của bạn. Nếu được đáp ứng đủ: chưa khép được nghĩa vụ nào, làm rõ 1 điều kiện, chi phí giả định 3.",
+   "[R07] Chuyển cho vai trò auditor. Phần cần xem nằm ngoài quyền của bạn. Nếu được đáp ứng đủ: chưa khép được nghĩa vụ nào, làm rõ 1 điều kiện, chi phí giả định 3."
+  ]
+ }
+}

@@ -62,20 +62,21 @@ def faults(reply: Mapping) -> list[str]:
     return out
 
 
-def ask(client: model.Client) -> dict[str, dict]:
+def claims(client: model.Client, clause: str, events: Mapping[str, str]) -> dict[str, dict | None]:
+    """event -> its claims and links, or None when no reply had the form. `clause`: its words."""
+    listed = {k: a["organiser"] or "not explained" for k, a in page()["activities"].items()}
+    user = {"clause": clause, "activities": listed, "events": dict(events)}
+    reply = model.ask(client, "proofs", SYSTEM, user, form([{"id": e} for e in events]), faults)
+    return reply or dict.fromkeys(events)
+
+
+def ask(client: model.Client) -> dict[str, dict | None]:
     groups: dict[str, list] = {}
     for e in page()["events"]:
         groups.setdefault(e["clause"], []).append(e)
-    listed = {k: a["organiser"] or "not explained" for k, a in page()["activities"].items()}
     out = {}
     for clause, events in sorted(groups.items()):
-        user = {
-            "clause": source.clause(clause).text,
-            "activities": listed,
-            "events": {e["id"]: e["words"] for e in events},
-        }
-        reply = model.ask(client, "proofs", SYSTEM, user, form(events), faults)
-        out |= reply or {e["id"]: None for e in events}
+        out |= claims(client, source.clause(clause).text, {e["id"]: e["words"] for e in events})
     return out
 
 

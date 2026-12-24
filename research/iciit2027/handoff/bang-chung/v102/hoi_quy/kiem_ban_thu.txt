@@ -1,0 +1,253 @@
+.F...FFFF.FF.                                                            [100%]
+================================== FAILURES ===================================
+_________________ test_geometry_does_not_read_the_old_policy __________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000236DE6269D0>
+
+    def test_geometry_does_not_read_the_old_policy(monkeypatch):
+        def fail():
+            raise AssertionError("Candidate construction consulted the old graph")
+    
+        monkeypatch.setattr(source, "policy", fail)
+        monkeypatch.setattr(ref, "texts", fail)
+        assert (
+            len(
+                [
+                    n
+>                   for n in pdf.build(pdf.raw_pdf())["nodes"].values()
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+                    if n["type"] == "Article"
+                ]
+            )
+            == 32
+        )
+
+research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:38: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+research\iciit2027\handoff\bang-chung\kiem_kg_luat\pdf_to_candidate.py:249: in build
+    citations = ref.citations(unit, text)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^
+v10\references.py:64: in citations
+    return reader.citations(home, text, source.provisions())
+                                        ^^^^^^^^^^^^^^^^^^^
+lawkg\source.py:68: in call
+    return held(law.key if law else "", *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+lawkg\source.py:63: in <lambda>
+    held = cache(lambda law, *args: f(*args))
+                                    ^^^^^^^^
+lawkg\source.py:103: in provisions
+    return shape(policy()["policy"]["nodes"], own_numbers(act()))
+                 ^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    def fail():
+>       raise AssertionError("Candidate construction consulted the old graph")
+E       AssertionError: Candidate construction consulted the old graph
+
+research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:30: AssertionError
+______ test_ranges_and_disjoint_point_lists[Art2(5)-Art10(2)-abcdefghl] _______
+
+candidate = {'document': '32008L0048:EN:OJ', 'sha256': 'ffbfc40c658f436c80fa6d4229bbb17f42817a33ae56e698db32082f0ec4ea9b', 'status...those prevailing on the market and at interest rates not higher than those prevailing on the market.', ...}, ...}, ...}
+src = 'Art2(5)', base = 'Art10(2)', expected = 'abcdefghl'
+
+    @pytest.mark.parametrize(
+        "src,base,expected",
+        [
+            ("Art2(3)", "Art4(2)", "abc"),
+            ("Art2(5)", "Art10(2)", "abcdefghl"),
+            ("Art2(6)", "Art10(2)", "abcdefghilr"),
+            ("Art5(2)", "Art5(1)", "cdefh"),
+            ("Art6(4)", "Art6(1)", "cefh"),
+            ("Art10(5)", "Art3", "gi"),
+        ],
+    )
+    def test_ranges_and_disjoint_point_lists(candidate, src, base, expected):
+        found = {
+            e["target"]
+            for e in candidate["edges"]
+            if e["source"] == src
+            and e["type"].startswith("CITES")
+            and e["target"].startswith(base)
+        }
+>       assert found == {f"{base}({c})" for c in expected}
+E       AssertionError: assert set() == {'Art10(2)(a)...0(2)(f)', ...}
+E         
+E         Extra items in the right set:
+E         'Art10(2)(e)'
+E         'Art10(2)(l)'
+E         'Art10(2)(c)'
+E         'Art10(2)(h)'
+E         'Art10(2)(a)'...
+E         
+E         ...Full output truncated, use '-vv' to show
+
+research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:91: AssertionError
+_____ test_ranges_and_disjoint_point_lists[Art2(6)-Art10(2)-abcdefghilr] ______
+
+candidate = {'document': '32008L0048:EN:OJ', 'sha256': 'ffbfc40c658f436c80fa6d4229bbb17f42817a33ae56e698db32082f0ec4ea9b', 'status...those prevailing on the market and at interest rates not higher than those prevailing on the market.', ...}, ...}, ...}
+src = 'Art2(6)', base = 'Art10(2)', expected = 'abcdefghilr'
+
+    @pytest.mark.parametrize(
+        "src,base,expected",
+        [
+            ("Art2(3)", "Art4(2)", "abc"),
+            ("Art2(5)", "Art10(2)", "abcdefghl"),
+            ("Art2(6)", "Art10(2)", "abcdefghilr"),
+            ("Art5(2)", "Art5(1)", "cdefh"),
+            ("Art6(4)", "Art6(1)", "cefh"),
+            ("Art10(5)", "Art3", "gi"),
+        ],
+    )
+    def test_ranges_and_disjoint_point_lists(candidate, src, base, expected):
+        found = {
+            e["target"]
+            for e in candidate["edges"]
+            if e["source"] == src
+            and e["type"].startswith("CITES")
+            and e["target"].startswith(base)
+        }
+>       assert found == {f"{base}({c})" for c in expected}
+E       AssertionError: assert set() == {'Art10(2)(a)...0(2)(f)', ...}
+E         
+E         Extra items in the right set:
+E         'Art10(2)(e)'
+E         'Art10(2)(l)'
+E         'Art10(2)(c)'
+E         'Art10(2)(h)'
+E         'Art10(2)(a)'...
+E         
+E         ...Full output truncated, use '-vv' to show
+
+research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:91: AssertionError
+_________ test_ranges_and_disjoint_point_lists[Art5(2)-Art5(1)-cdefh] _________
+
+candidate = {'document': '32008L0048:EN:OJ', 'sha256': 'ffbfc40c658f436c80fa6d4229bbb17f42817a33ae56e698db32082f0ec4ea9b', 'status...those prevailing on the market and at interest rates not higher than those prevailing on the market.', ...}, ...}, ...}
+src = 'Art5(2)', base = 'Art5(1)', expected = 'cdefh'
+
+    @pytest.mark.parametrize(
+        "src,base,expected",
+        [
+            ("Art2(3)", "Art4(2)", "abc"),
+            ("Art2(5)", "Art10(2)", "abcdefghl"),
+            ("Art2(6)", "Art10(2)", "abcdefghilr"),
+            ("Art5(2)", "Art5(1)", "cdefh"),
+            ("Art6(4)", "Art6(1)", "cefh"),
+            ("Art10(5)", "Art3", "gi"),
+        ],
+    )
+    def test_ranges_and_disjoint_point_lists(candidate, src, base, expected):
+        found = {
+            e["target"]
+            for e in candidate["edges"]
+            if e["source"] == src
+            and e["type"].startswith("CITES")
+            and e["target"].startswith(base)
+        }
+>       assert found == {f"{base}({c})" for c in expected}
+E       AssertionError: assert set() == {'Art5(1)(c)'... 'Art5(1)(h)'}
+E         
+E         Extra items in the right set:
+E         'Art5(1)(c)'
+E         'Art5(1)(d)'
+E         'Art5(1)(e)'
+E         'Art5(1)(f)'
+E         'Art5(1)(h)'
+E         Use -v to get more diff
+
+research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:91: AssertionError
+_________ test_ranges_and_disjoint_point_lists[Art6(4)-Art6(1)-cefh] __________
+
+candidate = {'document': '32008L0048:EN:OJ', 'sha256': 'ffbfc40c658f436c80fa6d4229bbb17f42817a33ae56e698db32082f0ec4ea9b', 'status...those prevailing on the market and at interest rates not higher than those prevailing on the market.', ...}, ...}, ...}
+src = 'Art6(4)', base = 'Art6(1)', expected = 'cefh'
+
+    @pytest.mark.parametrize(
+        "src,base,expected",
+        [
+            ("Art2(3)", "Art4(2)", "abc"),
+            ("Art2(5)", "Art10(2)", "abcdefghl"),
+            ("Art2(6)", "Art10(2)", "abcdefghilr"),
+            ("Art5(2)", "Art5(1)", "cdefh"),
+            ("Art6(4)", "Art6(1)", "cefh"),
+            ("Art10(5)", "Art3", "gi"),
+        ],
+    )
+    def test_ranges_and_disjoint_point_lists(candidate, src, base, expected):
+        found = {
+            e["target"]
+            for e in candidate["edges"]
+            if e["source"] == src
+            and e["type"].startswith("CITES")
+            and e["target"].startswith(base)
+        }
+>       assert found == {f"{base}({c})" for c in expected}
+E       AssertionError: assert set() == {'Art6(1)(c)'... 'Art6(1)(h)'}
+E         
+E         Extra items in the right set:
+E         'Art6(1)(f)'
+E         'Art6(1)(c)'
+E         'Art6(1)(e)'
+E         'Art6(1)(h)'
+E         Use -v to get more diff
+
+research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:91: AssertionError
+__________________ test_qualification_and_sentence_selection __________________
+
+candidate = {'document': '32008L0048:EN:OJ', 'sha256': 'ffbfc40c658f436c80fa6d4229bbb17f42817a33ae56e698db32082f0ec4ea9b', 'status...those prevailing on the market and at interest rates not higher than those prevailing on the market.', ...}, ...}, ...}
+
+    def test_qualification_and_sentence_selection(candidate):
+        edges, nodes = candidate["edges"], candidate["nodes"]
+        scope = [
+            u
+            for u, n in nodes.items()
+            if n["type"] == "ScopeList" and n["national_option_cue"]
+        ]
+        assert {nodes[u]["unit"] for u in scope} == {"Art2(5)", "Art2(6)"}
+        assert {e["target"] for e in edges if e["source"].startswith("Art6(3):only:")} == {
+            "Art6(1)"
+        }
+        assert {e["target"] for e in edges if e["source"] == "Art6(3)"} >= {
+            "Art2(5)",
+            "Art2(6)",
+        }
+        assert any(u == "Art2(6)" for u, _, _ in candidate["unresolved"])
+>       assert {
+            (e["source"], e["target"], e["selector"])
+            for e in edges
+            if e["type"] == "CITES_SENTENCE"
+        } == {("Art6(5)", "Art6(4)", "first"), ("Art30(2)", "Art18(1)", "second")}
+E       AssertionError: assert set() == {('Art30(2)',...4)', 'first')}
+E         
+E         Extra items in the right set:
+E         ('Art6(5)', 'Art6(4)', 'first')
+E         ('Art30(2)', 'Art18(1)', 'second')
+E         Use -v to get more diff
+
+research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:110: AssertionError
+_____________________ test_external_references_and_annex ______________________
+
+candidate = {'document': '32008L0048:EN:OJ', 'sha256': 'ffbfc40c658f436c80fa6d4229bbb17f42817a33ae56e698db32082f0ec4ea9b', 'status...those prevailing on the market and at interest rates not higher than those prevailing on the market.', ...}, ...}, ...}
+
+    def test_external_references_and_annex(candidate):
+        edges = candidate["edges"]
+        external = [
+            e for e in edges if e["source"] == "Art25(2)" and e["type"].startswith("CITES")
+        ]
+        assert len(external) == 6
+        assert all(e["target"].startswith("external:1999/468:") for e in external)
+>       assert any(
+            e["source"] == "Art5(1)" and e["target"] == "AnnexI.PartII(b)" for e in edges
+        )
+E       assert False
+E        +  where False = any(<generator object test_external_references_and_annex.<locals>.<genexpr> at 0x00000236DE6281E0>)
+
+research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:124: AssertionError
+=========================== short test summary info ===========================
+FAILED research/iciit2027/handoff/bang-chung/kiem_kg_luat/kiem_ban_thu.py::test_geometry_does_not_read_the_old_policy
+FAILED research/iciit2027/handoff/bang-chung/kiem_kg_luat/kiem_ban_thu.py::test_ranges_and_disjoint_point_lists[Art2(5)-Art10(2)-abcdefghl]
+FAILED research/iciit2027/handoff/bang-chung/kiem_kg_luat/kiem_ban_thu.py::test_ranges_and_disjoint_point_lists[Art2(6)-Art10(2)-abcdefghilr]
+FAILED research/iciit2027/handoff/bang-chung/kiem_kg_luat/kiem_ban_thu.py::test_ranges_and_disjoint_point_lists[Art5(2)-Art5(1)-cdefh]
+FAILED research/iciit2027/handoff/bang-chung/kiem_kg_luat/kiem_ban_thu.py::test_ranges_and_disjoint_point_lists[Art6(4)-Art6(1)-cefh]
+FAILED research/iciit2027/handoff/bang-chung/kiem_kg_luat/kiem_ban_thu.py::test_qualification_and_sentence_selection
+FAILED research/iciit2027/handoff/bang-chung/kiem_kg_luat/kiem_ban_thu.py::test_external_references_and_annex
+7 failed, 6 passed in 2.94s

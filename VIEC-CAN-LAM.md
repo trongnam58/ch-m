@@ -41,11 +41,15 @@ Ghi ngày 23-12-2026, cho v9.0. Xong việc nào thì xóa mục đó.
 
 Khi thành viên kia gửi kết quả, đọc theo [cách tách đã ghi trước](research/wide_split/README.md). Hỏi họ chạy xong lúc nào.
 
-### 5. v10.0: phần cần khóa API và phần cần người
+### 5. v10.2: phần cần bạn
 
-- Chạy bốn lệnh gọi API trong [v10/README.md](v10/README.md#lệnh). Trước đó mọi phần có LLM của v10.0 đều chưa có số đo.
-- Mở `results/loan/v10/review.json`, ghi tên người duyệt, rồi "có" hoặc "không" cho từng mục. Hiện chưa mục nào được duyệt.
-- Nhờ vài người làm thử với việc tiếp theo do hệ thống đề nghị, bấm giờ. Số đo hiện có chỉ đếm yêu cầu.
+Làm theo thứ tự. Trạng thái từng mục ở [bảng nghiệm thu](research/iciit2027/handoff/NGHIEM_THU_V102.md).
+
+- **Kiểm độc lập trước.** Mở một phiên khác, đưa cho nó [phiếu giao việc](research/iciit2027/handoff/GIAO_VIEC_V102.md) và bảng nghiệm thu. Chỉ phiên đó được ghi VERIFIED.
+- **Duyệt bảng quyền theo trường.** Sáu câu chính sách đã chốt ngày 24/12/2026 theo [cách hiểu suy từ mã của kienquang](research/iciit2027/handoff/bang-chung/v102/ss/cach_hieu_kienquang/README.md), chỉ cho v10.2. Số External và D4 giữ nguyên theo cách hiểu cũ.
+- **Trước khi mời người cho E10H:** chốt phiếu mô phỏng lúc trước hay sau khi có câu trả lời chính sách. Phiếu không có câu R12, nhưng một gợi ý R09 còn hỏi lại Q1.
+- **Duyệt quy tắc từ luật** trong phiếu mà `python -m v10 law` ghi ra. Hiện chưa mục nào được duyệt.
+- **Bốn lượt chạy thật** E08, E2E, EBPIC, E10H: lệnh, điều kiện và rủi ro ở [hướng dẫn](research/iciit2027/handoff/bang-chung/v102/HUONG_DAN_CHU_DU_AN.md). EBPIC còn cần bạn chốt phạm vi.
 
 ## Chưa làm được ngay
 

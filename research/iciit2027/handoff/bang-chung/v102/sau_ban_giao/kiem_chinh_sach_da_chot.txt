@@ -1,0 +1,4 @@
+False Counter({'SATISFIED': 1457, 'UNKNOWN': 251}) {} {'UNKNOWN': 85, 'SATISFIED': 6}
+True Counter({'SATISFIED': 1542, 'UNKNOWN': 166}) {} {'SATISFIED': 91}
+[]
+[Record(code='R12', clause='Art5(6)', rule='R12', version='b83854e703f9', applies='có áp dụng', order='SATISFIED', blocked=(), basis='theo câu trả lời chính sách đã chốt, khác cách hi

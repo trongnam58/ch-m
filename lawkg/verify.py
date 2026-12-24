@@ -3,6 +3,8 @@
 import re
 from collections.abc import Sequence
 
+from . import grounds
+
 BEARERS = ("creditor", "credit intermediary", "consumer", "Member State", "unstated")
 DEEMING = "deeming"
 WORDS = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "ten": 10}
@@ -10,6 +12,23 @@ DURATION = re.compile(
     rf"\b(\d+|{'|'.join(WORDS)})\s+(?:calendar |working )?(hour|day|week|month|year)s?\b", re.IGNORECASE
 )
 BEFORE = re.compile(r"\b(?:before|prior to)\b", re.IGNORECASE)
+# "between one and seven days" contains only one DURATION match.
+_LOWER = r"(?:\d+|[a-z-]+)(?:\s+(?:calendar |working )?(?:hours?|days?|weeks?|months?|years?))?"
+BOUNDED = re.compile(
+    rf"\b(?:between {_LOWER} and|from {_LOWER} to|at least|no earlier than|not earlier than|"
+    rf"not before|not less than|(?<!no )(?<!not )more than)\s+{DURATION.pattern}",
+    re.IGNORECASE,
+)
+# "no later than 30 days after the despatch", "within one month of receipt"
+DUE = re.compile(
+    rf"{DURATION.pattern}\s+(?:after|of|from|following|as (?:from|of)|starting (?:from|on)|beginning on)\b",
+    re.IGNORECASE,
+)
+BACKWARDS = re.compile(rf"{DURATION.pattern}\s+(?:before|prior to)\b", re.IGNORECASE)
+LATEST = re.compile(r"\bwhichever\b|\bif (?:that|this) (?:day|date|event) is later\b", re.IGNORECASE)
+FILLER = re.compile(
+    r"\s*(?:the\s+)?(?:(?:day|date|moment|time)\s+(?:of|on which|when)\s+)?(?:the\s+)?", re.IGNORECASE
+)
 START = re.compile(r"\bfrom the day\b", re.IGNORECASE)
 RIGHT = re.compile(r"\bshall have a period\b|\bright\b|\bmay\b", re.IGNORECASE)
 OPEN = re.compile(
@@ -20,12 +39,12 @@ OPEN = re.compile(
 
 DUTY = re.compile(r"\b(?:shall|must|should|is required to|are required to)\b", re.IGNORECASE)
 POWER = re.compile(r"\bmay\b", re.IGNORECASE)
-ENSURE = re.compile(r"\bMember States shall ensure that,?\s*")
+ENSURE = re.compile(grounds.STATES + r",?\s*")
 DEEMED = re.compile(
     r"\bshall (?:not )?be (?:deemed|considered|regarded|treated as|understood)\b", re.IGNORECASE
 )
 BANNED = re.compile(
-    r"\b(?:shall|must|may) not\b(?! (?:apply|affect|prejudice|be (?:obliged|required))\b)|\bunlawful\b|\bprohibited\b|\bno (?!later|less|more|fewer|longer)(?:[\w-]+ ){1,6}(?:shall|may|must)\b",
+    r"\b(?:shall|must|may) not\b(?! (?:apply|affect|prejudice|incur|bear|be (?:obliged|required|liable|bound))\b)|\bunlawful\b|\bprohibited\b|\bshall (?:also )?prohibit\b|\bno (?!later|less|more|fewer|longer)(?:[\w-]+ ){1,6}(?:shall|may|must)\b",
     re.IGNORECASE,
 )
 LIMIT = (
@@ -90,9 +109,38 @@ def _lies(phrase: str, spans: list[tuple[int, int]], quote: str) -> bool:
 
 
 def _window(norm: dict, text: str) -> list[str]:
-    quote, starts = norm["quote"], _after(START, norm["quote"])
+    """A right runs "from the day ...", a duty or a ban "within 30 days of ..."."""
+    return _allowed(norm, text) if norm["modality"] == "right" else _due(norm)
+
+
+def _due(norm: dict) -> list[str]:
+    quote = norm["quote"]
+    if BACKWARDS.search(quote):
+        return []  # copied well perhaps, and counted from a later event: capability.py refuses it
+    starts = _after(DUE, quote)
+    if not starts:
+        return ["earlier: the quote names no event the period runs from; use kind content"]
     out = []
-    if len(starts) != len(START.findall(text)):
+    if len(starts) != len(norm["earlier"]) or LATEST.search(quote):
+        out.append("earlier: name every event from which the period may run, and no other")
+    out += [f"direction: no period runs from '{e}'" for e in norm["earlier"] if not _opens(e, starts, quote)]
+    if _lies(norm["later"], starts, quote):
+        out.append("direction: the period starts with this event; later must be what is due in it")
+    return out
+
+
+def _opens(phrase: str, spans: Sequence[tuple[int, int]], quote: str) -> bool:
+    """The phrase stands right behind the words that start the period."""
+    return any(FILLER.fullmatch(quote[a : max(a, quote.find(phrase, a))]) for a, _ in spans)
+
+
+def _allowed(norm: dict, text: str) -> list[str]:
+    quote = norm["quote"]
+    said = _after(START, quote)
+    starts, out = (said or _after(DUE, quote), [])  # "from the day of", or else "within 14 days of"
+    if not starts:
+        out.append("earlier: the quote names no day the period runs from; use kind content")
+    if len(said) != len(START.findall(text)):
         out.append("earlier: the quote must reach every 'from the day' of the clause")
     if not all(any(_lies(e, [s], quote) for e in norm["earlier"]) for s in starts):
         out.append("earlier: name every day from which the period may run")
@@ -195,11 +243,11 @@ def wrong_modality(modality: str, quote: str) -> list[str]:
     first, banned = DUTY.search(quote), bool(BANNED.search(quote))
     deemed = bool(first and DEEMED.match(quote, first.start()))
     out = []
-    if deemed != (modality == DEEMING):
+    if deemed != (modality == DEEMING) and not (modality == DEEMING and grounds.EFFECT.search(quote)):
         out.append(
             "modality: 'shall be deemed' and the like say what counts as done; use deeming for them only"
         )
-    if modality == "right" and not RIGHT.search(quote):
+    if modality == "right" and not (RIGHT.search(quote) or grounds.FREED.search(quote)):
         out.append("modality: the quote grants no right")
     if modality == "prohibition" and not banned:
         out.append("modality: the quote forbids nothing")
@@ -214,7 +262,7 @@ def wrong_modality(modality: str, quote: str) -> list[str]:
     return out
 
 
-def problems(norm: dict, text: str) -> list[str]:
+def problems(norm: dict, text: str, parties: Sequence[str] = BEARERS) -> list[str]:
     """Why this norm cannot be trusted as a copy of the law. Empty when it can."""
     quote = norm["quote"]
     if not quote.strip() or quote not in text:
@@ -224,13 +272,16 @@ def problems(norm: dict, text: str) -> list[str]:
     out = [f"{k}: '{p}' is not inside the quote" for k, p in parts if not _part_of(p, quote)]
     if sorted(durations(quote)) != sorted(durations(norm["limit"])):
         out.append("limit: must repeat every period named in the quote, and no other")
+    if any(m[0] not in norm["limit"] for m in BOUNDED.finditer(quote)):
+        out.append("limit: copy the lower bound as well as the duration")
     out += wrong_modality(norm["modality"], quote)
     lost = lost_condition(quote, [norm["condition"]], text)
     out += [
         f"condition: '{c}' limits the whole norm; copy it, and start the quote no later than it" for c in lost
     ]
-    if fault := wrong_bearer(norm["bearer"], quote, BEARERS):
+    if fault := wrong_bearer(norm["bearer"], quote, parties):
         out.append(fault)
+    out += grounds.faults(norm, text, parties)
     if norm["kind"] == "content":
         return out
     if not norm["earlier"] or not norm["later"]:

@@ -1,0 +1,72 @@
+{
+ "4b6a1255ffbdd34e0ad442c4b1d7af3385aea5ce5ed4f5eefe093125682f39e9": {
+  "celex": "02008L0048-20190726",
+  "edition": "2019-07-26",
+  "language": "en",
+  "media": "formex",
+  "url": "http://publications.europa.eu/resource/celex/02008L0048-20190726"
+ },
+ "b4a950d86ae39947cfd0b597634103a2f2f1d631b418e7642a1044a610c5505b": {
+  "celex": "02008L0048-20190726",
+  "edition": "2019-07-26",
+  "language": "en",
+  "media": "xhtml",
+  "url": "http://publications.europa.eu/resource/celex/02008L0048-20190726"
+ },
+ "bbd45597a58c211700af16bd93fb68d0f474b9fe013490df5a98c547db9fdd63": {
+  "celex": "32008L0048",
+  "edition": "2008-05-22",
+  "language": "en",
+  "media": "formex",
+  "url": "http://publications.europa.eu/resource/celex/32008L0048"
+ },
+ "ffbfc40c658f436c80fa6d4229bbb17f42817a33ae56e698db32082f0ec4ea9b": {
+  "celex": "32008L0048",
+  "edition": "2008-05-22",
+  "language": "en",
+  "media": "pdf",
+  "url": "http://publications.europa.eu/resource/celex/32008L0048"
+ },
+ "9ea51b12307f060a0536fb61439fefdb19740ad0410565449ae448b0a4f32771": {
+  "celex": "32008L0048",
+  "edition": "2008-05-22",
+  "language": "en",
+  "media": "xhtml",
+  "url": "http://publications.europa.eu/resource/celex/32008L0048"
+ },
+ "418ccef505a45d6927920a8bee19d5652c8b2a0fc56130c2785bb763dd98ab1a": {
+  "celex": "32014L0017",
+  "edition": "2014-02-28",
+  "language": "en",
+  "media": "formex",
+  "url": "http://publications.europa.eu/resource/celex/32014L0017"
+ },
+ "2db57064e0e176c530112eee975750c9c8ae2846a916155bfc237890eab6c83d": {
+  "celex": "32014L0017",
+  "edition": "2014-02-28",
+  "language": "en",
+  "media": "pdf",
+  "url": "http://publications.europa.eu/resource/celex/32014L0017"
+ },
+ "35ad8928b09e318cef20338b96d984b70931746caea6c3a93a1ca36325747fa8": {
+  "celex": "32014L0017",
+  "edition": "2014-02-28",
+  "language": "en",
+  "media": "xhtml",
+  "url": "http://publications.europa.eu/resource/celex/32014L0017"
+ },
+ "fb363e9e03c1444fd328deaee125833b01681be97b540a41f0407a87deabbc24": {
+  "celex": "32023L2225",
+  "edition": "2023-10-30",
+  "language": "en",
+  "media": "formex",
+  "url": "http://publications.europa.eu/resource/celex/32023L2225"
+ },
+ "8039387c5357ebfc3b5803693ff7b8bbd5ce335267273b6614f76b6155b2423a": {
+  "celex": "32023L2225",
+  "edition": "2023-10-30",
+  "language": "en",
+  "media": "xhtml",
+  "url": "http://publications.europa.eu/resource/celex/32023L2225"
+ }
+}

@@ -9,4 +9,4 @@ Separate from v9.0: it imports the data loader and the language client of v90, a
 changes nothing there.
 """
 
-VERSION = "0.3"
+VERSION = "0.4"

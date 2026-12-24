@@ -1,0 +1,110 @@
+{
+ "mã": "f399c612672a94afa4732bf2dfcbde151fd2322d3d4ea51d3ce9ba465ee9f408",
+ "quy tắc": "R07",
+ "kết quả": {
+  "log sạch": {
+   "lượt nhìn": 250,
+   "cùng tập bản ghi": 250,
+   "cùng offer, bản ghi tạo và bản ghi gửi": 250,
+   "lượt chấp nhận": 101,
+   "đủ căn cứ theo đồ thị": 54,
+   "v10 cho đúng thứ tự": 54,
+   "v10 đúng thứ tự mà đồ thị thiếu căn cứ": 0,
+   "đồ thị đủ căn cứ mà v10 không cho đúng": 0,
+   "v10 cho đúng thứ tự, cùng offer với đồ thị": 54,
+   "v10 cho đúng thứ tự, mọi bản ghi nằm trên đường đồ thị": 54,
+   "mili giây mỗi lượt": {
+    "riêng câu truy vấn cuối của bảng": 0.031,
+    "đồ thị": 0.129,
+    "bảng, gồm nạp quyền": 0.585,
+    "v10 đọc bản ghi": 0.073
+   }
+  },
+  "edits": {
+   "lượt nhìn": 250,
+   "cùng tập bản ghi": 250,
+   "cùng offer, bản ghi tạo và bản ghi gửi": 250,
+   "lượt chấp nhận": 72,
+   "đủ căn cứ theo đồ thị": 31,
+   "v10 cho đúng thứ tự": 31,
+   "v10 đúng thứ tự mà đồ thị thiếu căn cứ": 0,
+   "đồ thị đủ căn cứ mà v10 không cho đúng": 0,
+   "v10 cho đúng thứ tự, cùng offer với đồ thị": 31,
+   "v10 cho đúng thứ tự, mọi bản ghi nằm trên đường đồ thị": 31,
+   "mili giây mỗi lượt": {
+    "riêng câu truy vấn cuối của bảng": 0.027,
+    "đồ thị": 0.105,
+    "bảng, gồm nạp quyền": 0.561,
+    "v10 đọc bản ghi": 0.055
+   }
+  },
+  "outage": {
+   "lượt nhìn": 250,
+   "cùng tập bản ghi": 250,
+   "cùng offer, bản ghi tạo và bản ghi gửi": 250,
+   "lượt chấp nhận": 72,
+   "đủ căn cứ theo đồ thị": 26,
+   "v10 cho đúng thứ tự": 26,
+   "v10 đúng thứ tự mà đồ thị thiếu căn cứ": 0,
+   "đồ thị đủ căn cứ mà v10 không cho đúng": 0,
+   "v10 cho đúng thứ tự, cùng offer với đồ thị": 26,
+   "v10 cho đúng thứ tự, mọi bản ghi nằm trên đường đồ thị": 26,
+   "mili giây mỗi lượt": {
+    "riêng câu truy vấn cuối của bảng": 0.026,
+    "đồ thị": 0.096,
+    "bảng, gồm nạp quyền": 0.508,
+    "v10 đọc bản ghi": 0.055
+   }
+  }
+ },
+ "vết": {
+  "một offer": {
+   "hồ sơ": "02a97a09",
+   "số offer": 1,
+   "đường": [
+    {
+     "chấp nhận ở vị trí": 32,
+     "offer": "offer 1",
+     "bản ghi tạo": [
+      5
+     ],
+     "bản ghi gửi trước đó": [
+      7
+     ],
+     "bảng cho cùng kết quả": true,
+     "v10 kết luận": "SATISFIED",
+     "v10 dựa trên vị trí": [
+      5,
+      7,
+      32
+     ]
+    }
+   ]
+  },
+  "nhiều offer": {
+   "hồ sơ": "19209f3e",
+   "số offer": 4,
+   "đường": [
+    {
+     "chấp nhận ở vị trí": 82,
+     "offer": "offer 2",
+     "bản ghi tạo": [
+      70
+     ],
+     "bản ghi gửi trước đó": [],
+     "bảng cho cùng kết quả": true,
+     "v10 kết luận": "VIOLATION",
+     "v10 dựa trên vị trí": [
+      70,
+      82
+     ]
+    }
+   ]
+  }
+ },
+ "byte đỉnh ở hồ sơ dài nhất": {
+  "đồ thị": 19856,
+  "v10 đọc bản ghi": 52200
+ },
+ "ghi chú bộ nhớ": "Không đo được bảng: SQLite cấp phát ngoài bộ đếm của Python."
+}

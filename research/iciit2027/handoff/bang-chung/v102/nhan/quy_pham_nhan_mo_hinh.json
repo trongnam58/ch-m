@@ -1,0 +1,522 @@
+{
+ "labels": [
+  {
+   "id": "Art8(3).N1",
+   "bearer": "trader",
+   "modality": "obligation",
+   "kind": "order",
+   "days": "",
+   "conditions": [],
+   "unsure": true
+  },
+  {
+   "id": "Art22.N2",
+   "bearer": "consumer",
+   "modality": "right",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "If the trader has not obtained the consumer’s express consent but has inferred it by using default options which the consumer is required to reject in order to avoid the additional payment"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art8(4).N1",
+   "bearer": "trader",
+   "modality": "obligation",
+   "kind": "order",
+   "days": "",
+   "conditions": [
+    "If the contract is concluded through a means of distance communication which allows limited space or time to display the information"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art8(7).N1",
+   "bearer": "trader",
+   "modality": "obligation",
+   "kind": "window",
+   "days": "a reasonable time",
+   "conditions": [],
+   "unsure": true
+  },
+  {
+   "id": "Art3(2).N1",
+   "bearer": "unstated",
+   "modality": "deeming",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "If any provision of this Directive conflicts with a provision of another Union act governing specific sectors"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art7(3).N1",
+   "bearer": "trader",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "Where a consumer wants the performance of services or the supply of water, gas or electricity, where they are not put up for sale in a limited volume or set quantity, or of district heating to begin during the withdrawal period provided for in Article 9(2)"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art3(1).N2",
+   "bearer": "unstated",
+   "modality": "deeming",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "to the extent that these commodities are provided on a contractual basis"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art18(2).N4",
+   "bearer": "consumer",
+   "modality": "right",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "In those cases",
+    "if the trader fails to deliver the goods at the time agreed upon with the consumer or within the time limit set out in paragraph 1"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art25.N1",
+   "bearer": "consumer",
+   "modality": "prohibition",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "If the law applicable to the contract is the law of a Member State"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art22.N1",
+   "bearer": "trader",
+   "modality": "obligation",
+   "kind": "order",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  },
+  {
+   "id": "Art9(2).N1",
+   "bearer": "unstated",
+   "modality": "deeming",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "in the case of service contracts",
+    "in the case of sales contracts",
+    "in the case of multiple goods ordered by the consumer in one order and delivered separately",
+    "in the case of delivery of a good consisting of multiple lots or pieces",
+    "in the case of contracts for regular delivery of goods during defined period of time",
+    "in the case of contracts for the supply of water, gas or electricity, where they are not put up for sale in a limited volume or set quantity, of district heating or of digital content which is not supplied on a tangible medium"
+   ],
+   "unsure": true
+  },
+  {
+   "id": "Art28(1).N3",
+   "bearer": "Commission",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  },
+  {
+   "id": "Art23(1).N1",
+   "bearer": "Member State",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  },
+  {
+   "id": "Art14(1).N4",
+   "bearer": "trader",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "In the case of off-premises contracts where the goods have been delivered to the consumer’s home at the time of the conclusion of the contract",
+    "if, by their nature, those goods cannot normally be returned by post"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art6(5).N1",
+   "bearer": "unstated",
+   "modality": "deeming",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": true
+  },
+  {
+   "id": "Art24(1).N2",
+   "bearer": "unstated",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": true
+  },
+  {
+   "id": "Art14(1).N2",
+   "bearer": "unstated",
+   "modality": "deeming",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "if the consumer sends back the goods before the period of 14 days has expired"
+   ],
+   "unsure": true
+  },
+  {
+   "id": "Art7(1).N2",
+   "bearer": "unstated",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": true
+  },
+  {
+   "id": "Art5(3).N1",
+   "bearer": "Member State",
+   "modality": "right",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": true
+  },
+  {
+   "id": "Art14(2).N1",
+   "bearer": "consumer",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": true
+  },
+  {
+   "id": "Art34.N1",
+   "bearer": "unstated",
+   "modality": "deeming",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  },
+  {
+   "id": "Art13(1).N1",
+   "bearer": "trader",
+   "modality": "obligation",
+   "kind": "window",
+   "days": "14 days",
+   "conditions": [
+    "if applicable"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art9(3).N1",
+   "bearer": "Member State",
+   "modality": "prohibition",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  },
+  {
+   "id": "Art28(1).N5",
+   "bearer": "Member State",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "When Member States adopt those measures"
+   ],
+   "unsure": true
+  },
+  {
+   "id": "Art21.N1",
+   "bearer": "consumer",
+   "modality": "right",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "where the trader operates a telephone line for the purpose of contacting him by telephone in relation to the contract concluded",
+    "when contacting the trader"
+   ],
+   "unsure": true
+  },
+  {
+   "id": "Art14(5).N1",
+   "bearer": "consumer",
+   "modality": "right",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "Except as provided for in Article 13(2) and in this Article"
+   ],
+   "unsure": true
+  },
+  {
+   "id": "Art18(1).N1",
+   "bearer": "trader",
+   "modality": "obligation",
+   "kind": "window",
+   "days": "30 days",
+   "conditions": [
+    "Unless the parties have agreed otherwise on the time of delivery"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art13(2).N1",
+   "bearer": "trader",
+   "modality": "right",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "if the consumer has expressly opted for a type of delivery other than the least expensive type of standard delivery offered by the trader"
+   ],
+   "unsure": true
+  },
+  {
+   "id": "Art12.N1",
+   "bearer": "unstated",
+   "modality": "deeming",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "in cases where an offer was made by the consumer"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art7(4).N2",
+   "bearer": "trader",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": true
+  },
+  {
+   "id": "Art33.N1",
+   "bearer": "Member State",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "Where, in accordance with Article 8(2), a Member State adopts more stringent consumer protection provisions than those provided for in Article 5(1) to (3) and in Article 7(1)"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art6(7).N1",
+   "bearer": "Member State",
+   "modality": "right",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  },
+  {
+   "id": "Art32.N2",
+   "bearer": "Commission",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  },
+  {
+   "id": "Art14(2).N2",
+   "bearer": "consumer",
+   "modality": "right",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "where the trader has failed to provide notice of the right of withdrawal in accordance with point (h) of Article 6(1)"
+   ],
+   "unsure": true
+  },
+  {
+   "id": "Art11(2).N1",
+   "bearer": "unstated",
+   "modality": "deeming",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "if the communication concerning the exercise of the right of withdrawal is sent by the consumer before that period has expired"
+   ],
+   "unsure": true
+  },
+  {
+   "id": "Art6(6).N1",
+   "bearer": "consumer",
+   "modality": "right",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "If the trader has not complied with the information requirements on additional charges or other costs as referred to in point (e) of paragraph 1, or on the costs of returning the goods as referred to in point (i) of paragraph 1"
+   ],
+   "unsure": true
+  },
+  {
+   "id": "Art14(1).N1",
+   "bearer": "consumer",
+   "modality": "obligation",
+   "kind": "window",
+   "days": "14 days",
+   "conditions": [
+    "Unless the trader has offered to collect the goods himself"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art9(3).N2",
+   "bearer": "Member State",
+   "modality": "right",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "in the case of off-premises contracts"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art14(1).N3",
+   "bearer": "consumer",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "unless the trader has agreed to bear them or the trader failed to inform the consumer that the consumer has to bear them"
+   ],
+   "unsure": true
+  },
+  {
+   "id": "Art18(2).N3",
+   "bearer": "unstated",
+   "modality": "deeming",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "where the trader has refused to deliver the goods",
+    "where delivery within the agreed delivery period is essential taking into account all the circumstances attending the conclusion of the contract",
+    "where the consumer informs the trader, prior to the conclusion of the contract"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art5(4).N1",
+   "bearer": "Member State",
+   "modality": "right",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  },
+  {
+   "id": "Art30.N1",
+   "bearer": "Commission",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": true
+  },
+  {
+   "id": "Art28(1).N2",
+   "bearer": "unstated",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": true
+  },
+  {
+   "id": "Art3(3).N1",
+   "bearer": "unstated",
+   "modality": "deeming",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  },
+  {
+   "id": "Art11(3).N2",
+   "bearer": "trader",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "In those cases"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art8(2).N1",
+   "bearer": "trader",
+   "modality": "obligation",
+   "kind": "order",
+   "days": "",
+   "conditions": [
+    "If a distance contract to be concluded by electronic means places the consumer under an obligation to pay"
+   ],
+   "unsure": false
+  },
+  {
+   "id": "Art33.N4",
+   "bearer": "Commission",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  },
+  {
+   "id": "Art6(1).N4",
+   "bearer": "unstated",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "Where the total costs cannot be reasonably calculated in advance"
+   ],
+   "unsure": true
+  },
+  {
+   "id": "Art8(1).N2",
+   "bearer": "unstated",
+   "modality": "obligation",
+   "kind": "content",
+   "days": "",
+   "conditions": [
+    "In so far as that information is provided on a durable medium"
+   ],
+   "unsure": true
+  },
+  {
+   "id": "Art28(2).N1",
+   "bearer": "unstated",
+   "modality": "deeming",
+   "kind": "content",
+   "days": "",
+   "conditions": [],
+   "unsure": false
+  }
+ ]
+}

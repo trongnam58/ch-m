@@ -1,0 +1,96 @@
+.F...FFFF.FF.                                                            [100%]
+================================== FAILURES ===================================
+_________________ test_geometry_does_not_read_the_old_policy __________________
+research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:38: in test_geometry_does_not_read_the_old_policy
+    for n in pdf.build(pdf.raw_pdf())["nodes"].values()
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+research\iciit2027\handoff\bang-chung\kiem_kg_luat\pdf_to_candidate.py:249: in build
+    citations = ref.citations(unit, text)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^
+v10\references.py:64: in citations
+    return reader.citations(home, text, source.provisions())
+                                        ^^^^^^^^^^^^^^^^^^^
+lawkg\source.py:68: in call
+    return held(law.key if law else "", *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+lawkg\source.py:63: in <lambda>
+    held = cache(lambda law, *args: f(*args))
+                                    ^^^^^^^^
+lawkg\source.py:103: in provisions
+    return shape(policy()["policy"]["nodes"], own_numbers(act()))
+                 ^^^^^^^^
+research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:30: in fail
+    raise AssertionError("Candidate construction consulted the old graph")
+E   AssertionError: Candidate construction consulted the old graph
+______ test_ranges_and_disjoint_point_lists[Art2(5)-Art10(2)-abcdefghl] _______
+research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:91: in test_ranges_and_disjoint_point_lists
+    assert found == {f"{base}({c})" for c in expected}
+E   AssertionError: assert set() == {'Art10(2)(a)...0(2)(f)', ...}
+E     
+E     Extra items in the right set:
+E     'Art10(2)(e)'
+E     'Art10(2)(l)'
+E     'Art10(2)(c)'
+E     'Art10(2)(h)'
+E     'Art10(2)(a)'...
+E     
+E     ...Full output truncated, use '-vv' to show
+_____ test_ranges_and_disjoint_point_lists[Art2(6)-Art10(2)-abcdefghilr] ______
+research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:91: in test_ranges_and_disjoint_point_lists
+    assert found == {f"{base}({c})" for c in expected}
+E   AssertionError: assert set() == {'Art10(2)(a)...0(2)(f)', ...}
+E     
+E     Extra items in the right set:
+E     'Art10(2)(e)'
+E     'Art10(2)(l)'
+E     'Art10(2)(c)'
+E     'Art10(2)(h)'
+E     'Art10(2)(a)'...
+E     
+E     ...Full output truncated, use '-vv' to show
+_________ test_ranges_and_disjoint_point_lists[Art5(2)-Art5(1)-cdefh] _________
+research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:91: in test_ranges_and_disjoint_point_lists
+    assert found == {f"{base}({c})" for c in expected}
+E   AssertionError: assert set() == {'Art5(1)(c)'... 'Art5(1)(h)'}
+E     
+E     Extra items in the right set:
+E     'Art5(1)(c)'
+E     'Art5(1)(d)'
+E     'Art5(1)(e)'
+E     'Art5(1)(f)'
+E     'Art5(1)(h)'
+E     Use -v to get more diff
+_________ test_ranges_and_disjoint_point_lists[Art6(4)-Art6(1)-cefh] __________
+research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:91: in test_ranges_and_disjoint_point_lists
+    assert found == {f"{base}({c})" for c in expected}
+E   AssertionError: assert set() == {'Art6(1)(c)'... 'Art6(1)(h)'}
+E     
+E     Extra items in the right set:
+E     'Art6(1)(f)'
+E     'Art6(1)(c)'
+E     'Art6(1)(e)'
+E     'Art6(1)(h)'
+E     Use -v to get more diff
+__________________ test_qualification_and_sentence_selection __________________
+research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:110: in test_qualification_and_sentence_selection
+    assert {
+E   AssertionError: assert set() == {('Art30(2)',...4)', 'first')}
+E     
+E     Extra items in the right set:
+E     ('Art6(5)', 'Art6(4)', 'first')
+E     ('Art30(2)', 'Art18(1)', 'second')
+E     Use -v to get more diff
+_____________________ test_external_references_and_annex ______________________
+research\iciit2027\handoff\bang-chung\kiem_kg_luat\kiem_ban_thu.py:124: in test_external_references_and_annex
+    assert any(
+E   assert False
+E    +  where False = any(<generator object test_external_references_and_annex.<locals>.<genexpr> at 0x0000022575D481E0>)
+=========================== short test summary info ===========================
+FAILED research/iciit2027/handoff/bang-chung/kiem_kg_luat/kiem_ban_thu.py::test_geometry_does_not_read_the_old_policy
+FAILED research/iciit2027/handoff/bang-chung/kiem_kg_luat/kiem_ban_thu.py::test_ranges_and_disjoint_point_lists[Art2(5)-Art10(2)-abcdefghl]
+FAILED research/iciit2027/handoff/bang-chung/kiem_kg_luat/kiem_ban_thu.py::test_ranges_and_disjoint_point_lists[Art2(6)-Art10(2)-abcdefghilr]
+FAILED research/iciit2027/handoff/bang-chung/kiem_kg_luat/kiem_ban_thu.py::test_ranges_and_disjoint_point_lists[Art5(2)-Art5(1)-cdefh]
+FAILED research/iciit2027/handoff/bang-chung/kiem_kg_luat/kiem_ban_thu.py::test_ranges_and_disjoint_point_lists[Art6(4)-Art6(1)-cefh]
+FAILED research/iciit2027/handoff/bang-chung/kiem_kg_luat/kiem_ban_thu.py::test_qualification_and_sentence_selection
+FAILED research/iciit2027/handoff/bang-chung/kiem_kg_luat/kiem_ban_thu.py::test_external_references_and_annex
+7 failed, 6 passed in 0.91s

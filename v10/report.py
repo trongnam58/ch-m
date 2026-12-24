@@ -6,6 +6,7 @@ from collections.abc import Mapping
 from v90.base.protocol import pct
 from v90.base.report import table
 
+from . import VERSION
 from .absence import COVERED, LOST, QUIET, UNKNOWN
 from .trial import WAYS
 
@@ -70,7 +71,7 @@ def markdown(result: Mapping) -> str:
     return (
         "\n\n".join(
             [
-                f"# v10.0 chọn việc tiếp theo · {result['split']} · {result['cases']} hồ sơ",
+                f"# v{VERSION} chọn việc tiếp theo · {result['split']} · {result['cases']} hồ sơ",
                 INTRO,
                 "## Tỉ lệ kiểm tra còn mở được giải quyết\n\n"
                 + table(("Tình huống", "Kiểm tra còn mở", "Chưa hỏi gì đã đúng", *ways), settled),

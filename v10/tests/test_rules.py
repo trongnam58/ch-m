@@ -5,7 +5,7 @@ import pytest
 from v10 import rules as r
 from v90 import loss
 from v90.base import facts, noise
-from v90.core.sql import NO, OFF, UNK, YES, sql
+from v90.core.sql import NO, OFF, UNK, YES, sql, timestamp
 
 SENT, ONLINE, DONE = "O_Sent (mail and online)", "O_Sent (online only)", "O_Accepted"
 DUTY = r.Rule("t", r.BEFORE, (DONE,), ((SENT,),), same_offer=True)
@@ -52,19 +52,49 @@ def test_the_second_engine_agrees_with_the_sql_of_v90(world):
     """Same controls, other code: whole logs, random damage and lost events."""
     book = r.catalogue()
     assert set(book) == {"R01", "R05", "R07", "R08", "R09", "R15", "R16"}
-    seen, differ = 0, []
+    seen, unsure = 0, 0
     for cid, rows in world.clean.items():
         for i in range(4):
             rng = random.Random(f"v10/{cid}/{i}")
             log_ = [rows, noise.corrupt(rows, rng), noise.corrupt(rows, rng), loss.outage(rows, rng)][i]
             if not log_:
                 continue
-            want = sql(log_, True)
+            want, clear = sql(log_, True), _sound(log_)
+            same = sql(clear, True)
             for code, rule in book.items():
                 seen += 1
-                if (got := r.verdict(rule, log_)) != want[code]:
-                    differ.append((code, i, got, want[code]))
-    assert seen > 3000 and differ == []
+                got = r.verdict(rule, log_)
+                # The SQL passes over a record without its offer and trusts one dated before its offer
+                # was made. This engine then says it does not know. Without such records they agree.
+                assert got in (want[code], UNK), (cid, code, i)
+                assert r.verdict(rule, clear) == same[code], (cid, code, i)
+                unsure += got != want[code]
+                assert i or got == want[code]
+    assert seen > 3000 and 0 < unsure < seen / 50
+
+
+def _sound(rows):
+    """Without the records that have no offer or come before it."""
+    made = {
+        row["EventID"]: t
+        for row in rows
+        if row["concept:name"] == "O_Create Offer" and (t := timestamp(row["time:timestamp"]))
+    }
+
+    def fits(row):
+        o, t = row["OfferID"], timestamp(row["time:timestamp"])
+        return o and (t is None or t >= made.get(o, t))
+
+    return [
+        x for x in rows if x["concept:name"][:2] != "O_" or x["concept:name"] == "O_Create Offer" or fits(x)
+    ]
+
+
+def test_a_record_that_may_be_the_missing_one_is_not_a_violation():
+    assert r.verdict(DUTY, log((SENT, 0, None), (DONE, 1, "a"))) == UNK
+    assert r.verdict(DUTY, log((SENT, 0, None), (SENT, 0, "a"), (DONE, 1, "a"))) == YES
+    assert r.verdict(DUTY, log((SENT, -2, "a"), (DONE, 1, "a"))) == UNK  # sent before it was made
+    assert r.verdict(DUTY, log((SENT, 2, None), (DONE, 1, "a"))) == NO  # too late to be the missing one
 
 
 NORM = {

@@ -1,0 +1,10 @@
+[
+ {
+  "clause": "Art8(1)",
+  "words": "assesses the consumer's creditworthiness",
+  "activity": "O_Create Offer",
+  "field": "CreditScore",
+  "gap": "có điểm tín dụng không cho thấy điểm đó dựa trên thông tin nào",
+  "by": "viết tay ngày 24-12-2026, dựa trên trường CreditScore mà R17 của v9.0 cũng đọc"
+ }
+]

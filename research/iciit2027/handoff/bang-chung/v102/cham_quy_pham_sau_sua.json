@@ -1,0 +1,128 @@
+{
+ "lan_bon": {
+  "số quy phạm": 50,
+  "nhãn chắc": 28,
+  "nguồn nhãn": "một mô hình, một lượt, gán mù",
+  "bearer": {
+   "đúng, mọi câu": "42/50",
+   "đúng, nhãn chắc": "25/28",
+   "lệch, nhãn → máy": {
+    "Member State → unstated": 3,
+    "trader → unstated": 2,
+    "consumer → unstated": 2,
+    "unstated → consumer": 1
+   }
+  },
+  "modality": {
+   "đúng, mọi câu": "46/50",
+   "đúng, nhãn chắc": "28/28",
+   "lệch, nhãn → máy": {
+    "deeming → obligation": 2,
+    "right → obligation": 2
+   }
+  },
+  "kind": {
+   "đúng, mọi câu": "46/50",
+   "đúng, nhãn chắc": "28/28",
+   "lệch, nhãn → máy": {
+    "content → order": 2,
+    "order → content": 1,
+    "window → order": 1
+   }
+  },
+  "tìm ra loại order": {
+   "right": 3,
+   "given": 6,
+   "wanted": 4,
+   "precision": 0.5,
+   "recall": 0.75,
+   "f1": 0.6
+  },
+  "tìm ra loại window": {
+   "right": 3,
+   "given": 3,
+   "wanted": 4,
+   "precision": 1.0,
+   "recall": 0.75,
+   "f1": 0.8571428571428571
+  },
+  "thời hạn đúng số ngày": "4/4",
+  "điều kiện": {
+   "câu có điều kiện": 29,
+   "máy ghi thành điều kiện": 16,
+   "máy ghi hoặc nêu cho người duyệt": 26,
+   "bỏ qua im lặng": [
+    "Art3(1).N2",
+    "Art11(3).N2",
+    "Art8(1).N2"
+   ]
+  },
+  "sai ít nhất một trường": "11/50",
+  "sai mà không có cảnh báo nào": [
+   "Art8(7).N1"
+  ],
+  "bản nháp có điểm cần người duyệt": "33/50"
+ },
+ "lan_nam": {
+  "số quy phạm": 50,
+  "nhãn chắc": 29,
+  "nguồn nhãn": "một mô hình, một lượt, gán mù",
+  "bearer": {
+   "đúng, mọi câu": "41/50",
+   "đúng, nhãn chắc": "22/29",
+   "lệch, nhãn → máy": {
+    "creditor → unstated": 3,
+    "consumer → unstated": 2,
+    "Member State → unstated": 1,
+    "Member State → consumer": 1,
+    "unstated → consumer": 1,
+    "creditor → credit intermediary": 1
+   }
+  },
+  "modality": {
+   "đúng, mọi câu": "43/50",
+   "đúng, nhãn chắc": "26/29",
+   "lệch, nhãn → máy": {
+    "deeming → obligation": 4,
+    "deeming → right": 2,
+    "right → obligation": 1
+   }
+  },
+  "kind": {
+   "đúng, mọi câu": "45/50",
+   "đúng, nhãn chắc": "26/29",
+   "lệch, nhãn → máy": {
+    "order → content": 3,
+    "window → content": 2
+   }
+  },
+  "tìm ra loại order": {
+   "right": 1,
+   "given": 1,
+   "wanted": 4,
+   "precision": 1.0,
+   "recall": 0.25,
+   "f1": 0.4
+  },
+  "tìm ra loại window": {
+   "right": 0,
+   "given": 0,
+   "wanted": 2,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "thời hạn đúng số ngày": "2/2",
+  "điều kiện": {
+   "câu có điều kiện": 26,
+   "máy ghi thành điều kiện": 12,
+   "máy ghi hoặc nêu cho người duyệt": 26,
+   "bỏ qua im lặng": []
+  },
+  "sai ít nhất một trường": "17/50",
+  "sai mà không có cảnh báo nào": [
+   "Art27(1).N1"
+  ],
+  "bản nháp có điểm cần người duyệt": "37/50"
+ }
+}

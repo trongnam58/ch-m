@@ -1,0 +1,101 @@
+{
+ "mã": "c822d58b278a4bba1077d9442b4674d3d6da7c9b6fdaf503263ed99b3f5e2aaa",
+ "quy tắc": "R07",
+ "kết quả": {
+  "log sạch": {
+   "lượt nhìn": 250,
+   "cùng tập bản ghi": 250,
+   "cùng offer, bản ghi tạo và bản ghi gửi": 250,
+   "lượt chấp nhận": 101,
+   "đủ căn cứ theo đồ thị": 54,
+   "v10 cho đúng thứ tự": 54,
+   "v10 đúng thứ tự mà đồ thị thiếu căn cứ": 0,
+   "đồ thị đủ căn cứ mà v10 không cho đúng": 0,
+   "mili giây mỗi lượt": {
+    "đồ thị": 0.093,
+    "bảng": 0.425,
+    "v10 đọc bản ghi": 0.055
+   }
+  },
+  "edits": {
+   "lượt nhìn": 250,
+   "cùng tập bản ghi": 250,
+   "cùng offer, bản ghi tạo và bản ghi gửi": 250,
+   "lượt chấp nhận": 72,
+   "đủ căn cứ theo đồ thị": 31,
+   "v10 cho đúng thứ tự": 31,
+   "v10 đúng thứ tự mà đồ thị thiếu căn cứ": 0,
+   "đồ thị đủ căn cứ mà v10 không cho đúng": 0,
+   "mili giây mỗi lượt": {
+    "đồ thị": 0.083,
+    "bảng": 0.429,
+    "v10 đọc bản ghi": 0.045
+   }
+  },
+  "outage": {
+   "lượt nhìn": 250,
+   "cùng tập bản ghi": 250,
+   "cùng offer, bản ghi tạo và bản ghi gửi": 250,
+   "lượt chấp nhận": 72,
+   "đủ căn cứ theo đồ thị": 26,
+   "v10 cho đúng thứ tự": 26,
+   "v10 đúng thứ tự mà đồ thị thiếu căn cứ": 0,
+   "đồ thị đủ căn cứ mà v10 không cho đúng": 0,
+   "mili giây mỗi lượt": {
+    "đồ thị": 0.076,
+    "bảng": 0.428,
+    "v10 đọc bản ghi": 0.044
+   }
+  }
+ },
+ "vết": {
+  "một offer": {
+   "hồ sơ": "02a97a09",
+   "số offer": 1,
+   "đường": [
+    {
+     "chấp nhận ở vị trí": 32,
+     "offer": "offer 1",
+     "bản ghi tạo": [
+      5
+     ],
+     "bản ghi gửi trước đó": [
+      7
+     ],
+     "bảng cho cùng kết quả": true,
+     "v10 kết luận": "SATISFIED",
+     "v10 dựa trên vị trí": [
+      5,
+      7,
+      32
+     ]
+    }
+   ]
+  },
+  "nhiều offer": {
+   "hồ sơ": "19209f3e",
+   "số offer": 4,
+   "đường": [
+    {
+     "chấp nhận ở vị trí": 82,
+     "offer": "offer 2",
+     "bản ghi tạo": [
+      70
+     ],
+     "bản ghi gửi trước đó": [],
+     "bảng cho cùng kết quả": true,
+     "v10 kết luận": "VIOLATION",
+     "v10 dựa trên vị trí": [
+      70,
+      82
+     ]
+    }
+   ]
+  }
+ },
+ "byte đỉnh ở hồ sơ dài nhất": {
+  "đồ thị": 19856,
+  "v10 đọc bản ghi": 52200
+ },
+ "ghi chú bộ nhớ": "Không đo được bảng: SQLite cấp phát ngoài bộ đếm của Python."
+}

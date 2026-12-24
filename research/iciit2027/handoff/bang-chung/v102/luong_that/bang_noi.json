@@ -1,0 +1,65 @@
+[
+ {
+  "words": "information needed to compare different offers",
+  "options": [
+   {
+    "activities": [
+     "A_Complete",
+     "O_Sent (mail and online)",
+     "O_Sent (online only)"
+    ],
+    "gap": ""
+   }
+  ],
+  "missing": ""
+ },
+ {
+  "words": "bound by any credit agreement or offer",
+  "options": [
+   {
+    "activities": [
+     "A_Pending",
+     "O_Accepted"
+    ],
+    "gap": ""
+   }
+  ],
+  "missing": ""
+ },
+ {
+  "words": "creditworthiness",
+  "options": [
+   {
+    "activities": [
+     "A_Validating"
+    ],
+    "gap": ""
+   }
+  ],
+  "missing": ""
+ },
+ {
+  "words": "conclusion of the credit agreement",
+  "options": [
+   {
+    "activities": [
+     "A_Pending"
+    ],
+    "gap": ""
+   }
+  ],
+  "missing": ""
+ },
+ {
+  "words": "concluding a credit agreement",
+  "options": [
+   {
+    "activities": [
+     "A_Pending"
+    ],
+    "gap": ""
+   }
+  ],
+  "missing": ""
+ }
+]

@@ -1,0 +1,870 @@
+{
+ "văn bản": "32011L0083",
+ "mã": {
+  "v10": "8970ccb5c3ee5a5809b80768acb1ca1862aae69bfa050aa6e743f66fca733cb4",
+  "v90": "d7ac7623a9dc7bf54ca6bfe5cf094f67224f4a3c0fd1ec9e404a72d70a044194",
+  "openlaw": "7b1d433c246e2602e9a931161620101c35b6726b854e4f42e99884ac2ea561bb",
+  "version": "10.2"
+ },
+ "lawkg": "5fb81eb102c43ecbb280289f820f91f403cdcf4055328e975279b37f61e68e3e",
+ "seed": [
+  2029,
+  2030
+ ],
+ "cách lấy": "cả 10 quy phạm thứ tự hoặc thời hạn, cộng 40 quy phạm nội dung lấy ngẫu nhiên",
+ "tổng": 136,
+ "đầu ra": [
+  {
+   "id": "Art8(3).N1",
+   "quote": "Trading websites shall indicate clearly and legibly at the latest at the beginning of the ordering process whether any delivery restrictions apply and which means of payment are accepted.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art22.N2",
+   "quote": "If the trader has not obtained the consumer’s express consent but has inferred it by using default options which the consumer is required to reject in order to avoid the additional payment, the consumer shall be entitled to reimbursement of this payment.",
+   "may": {
+    "bearer": "consumer",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "If the trader has not obtained the consumer’s express consent but has inferred it by using default options which the consumer is required to reject in order to avoid the additional payment",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art8(4).N1",
+   "quote": "If the contract is concluded through a means of distance communication which allows limited space or time to display the information, the trader shall provide, on that particular means prior to the conclusion of such a contract",
+   "may": {
+    "bearer": "trader",
+    "modality": "obligation",
+    "kind": "order",
+    "earlier": [
+     "provide, on that particular means"
+    ],
+    "later": "the conclusion of such a contract",
+    "limit": "",
+    "condition": "If the contract is concluded through a means of distance communication which allows limited space or time to display the information",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art8(7).N1",
+   "quote": "The trader shall provide the consumer with the confirmation of the contract concluded, on a durable medium within a reasonable time after the conclusion of the distance contract, and at the latest at the time of the delivery of the goods or before the performance of the service begins",
+   "may": {
+    "bearer": "trader",
+    "modality": "obligation",
+    "kind": "order",
+    "earlier": [
+     "provide the consumer with the confirmation of the contract concluded, on a durable medium within a reasonable time after the conclusion of the distance contract, and at the latest at the time of the delivery of the goods or"
+    ],
+    "later": "the performance of the service begins",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art3(2).N1",
+   "quote": "If any provision of this Directive conflicts with a provision of another Union act governing specific sectors, the provision of that other Union act shall prevail and shall apply to those specific sectors.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "If any provision of this Directive conflicts with a provision of another Union act governing specific sectors",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art7(3).N1",
+   "quote": "Where a consumer wants the performance of services or the supply of water, gas or electricity, where they are not put up for sale in a limited volume or set quantity, or of district heating to begin during the withdrawal period provided for in Article 9(2), the trader shall require that the consumer makes such an express request on a durable medium.",
+   "may": {
+    "bearer": "trader",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "Where a consumer wants the performance of services or the supply of water",
+    "problems": [],
+    "doubts": [
+     "Câu trích có nhắc trader nhưng không đặt làm chủ ngữ của động từ nghĩa vụ. Xem ai phải làm.",
+     "Chữ giới hạn chưa ghi thành điều kiện: where they are not put up for sale in a limited volume or set quantity"
+    ]
+   }
+  },
+  {
+   "id": "Art3(1).N2",
+   "quote": "It shall also apply to contracts for the supply of water, gas, electricity or district heating, including by public providers, to the extent that these commodities are provided on a contractual basis.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art18(2).N4",
+   "quote": "In those cases, if the trader fails to deliver the goods at the time agreed upon with the consumer or within the time limit set out in paragraph 1, the consumer shall be entitled to terminate the contract immediately.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm.",
+     "Chữ giới hạn chưa ghi thành điều kiện: if the trader fails to deliver the goods at the time agreed upon with the consumer or within the time limit set out in paragraph 1; upon with the consumer or within the time limit set out in paragraph 1"
+    ]
+   }
+  },
+  {
+   "id": "Art25.N1",
+   "quote": "If the law applicable to the contract is the law of a Member State, consumers may not waive the rights conferred on them by the national measures transposing this Directive.",
+   "may": {
+    "bearer": "consumer",
+    "modality": "prohibition",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "If the law applicable to the contract is the law of a Member State",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art22.N1",
+   "quote": "Before the consumer is bound by the contract or offer, the trader shall seek the express consent of the consumer to any extra payment in addition to the remuneration agreed upon for the trader’s main contractual obligation",
+   "may": {
+    "bearer": "trader",
+    "modality": "obligation",
+    "kind": "order",
+    "earlier": [
+     "seek the express consent of the consumer to any extra payment in addition to the remuneration agreed upon for the trader’s main contractual obligation"
+    ],
+    "later": "the consumer is bound by the contract or offer",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Chữ giới hạn chưa ghi thành điều kiện: upon for the trader’s main contractual obligation"
+    ]
+   }
+  },
+  {
+   "id": "Art9(2).N1",
+   "quote": "Without prejudice to Article 10, the withdrawal period referred to in paragraph 1 of this Article shall expire after 14 days from: (a) in the case of service contracts, the day of the conclusion of the contract; (b) in the case of sales contracts, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the goods or: (i) in the case of multiple goods ordered by the consumer in one order and delivered separately, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the last good; (ii) in the case of delivery of a good consisting of multiple lots or pieces, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the last lot or piece; (iii) in the case of contracts for regular delivery of goods during defined period of time, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the first good; (c) in the case of contracts for the supply of water, gas or electricity, where they are not put up for sale in a limited volume or set quantity, of district heating or of digital content which is not supplied on a tangible medium, the day of the conclusion of the contract.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "14 days",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm.",
+     "Chữ giới hạn chưa ghi thành điều kiện: in the case of service contracts; in the case of sales contracts; in the case of multiple goods ordered by the consumer in one order and delivered separately; in the case of delivery of a good consisting of multiple lots or pieces; in the case of contracts for regular delivery of goods during defined period of time; in the case of contracts for the supply of water; where they are not put up for sale in a limited volume or set quantity"
+    ]
+   }
+  },
+  {
+   "id": "Art28(1).N3",
+   "quote": "The Commission shall make use of these documents for the purposes of the report referred to in Article 30.",
+   "may": {
+    "bearer": "Commission",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art23(1).N1",
+   "quote": "Member States shall ensure that adequate and effective means exist to ensure compliance with this Directive.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art14(1).N4",
+   "quote": "In the case of off-premises contracts where the goods have been delivered to the consumer’s home at the time of the conclusion of the contract, the trader shall at his own expense collect the goods if, by their nature, those goods cannot normally be returned by post.",
+   "may": {
+    "bearer": "trader",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "In the case of off-premises contracts where the goods have been delivered to the consumer’s home at the time of the conclusion of the contract",
+    "problems": [],
+    "doubts": [
+     "Chữ giới hạn chưa ghi thành điều kiện: if"
+    ]
+   }
+  },
+  {
+   "id": "Art6(5).N1",
+   "quote": "The information referred to in paragraph 1 shall form an integral part of the distance or off-premises contract and shall not be altered unless the contracting parties expressly agree otherwise.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm.",
+     "Chữ giới hạn chưa ghi thành điều kiện: unless the contracting parties expressly agree otherwise"
+    ]
+   }
+  },
+  {
+   "id": "Art24(1).N2",
+   "quote": "The penalties provided for must be effective, proportionate and dissuasive.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art14(1).N2",
+   "quote": "The deadline shall be met if the consumer sends back the goods before the period of 14 days has expired",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "order",
+    "earlier": [
+     "The deadline shall be met if the consumer sends back the goods"
+    ],
+    "later": "the period of 14 days has expired",
+    "limit": "14 days",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm.",
+     "Chữ giới hạn chưa ghi thành điều kiện: if the consumer sends back the goods before the period of 14 days has expired"
+    ]
+   }
+  },
+  {
+   "id": "Art7(1).N2",
+   "quote": "That information shall be legible and in plain, intelligible language.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art5(3).N1",
+   "quote": "Member States shall not be required to apply paragraph 1 to contracts which involve day-to-day transactions and which are performed immediately at the time of their conclusion.",
+   "may": {
+    "bearer": "Member State",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Động từ đầu câu trích là loại prohibition, bản nháp ghi obligation. Xem lại loại quy phạm."
+    ]
+   }
+  },
+  {
+   "id": "Art14(2).N1",
+   "quote": "The consumer shall only be liable for any diminished value of the goods resulting from the handling of the goods other than what is necessary to establish the nature, characteristics and functioning of the goods.",
+   "may": {
+    "bearer": "consumer",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art34.N1",
+   "quote": "This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art13(1).N1",
+   "quote": "The trader shall reimburse all payments received from the consumer, including, if applicable, the costs of delivery without undue delay and in any event not later than 14 days from the day on which he is informed of the consumer’s decision to withdraw from the contract in accordance with Article 11",
+   "may": {
+    "bearer": "trader",
+    "modality": "obligation",
+    "kind": "window",
+    "earlier": [
+     "he is informed of the consumer’s decision to withdraw from the contract in accordance with Article 11"
+    ],
+    "later": "reimburse all payments received from the consumer, including, if applicable, the costs of delivery without undue delay and in any event",
+    "limit": "14 days",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Chữ giới hạn chưa ghi thành điều kiện: if applicable; in accordance with Article 11"
+    ]
+   }
+  },
+  {
+   "id": "Art9(3).N1",
+   "quote": "The Member States shall not prohibit the contracting parties from performing their contractual obligations during the withdrawal period.",
+   "may": {
+    "bearer": "Member State",
+    "modality": "prohibition",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art28(1).N5",
+   "quote": "When Member States adopt those measures, they shall contain a reference to this Directive or be accompanied by such a reference on the occasion of their official publication.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "When Member States adopt those measures",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art21.N1",
+   "quote": "Member States shall ensure that where the trader operates a telephone line for the purpose of contacting him by telephone in relation to the contract concluded, the consumer, when contacting the trader is not bound to pay more than the basic rate.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "where the trader operates a telephone line for the purpose of contacting him by telephone in relation to the contract concluded",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm.",
+     "Chữ giới hạn chưa ghi thành điều kiện: when contacting the trader is not bound to pay more than the basic rate"
+    ]
+   }
+  },
+  {
+   "id": "Art14(5).N1",
+   "quote": "Except as provided for in Article 13(2) and in this Article, the consumer shall not incur any liability as a consequence of the exercise of the right of withdrawal.",
+   "may": {
+    "bearer": "consumer",
+    "modality": "prohibition",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "Except as provided for in Article 13(2) and in this Article",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art18(1).N1",
+   "quote": "Unless the parties have agreed otherwise on the time of delivery, the trader shall deliver the goods by transferring the physical possession or control of the goods to the consumer without undue delay, but not later than 30 days from the conclusion of the contract",
+   "may": {
+    "bearer": "trader",
+    "modality": "obligation",
+    "kind": "window",
+    "earlier": [
+     "the conclusion of the contract"
+    ],
+    "later": "deliver the goods by transferring the physical possession or control of the goods to the consumer without undue delay, but",
+    "limit": "30 days",
+    "condition": "Unless the parties have agreed otherwise on the time of delivery",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art13(2).N1",
+   "quote": "Notwithstanding paragraph 1, the trader shall not be required to reimburse the supplementary costs, if the consumer has expressly opted for a type of delivery other than the least expensive type of standard delivery offered by the trader.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "Notwithstanding paragraph 1",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm.",
+     "Động từ đầu câu trích là loại prohibition, bản nháp ghi obligation. Xem lại loại quy phạm.",
+     "Chữ giới hạn chưa ghi thành điều kiện: if the consumer has expressly opted for a type of delivery other than the least expensive type of standard delivery offered by the trader"
+    ]
+   }
+  },
+  {
+   "id": "Art12.N1",
+   "quote": "The exercise of the right of withdrawal shall terminate the obligations of the parties: (a) to perform the distance or off-premises contract; or (b) to conclude the distance or off-premises contract, in cases where an offer was made by the consumer.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm.",
+     "Chữ giới hạn chưa ghi thành điều kiện: where an offer was made by the consumer"
+    ]
+   }
+  },
+  {
+   "id": "Art7(4).N2",
+   "quote": "The trader shall provide the information referred to in points (a), (h) and (k) of Article 6(1), but may choose not to provide it on paper or another durable medium if the consumer expressly agrees; (b) the confirmation of the contract provided in accordance with paragraph 2 of this Article shall contain the information provided for in Article 6(1).",
+   "may": {
+    "bearer": "trader",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Chữ giới hạn chưa ghi thành điều kiện: if the consumer expressly agrees; in accordance with paragraph 2 of this Article shall contain the information provided for in Article 6(1)"
+    ]
+   }
+  },
+  {
+   "id": "Art33.N1",
+   "quote": "Where, in accordance with Article 8(2), a Member State adopts more stringent consumer protection provisions than those provided for in Article 5(1) to (3) and in Article 7(1), it shall inform the Commission thereof, as well as of any subsequent changes. 2.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "Where",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm.",
+     "Chữ giới hạn chưa ghi thành điều kiện: in accordance with Article 8(2)"
+    ]
+   }
+  },
+  {
+   "id": "Art6(7).N1",
+   "quote": "Member States may maintain or introduce in their national law language requirements regarding the contractual information, so as to ensure that such information is easily understood by the consumer.",
+   "may": {
+    "bearer": "Member State",
+    "modality": "right",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art32.N2",
+   "quote": "The Commission shall ensure that the information referred to in paragraph 1 is easily accessible to consumers and traders, inter alia, on a dedicated website. 3.",
+   "may": {
+    "bearer": "Commission",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Câu trích có nhắc Commission nhưng không đặt làm chủ ngữ của động từ nghĩa vụ. Xem ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art14(2).N2",
+   "quote": "The consumer shall in any event not be liable for diminished value of the goods where the trader has failed to provide notice of the right of withdrawal in accordance with point (h) of Article 6(1).",
+   "may": {
+    "bearer": "consumer",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Chữ giới hạn chưa ghi thành điều kiện: where the trader has failed to provide notice of the right of withdrawal in accordance with point (h) of Article 6(1); in accordance with point (h) of Article 6(1)"
+    ]
+   }
+  },
+  {
+   "id": "Art11(2).N1",
+   "quote": "The consumer shall have exercised his right of withdrawal within the withdrawal period referred to in Article 9(2) and Article 10 if the communication concerning the exercise of the right of withdrawal is sent by the consumer before that period has expired",
+   "may": {
+    "bearer": "consumer",
+    "modality": "obligation",
+    "kind": "order",
+    "earlier": [
+     "have exercised his right of withdrawal within the withdrawal period referred to in Article 9(2) and Article 10 if the communication concerning the exercise of the right of withdrawal is sent by the consumer"
+    ],
+    "later": "that period has expired",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Chữ giới hạn chưa ghi thành điều kiện: if the communication concerning the exercise of the right of withdrawal is sent by the consumer before that period has expired"
+    ]
+   }
+  },
+  {
+   "id": "Art6(6).N1",
+   "quote": "If the trader has not complied with the information requirements on additional charges or other costs as referred to in point (e) of paragraph 1, or on the costs of returning the goods as referred to in point (i) of paragraph 1, the consumer shall not bear those charges or costs.",
+   "may": {
+    "bearer": "consumer",
+    "modality": "prohibition",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "If the trader has not complied with the information requirements on additional charges or other costs as referred to in point (e) of paragraph 1",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art14(1).N1",
+   "quote": "Unless the trader has offered to collect the goods himself, the consumer shall send back the goods or hand them over to the trader or to a person authorised by the trader to receive the goods, without undue delay and in any event not later than 14 days from the day on which he has communicated his decision to withdraw from the contract to the trader in accordance with Article 11",
+   "may": {
+    "bearer": "consumer",
+    "modality": "obligation",
+    "kind": "window",
+    "earlier": [
+     "he has communicated his decision to withdraw from the contract to the trader in accordance with Article 11"
+    ],
+    "later": "send back the goods or hand them over to the trader or to a person authorised by the trader to receive the goods, without undue delay and in any event",
+    "limit": "14 days",
+    "condition": "Unless the trader has offered to collect the goods himself",
+    "problems": [],
+    "doubts": [
+     "Chữ giới hạn chưa ghi thành điều kiện: in accordance with Article 11"
+    ]
+   }
+  },
+  {
+   "id": "Art9(3).N2",
+   "quote": "Nevertheless, in the case of off-premises contracts, Member States may maintain existing national legislation prohibiting the trader from collecting the payment from the consumer during the given period after the conclusion of the contract.",
+   "may": {
+    "bearer": "Member State",
+    "modality": "right",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Chữ giới hạn chưa ghi thành điều kiện: in the case of off-premises contracts"
+    ]
+   }
+  },
+  {
+   "id": "Art14(1).N3",
+   "quote": "The consumer shall only bear the direct cost of returning the goods unless the trader has agreed to bear them or the trader failed to inform the consumer that the consumer has to bear them.",
+   "may": {
+    "bearer": "consumer",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Chữ giới hạn chưa ghi thành điều kiện: unless the trader has agreed to bear them or the trader failed to inform the consumer that the consumer has to bear them"
+    ]
+   }
+  },
+  {
+   "id": "Art18(2).N3",
+   "quote": "The first subparagraph shall not be applicable to sales contracts where the trader has refused to deliver the goods or where delivery within the agreed delivery period is essential taking into account all the circumstances attending the conclusion of the contract or where the consumer informs the trader, prior to the conclusion of the contract",
+   "may": {
+    "bearer": "unstated",
+    "modality": "prohibition",
+    "kind": "order",
+    "earlier": [
+     "The first subparagraph shall not be applicable to sales contracts where the trader has refused to deliver the goods or where delivery within the agreed delivery period is essential taking into account all the circumstances attending the conclusion of the contract or where the consumer informs the trader"
+    ],
+    "later": "the conclusion of the contract",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm.",
+     "Chữ giới hạn chưa ghi thành điều kiện: where the trader has refused to deliver the goods or where delivery within the agreed delivery period is essential taking into account all the circumstances attending the conclusion of the contract or where the consumer informs the trader; where delivery within the agreed delivery period is essential taking into account all the circumstances attending the conclusion of the contract or where the consumer informs the trader; where the consumer informs the trader"
+    ]
+   }
+  },
+  {
+   "id": "Art5(4).N1",
+   "quote": "Member States may adopt or maintain additional pre-contractual information requirements for contracts to which this Article applies.",
+   "may": {
+    "bearer": "Member State",
+    "modality": "right",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art30.N1",
+   "quote": "By 13 December 2016, the Commission shall submit a report on the application of this Directive to the European Parliament and the Council.",
+   "may": {
+    "bearer": "Commission",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art28(1).N2",
+   "quote": "They shall forthwith communicate to the Commission the text of these measures in the form of documents.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art3(3).N1",
+   "quote": "This Directive shall not apply to contracts: (a) for social services, including social housing, childcare and support of families and persons permanently or temporarily in need, including long-term care; (b) for healthcare as defined in point (a) of Article 3 of Directive 2011/24/EU, whether or not they are provided via healthcare facilities; (c) for gambling, which involves wagering a stake with pecuniary value in games of chance, including lotteries, casino games and betting transactions; (d) for financial services; (e) for the creation, acquisition or transfer of immovable property or of rights in immovable property; (f) for the construction of new buildings, the substantial conversion of existing buildings and for rental of accommodation for residential purposes; (g) which fall within the scope of Council Directive 90/314/EEC of 13 June 1990 on package travel, package holidays and package tours; (h) which fall within the scope of Directive 2008/122/EC of the European Parliament and of the Council of 14 January 2009 on the protection of consumers in respect of certain aspects of timeshare, long-term holiday product, resale and exchange contracts; (i) which, in accordance with the laws of Member States, are established by a public office-holder who has a statutory obligation to be independent and impartial and who must ensure, by providing comprehensive legal information, that the consumer only concludes the contract on the basis of careful legal consideration and with knowledge of its legal scope; (j) for the supply of foodstuffs, beverages or other goods intended for current consumption in the household, and which are physically supplied by a trader on frequent and regular rounds to the consumer’s home, residence or workplace; (k) for passenger transport services, with the exception of Article 8(2) and Articles 19 and 22; (l) concluded by means of automatic vending machines or automated commercial premises; (m) concluded with telecommunications operators through public payphones for their use or concluded for the use of one single connection by telephone, Internet or fax established by a consumer.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm.",
+     "Động từ đầu câu trích là loại prohibition, bản nháp ghi obligation. Xem lại loại quy phạm.",
+     "Chữ giới hạn chưa ghi thành điều kiện: in accordance with the laws of Member States"
+    ]
+   }
+  },
+  {
+   "id": "Art11(3).N2",
+   "quote": "In those cases the trader shall communicate to the consumer an acknowledgement of receipt of such a withdrawal on a durable medium without delay.",
+   "may": {
+    "bearer": "trader",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art8(2).N1",
+   "quote": "If a distance contract to be concluded by electronic means places the consumer under an obligation to pay, the trader shall make the consumer aware in a clear and prominent manner, and directly before the consumer places his order",
+   "may": {
+    "bearer": "trader",
+    "modality": "obligation",
+    "kind": "order",
+    "earlier": [
+     "make the consumer aware in a clear and prominent manner, and directly"
+    ],
+    "later": "the consumer places his order",
+    "limit": "",
+    "condition": "If a distance contract to be concluded by electronic means places the consumer under an obligation to pay",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art33.N4",
+   "quote": "The Commission shall consult stakeholders on that information.’",
+   "may": {
+    "bearer": "Commission",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": []
+   }
+  },
+  {
+   "id": "Art6(1).N4",
+   "quote": "Where the total costs cannot be reasonably calculated in advance, the manner in which the price is to be calculated shall be provided; (f) the cost of using the means of distance communication for the conclusion of the contract where that cost is calculated other than at the basic rate; (g) the arrangements for payment, delivery, performance, the time by which the trader undertakes to deliver the goods or to perform the services and, where applicable, the trader’s complaint handling policy; (h) where a right of withdrawal exists, the conditions, time limit and procedures for exercising that right in accordance with Article 11(1), as well as the model withdrawal form set out in Annex I(B); (i) where applicable, that the consumer will have to bear the cost of returning the goods in case of withdrawal and, for distance contracts, if the goods, by their nature, cannot normally be returned by post, the cost of returning the goods; (j) that, if the consumer exercises the right of withdrawal after having made a request in accordance with Article 7(3) or Article 8(8), the consumer shall be liable to pay the trader reasonable costs in accordance with Article 14(3); (k) where a right of withdrawal is not provided for in accordance with Article 16, the information that the consumer will not benefit from a right of withdrawal or, where applicable, the circumstances under which the consumer loses his right of withdrawal; (l) a reminder of the existence of a legal guarantee of conformity for goods; (m) where applicable, the existence and the conditions of after sale customer assistance, after-sales services and commercial guarantees; (n) the existence of relevant codes of conduct, as defined in point (f) of Article 2 of Directive 2005/29/EC, and how copies of them can be obtained, where applicable; (o) the duration of the contract, where applicable, or, if the contract is of indeterminate duration or is to be extended automatically, the conditions for terminating the contract; (p) where applicable, the minimum duration of the consumer’s obligations under the contract; (q) where applicable, the existence and the conditions of deposits or other financial guarantees to be paid or provided by the consumer at the request of the trader; (r) where applicable, the functionality, including applicable technical protection measures, of digital content; (s) where applicable, any relevant interoperability of digital content with hardware and software that the trader is aware of or can reasonably be expected to have been aware of; (t) where applicable, the possibility of having recourse to an out-of-court complaint and redress mechanism, to which the trader is subject, and the methods for having access to it.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "Where the total costs cannot be reasonably calculated in advance",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm.",
+     "Chữ giới hạn chưa ghi thành điều kiện: where that cost is calculated other than at the basic rate; where applicable; where a right of withdrawal exists; in accordance with Article 11(1); where applicable; if the goods; if the consumer exercises the right of withdrawal after having made a request in accordance with Article 7(3) or Article 8(8); in accordance with Article 7(3) or Article 8(8); in accordance with Article 14(3); where a right of withdrawal is not provided for in accordance with Article 16; in accordance with Article 16; where applicable; where applicable; where applicable; where applicable; if the contract is of indeterminate duration or is to be extended automatically; where applicable; where applicable; where applicable; where applicable; where applicable"
+    ]
+   }
+  },
+  {
+   "id": "Art8(1).N2",
+   "quote": "In so far as that information is provided on a durable medium, it shall be legible.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  },
+  {
+   "id": "Art28(2).N1",
+   "quote": "The provisions of this Directive shall apply to contracts concluded after 13 June 2014.",
+   "may": {
+    "bearer": "unstated",
+    "modality": "obligation",
+    "kind": "content",
+    "earlier": [],
+    "later": "",
+    "limit": "",
+    "condition": "",
+    "problems": [],
+    "doubts": [
+     "Khoản này không nói rõ ai phải làm."
+    ]
+   }
+  }
+ ]
+}

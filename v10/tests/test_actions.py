@@ -43,7 +43,6 @@ def step(policy, known):
 
 
 ONLINE_ONLY = {SENT: {ACT: ONLINE}}
-PROOFS = {"R07": "bản thông tin đã gửi"}
 
 
 # The nine situations of the R07 demo in research/iciit2027/handoff, on the real selector.
@@ -60,12 +59,8 @@ def test_the_channel_of_another_offer_changes_nothing(step):
     assert [s.what for s in step(rows)] == [("Q1",)]
 
 
-def test_a_right_order_still_needs_the_document_and_only_once(step):
-    assert [(s.kind, s.what) for s in step(loan(), proofs=PROOFS)] == [
-        (actions.PROOF, ("bản thông tin đã gửi",))
-    ]
-    assert step(loan(), proofs=PROOFS, held=["R07"]) == []
-    assert step(loan()) == []
+def test_a_right_order_leaves_a_control_of_v90_nothing_to_do(step):
+    assert step(loan()) == []  # the document is asked for by the confirmed rule, see test_lawcheck.py
 
 
 def test_a_send_that_is_nowhere_is_looked_up(step):
@@ -116,6 +111,17 @@ def test_the_role_a_case_is_passed_to_does_not_pass_it_on(small):
 def test_a_doubt_left_by_the_settled_reading_is_not_called_done(step, monkeypatch):
     monkeypatch.setattr(actions, "_under", lambda *args: actions.UNK)
     assert step(changed(**ONLINE_ONLY), answers={"Q1": "có"})[0].kind == actions.CHECK_RECORD
+
+
+def test_a_link_or_a_time_that_cannot_be_right_comes_before_any_conclusion(known):
+    act = SENT
+    unlinked, undated = (changed(**{act: {"OfferID": None}}), changed(**{act: {TIME: None}}))
+    early = changed(**{act: {TIME: "2016-01-01T10:00:00+00:00"}})
+    kinds = [
+        [s.kind for s in actions.doubts(view(r, known), [act], "R07")] for r in (unlinked, undated, early)
+    ]
+    assert kinds == [[actions.CHECK_LINK], [actions.CHECK_TIME], [actions.CHECK_TIME]]
+    assert actions.doubts(view(loan(), known), [act], "R07") == []
 
 
 # Other faults of a record.

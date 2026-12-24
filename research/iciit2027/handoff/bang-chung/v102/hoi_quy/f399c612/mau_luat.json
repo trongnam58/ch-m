@@ -1,0 +1,2282 @@
+{
+  "sample": "development, seen examples, model labels, no legal validation",
+  "v10": "f399c612672a94afa4732bf2dfcbde151fd2322d3d4ea51d3ce9ba465ee9f408",
+  "lawkg": "26dc378f9b2a673cf0a96e78b430b48288b74f34d1806b1250960a4068c10107",
+  "sources": {
+    "32011L0083.fmx4.zip": "1a038e45793a298159dc9df9c177939fb106a9eda6218aa8ea46fc38e2fca305",
+    "32014L0017.xhtml": "35ad8928b09e318cef20338b96d984b70931746caea6c3a93a1ca36325747fa8",
+    "32023L2225.fmx4.zip": "fb363e9e03c1444fd328deaee125833b01681be97b540a41f0407a87deabbc24"
+  },
+  "citations": {
+    "sentences": 230,
+    "sentences with every target right": 216,
+    "sentences with every target and effect right": 167,
+    "units": {
+      "right": 545,
+      "given": 552,
+      "wanted": 551,
+      "precision": 0.9873188405797102,
+      "recall": 0.9891107078039928,
+      "f1": 0.9882139619220308
+    },
+    "points": {
+      "right": 610,
+      "given": 628,
+      "wanted": 626,
+      "precision": 0.9713375796178344,
+      "recall": 0.9744408945686901,
+      "f1": 0.9728867623604466
+    },
+    "effect of a right target": {
+      "right": 505,
+      "of": 610
+    },
+    "may switch the target off": {
+      "right": 165,
+      "given": 166,
+      "wanted": 174,
+      "precision": 0.9939759036144579,
+      "recall": 0.9482758620689655,
+      "f1": 0.9705882352941176
+    },
+    "switch on matched targets": {
+      "right": 165,
+      "given": 165,
+      "wanted": 171,
+      "precision": 1.0,
+      "recall": 0.9649122807017544,
+      "f1": 0.9821428571428571
+    },
+    "effects read otherwise": {
+      "condition read as relies on": 43,
+      "relies on read as cites": 21,
+      "condition read as cites": 14,
+      "applies only read as cites": 6,
+      "definition read as relies on": 5,
+      "amends read as cites": 4,
+      "relies on read as condition": 4,
+      "without prejudice read as cites": 3,
+      "without prejudice read as relies on": 3,
+      "relies on read as without prejudice": 1,
+      "amends / relies on read as cites": 1
+    }
+  },
+  "by_sample": {
+    "nhan_mo_hinh": {
+      "sentences": 90,
+      "sentences with every target right": 87,
+      "sentences with every target and effect right": 61,
+      "units": {
+        "right": 212,
+        "given": 213,
+        "wanted": 213,
+        "precision": 0.9953051643192489,
+        "recall": 0.9953051643192489,
+        "f1": 0.9953051643192489
+      },
+      "points": {
+        "right": 225,
+        "given": 231,
+        "wanted": 231,
+        "precision": 0.974025974025974,
+        "recall": 0.974025974025974,
+        "f1": 0.974025974025974
+      },
+      "effect of a right target": {
+        "right": 171,
+        "of": 225
+      },
+      "may switch the target off": {
+        "right": 49,
+        "given": 50,
+        "wanted": 51,
+        "precision": 0.98,
+        "recall": 0.9607843137254902,
+        "f1": 0.9702970297029703
+      },
+      "switch on matched targets": {
+        "right": 49,
+        "given": 49,
+        "wanted": 49,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "effects read otherwise": {
+        "condition read as relies on": 29,
+        "relies on read as cites": 14,
+        "definition read as relies on": 5,
+        "condition read as cites": 2,
+        "amends read as cites": 1,
+        "relies on read as condition": 1,
+        "relies on read as without prejudice": 1,
+        "amends / relies on read as cites": 1
+      }
+    },
+    "nhan_mo_hinh_2": {
+      "sentences": 80,
+      "sentences with every target right": 74,
+      "sentences with every target and effect right": 56,
+      "units": {
+        "right": 226,
+        "given": 228,
+        "wanted": 227,
+        "precision": 0.9912280701754386,
+        "recall": 0.9955947136563876,
+        "f1": 0.9934065934065934
+      },
+      "points": {
+        "right": 262,
+        "given": 269,
+        "wanted": 267,
+        "precision": 0.9739776951672863,
+        "recall": 0.9812734082397003,
+        "f1": 0.9776119402985075
+      },
+      "effect of a right target": {
+        "right": 223,
+        "of": 262
+      },
+      "may switch the target off": {
+        "right": 100,
+        "given": 100,
+        "wanted": 107,
+        "precision": 1.0,
+        "recall": 0.9345794392523364,
+        "f1": 0.966183574879227
+      },
+      "switch on matched targets": {
+        "right": 100,
+        "given": 100,
+        "wanted": 106,
+        "precision": 1.0,
+        "recall": 0.9433962264150944,
+        "f1": 0.970873786407767
+      },
+      "effects read otherwise": {
+        "condition read as cites": 10,
+        "condition read as relies on": 8,
+        "relies on read as cites": 7,
+        "applies only read as cites": 6,
+        "without prejudice read as cites": 3,
+        "relies on read as condition": 3,
+        "amends read as cites": 1,
+        "without prejudice read as relies on": 1
+      }
+    },
+    "nhan_mo_hinh_3": {
+      "sentences": 60,
+      "sentences with every target right": 55,
+      "sentences with every target and effect right": 50,
+      "units": {
+        "right": 107,
+        "given": 111,
+        "wanted": 111,
+        "precision": 0.963963963963964,
+        "recall": 0.963963963963964,
+        "f1": 0.963963963963964
+      },
+      "points": {
+        "right": 123,
+        "given": 128,
+        "wanted": 128,
+        "precision": 0.9609375,
+        "recall": 0.9609375,
+        "f1": 0.9609375
+      },
+      "effect of a right target": {
+        "right": 111,
+        "of": 123
+      },
+      "may switch the target off": {
+        "right": 16,
+        "given": 16,
+        "wanted": 16,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "switch on matched targets": {
+        "right": 16,
+        "given": 16,
+        "wanted": 16,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "effects read otherwise": {
+        "condition read as relies on": 6,
+        "condition read as cites": 2,
+        "amends read as cites": 2,
+        "without prejudice read as relies on": 2
+      }
+    }
+  },
+  "citation_differences": {
+    "nhan_mo_hinh": [
+      {
+        "id": "2014/17#Art14(9)@3-297",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "AnnexII",
+            "",
+            [
+              "amends"
+            ],
+            [
+              "cites"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art15(1)@3-616",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art4",
+            "(5)",
+            [
+              "definition"
+            ],
+            [
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art16(1)@407-1060",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art14",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "",
+            "Art15",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "cites"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art17(8)@3-404",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "AnnexI",
+            "",
+            [
+              "amends",
+              "relies on"
+            ],
+            [
+              "cites",
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art2(2)@3-456",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "AnnexI",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "",
+            "Art17(1)",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "",
+            "Art17(2)",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "",
+            "Art17(3)",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "",
+            "Art17(4)",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "",
+            "Art17(5)",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "",
+            "Art17(7)",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "",
+            "Art17(8)",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "cites"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art23(2)@475-811",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art23(2)",
+            "(a)",
+            [
+              "relies on"
+            ],
+            [
+              "condition",
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art23(2)",
+            "(b)",
+            [
+              "relies on"
+            ],
+            [
+              "condition",
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art29(1)@230-409",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art31",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art29(4)@1227-1519",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art31",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art29(8)@3-419",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art4",
+            "(5)",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art30(1)@3-265",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art4",
+            "(7)(a)",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art33(1)@3-921",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art4",
+            "(5)",
+            [
+              "definition"
+            ],
+            [
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art46@80-308",
+        "missed": [
+          [
+            "2008/48",
+            "Art2(2)",
+            "(c)"
+          ]
+        ],
+        "extra": [
+          [
+            "2008/48",
+            "Art46(2)",
+            "(c)"
+          ]
+        ],
+        "effect": []
+      },
+      {
+        "id": "2014/17#Art9(1)@3-405",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art4",
+            "(5)",
+            [
+              "definition"
+            ],
+            [
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art9(3)@3-685",
+        "missed": [
+          [
+            "",
+            "AnnexIII",
+            "(b)"
+          ],
+          [
+            "",
+            "AnnexIII",
+            "(c)"
+          ],
+          [
+            "",
+            "AnnexIII",
+            "(e)"
+          ],
+          [
+            "",
+            "AnnexIII",
+            "(f)"
+          ]
+        ],
+        "extra": [
+          [
+            "",
+            "AnnexIII",
+            "(1)(b)"
+          ],
+          [
+            "",
+            "AnnexIII",
+            "(1)(c)"
+          ],
+          [
+            "",
+            "AnnexIII",
+            "(1)(e)"
+          ],
+          [
+            "",
+            "AnnexIII",
+            "(1)(f)"
+          ]
+        ],
+        "effect": []
+      },
+      {
+        "id": "2014/17#Art9(4)@3-343",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art9(1)",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "cites"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2023/2225#Art10(2)@297-493",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "2002/65",
+            "Art3(1)",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "2002/65",
+            "Art3(2)",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "cites"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2023/2225#Art19(5)@3-270",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "2016/679",
+            "Art9(1)",
+            "",
+            [
+              "definition"
+            ],
+            [
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2023/2225#Art19(6)@3-356",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art19(1)",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "condition"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2023/2225#Art21(3)@3-615",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art21(1)",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "without prejudice"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2023/2225#Art23(2)@3-691",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art23(1)",
+            "",
+            [
+              "overrides"
+            ],
+            [
+              "cites",
+              "overrides"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2023/2225#Art26(4)@3-425",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art26(1)",
+            "",
+            [
+              "overrides"
+            ],
+            [
+              "cites",
+              "overrides"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2023/2225#Art26(5)@696-821",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art26(5)",
+            "(b)",
+            [
+              "relies on"
+            ],
+            [
+              "cites"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2023/2225#Art26(7)@3-147",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art26(1)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art26(5)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art26(6)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2023/2225#Art3@0-6861",
+        "missed": [
+          [
+            "",
+            "Art3",
+            "(12)(a)"
+          ]
+        ],
+        "extra": [
+          [
+            "",
+            "Art3",
+            "(a)"
+          ]
+        ],
+        "effect": [
+          [
+            "",
+            "Art3",
+            "(12)",
+            [
+              "definition"
+            ],
+            [
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2023/2225#Art30(5)@146-647",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "AnnexIII",
+            "",
+            [
+              "amends",
+              "relies on"
+            ],
+            [
+              "cites"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2023/2225#Art32(1)@532-845",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art32(1)",
+            "(c)",
+            [
+              "condition"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "",
+            "Art32(1)",
+            "(d)",
+            [
+              "condition"
+            ],
+            [
+              "cites"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2023/2225#Art38@0-666",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art38",
+            "(b)",
+            [
+              "relies on"
+            ],
+            [
+              "condition",
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2023/2225#Art42(2)@3-472",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art14(2)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art14(3)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art16(4)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art16(6)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art18(11)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art2(5)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art2(6)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art2(7)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art2(8)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art24(5)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art25(6)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art26(4)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art26(8)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art29(4)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art31(2)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art32(4)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art32(5)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art35(3)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art35(4)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art37(3)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art41(9)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art8(8)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2023/2225#Art8(6)@3-458",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art8(3)",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "cites",
+              "relies on"
+            ]
+          ]
+        ]
+      }
+    ],
+    "nhan_mo_hinh_2": [
+      {
+        "id": "2014/17#Art14(10)@4-372",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "AnnexII",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "2002/65",
+            "Art3(3)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art14(4)@128-275",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art14(3)",
+            "(b)",
+            [
+              "condition"
+            ],
+            [
+              "cites"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art14(7)@3-502",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "2002/65",
+            "Art5(1)",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "cites"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art20(5)@3-98",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "46/95",
+            "Art6",
+            "",
+            [
+              "without prejudice"
+            ],
+            [
+              "cites"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art22(6)@137-1185",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art4",
+            "(5)",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art23(3)@3-362",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art23(1)",
+            "(a)",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art29(4)@1036-1226",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art30",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art3(3)@3-1490",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "2008/48",
+            "AnnexII",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "2008/48",
+            "AnnexIII",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "2008/48",
+            "Art2(5)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "2008/48",
+            "Art4",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "2008/48",
+            "Art5",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "cites"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art32(2)@3-336",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art31",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art4@0-3381",
+        "missed": [
+          [
+            "",
+            "Art4",
+            "(11)(a)"
+          ],
+          [
+            "",
+            "Art4",
+            "(11)(b)"
+          ],
+          [
+            "",
+            "Art4",
+            "(5)(a)"
+          ]
+        ],
+        "extra": [
+          [
+            "",
+            "Art4",
+            "(a)"
+          ],
+          [
+            "",
+            "Art4",
+            "(b)"
+          ]
+        ],
+        "effect": [
+          [
+            "",
+            "Art4",
+            "(5)",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art43(3)@3-210",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art9",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "cites"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art46@0-79",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "2008/48",
+            "Art2",
+            "",
+            [
+              "amends"
+            ],
+            [
+              "cites"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art47@0-217",
+        "missed": [],
+        "extra": [
+          [
+            "2013/36",
+            "Art54a",
+            ""
+          ]
+        ],
+        "effect": [
+          [
+            "2013/36",
+            "Art53",
+            "",
+            [
+              "without prejudice"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "2013/36",
+            "Art54",
+            "",
+            [
+              "without prejudice"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "TFEU",
+            "Art226",
+            "",
+            [
+              "without prejudice"
+            ],
+            [
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2014/17#Art5(3)@3-767",
+        "missed": [
+          [
+            "1093/2010",
+            "Art4",
+            "(2)"
+          ]
+        ],
+        "extra": [
+          [
+            "1093/2010",
+            "Art4(2)",
+            ""
+          ]
+        ],
+        "effect": [
+          [
+            "",
+            "Art29",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "",
+            "Art32",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "",
+            "Art33",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "",
+            "Art34",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "",
+            "Art35",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "",
+            "Art9",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "cites"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2023/2225#Art10(4)@239-369",
+        "missed": [],
+        "extra": [
+          [
+            "",
+            "Art10(3)",
+            ""
+          ]
+        ],
+        "effect": []
+      },
+      {
+        "id": "2023/2225#Art10(5)@3-3752",
+        "missed": [
+          [
+            "",
+            "AnnexIII",
+            "(b)"
+          ]
+        ],
+        "extra": [
+          [
+            "",
+            "AnnexIII",
+            ".PartII(b)"
+          ]
+        ],
+        "effect": []
+      },
+      {
+        "id": "2023/2225#Art10(7)@3-394",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "2002/65",
+            "Art3(3)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2023/2225#Art11(3)@230-360",
+        "missed": [],
+        "extra": [
+          [
+            "",
+            "Art11(2)",
+            ""
+          ]
+        ],
+        "effect": []
+      },
+      {
+        "id": "2023/2225#Art14(5)@3-381",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art14(3)",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "condition"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2023/2225#Art19(4)@3-235",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art19(1)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2023/2225#Art2(2)@3-2176",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "2014/65",
+            "AnnexI",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "cites"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2023/2225#Art2(2)@2177-4037",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art23",
+            "",
+            [
+              "applies only"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "",
+            "Art24",
+            "",
+            [
+              "applies only"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "",
+            "Art25(1)",
+            "",
+            [
+              "applies only"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "",
+            "Art25(2)",
+            "",
+            [
+              "applies only"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "",
+            "Art28",
+            "",
+            [
+              "applies only"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "",
+            "Art39",
+            "",
+            [
+              "applies only"
+            ],
+            [
+              "cites"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2023/2225#Art21(1)@3-4796",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art28(1)",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "condition"
+            ]
+          ],
+          [
+            "",
+            "Art28(2)",
+            "",
+            [
+              "relies on"
+            ],
+            [
+              "condition"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2023/2225#Art32(1)@846-990",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art32(1)",
+            "(d)",
+            [
+              "condition"
+            ],
+            [
+              "cites"
+            ]
+          ]
+        ]
+      }
+    ],
+    "nhan_mo_hinh_3": [
+      {
+        "id": "2011/83#Art2@0-4519",
+        "missed": [
+          [
+            "",
+            "Art2",
+            "(8)(a)"
+          ]
+        ],
+        "extra": [
+          [
+            "",
+            "Art2",
+            "(a)"
+          ]
+        ],
+        "effect": []
+      },
+      {
+        "id": "2011/83#Art27@0-295",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "2005/29",
+            "AnnexI",
+            "(29)",
+            [
+              "condition"
+            ],
+            [
+              "cites"
+            ]
+          ],
+          [
+            "2005/29",
+            "Art5(5)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "cites"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2011/83#Art29(1)@3-266",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "",
+            "Art3(4)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art6(7)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art6(8)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art7(4)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art8(6)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "",
+            "Art9(3)",
+            "",
+            [
+              "condition"
+            ],
+            [
+              "relies on"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2011/83#Art32@0-72",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "13/93",
+            "Art8a",
+            "",
+            [
+              "amends"
+            ],
+            [
+              "cites"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2011/83#Art32@464-625",
+        "missed": [
+          [
+            "13/93",
+            "Art8a(1)",
+            ""
+          ]
+        ],
+        "extra": [
+          [
+            "13/93",
+            "Art32(1)",
+            ""
+          ]
+        ],
+        "effect": []
+      },
+      {
+        "id": "2011/83#Art32@626-753",
+        "missed": [
+          [
+            "13/93",
+            "Art8a(1)",
+            ""
+          ]
+        ],
+        "extra": [
+          [
+            "13/93",
+            "Art32(1)",
+            ""
+          ]
+        ],
+        "effect": []
+      },
+      {
+        "id": "2011/83#Art33@0-95",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "1999/44",
+            "Art8a",
+            "",
+            [
+              "amends"
+            ],
+            [
+              "cites"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "2011/83#Art33@353-514",
+        "missed": [
+          [
+            "1999/44",
+            "Art8a(1)",
+            ""
+          ]
+        ],
+        "extra": [
+          [
+            "1999/44",
+            "Art33(1)",
+            ""
+          ]
+        ],
+        "effect": []
+      },
+      {
+        "id": "2011/83#Art33@515-642",
+        "missed": [
+          [
+            "1999/44",
+            "Art8a(1)",
+            ""
+          ]
+        ],
+        "extra": [
+          [
+            "1999/44",
+            "Art33(1)",
+            ""
+          ]
+        ],
+        "effect": []
+      },
+      {
+        "id": "2011/83#Art8(9)@3-175",
+        "missed": [],
+        "extra": [],
+        "effect": [
+          [
+            "2000/31",
+            "Art11",
+            "",
+            [
+              "without prejudice"
+            ],
+            [
+              "relies on"
+            ]
+          ],
+          [
+            "2000/31",
+            "Art9",
+            "",
+            [
+              "without prejudice"
+            ],
+            [
+              "relies on"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "distinct_sentences": 230,
+  "norms": {
+    "32011L0083": {
+      "operators_before_mapping": {
+        "Art8(4).N1": {
+          "operator": "needs before",
+          "reason": null
+        },
+        "Art8(7).N1": {
+          "operator": "needs before",
+          "reason": null
+        },
+        "Art22.N1": {
+          "operator": "needs before",
+          "reason": null
+        },
+        "Art14(1).N2": {
+          "operator": null,
+          "reason": "Chưa hỗ trợ thứ tự kèm thời hạn."
+        },
+        "Art13(1).N1": {
+          "operator": "due after",
+          "reason": null
+        },
+        "Art18(1).N1": {
+          "operator": "due after",
+          "reason": null
+        },
+        "Art11(2).N1": {
+          "operator": "needs before",
+          "reason": null
+        },
+        "Art14(1).N1": {
+          "operator": "due after",
+          "reason": null
+        },
+        "Art8(2).N1": {
+          "operator": "needs before",
+          "reason": null
+        }
+      },
+      "scores": {
+        "số quy phạm": 50,
+        "nhãn chắc": 28,
+        "nguồn nhãn": "một mô hình, một lượt, gán mù",
+        "bearer": {
+          "đúng, mọi câu": "42/50",
+          "đúng, nhãn chắc": "25/28",
+          "lệch, nhãn → máy": {
+            "Member State → unstated": 3,
+            "trader → unstated": 2,
+            "consumer → unstated": 2,
+            "unstated → consumer": 1
+          }
+        },
+        "modality": {
+          "đúng, mọi câu": "46/50",
+          "đúng, nhãn chắc": "28/28",
+          "lệch, nhãn → máy": {
+            "deeming → obligation": 2,
+            "right → obligation": 2
+          }
+        },
+        "kind": {
+          "đúng, mọi câu": "46/50",
+          "đúng, nhãn chắc": "28/28",
+          "lệch, nhãn → máy": {
+            "content → order": 2,
+            "order → content": 1,
+            "window → order": 1
+          }
+        },
+        "tìm ra loại order": {
+          "right": 3,
+          "given": 6,
+          "wanted": 4,
+          "precision": 0.5,
+          "recall": 0.75,
+          "f1": 0.6
+        },
+        "tìm ra loại window": {
+          "right": 3,
+          "given": 3,
+          "wanted": 4,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571
+        },
+        "thời hạn đúng số ngày": "4/4",
+        "điều kiện": {
+          "câu có điều kiện": 29,
+          "máy ghi thành điều kiện": 16,
+          "máy ghi hoặc nêu cho người duyệt": 26,
+          "bỏ qua im lặng": [
+            "Art3(1).N2",
+            "Art11(3).N2",
+            "Art8(1).N2"
+          ]
+        },
+        "sai ít nhất một trường": "11/50",
+        "sai mà không có cảnh báo nào": [
+          "Art8(7).N1"
+        ],
+        "bản nháp có điểm cần người duyệt": "33/50"
+      }
+    },
+    "32023L2225": {
+      "operators_before_mapping": {
+        "Art18(10).N1": {
+          "operator": "needs before",
+          "reason": null
+        },
+        "Art26(2).N1": {
+          "operator": null,
+          "reason": "Câu này chỉ nói khi nào coi như đã làm, không buộc ai làm gì."
+        },
+        "Art10(1).N4": {
+          "operator": null,
+          "reason": "Có mốc sớm nhất, không thể kiểm chỉ bằng hạn cuối."
+        },
+        "Art25(5).N1": {
+          "operator": "needs before",
+          "reason": null
+        },
+        "Art22.N1": {
+          "operator": "needs before",
+          "reason": null
+        }
+      },
+      "scores": {
+        "số quy phạm": 50,
+        "nhãn chắc": 29,
+        "nguồn nhãn": "một mô hình, một lượt, gán mù",
+        "bearer": {
+          "đúng, mọi câu": "42/50",
+          "đúng, nhãn chắc": "23/29",
+          "lệch, nhãn → máy": {
+            "creditor → unstated": 2,
+            "consumer → unstated": 2,
+            "Member State → unstated": 1,
+            "Member State → consumer": 1,
+            "unstated → consumer": 1,
+            "creditor → credit intermediary": 1
+          }
+        },
+        "modality": {
+          "đúng, mọi câu": "44/50",
+          "đúng, nhãn chắc": "26/29",
+          "lệch, nhãn → máy": {
+            "deeming → obligation": 3,
+            "deeming → right": 2,
+            "right → obligation": 1
+          }
+        },
+        "kind": {
+          "đúng, mọi câu": "49/50",
+          "đúng, nhãn chắc": "29/29",
+          "lệch, nhãn → máy": {
+            "order → content": 1
+          }
+        },
+        "tìm ra loại order": {
+          "right": 3,
+          "given": 3,
+          "wanted": 4,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571
+        },
+        "tìm ra loại window": {
+          "right": 2,
+          "given": 2,
+          "wanted": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "thời hạn đúng số ngày": "2/2",
+        "điều kiện": {
+          "câu có điều kiện": 26,
+          "máy ghi thành điều kiện": 12,
+          "máy ghi hoặc nêu cho người duyệt": 26,
+          "bỏ qua im lặng": []
+        },
+        "sai ít nhất một trường": "13/50",
+        "sai mà không có cảnh báo nào": [
+          "Art27(1).N1"
+        ],
+        "bản nháp có điểm cần người duyệt": "36/50"
+      }
+    }
+  }
+}

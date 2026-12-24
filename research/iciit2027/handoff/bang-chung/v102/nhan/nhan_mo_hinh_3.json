@@ -1,0 +1,176 @@
+{
+"2011/83#Art10(1)@3-275": [
+ {"act":"","target":"Art6(1)","points":["(h)"],"effect":"relies on","sure":true},
+ {"act":"","target":"Art9(2)","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art10(2)@3-274": [
+ {"act":"","target":"Art10(1)","points":[],"effect":"relies on","sure":true},
+ {"act":"","target":"Art9(2)","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art11(1)@131-333": [
+ {"act":"","target":"AnnexI","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art11(1)@334-473": [
+ {"act":"","target":"AnnexI","points":[],"effect":"except","sure":true}],
+"2011/83#Art11(2)@3-260": [
+ {"act":"","target":"Art9(2)","points":[],"effect":"relies on","sure":true},
+ {"act":"","target":"Art10","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art11(3)@3-263": [
+ {"act":"","target":"Art11(1)","points":[],"effect":"without prejudice","sure":true},
+ {"act":"","target":"AnnexI","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art13(1)@3-303": [
+ {"act":"","target":"Art11","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art13(2)@3-241": [
+ {"act":"","target":"Art13(1)","points":[],"effect":"overrides","sure":true}],
+"2011/83#Art14(1)@3-385": [
+ {"act":"","target":"Art11","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art14(2)@216-414": [
+ {"act":"","target":"Art6(1)","points":["(h)"],"effect":"relies on","sure":true}],
+"2011/83#Art14(3)@3-376": [
+ {"act":"","target":"Art7(3)","points":[],"effect":"relies on","sure":true},
+ {"act":"","target":"Art8(8)","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art14(4)@3-989": [
+ {"act":"","target":"Art6(1)","points":["(h)","(j)"],"effect":"relies on","sure":true},
+ {"act":"","target":"Art7(3)","points":[],"effect":"relies on","sure":true},
+ {"act":"","target":"Art8(8)","points":[],"effect":"relies on","sure":true},
+ {"act":"","target":"Art9","points":[],"effect":"relies on","sure":true},
+ {"act":"","target":"Art7(2)","points":[],"effect":"relies on","sure":true},
+ {"act":"","target":"Art8(7)","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art14(5)@3-167": [
+ {"act":"","target":"Art13(2)","points":[],"effect":"except","sure":true}],
+"2011/83#Art15(1)@3-479": [
+ {"act":"2008/48","target":"Art15","points":[],"effect":"without prejudice","sure":true},
+ {"act":"","target":"Art9","points":[],"effect":"relies on","sure":true},
+ {"act":"","target":"Art10","points":[],"effect":"relies on","sure":true},
+ {"act":"","target":"Art11","points":[],"effect":"relies on","sure":true},
+ {"act":"","target":"Art12","points":[],"effect":"relies on","sure":true},
+ {"act":"","target":"Art13","points":[],"effect":"relies on","sure":true},
+ {"act":"","target":"Art14","points":[],"effect":"relies on","sure":true},
+ {"act":"","target":"Art13(2)","points":[],"effect":"except","sure":true},
+ {"act":"","target":"Art14","points":[],"effect":"except","sure":true}],
+"2011/83#Art16@0-1498": [
+ {"act":"","target":"Art9","points":[],"effect":"disapplies","sure":false},
+ {"act":"","target":"Art10","points":[],"effect":"disapplies","sure":false},
+ {"act":"","target":"Art11","points":[],"effect":"disapplies","sure":false},
+ {"act":"","target":"Art12","points":[],"effect":"disapplies","sure":false},
+ {"act":"","target":"Art13","points":[],"effect":"disapplies","sure":false},
+ {"act":"","target":"Art14","points":[],"effect":"disapplies","sure":false},
+ {"act":"","target":"Art15","points":[],"effect":"disapplies","sure":false}],
+"2011/83#Art17(1)@3-53": [
+ {"act":"","target":"Art18","points":[],"effect":"cites","sure":false},
+ {"act":"","target":"Art20","points":[],"effect":"cites","sure":false}],
+"2011/83#Art17(2)@3-165": [
+ {"act":"","target":"Art19","points":[],"effect":"cites","sure":false},
+ {"act":"","target":"Art21","points":[],"effect":"cites","sure":false},
+ {"act":"","target":"Art22","points":[],"effect":"cites","sure":false}],
+"2011/83#Art18(2)@3-291": [
+ {"act":"","target":"Art18(1)","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art18(2)@831-1048": [
+ {"act":"","target":"Art18(1)","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art18(4)@3-160": [
+ {"act":"","target":"Art18(2)","points":[],"effect":"without prejudice","sure":false}],
+"2011/83#Art2@0-4519": [
+ {"act":"","target":"Art2","points":["(8)(a)"],"effect":"relies on","sure":false}],
+"2011/83#Art23(2)@3-514": [
+ {"act":"","target":"Art23(1)","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art26@0-304": [
+ {"act":"2005/29","target":"Art2","points":["(g)"],"effect":"definition","sure":true}],
+"2011/83#Art27@0-295": [
+ {"act":"2005/29","target":"Art5(5)","points":[],"effect":"condition","sure":false},
+ {"act":"2005/29","target":"AnnexI","points":["(29)"],"effect":"condition","sure":false}],
+"2011/83#Art28(1)@260-366": [
+ {"act":"","target":"Art30","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art29(1)@3-266": [
+ {"act":"","target":"Art3(4)","points":[],"effect":"condition","sure":false},
+ {"act":"","target":"Art6(7)","points":[],"effect":"condition","sure":false},
+ {"act":"","target":"Art6(8)","points":[],"effect":"condition","sure":false},
+ {"act":"","target":"Art7(4)","points":[],"effect":"condition","sure":false},
+ {"act":"","target":"Art8(6)","points":[],"effect":"condition","sure":false},
+ {"act":"","target":"Art9(3)","points":[],"effect":"condition","sure":false}],
+"2011/83#Art29(2)@3-161": [
+ {"act":"","target":"Art29(1)","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art29(3)@3-130": [
+ {"act":"","target":"Art29(1)","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art3(3)@3-2143": [
+ {"act":"2011/24","target":"Art3","points":["(a)"],"effect":"definition","sure":true},
+ {"act":"","target":"Art8(2)","points":[],"effect":"except","sure":false},
+ {"act":"","target":"Art19","points":[],"effect":"except","sure":false},
+ {"act":"","target":"Art22","points":[],"effect":"except","sure":false}],
+"2011/83#Art31@289-457": [
+ {"act":"","target":"AnnexII","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art32@0-72": [
+ {"act":"93/13","target":"Art8a","points":[],"effect":"amends","sure":false}],
+"2011/83#Art32@73-463": [
+ {"act":"93/13","target":"Art8","points":[],"effect":"relies on","sure":false}],
+"2011/83#Art32@464-625": [
+ {"act":"93/13","target":"Art8a(1)","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art32@626-753": [
+ {"act":"93/13","target":"Art8a(1)","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art33@0-95": [
+ {"act":"1999/44","target":"Art8a","points":[],"effect":"amends","sure":false}],
+"2011/83#Art33@96-352": [
+ {"act":"1999/44","target":"Art8(2)","points":[],"effect":"relies on","sure":false},
+ {"act":"1999/44","target":"Art5(1)","points":[],"effect":"relies on","sure":false},
+ {"act":"1999/44","target":"Art5(2)","points":[],"effect":"relies on","sure":false},
+ {"act":"1999/44","target":"Art5(3)","points":[],"effect":"relies on","sure":false},
+ {"act":"1999/44","target":"Art7(1)","points":[],"effect":"relies on","sure":false}],
+"2011/83#Art33@353-514": [
+ {"act":"1999/44","target":"Art8a(1)","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art33@515-642": [
+ {"act":"1999/44","target":"Art8a(1)","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art5(2)@3-247": [
+ {"act":"","target":"Art5(1)","points":[],"effect":"cites","sure":false}],
+"2011/83#Art5(3)@3-179": [
+ {"act":"","target":"Art5(1)","points":[],"effect":"disapplies","sure":true}],
+"2011/83#Art6(1)@3-1439": [
+ {"act":"","target":"Art6(1)","points":["(c)"],"effect":"relies on","sure":true}],
+"2011/83#Art6(1)@1706-4436": [
+ {"act":"","target":"Art11(1)","points":[],"effect":"relies on","sure":true},
+ {"act":"","target":"AnnexI","points":[],"effect":"relies on","sure":true},
+ {"act":"","target":"Art7(3)","points":[],"effect":"relies on","sure":true},
+ {"act":"","target":"Art8(8)","points":[],"effect":"relies on","sure":true},
+ {"act":"","target":"Art14(3)","points":[],"effect":"relies on","sure":true},
+ {"act":"","target":"Art16","points":[],"effect":"relies on","sure":false},
+ {"act":"2005/29","target":"Art2","points":["(f)"],"effect":"definition","sure":true}],
+"2011/83#Art6(2)@3-247": [
+ {"act":"","target":"Art6(1)","points":[],"effect":"cites","sure":false}],
+"2011/83#Art6(3)@3-167": [
+ {"act":"","target":"Art6(1)","points":["(b)","(c)","(d)"],"effect":"relies on","sure":false}],
+"2011/83#Art6(4)@3-160": [
+ {"act":"","target":"Art6(1)","points":["(h)","(i)","(j)"],"effect":"relies on","sure":true},
+ {"act":"","target":"AnnexI","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art6(5)@3-197": [
+ {"act":"","target":"Art6(1)","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art6(6)@3-283": [
+ {"act":"","target":"Art6(1)","points":["(e)"],"effect":"relies on","sure":true},
+ {"act":"","target":"Art6(1)","points":["(i)"],"effect":"relies on","sure":true}],
+"2011/83#Art7(1)@3-189": [
+ {"act":"","target":"Art6(1)","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art7(2)@3-325": [
+ {"act":"","target":"Art16","points":["(m)"],"effect":"relies on","sure":true}],
+"2011/83#Art7(3)@3-354": [
+ {"act":"","target":"Art9(2)","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art7(4)@3-637": [
+ {"act":"","target":"Art6(1)","points":["(b)","(c)"],"effect":"relies on","sure":true}],
+"2011/83#Art7(4)@638-989": [
+ {"act":"","target":"Art6(1)","points":["(a)","(h)","(k)"],"effect":"relies on","sure":true},
+ {"act":"","target":"Art7(2)","points":[],"effect":"relies on","sure":true},
+ {"act":"","target":"Art6(1)","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art8(2)@3-315": [
+ {"act":"","target":"Art6(1)","points":["(a)","(e)","(o)","(p)"],"effect":"relies on","sure":true}],
+"2011/83#Art8(4)@3-597": [
+ {"act":"","target":"Art6(1)","points":["(a)","(b)","(e)","(h)","(o)"],"effect":"relies on","sure":true}],
+"2011/83#Art8(4)@598-765": [
+ {"act":"","target":"Art6(1)","points":[],"effect":"relies on","sure":true},
+ {"act":"","target":"Art8(1)","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art8(5)@3-350": [
+ {"act":"","target":"Art8(4)","points":[],"effect":"without prejudice","sure":true}],
+"2011/83#Art8(7)@290-662": [
+ {"act":"","target":"Art6(1)","points":[],"effect":"relies on","sure":true},
+ {"act":"","target":"Art16","points":["(m)"],"effect":"relies on","sure":true}],
+"2011/83#Art8(8)@3-330": [
+ {"act":"","target":"Art9(2)","points":[],"effect":"relies on","sure":true}],
+"2011/83#Art8(9)@3-175": [
+ {"act":"2000/31","target":"Art9","points":[],"effect":"without prejudice","sure":true},
+ {"act":"2000/31","target":"Art11","points":[],"effect":"without prejudice","sure":true}],
+"2011/83#Art9(2)@3-1388": [
+ {"act":"","target":"Art10","points":[],"effect":"without prejudice","sure":true},
+ {"act":"","target":"Art9(1)","points":[],"effect":"relies on","sure":true}]
+}
